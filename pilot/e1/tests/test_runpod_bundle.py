@@ -48,6 +48,8 @@ class RunPodBundleGuard(unittest.TestCase):
             self.assertIn("archive_runpod_profiling", script)
             self.assertNotIn("archive_calibration", script)
             self.assertIn('require_snapshot_matches_seal "$SEAL" "$SNAPSHOT" "$SNAPSHOT_MANIFEST"', script)
+        with open(os.path.join(repo, "pilot/e1/runpod/upload_s3.sh"), encoding="utf-8") as fh:
+            self.assertIn("RUNPOD_PRELOAD_RECEIPT", fh.read())
 
     def test_trainval_opening_guard_does_not_depend_on_holdout_module(self):
         with tempfile.TemporaryDirectory() as td:

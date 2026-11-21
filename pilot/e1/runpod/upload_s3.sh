@@ -71,7 +71,8 @@ for pair in "${PAIRS[@]}"; do
 done
 if ((EXECUTE)); then
   aws --profile "$PROFILE" --region "$REGION" --endpoint-url "$ENDPOINT" s3 ls "s3://$VOLUME/$PREFIX/" >/dev/null
-  RECEIPT="$BUNDLE/s3_upload_receipt.json"
+  RECEIPT=${RUNPOD_PRELOAD_RECEIPT:-$BUNDLE/s3_upload_receipt.json}
+  mkdir -p "$(dirname "$RECEIPT")"
   "$PYTHON_BIN" - "$RECEIPT" "$VOLUME" "$PREFIX" "$BUNDLE/bundle_manifest.json" "$SNAPSHOT" "$SNAPSHOT_MANIFEST" <<'PY'
 import datetime, hashlib, json, sys
 def sha(path):

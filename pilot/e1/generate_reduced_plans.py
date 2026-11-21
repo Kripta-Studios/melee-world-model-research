@@ -135,6 +135,16 @@ def plans(ctx):
                              "authorization_status": ("ready_for_seal" if ctx["profiling_stop_seconds"]
                                                       and ctx["runpod_hourly_usd"] else "pending_cost_authorization"),
                              "phase_scope": "runpod_profiling", "expected_gpu": "NVIDIA GeForce RTX 4090",
+                             "expected_torch": "2.9.1+cu128", "purchase_authorized": False,
+                             "required_authorization_env": "RUNPOD_AUTHORIZED=YES",
+                             "required_authorized_user_env": "RUNPOD_AUTHORIZED_BY",
+                             "required_network_volume_env": "RUNPOD_NETWORK_VOLUME_ID",
+                             "wall_clock_started_epoch_path": "/workspace/runpod/pod_started_epoch",
+                             "provider_stop_after_seconds": ctx["profiling_stop_seconds"],
+                             "wall_clock_scope": "entire Pod lifetime including setup, extraction, preflight and profiling",
+                             "offer_rule": "reject if actual USD/hour exceeds usd_per_hour",
+                             "historical_ceiling_eur": 35.0,
+                             "historical_ceiling_check": "max_cost_usd=3.00 is numerically below EUR 35; no FX claim",
                              "phase_stop_seconds": ctx["profiling_stop_seconds"],
                              "usd_per_hour": ctx["runpod_hourly_usd"],
                              "max_cost_usd": ((ctx["runpod_hourly_usd"] * ctx["profiling_stop_seconds"] / 3600)

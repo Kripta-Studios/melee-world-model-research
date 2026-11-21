@@ -10,4 +10,7 @@ evidence/E1/final_run_plan.json text eol=lf
 evidence/E1/final_run_plan.json.sha256 text eol=lf
 evidence/E1/independent_test_opening.json text eol=lf
 evidence/E1/independent_test_opening.json.sha256 text eol=lf
+evidence/E1/runpod_source_lock.json text eol=lf
+evidence/E1/runpod_bundle.json text eol=lf
+evidence/E1/runpod_bundle_verification.json text eol=lf
 evidence/E1/reduced_predictability/** text eol=lf

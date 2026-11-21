@@ -1,0 +1,76 @@
+{
+  "schema": "E1-runpod-profiling-release-v1",
+  "status": "CONDITIONAL_OFFLINE_READY",
+  "scope": "runpod_profiling",
+  "execution_profile": "runpod-linux-e1-v1",
+  "purchase_authorized": false,
+  "upload_authorized": false,
+  "activation": {
+    "requires_explicit_user_deploy_confirmation": true,
+    "requires_precreated_network_volume": true,
+    "required_environment": {
+      "RUNPOD_AUTHORIZED": "YES",
+      "RUNPOD_AUTHORIZED_BY": "non-empty",
+      "RUNPOD_NETWORK_VOLUME_ID": "non-empty"
+    }
+  },
+  "runtime": {
+    "precision": "fp32",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8.1",
+    "image_immutable_uri": "runpod/pytorch@sha256:3e874356857adfa3e8faa3fd913b65bd127f77a0fe2e489513e7775e1c1e16b1",
+    "image_linux_amd64_digest": "sha256:3e874356857adfa3e8faa3fd913b65bd127f77a0fe2e489513e7775e1c1e16b1"
+  },
+  "offer_whitelist": {
+    "gpu_display_name": "NVIDIA GeForce RTX 4090",
+    "gpu_count": 1,
+    "maximum_usd_per_hour": 1.0
+  },
+  "phase_caps": {
+    "wall_seconds": 10800,
+    "maximum_gpu_cost_usd": 3.0
+  },
+  "transport": {
+    "contains_test": false,
+    "split_whitelist": ["train", "val"],
+    "bundle_manifest_sha256": "a0c5e10d21904ef213afcc2ba6d91efa5ddc1d5e7c250db8fba6562123022251",
+    "data_archive": {
+      "name": "e1_full_trval_data.tar.zst",
+      "sha256": "57b5354e0f76f326a80e97f177ec55da4c4180e7c51b77e1baf3d15da6fefac8",
+      "members": 30
+    },
+    "source_lock": {
+      "path": "evidence/E1/runpod_source_lock.json",
+      "sha256": "23939dc8a51e58eacf2c905167be70c079408234e1d4a93e94b4bf9d6e44f9df"
+    },
+    "code_transport": ["code/campaign_snapshot.tar", "code/manifest.json"],
+    "excluded_legacy_code_wrapper_sha256": "5d5de3b24773f7adeeea82a2073583e5c857675110c549dc06583526807e9dea"
+  },
+  "deploy_template": {
+    "path": "evidence/E1/reduced_predictability/runpod_profiling_deploy_template.json",
+    "sha256": "2ab3c3660814dc16d37d0d21222793fc5aeff356d6568bd7cb90671243cec56e"
+  },
+  "observed": {
+    "hours": 3.60069153611102,
+    "run_dirs": [],
+    "source": "authoritative compute ledger fixed by calibration budget export"
+  },
+  "components": {
+    "alternative_recalibration": {
+      "hours": 1.5035884469166598,
+      "runs": 3,
+      "evidence": "EST proxy=base CAL; not a RunPod profiling measurement"
+    }
+  },
+  "projected_total_hours": 70.01439191449793,
+  "other_planned_hours": 0.0,
+  "soft_limit_hours": 75.0,
+  "hard_limit_hours": 80.0,
+  "admission": {
+    "allowed": false,
+    "reasons": [
+      "offline seal does not authorize purchase or upload",
+      "explicit user Deploy confirmation and Network Volume are still required"
+    ]
+  }
+}

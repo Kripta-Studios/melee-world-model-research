@@ -1,0 +1,44 @@
+{
+  "schema": "E1-runpod-profiling-deploy-template-v1",
+  "status": "OFFLINE_ONLY_REQUIRES_EXPLICIT_USER_ACTIVATION",
+  "execution_profile": "runpod-linux-e1-v1",
+  "phase": "runpod_profiling",
+  "provider": "RunPod",
+  "image": {
+    "tag": "runpod/pytorch:1.0.3-cu1281-torch291-ubuntu2404",
+    "linux_amd64_digest": "sha256:3e874356857adfa3e8faa3fd913b65bd127f77a0fe2e489513e7775e1c1e16b1",
+    "immutable_uri": "runpod/pytorch@sha256:3e874356857adfa3e8faa3fd913b65bd127f77a0fe2e489513e7775e1c1e16b1"
+  },
+  "offer_whitelist": {
+    "gpu_display_name": "NVIDIA GeForce RTX 4090",
+    "gpu_count": 1,
+    "maximum_usd_per_hour": 1.0,
+    "minimum_vcpu": 4,
+    "minimum_ram_gb": 32
+  },
+  "storage": {
+    "network_volume_required": true,
+    "minimum_gb": 50,
+    "mount_path": "/workspace",
+    "staging_prefix": "staging/e1"
+  },
+  "hard_stops": {
+    "pod_wall_seconds": 10800,
+    "maximum_gpu_cost_usd": 3.0,
+    "stop_after_seconds": 10800
+  },
+  "container": {
+    "disk_gb": 30,
+    "entrypoint": "bash /workspace/staging/e1/bootstrap/pilot/e1/runpod/entrypoint.sh smoke"
+  },
+  "activation_requirements": [
+    "explicit user Deploy confirmation",
+    "pre-created RunPod Network Volume",
+    "offer matches the exact GPU whitelist and price cap",
+    "RUNPOD_AUTHORIZED=YES",
+    "RUNPOD_AUTHORIZED_BY is non-empty",
+    "fresh passing RunPod preflight receipt"
+  ],
+  "purchase_authorized": false,
+  "upload_authorized": false
+}

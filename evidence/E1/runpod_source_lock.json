@@ -1,0 +1,21 @@
+{
+  "schema": "E1-runpod-source-lock-v1",
+  "base_index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+  "projectile_index_sha256": "890a5d0ef5fa75bb64e3964c254a826205b0fd75a271359c6b3d314f59ee889c",
+  "game_identity_sha256": "1ac7ba02671bdf1a60ee83ef1c53d71f017d59f3f32c6d9e136ef9ccadd42f98",
+  "base_arrays_digest": "b9575751515bac289810150a0f9aa2e2021795797aff3462dd81ccf3d1a18fdd",
+  "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+  "projectiles_sha256": "555ff48893706988a441fb04f91e3753cd20fdc3b9e782d65f0eb88ba9300a2a",
+  "n_rows": 24753258,
+  "n_train_games": 2199,
+  "n_val_games": 333,
+  "split_key": "split_v1_E1",
+  "split_name": "A6-split-v1-E1",
+  "vocab_sizes": {
+    "actions": 179,
+    "sticks": 512,
+    "csticks": 64
+  },
+  "projectiles_dtype": "float32",
+  "projectiles_shape": [24753258, 4, 7]
+}

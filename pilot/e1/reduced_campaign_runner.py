@@ -157,6 +157,19 @@ def authorize_execution_profile(plan, seal):
         raise GateError("RunPod preflight receipt did not pass for authorized profile")
     if plan.get("expected_gpu") and plan["expected_gpu"].lower() not in str(receipt.get("gpu", "")).lower():
         raise GateError("RunPod preflight GPU differs from profiling plan")
+    if plan.get("expected_torch") and str(receipt.get("torch")) != str(plan["expected_torch"]):
+        raise GateError("RunPod preflight torch differs from profiling plan")
+    if plan.get("phase_scope") == "runpod_profiling":
+        if os.environ.get("RUNPOD_AUTHORIZED") != "YES":
+            raise GateError("RUNPOD_AUTHORIZED=YES is required")
+        if not os.environ.get("RUNPOD_AUTHORIZED_BY") or not os.environ.get("RUNPOD_NETWORK_VOLUME_ID"):
+            raise GateError("authorized user and network volume are required")
+        try:
+            actual_price = float(os.environ["RUNPOD_ACTUAL_USD_PER_HOUR"])
+        except (KeyError, ValueError) as exc:
+            raise GateError("RUNPOD_ACTUAL_USD_PER_HOUR is required") from exc
+        if actual_price > float(plan.get("usd_per_hour") or 0):
+            raise GateError("RunPod offer exceeds sealed USD/hour maximum")
     stamp = receipt.get("generated_utc", receipt.get("utc"))
     try:
         when = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
@@ -273,6 +286,9 @@ def admission_decision(plan, calibration, contract, rows):
     new_rows = [r for r in rows if str(r.get("run_dir", "")).replace("\\", "/").lower() not in baseline_dirs]
     actual_new = sum(float(r.get("process_seconds") or 0) for r in new_rows
                      if r.get("status") in ("completed", "failed", "hard_stopped", "phase_stopped")) / 3600
+    wall_elapsed = max((float(r.get("process_seconds") or 0) for r in rows
+                        if r.get("run_id") == "__phase_wall_clock__"), default=0.0)
+    actual_new = max(actual_new, wall_elapsed / 3600)
     completed = {r.get("run_id") for r in rows if r.get("status") == "completed"}
     pending = [r for r in plan["runs"] if r["id"] not in completed]
     estimates = [projected_seconds(r, calibration) for r in pending]
@@ -298,13 +314,14 @@ def admission_decision(plan, calibration, contract, rows):
     if bounded_phase:
         phase_budget = float(plan.get("phase_budget_hours") or 0)
         upper_total = sum(float(r.get("upper_seconds", 0)) for r in pending) / 3600
-        if phase_budget <= 0 or upper_total > phase_budget:
+        if phase_budget <= 0 or (plan.get("phase_scope") == "calibration_only" and upper_total > phase_budget):
             allowed = False
             reasons.append("calibration upper bounds exceed sealed phase budget")
         base_cal = float(contract.get("components", {}).get("alternative_recalibration", {}).get("hours", 0))
         forecast = max(local, float(sealed or 0) - base_cal + upper_total)
-    phase_used_seconds = sum(float(r.get("process_seconds") or 0) for r in rows
-                             if r.get("run_id") in {x["id"] for x in plan["runs"]})
+    phase_ids = {x["id"] for x in plan["runs"]}
+    phase_used_seconds = (wall_elapsed if wall_elapsed else
+                          sum(float(r.get("process_seconds") or 0) for r in rows if r.get("run_id") in phase_ids))
     phase_stop, max_cost, hourly = (plan.get("phase_stop_seconds"), plan.get("max_cost_usd"),
                                     plan.get("usd_per_hour"))
     if plan.get("phase_scope") == "runpod_profiling":
@@ -314,7 +331,8 @@ def admission_decision(plan, calibration, contract, rows):
         elif phase_used_seconds + (float(pending[0].get("upper_seconds", 0)) if pending else 0) > float(phase_stop):
             allowed = False
             reasons.append("next profiling run could cross phase time stop")
-        projected_cost = ((phase_used_seconds + sum(float(r.get("upper_seconds", 0)) for r in pending))
+        projected_phase_seconds = phase_used_seconds + sum(float(r.get("upper_seconds", 0)) for r in pending)
+        projected_cost = (min(float(phase_stop or projected_phase_seconds), projected_phase_seconds)
                           / 3600 * float(hourly or 0))
         if max_cost and projected_cost > float(max_cost):
             allowed = False
@@ -338,8 +356,9 @@ def admission_decision(plan, calibration, contract, rows):
             "soft_limit_hours": soft, "hard_limit_hours": hard,
             "next_run_id": nxt["id"] if nxt else None, "next_run_upper_hours": upper,
             "phase_remaining_seconds": (float(phase_stop) - phase_used_seconds) if phase_stop else None,
-            "projected_phase_cost_usd": ((phase_used_seconds + sum(float(r.get("upper_seconds", 0))
-                                         for r in pending)) / 3600 * float(hourly)) if hourly else None}
+            "projected_phase_cost_usd": (min(float(phase_stop or float("inf")), phase_used_seconds + sum(
+                                         float(r.get("upper_seconds", 0)) for r in pending))
+                                         / 3600 * float(hourly)) if hourly else None}
 
 
 def run_next(plan, decision, rows, *, launch, executor):
@@ -456,6 +475,18 @@ def main(argv=None):
     verify_checkout(seal, os.path.abspath(args.seal_root))
     plan = validate_plan(load(args.plan))
     calibration, contract, rows = load(args.calibration), load(args.contract), read_jsonl(args.ledger)
+    if plan.get("phase_scope") == "runpod_profiling":
+        clock_path = plan.get("wall_clock_started_epoch_path")
+        if not clock_path or not os.path.isfile(clock_path):
+            if args.launch:
+                raise GateError("Pod wall-clock start marker is required")
+        else:
+            try:
+                phase_elapsed = max(0.0, time.time() - float(Path(clock_path).read_text().strip()))
+            except (OSError, ValueError) as exc:
+                raise GateError("invalid Pod wall-clock start marker") from exc
+            rows = rows + [{"run_id": "__phase_wall_clock__", "status": "phase_setup",
+                            "process_seconds": phase_elapsed, "run_dir": None}]
     validate_calibration_bindings(plan, calibration)
     preflight_sha256 = authorize_execution_profile(plan, seal) if args.launch else None
     if args.launch and plan.get("phase_scope") not in seal.get("authorized_phases", []):

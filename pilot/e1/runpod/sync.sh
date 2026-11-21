@@ -4,7 +4,7 @@ set -euo pipefail
 source "$(dirname "$0")/common.sh"
 
 BUNDLE=${RUNPOD_BUNDLE:-${E0_DATA:+$E0_DATA/runpod_bundle}}
-SNAPSHOT_DIR=${RUNPOD_SNAPSHOT_DIR:-$REPO_ROOT/evidence/E1/reduced_predictability/archive_calibration}
+SNAPSHOT_DIR=${RUNPOD_SNAPSHOT_DIR:-$REPO_ROOT/evidence/E1/reduced_predictability/archive_runpod_profiling}
 HOST=${RUNPOD_SSH_HOST:-}
 PORT=${RUNPOD_SSH_PORT:-22}
 USER_NAME=${RUNPOD_SSH_USER:-}
@@ -29,8 +29,7 @@ done
 guard verify-manifest --manifest "$BUNDLE/bundle_manifest.json" --base-dir "$BUNDLE" >/dev/null
 SNAPSHOT="$SNAPSHOT_DIR/campaign_snapshot.tar"; SNAPSHOT_MANIFEST="$SNAPSHOT_DIR/manifest.json"
 [[ -f $SNAPSHOT && -f $SNAPSHOT_MANIFEST ]] || die "campaign snapshot/manifest missing"
-"$PYTHON_BIN" -X utf8 "$REPO_ROOT/pilot/e1/execution_seal.py" verify-snapshot \
-  --archive "$SNAPSHOT" --manifest "$SNAPSHOT_MANIFEST" >/dev/null
+require_snapshot_matches_seal "$SEAL" "$SNAPSHOT" "$SNAPSHOT_MANIFEST"
 [[ $SEAL == "$REPO_ROOT/"* ]] || die "seal must be inside repository for portable bootstrap"
 SEAL_SOURCE="$REPO_ROOT/./${SEAL#"$REPO_ROOT/"}"
 DATA_CMD=(rsync -a --info=progress2 --partial --append-verify --protect-args -e "ssh -p $PORT" \

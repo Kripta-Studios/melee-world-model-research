@@ -10,7 +10,7 @@ RUNPOD_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO_ROOT=$(cd "$RUNPOD_DIR/../../.." && pwd)
 PYTHON_BIN=${PYTHON_BIN:-python3}
 CONTRACT_DEFAULT="$REPO_ROOT/evidence/E1/reduced_predictability/contract.json"
-SEAL_DEFAULT="$REPO_ROOT/evidence/E1/reduced_predictability/seal.json"
+SEAL_DEFAULT="$REPO_ROOT/evidence/E1/reduced_predictability/seal_runpod_profiling.json"
 
 die() { printf 'BLOCKED: %s\n' "$*" >&2; exit 2; }
 need() { command -v "$1" >/dev/null 2>&1 || die "missing command: $1"; }
@@ -24,6 +24,16 @@ require_execution_authority() {
   [[ $RUNPOD_EXECUTION_PROFILE == "$EXPECTED_RUNPOD_EXECUTION_PROFILE" ]] ||
     die "wrong execution profile"
   guard verify-seal --repo "$REPO_ROOT" --seal "$seal" >/dev/null
+}
+
+require_snapshot_matches_seal() {
+  local seal=$1 snapshot=$2 manifest=$3
+  [[ -f $seal && -f $snapshot && -f $manifest ]] ||
+    die "seal, campaign snapshot and snapshot manifest are required"
+  "$PYTHON_BIN" -X utf8 "$REPO_ROOT/pilot/e1/execution_seal.py" verify-seal \
+    --seal "$seal" --root "$REPO_ROOT" --manifest "$manifest" --archive "$snapshot" \
+    --execution-profile "$EXPECTED_RUNPOD_EXECUTION_PROFILE" --phase runpod_profiling >/dev/null ||
+    die "campaign snapshot digest does not match execution seal"
 }
 
 archive_sha_from_manifest() {

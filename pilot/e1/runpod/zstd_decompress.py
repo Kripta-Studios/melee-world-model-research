@@ -18,8 +18,18 @@ class OutBuffer(ctypes.Structure):
 
 
 def load_zstd():
-    name = ctypes.util.find_library("zstd") or "libzstd.so.1"
-    lib = ctypes.CDLL(name)
+    candidates = [ctypes.util.find_library("zstd"), "libzstd.so.1", "libzstd.so",
+                  "msys-zstd-1.dll", "zstd.dll"]
+    lib = None
+    errors = []
+    for name in filter(None, candidates):
+        try:
+            lib = ctypes.CDLL(name)
+            break
+        except OSError as exc:
+            errors.append(f"{name}: {exc}")
+    if lib is None:
+        raise RuntimeError("libzstd unavailable (" + "; ".join(errors) + ")")
     lib.ZSTD_createDStream.restype = ctypes.c_void_p
     lib.ZSTD_freeDStream.argtypes = [ctypes.c_void_p]
     lib.ZSTD_initDStream.argtypes = [ctypes.c_void_p]

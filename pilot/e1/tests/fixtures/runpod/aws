@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+[[ -n ${RUNPOD_STUB_LOG:-} ]] || exit 91
+printf 'aws' >>"$RUNPOD_STUB_LOG"
+printf ' %q' "$@" >>"$RUNPOD_STUB_LOG"
+printf '\n' >>"$RUNPOD_STUB_LOG"
+case " $* " in
+  *" configure list "*|*" s3 cp "*|*" s3 ls "*) exit 0 ;;
+  *) exit 92 ;;
+esac

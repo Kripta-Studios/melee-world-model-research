@@ -5,7 +5,7 @@ BOOT=${RUNPOD_BOOTSTRAP:-/workspace/staging/e1/bootstrap/pilot/e1/runpod}
 MODE=${1:-preflight}
 export RUNPOD_EXECUTION_PROFILE=${RUNPOD_EXECUTION_PROFILE:-runpod-linux-e1-v1}
 BOOT_ROOT=$(cd "$BOOT/../../.." && pwd)
-SEAL=${RUNPOD_SEAL:-$BOOT_ROOT/evidence/E1/reduced_predictability/seal.json}
+SEAL=${RUNPOD_SEAL:-$BOOT_ROOT/evidence/E1/reduced_predictability/seal_runpod_profiling.json}
 mkdir -p /workspace/runpod
 if [[ ! -s /workspace/runpod/pod_started_epoch ]]; then date +%s > /workspace/runpod/pod_started_epoch; fi
 mkdir -p /workspace/logs/e1

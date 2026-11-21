@@ -32,6 +32,23 @@ def sha256(path):
 
 
 class RunPodBundleGuard(unittest.TestCase):
+    def test_transport_scripts_bind_snapshot_to_seal_and_use_profiling_default(self):
+        repo = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
+        with open(os.path.join(repo, ".gitattributes"), encoding="utf-8") as fh:
+            attributes = fh.read()
+        self.assertIn(".gitattributes text eol=lf", attributes)
+        self.assertIn("pilot/e1/runpod/*.sh text eol=lf", attributes)
+        with open(os.path.join(repo, "pilot/e1/runpod/common.sh"), encoding="utf-8") as fh:
+            common = fh.read()
+        self.assertIn("require_snapshot_matches_seal()", common)
+        self.assertIn("seal_runpod_profiling.json", common)
+        for name in ("upload_s3.sh", "sync.sh"):
+            with open(os.path.join(repo, "pilot/e1/runpod", name), encoding="utf-8") as fh:
+                script = fh.read()
+            self.assertIn("archive_runpod_profiling", script)
+            self.assertNotIn("archive_calibration", script)
+            self.assertIn('require_snapshot_matches_seal "$SEAL" "$SNAPSHOT" "$SNAPSHOT_MANIFEST"', script)
+
     def test_trainval_opening_guard_does_not_depend_on_holdout_module(self):
         with tempfile.TemporaryDirectory() as td:
             marker = os.path.join(td, "independent_test_opening.json")

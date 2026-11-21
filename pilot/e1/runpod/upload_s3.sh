@@ -4,7 +4,7 @@ set -euo pipefail
 source "$(dirname "$0")/common.sh"
 
 BUNDLE=${RUNPOD_BUNDLE:-${E0_DATA:+$E0_DATA/runpod_bundle}}
-SNAPSHOT_DIR=${RUNPOD_SNAPSHOT_DIR:-$REPO_ROOT/evidence/E1/reduced_predictability/archive_calibration}
+SNAPSHOT_DIR=${RUNPOD_SNAPSHOT_DIR:-$REPO_ROOT/evidence/E1/reduced_predictability/archive_runpod_profiling}
 PROFILE=${RUNPOD_AWS_PROFILE:-runpod-volume}
 REGION=${RUNPOD_S3_REGION:-}
 ENDPOINT=${RUNPOD_S3_ENDPOINT:-}
@@ -35,6 +35,7 @@ SNAPSHOT="$SNAPSHOT_DIR/campaign_snapshot.tar"; SNAPSHOT_MANIFEST="$SNAPSHOT_DIR
 "$PYTHON_BIN" -X utf8 "$REPO_ROOT/pilot/e1/execution_seal.py" verify-snapshot \
   --archive "$SNAPSHOT" --manifest "$SNAPSHOT_MANIFEST" >/dev/null
 [[ $SEAL == "$REPO_ROOT/"* ]] || die "seal must be inside repository"
+require_snapshot_matches_seal "$SEAL" "$SNAPSHOT" "$SNAPSHOT_MANIFEST"
 SEAL_REL=${SEAL#"$REPO_ROOT/"}
 
 # Source|destination pairs are the complete upload allowlist. The 5.94 GB raw tar is absent.

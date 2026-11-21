@@ -1,0 +1,7 @@
+{
+  "schema": "E1-runpod-s3-preload-v1",
+  "status": "PASS",
+  "network_volume_id": "OFFLINE_HERMETIC_VOLUME",
+  "fixture": true,
+  "note": "Repository test fixture only; never copy into a transport bundle."
+}

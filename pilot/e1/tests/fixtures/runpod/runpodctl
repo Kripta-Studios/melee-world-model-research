@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+[[ -n ${RUNPOD_STUB_LOG:-} ]] || exit 91
+printf 'runpodctl' >>"$RUNPOD_STUB_LOG"
+printf ' %q' "$@" >>"$RUNPOD_STUB_LOG"
+printf '\n' >>"$RUNPOD_STUB_LOG"
+[[ ${1:-} == pod && ${2:-} == create ]] || exit 92

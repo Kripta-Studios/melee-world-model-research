@@ -68,7 +68,7 @@ RUNPOD_AUTHORIZED=YES bash pilot/e1/runpod/upload_s3.sh \
   --region EUR-IS-1 \
   --endpoint https://s3api-eur-is-1.runpod.io/ \
   --volume-id NETWORK_VOLUME_ID \
-  --profile runpod-volume --seal /absolute/repo/evidence/E1/reduced_predictability/seal.json \
+  --profile runpod-volume --seal /absolute/repo/evidence/E1/reduced_predictability/seal_runpod_profiling.json \
   --execute
 ```
 

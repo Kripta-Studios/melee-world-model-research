@@ -1,0 +1,155 @@
+{
+  "schema": "E1-reduced-predictability-contract-v1",
+  "status": "PROPOSED_UNSEALED_DO_NOT_EXECUTE",
+  "activation": {
+    "required_file": "evidence/E1/reduced_predictability/seal.json",
+    "requirements": [
+      "git commit of the implementation",
+      "sha256 of CONTRACT.md and contract.json",
+      "sha256 of every config used",
+      "code snapshot hash",
+      "CPU validation result"
+    ],
+    "gpu_before_seal": "forbidden"
+  },
+  "question": "prereg16+items versus prereg for reduced train/val predictability",
+  "contrast": "prereg16_items - prereg_base",
+  "scope": {
+    "splits": ["train", "val"],
+    "holdout_or_test": "forbidden; requires a new approved and sealed plan",
+    "original_gates": "not evaluated",
+    "omitted": ["W0-S-anc", "G1-rep/E0b", "E1b", "30pct descriptives"]
+  },
+  "data": {
+    "cache": "D:/melee-data/cache/e1_v1_trval",
+    "index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "train_games": 2199,
+    "val_games": 333,
+    "test_games": 0,
+    "projectiles": {
+      "path": "D:/melee-data/cache/e1_v1_trval_items/projectiles.npy",
+      "sha256": "555ff48893706988a441fb04f91e3753cd20fdc3b9e782d65f0eb88ba9300a2a",
+      "shape": [24753258, 4, 7],
+      "layout_sha256": "4dd34be5ceb942dc88a077e4ef74e4339710374b04fbef728efe2ed0f97acaae"
+    }
+  },
+  "architectures": {
+    "base": {"name": "prereg_base", "enc_kind": "prereg", "reads_projectiles": false},
+    "alternative": {"name": "prereg16_items", "enc_kind": "prereg16", "reads_projectiles": true},
+    "interpretation": "joint architecture-plus-items intervention"
+  },
+  "training": {
+    "families": ["q", "w0s_ar", "w1l"],
+    "seeds": [0, 1, 2, 3, 4],
+    "main_runs": 30,
+    "steps_per_run": 4883,
+    "batch": 1024,
+    "samples_per_run": 5000192,
+    "precision": "fp32",
+    "tf32": false,
+    "attention": "math",
+    "hist": 16,
+    "k": 4,
+    "anchor_stride": 4,
+    "w0s_ar": {"rollout_steps": 8, "rho": 0.5},
+    "w1l": {"ar_blocks": 2, "sigreg_lambda": 0.09, "sigreg_proj": 1024, "sadl": false},
+    "checkpoint_selection": "lowest objective validation loss at fixed 10pct intervals",
+    "retry": "at most one identical retry for a documented technical failure; never retry by result"
+  },
+  "implementation_gate": {
+    "current_support": {"q_prereg16": true, "w0s_ar_prereg16": false, "w1l_prereg16": false,
+                        "frozen_heads_prereg16": false},
+    "allowed_changes": [
+      "enable prereg16 for w0s AR, w1l, bc and vhat without changing objectives",
+      "add explicit alternative configs",
+      "strict sidecar alignment and strict frozen encoder loading",
+      "CPU tests for shapes, causality, W0 rollout, W1 SIGReg/ar_blocks, finite steps and frozen heads",
+      "per-game W0/W1 categorical action accuracy and NLL directly from logits, preserving OTHER/UNK"
+    ],
+    "gpu_allowed_after": "implementation commit is hashed in seal.json and CPU tests pass"
+  },
+  "recalibration": {
+    "architecture": "prereg16_items",
+    "families": ["q", "w0s_ar", "w1l"],
+    "seed": 0,
+    "steps": 2000,
+    "batch": 1024,
+    "no_eval": true,
+    "counts_as_main_run": false,
+    "mandatory_reprojection_before_main_runs": true
+  },
+  "heads_and_controls": {
+    "frozen_heads": {"tasks": ["bc", "q", "vhat"], "source_encoders": ["w0s_ar", "w1l"],
+                     "architectures": ["prereg_base", "prereg16_items"], "seeds": [0, 1, 2, 3, 4],
+                     "steps": 4883, "runs": 60},
+    "bc_e0_runs": 5,
+    "erand_tasks": ["bc", "q", "vhat"],
+    "erand_architectures": ["prereg_base", "prereg16_items"],
+    "erand_seeds": [0, 1, 2, 3, 4],
+    "erand_runs": 30,
+    "cpu_floors": ["marginal", "persist", "cond_act", "cond_act_prev", "constvel", "shuffled_u"]
+  },
+  "primary": [
+    {"id": "H_q", "family": "q", "regime": "I_full", "metric": "controller_total_nll",
+     "subset": "all", "horizons_equal_weight": [7, 13], "lower_is_better": true},
+    {"id": "H_w0", "family": "w0s_ar", "regime": "I_full", "variant": "oracle_u",
+     "metric": "one_minus_direct_categorical_action_accuracy_no_other_fallback", "subset": "event", "horizons_equal_weight": [4, 8],
+     "ports": "both", "lower_is_better": true},
+    {"id": "H_w1", "family": "w1l", "regime": "I_full", "variant": "oracle_u",
+     "metric": "one_minus_direct_decoder_action_accuracy_no_other_fallback", "subset": "event", "horizons_equal_weight": [4, 8],
+     "ports": "both", "lower_is_better": true}
+  ],
+  "inference": {
+    "zero_event_cells": "exclude only the game-by-horizon cell; require the identical valid cell set in both arms",
+    "estimand_order": ["valid frames within game-by-seed-by-horizon", "available horizons within game-by-seed", "available paired seeds within game", "equal games"],
+    "bootstrap": {"paired": true, "cluster": "game", "replicates": 10000, "seed": 20261121,
+                  "game_carries": "all five paired seeds", "shared_indices_across": ["arms", "horizons", "families"]},
+    "hierarchical_seed_sensitivity": true,
+    "sign_permutation": {"cluster": "game", "unit": "mean paired delta per game, not game-by-seed rows", "replicates": 100000, "seed": 20261121, "two_sided": true},
+    "multiplicity": {"method": "Holm", "familywise_alpha": 0.05, "hypotheses": ["H_q", "H_w0", "H_w1"]},
+    "superiority_rule": "favorable sign AND unadjusted percentile CI95 excludes zero AND Holm-adjusted p < 0.05",
+    "otherwise": "inconclusive; no equivalence claim"
+  },
+  "secondary": {
+    "non_decisional": ["individual horizons", "I_human", "event action NLL", "W0 present_q matched by architecture and seed",
+                       "position MAE", "W1 latent MSE and validation losses", "geometry", "cost and memory"],
+    "transfer": {"comparisons": 6, "multiplicity": "separate Holm family over BC/q/Vhat x W0/W1"},
+    "missing_per_game_rule": "descriptive only; no inferential CI"
+  },
+  "initial_budget_hours": {
+    "evidence": {"w0_base_samples_per_s_REP": 608, "w1_base_samples_per_s_REP": 1274,
+                 "q_base_samples_per_s_REP_thermally_unstable": 6467,
+                 "alternative_rates": "EST until recalibration"},
+    "main_w0": 22.85,
+    "main_w1": 10.90,
+    "main_q": 2.15,
+    "alternative_recalibration_EST": 1.50,
+    "frozen_heads_EST": 7.60,
+    "controls_EST": 4.60,
+    "evaluation_bootstrap_reserve": 8.00,
+    "failure_thermal_reserve": 8.00,
+    "already_committed_conservative": 3.30,
+    "total": 68.90
+  },
+  "stops": {
+    "projection_stop_hours": 75,
+    "absolute_cap_hours": 80,
+    "after_recalibration": "do not start main runs if projected lifetime total > 75",
+    "during_campaign": "after every GPU process, do not launch next if projected total > 75 or observed total >= 75",
+    "next_run_guard": "do not launch if upper-bound completion can cross 80",
+    "bf16_savings_assumed": false
+  },
+  "ledger_required_fields": [
+    "campaign", "run", "run_dir", "phase", "arm", "architecture", "seed", "command", "code_sha256",
+    "config_sha256", "cache_index_sha256", "sidecar_sha256", "start_utc", "end_utc", "process_seconds",
+    "train_seconds", "eval_seconds", "steps", "samples", "batch", "precision", "attention", "tf32", "gpu",
+    "driver", "temperature_start_c", "temperature_end_c", "thermal_slowdown", "peak_vram_mib", "status", "retry_of"
+  ],
+  "execution_order": {
+    "family_order": ["q", "w0s_ar", "w1l"],
+    "pair_order_even_seed": ["prereg_base", "prereg16_items"],
+    "pair_order_odd_seed": ["prereg16_items", "prereg_base"],
+    "complete_pair_before_next_seed": true
+  }
+}

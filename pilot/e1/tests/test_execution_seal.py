@@ -130,12 +130,14 @@ class TestExecutionSeal(unittest.TestCase):
             extracted.mkdir()
             with tarfile.open(out / "campaign_snapshot.tar", "r:") as tf:
                 tf.extractall(extracted, filter="data")
+            # Un checkout Windows puede materializar CRLF; la verificación usa los bytes LF canónicos del sello.
+            (extracted / "src" / "runner.py").write_bytes(b"print('ok')\r\n")
             verified = S.verify_seal(seal_path, extracted, out / "manifest.json", out / "campaign_snapshot.tar",
                                      required_bindings=seal["bindings"], execution_profile="runpod-linux-e1-v1",
                                      phase="calibration_only")
             self.assertEqual(verified["git_commit"], "a" * 40)
             self.assertEqual(verified["code_sha256"], sha(out / "campaign_snapshot.tar"))
-            self.assertEqual(seal["files"]["src/runner.py"], sha(extracted / "src" / "runner.py"))
+            self.assertEqual(seal["files"]["src/runner.py"], hashlib.sha256(b"print('ok')\n").hexdigest())
             with self.assertRaisesRegex(S.SealError, "profile"):
                 S.verify_seal(seal_path, extracted, execution_profile="local-windows-e1-v1")
             with self.assertRaisesRegex(S.SealError, "phase"):

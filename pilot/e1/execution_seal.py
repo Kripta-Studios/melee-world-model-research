@@ -237,7 +237,7 @@ def verify_seal(seal_path, root, manifest_path=None, archive=None, *, required_b
             target.relative_to(root)
         except ValueError as exc:
             raise SealError(f"sealed path escapes root: {name}") from exc
-        if not target.is_file() or _read_sha(target) != digest:
+        if not target.is_file() or _sha(_payload(target, logical)) != digest:
             raise SealError(f"hash mismatch or missing sealed file: {name}")
     if manifest_path is not None or archive is not None:
         if manifest_path is None or archive is None:

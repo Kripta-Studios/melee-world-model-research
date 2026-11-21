@@ -225,6 +225,27 @@ def validate_manifest_contract(manifest_path: str, contract_path: str) -> dict:
     manifest, contract = read_json(manifest_path), read_json(contract_path)
     if manifest.get("schema") != "E1-runpod-bundle-v1":
         raise GuardError("wrong bundle manifest schema")
+    if contract.get("schema") == "E1-runpod-profiling-release-v1":
+        transport = contract.get("transport", {})
+        if (transport.get("contains_test") is not False
+                or transport.get("split_whitelist") != ["train", "val"]
+                or manifest.get("contains_test") is not False
+                or manifest.get("split_whitelist") != ["train", "val"]):
+            raise GuardError("release and bundle must be exactly train,val without test")
+        if sha256_file(manifest_path) != transport.get("bundle_manifest_sha256"):
+            raise GuardError("bundle manifest hash does not match sealed release")
+        archives = manifest.get("archives", [])
+        expected = transport.get("data_archive", {})
+        matches = [row for row in archives if row.get("name") == expected.get("name")]
+        if len(archives) != 1 or len(matches) != 1:
+            raise GuardError("sealed release requires exactly one data archive")
+        archive = matches[0]
+        if (archive.get("sha256") != expected.get("sha256")
+                or len(archive.get("members", [])) != int(expected.get("members", -1))):
+            raise GuardError("data archive identity does not match sealed release")
+        return {"contains_test": False, "split_whitelist": ["train", "val"],
+                "manifest_sha256": transport["bundle_manifest_sha256"],
+                "archive_sha256": archive["sha256"]}
     if contract.get("schema") != "E1-reduced-predictability-contract-v1":
         raise GuardError("wrong reduced campaign contract schema")
     if manifest.get("split_whitelist") != ["train", "val"]:

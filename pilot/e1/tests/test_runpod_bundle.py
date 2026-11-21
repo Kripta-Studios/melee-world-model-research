@@ -223,6 +223,28 @@ class RunPodBundleGuard(unittest.TestCase):
             with self.assertRaisesRegex(RB.GuardError, "source index"):
                 RB.validate_manifest_contract(manifest, contract)
 
+    def test_release_contract_binds_transport_manifest_and_archive(self):
+        with tempfile.TemporaryDirectory() as td:
+            manifest = os.path.join(td, "bundle_manifest.json")
+            write_json(manifest, {"schema": "E1-runpod-bundle-v1", "contains_test": False,
+                                  "split_whitelist": ["train", "val"], "archives": [{
+                                      "name": "e1_full_trval_data.tar.zst", "size_bytes": 4,
+                                      "sha256": "a" * 64, "members": [{"path": "e1_full_trval/index.json",
+                                                                         "size_bytes": 2, "sha256": "b" * 64}]}]})
+            release = os.path.join(td, "release.json")
+            write_json(release, {"schema": "E1-runpod-profiling-release-v1", "transport": {
+                "contains_test": False, "split_whitelist": ["train", "val"],
+                "bundle_manifest_sha256": sha256(manifest), "data_archive": {
+                    "name": "e1_full_trval_data.tar.zst", "sha256": "a" * 64, "members": 1}}})
+            result = RB.validate_manifest_contract(manifest, release)
+            self.assertEqual(result["archive_sha256"], "a" * 64)
+            with open(release, encoding="utf-8") as fh:
+                value = json.load(fh)
+            value["transport"]["bundle_manifest_sha256"] = "c" * 64
+            write_json(release, value)
+            with self.assertRaisesRegex(RB.GuardError, "manifest hash"):
+                RB.validate_manifest_contract(manifest, release)
+
     def test_preflight_receipt_requires_pass_profile_and_fresh_timestamp(self):
         with tempfile.TemporaryDirectory() as td:
             path = os.path.join(td, "receipt.json")

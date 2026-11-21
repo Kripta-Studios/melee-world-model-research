@@ -9,7 +9,7 @@ RUNPOD_EXECUTION_PROFILE=${RUNPOD_EXECUTION_PROFILE:-$EXPECTED_RUNPOD_EXECUTION_
 RUNPOD_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 REPO_ROOT=$(cd "$RUNPOD_DIR/../../.." && pwd)
 PYTHON_BIN=${PYTHON_BIN:-python3}
-CONTRACT_DEFAULT="$REPO_ROOT/evidence/E1/reduced_predictability/contract.json"
+CONTRACT_DEFAULT="$REPO_ROOT/evidence/E1/reduced_predictability/runpod_profiling_release.json"
 SEAL_DEFAULT="$REPO_ROOT/evidence/E1/reduced_predictability/seal_runpod_profiling.json"
 
 die() { printf 'BLOCKED: %s\n' "$*" >&2; exit 2; }

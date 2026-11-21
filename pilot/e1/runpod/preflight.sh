@@ -4,7 +4,7 @@ set -euo pipefail
 source "$(dirname "$0")/common.sh"
 
 WORKSPACE=/workspace; REPO=/workspace/src/melee-world-model-research
-BUNDLE=/workspace/staging/e1; CACHE=/workspace/data/e1_full_trval
+BUNDLE=/workspace/staging/e1/data; CACHE=/workspace/data/e1_full_trval
 PROJECTILES=/workspace/data/e1_full_trval_projectiles/projectiles.npy
 CONTRACT=$CONTRACT_DEFAULT; SEAL=$SEAL_DEFAULT; RECEIPT=/workspace/runpod/preflight_receipt.json
 WRITE=0

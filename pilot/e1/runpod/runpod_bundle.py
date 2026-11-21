@@ -20,6 +20,8 @@ HEX40 = re.compile(r"^[0-9a-f]{40}$")
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 PROHIBITED = ("independent_test", "holdout", "private")
 EXECUTION_PROFILE = "runpod-linux-e1-v1"
+SEALED_TEXT_SUFFIXES = {".py", ".json", ".jsonl", ".md", ".txt", ".csv",
+                        ".toml", ".yaml", ".yml", ".sh"}
 
 
 def sha256_file(path: str) -> str:
@@ -28,6 +30,19 @@ def sha256_file(path: str) -> str:
         for chunk in iter(lambda: fh.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def sha256_sealed_file(path: str, logical_path: str) -> str:
+    suffix = os.path.splitext(logical_path)[1].lower()
+    if suffix not in SEALED_TEXT_SUFFIXES and os.path.basename(logical_path) != ".gitattributes":
+        return sha256_file(path)
+    try:
+        with open(path, "rb") as fh:
+            text = fh.read().decode("utf-8")
+    except UnicodeDecodeError as exc:
+        raise GuardError(f"sealed text is not UTF-8: {logical_path}") from exc
+    canonical = text.replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
+    return hashlib.sha256(canonical).hexdigest()
 
 
 def read_json(path: str):
@@ -112,7 +127,7 @@ def verify_campaign_seal(repo: str, seal_path: str) -> dict:
         path = os.path.join(repo, *rel.split("/"))
         if not os.path.isfile(path):
             raise GuardError(f"sealed file missing: {rel}")
-        _require_hash(sha256_file(path), expected, rel)
+        _require_hash(sha256_sealed_file(path, rel), expected, rel)
     git_dir = os.path.join(repo, ".git")
     if os.path.exists(git_dir):
         head = subprocess.run(["git", "-C", repo, "rev-parse", "HEAD"], check=True,

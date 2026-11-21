@@ -126,6 +126,26 @@ class RunPodBundleGuard(unittest.TestCase):
             with self.assertRaisesRegex(RB.GuardError, "hash mismatch"):
                 RB.verify_campaign_seal(td, seal)
 
+    def test_seal_text_hash_is_portable_across_crlf_checkout(self):
+        with tempfile.TemporaryDirectory() as td:
+            source = os.path.join(td, "portable.py")
+            with open(source, "wb") as fh:
+                fh.write(b"first\r\nsecond\r\n")
+            seal = os.path.join(td, "seal.json")
+            write_json(seal, {
+                "schema": "E1-reduced-predictability-seal-v1", "status": "SEALED",
+                "git_commit": "a" * 40, "code_sha256": "b" * 64,
+                "sealed_utc": "2026-11-21T00:00:00Z", "authorized_by": "user",
+                "authorized_execution_profiles": ["runpod-linux-e1-v1"],
+                "cpu_validation": {"status": "PASS"},
+                "files": {"portable.py": hashlib.sha256(b"first\nsecond\n").hexdigest()},
+            })
+            self.assertEqual(RB.verify_campaign_seal(td, seal)["git_commit"], "a" * 40)
+            with open(source, "ab") as fh:
+                fh.write(b"changed\r\n")
+            with self.assertRaisesRegex(RB.GuardError, "hash mismatch"):
+                RB.verify_campaign_seal(td, seal)
+
     def test_manifest_rejects_changed_file_and_prohibited_path(self):
         with tempfile.TemporaryDirectory() as td:
             payload = os.path.join(td, "code.tar.zst")

@@ -1,0 +1,36 @@
+{
+  "schema": "E1-independent-test-plan-v1",
+  "fixed_utc": "2026-11-21T17:38:34+00:00",
+  "reason": "User chose independent replacement after administrative NPZ metadata access. Retire all 1128 original test assignments; preserve all existing train/val assignments and gate thresholds.",
+  "dataset": "erickfm/melee-ranked-replays",
+  "revision": "ef54ddc230e01373ff2a179b49a7e559af788081",
+  "ordered_tarballs": [
+    "FOX/FOX_diamond-diamond_a5.tar.gz",
+    "FOX/FOX_master-master_a3.tar.gz",
+    "FOX/FOX_platinum-platinum_a2.tar.gz",
+    "FOX/FOX_diamond-diamond_a6.tar.gz",
+    "FOX/FOX_master-master_a4.tar.gz",
+    "FOX/FOX_platinum-platinum_a3.tar.gz"
+  ],
+  "minimum_complete_archives": 3,
+  "min_test_games": 1000,
+  "min_reduced_test_games": 600,
+  "eligibility": "Original Fox ditto ranked replay filters, six registered stage IDs, original A6 bucket >= 0.697. Ignore train/val candidates from new archives.",
+  "stage_ids": [
+    2,
+    3,
+    8,
+    28,
+    31,
+    32
+  ],
+  "reference_splits_sha256_lf": "286093c7f548c498ce8a2ceb90dc3c83e92c3ae603580c764e3e76462475d479",
+  "original_preregistration_sha256_lf": "07f1e094e2b63a8d90e5bce67f079a4f5b406678c253f7bfa5e02265c56c90b6",
+  "deduplication": "Exclude SHA1 or (GameStart start_seed, SHA256 prefix of first 600 playable frames using pilot/e0/splits.py) matching any E0/E1 game. Exclude incomplete fingerprints. Across new near duplicates retain lowest SHA1.",
+  "stopping": "After at least first three complete archives, stop at first whole archive for which deduplicated eligible test count reaches 1000. Keep all eligible members of that archive prefix. After all six or byte cap, 600-999 implies reduced corpus; below 600 no confirmatory evaluation.",
+  "stream_cap_bytes_cumulative": 150000000000,
+  "prior_streamed_bytes": 35104543018,
+  "permitted_before_freeze": "Administrative automated eligibility, SHA1 and duplicate fingerprints, archive integrity, and aggregate counts only. No model evaluation, frame exploration or per-game outcomes. Original corpus accessed via prior metadata only.",
+  "sensitivity": "The 66 previously exposed E0 games cannot enter the replacement; old and sensitivity exclusions coincide by design.",
+  "evaluation": "Open new cohort for model evaluation only after validating independent cohort seal and frozen model hashes."
+}

@@ -1,0 +1,19 @@
+{
+  "bundle_manifest_sha256": "a0c5e10d21904ef213afcc2ba6d91efa5ddc1d5e7c250db8fba6562123022251",
+  "cache_mount": "/workspace/data/e1_full_trval",
+  "data_tar_sha256": "e8a8847c7ae9467252104a64c5185ecfe62d67298cb930ed3682ed6c3ef5e755",
+  "data_tar_size_bytes": 5941596160,
+  "game_identity_sha256": "1ac7ba02671bdf1a60ee83ef1c53d71f017d59f3f32c6d9e136ef9ccadd42f98",
+  "n_games": 2532,
+  "n_rows": 24753258,
+  "projectiles_mount": "/workspace/data/e1_full_trval_projectiles/projectiles.npy",
+  "restore_verified": true,
+  "schema": "E1-runpod-bundle-v1",
+  "splits": [
+    "train",
+    "val"
+  ],
+  "transport_name": "e1_full_trval_data.tar.zst",
+  "transport_sha256": "57b5354e0f76f326a80e97f177ec55da4c4180e7c51b77e1baf3d15da6fefac8",
+  "transport_size_bytes": 439050168
+}

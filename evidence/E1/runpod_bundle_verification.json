@@ -1,0 +1,15 @@
+{
+  "schema": "E1-runpod-bundle-verification-v1",
+  "source_lock_sha256": "23939dc8a51e58eacf2c905167be70c079408234e1d4a93e94b4bf9d6e44f9df",
+  "bundle_manifest_sha256": "a0c5e10d21904ef213afcc2ba6d91efa5ddc1d5e7c250db8fba6562123022251",
+  "transport_sha256": "57b5354e0f76f326a80e97f177ec55da4c4180e7c51b77e1baf3d15da6fefac8",
+  "transport_size_bytes": 439050168,
+  "restored_tar_sha256": "e8a8847c7ae9467252104a64c5185ecfe62d67298cb930ed3682ed6c3ef5e755",
+  "manifest_verifier": "pilot/e1/runpod/runpod_bundle.py verify-manifest",
+  "manifest_files_verified": 1,
+  "extracted_verifier": "pilot/e1/runpod/runpod_bundle.py verify-extracted",
+  "archive_members_verified": 30,
+  "extracted_archive": "e1_full_trval_data.tar.zst",
+  "status": "PASS",
+  "contains_test": false
+}

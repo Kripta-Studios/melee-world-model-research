@@ -132,8 +132,13 @@ class _ThreadWorker:
 
 # ---------------------------------------------------------------------------------------------- process backend
 def _proc_main(conn, factory):
-    agent = factory()
     send = conn.send
+    try:
+        agent = factory()
+    except BaseException:
+        send(("startup_error", traceback.format_exc(limit=3)))
+        return
+    send(("ready",))
 
     def pub(frame, cmd):
         send(("partial", frame, cmd))
@@ -159,7 +164,14 @@ class _ProcWorker:
         ctx = mp.get_context("fork" if "fork" in mp.get_all_start_methods() else "spawn")  # Windows: spawn
         self.conn, child = ctx.Pipe()
         self.p = ctx.Process(target=_proc_main, args=(child, factory), daemon=True)
-        self.p.start()
+        try:
+            self.p.start()
+        finally:
+            child.close()
+        status = self.conn.recv()
+        if status[0] != "ready":
+            self.p.join(timeout=1.0)
+            raise RuntimeError(f"process worker failed to start:\n{status[1]}")
         self.inflight = set()
 
     def submit(self, frame, obs, deadline_ns):

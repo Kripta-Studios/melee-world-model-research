@@ -1,0 +1,97 @@
+{
+  "schema": "E1-reduced-budget-projection-v2",
+  "status": "PROVISIONAL_UNSEALED_DO_NOT_LAUNCH",
+  "created_utc": "2026-11-21T21:00:00Z",
+  "supersedes": "legacy single-encoder 50M/30M projection generated 2026-11-21T18:40:54 local",
+  "contract": {
+    "families": ["q", "w0s_ar", "w1l"],
+    "architectures": ["prereg", "prereg16_items"],
+    "seeds": [0, 1, 2, 3, 4],
+    "steps_per_run": 4883,
+    "batch": 1024,
+    "samples_per_run": 5000192,
+    "main_runs": 30,
+    "precision": "fp32",
+    "attention": "math",
+    "tf32": false
+  },
+  "fp32_rep": {
+    "q": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_q_provisional_20261121-173208",
+      "steps": 2000,
+      "train_seconds": 316.6625706999912,
+      "total_seconds": 337.66924229997676,
+      "samples_per_second_train": 6467.452075162658,
+      "total_seconds_per_step": 0.16883462114998837,
+      "peak_vram_mib": 563.10986328125
+    },
+    "w0s_ar": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_w0s_ar_aaad20c_retry1_20261121-195808",
+      "steps": 2000,
+      "train_seconds": 3366.675412700046,
+      "total_seconds": 3383.883201199991,
+      "samples_per_second_train": 608.3152513825266,
+      "total_seconds_per_step": 1.6919416005999957,
+      "peak_vram_mib": 4114.099609375
+    },
+    "w1l": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_w1l_aaad20c_20261121-205556",
+      "steps": 2000,
+      "train_seconds": 1607.0981382000027,
+      "total_seconds": 1691.3659654000076,
+      "samples_per_second_train": 1274.3465591957656,
+      "total_seconds_per_step": 0.8456829827000037,
+      "peak_vram_mib": 4958.91650390625
+    }
+  },
+  "main_core_proxy": {
+    "assumption": "alternative rate equals base rate until mandatory post-seal alternative recalibration",
+    "optimistic": true,
+    "q_ten_runs_hours": 2.290054041876092,
+    "w0_ten_runs_hours": 22.949307877027163,
+    "w1_ten_runs_hours": 11.470750012566995,
+    "hours": 36.71011193147025
+  },
+  "components_hours": {
+    "main_core_proxy": 36.71011193147025,
+    "alternative_recalibration_est": 1.5,
+    "frozen_heads_est": 7.6,
+    "controls_est": 4.6,
+    "evaluation_bootstrap_reserve": 8.0,
+    "failure_thermal_reserve": 8.0,
+    "observed_completed_gpu_processes": 3.60069153611102,
+    "total_proxy": 70.01080346758127
+  },
+  "limits": {
+    "projection_stop_hours": 75.0,
+    "absolute_cap_hours": 80.0,
+    "proxy_margin_to_stop_hours": 4.98919653241873,
+    "proxy_margin_to_cap_hours": 9.98919653241873
+  },
+  "bf16_pairs": {
+    "protocol": "200 steps, batch 1024, MATH, val_every_frac=0, no final eval; BC/q end-to-end",
+    "w0s_ar": {"throughput_change_percent": -42.101, "vram_change_percent": -30.245, "final_loss_fp32": 5.295, "final_loss_bf16": 20.6828},
+    "w1l": {"throughput_change_percent": -20.341, "vram_change_percent": -13.953, "final_loss_fp32": 7.5859, "final_loss_bf16": 33.2033},
+    "bc_e0b_end_to_end": {"throughput_change_percent": 18.211, "vram_change_percent": -26.129, "final_loss_fp32": 2.3841, "final_loss_bf16": 13.0032},
+    "q_end_to_end": {"throughput_change_percent": -6.986, "vram_change_percent": -25.109, "final_loss_fp32": 17.6718, "final_loss_bf16": 58.2234},
+    "savings_credited": false,
+    "reason": "slower in three families and materially non-comparable optimization in all four"
+  },
+  "ledger": {
+    "path": "evidence/E1/compute_log.jsonl",
+    "rows": 60,
+    "completed_observed": 57,
+    "observed_completed_process_hours": 3.60069153611102
+  },
+  "admission": {
+    "allowed": false,
+    "reasons": [
+      "contract is not sealed",
+      "alternative W0/W1 support and recalibration are missing",
+      "alternative throughput is only an optimistic proxy",
+      "frozen heads, controls and evaluation remain estimates",
+      "head inventory requires contract adjudication"
+    ],
+    "next_required_action": "after a valid seal, run only the three approved alternative CALs, then reproject before any main run"
+  }
+}

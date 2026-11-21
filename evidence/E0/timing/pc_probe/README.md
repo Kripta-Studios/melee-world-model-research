@@ -80,3 +80,23 @@ en `tests/test_rt_strict.py`; la causa probable es el arranque lento de `spawn` 
 1. Factory importable en `fake_runner.py` y precalentamiento del worker en `spawn`; repetir con la CPU a pleno
    rendimiento.
 2. Si el exceso persiste en modo hilo, el agente de E3 debe ir en proceso aparte o en código nativo.
+
+### Actualización 2026-11-21: arranque de proceso corregido, medición aún pendiente
+
+La evidencia anterior se conserva como registro del fallo original. El código ya no pasa una lambda a
+`multiprocessing`: usa una factory importable y el padre espera un mensaje `ready` del worker antes de iniciar el
+primer plazo. En Windows pasan el recorrido CLI real `fake_runner.py --mode process` y los tres tests de proceso que
+fallaban (`on_time`, `best_so_far` y `crash`).
+
+Verificación única de toda la suite del wrapper:
+
+```text
+D:/melee-data/venv-e0/Scripts/python.exe -I -m unittest discover -s pilot/e0_timing/tests -p test_rt_strict.py -v
+Ran 8 tests in 8.965s: 6 OK, 2 FAIL
+```
+
+Los dos fallos fueron temporales y del backend de hilo: `late_answer...` midió 14,7961 ms de exceso frente a una
+tolerancia de 6 ms, y `late_result...` recibió a tiempo el resultado del frame actual en vez de usar el anterior.
+Durante la ejecución había dos procesos ajenos de entrenamiento E1 sobre CUDA activos; no se detuvieron y no se
+lanzó el benchmark del wrapper. Por tanto, esta ejecución confirma la corrección funcional de `spawn`, pero no valida
+el comportamiento temporal ni compara hilo frente a proceso en una máquina descargada. Esa campaña sigue pendiente.

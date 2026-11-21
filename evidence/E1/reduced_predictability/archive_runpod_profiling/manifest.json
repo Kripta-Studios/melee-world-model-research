@@ -1,0 +1,318 @@
+{
+  "files": [
+    {
+      "bytes": 990,
+      "mode": "0644",
+      "path": ".gitattributes",
+      "sha256": "2cb91ede5fb626aae4fd141d49cab6a665ee4bb1b36d3e29bee2a820894d4928"
+    },
+    {
+      "bytes": 10284,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/CONTRACT.md",
+      "sha256": "511d15f060ece23d960885318d12fc2fcd167bef12fe15be4549ae9a64ddfaed"
+    },
+    {
+      "bytes": 2255,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/IMPLEMENTATION_STATUS.md",
+      "sha256": "71583686519eba306489403945787efc0be1e71986d0b07a2ae94ed7c2783296"
+    },
+    {
+      "bytes": 109,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/calibration.json",
+      "sha256": "a5fcf0c474c6170d2a6a012d7437e11b903b726a31c6fa635f867a9a6ff20176"
+    },
+    {
+      "bytes": 7895,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/runpod_profiling.json",
+      "sha256": "61474d41af6025f5c5fc6d541d8b6154b379ef2d15b519998e9cd4aa0f1d2a5d"
+    },
+    {
+      "bytes": 1443,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/runpod_profiling_deploy_template.json",
+      "sha256": "2ab3c3660814dc16d37d0d21222793fc5aeff356d6568bd7cb90671243cec56e"
+    },
+    {
+      "bytes": 2640,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/runpod_profiling_release.json",
+      "sha256": "61ec5a4ab6cec179aff235cc8dc0c53a993d37923c661e6b5cab12c31beadefe"
+    },
+    {
+      "bytes": 2147,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/snapshot_files_runpod_profiling.json",
+      "sha256": "b378062dfacc47ecfd569b29731c2527eeb010a77ac5ff765424e3c35abc1327"
+    },
+    {
+      "bytes": 884,
+      "mode": "0644",
+      "path": "evidence/E1/runpod_source_lock.json",
+      "sha256": "23939dc8a51e58eacf2c905167be70c079408234e1d4a93e94b4bf9d6e44f9df"
+    },
+    {
+      "bytes": 562,
+      "mode": "0644",
+      "path": "pilot/e0/a6io.py",
+      "sha256": "3e4cbf17b75065f1da4eef4b3a671816b6113ed95f80492a91382185ba032a0f"
+    },
+    {
+      "bytes": 5226,
+      "mode": "0644",
+      "path": "pilot/e0/models/common.py",
+      "sha256": "60fb5aafc53e2e0a63bd7e6e26b3c1480f06ee3f04c74d7864198583bfdbea63"
+    },
+    {
+      "bytes": 15466,
+      "mode": "0644",
+      "path": "pilot/e0/models/floors.py",
+      "sha256": "cb555f34dcff784012561eaf84382be3c762a02bf9046aceded660a25083d8fb"
+    },
+    {
+      "bytes": 6894,
+      "mode": "0644",
+      "path": "pilot/e0/models/metrics.py",
+      "sha256": "faffa5ee45749df5411be2743a3995ef134e5ed370deb65cab0292576c70dda3"
+    },
+    {
+      "bytes": 8591,
+      "mode": "0644",
+      "path": "pilot/e0/predictability.py",
+      "sha256": "6034c0ad74e9743ddbcce6181b1505f60cf70d32f7e8a475461289da4249c073"
+    },
+    {
+      "bytes": 4127,
+      "mode": "0644",
+      "path": "pilot/e0/splits.py",
+      "sha256": "f3094b7126cfcd076b95af0e220a4ee40965c3525adfc473b205bc983ee91724"
+    },
+    {
+      "bytes": 457,
+      "mode": "0644",
+      "path": "pilot/e1/configs/q.json",
+      "sha256": "c42d535a0aff62cb2a665889676d828e6e52cc7ceb93093d25b90f0d064a0707"
+    },
+    {
+      "bytes": 479,
+      "mode": "0644",
+      "path": "pilot/e1/configs/q_prereg16.json",
+      "sha256": "027a5b2e1d4c0313ca41e4ab3e6a8699113b3fe768d0f56060657d4b2e6aeee9"
+    },
+    {
+      "bytes": 494,
+      "mode": "0644",
+      "path": "pilot/e1/configs/w0s_ar_prereg16.json",
+      "sha256": "2570affcf3641816e7c03e5e0729068a454345517adfbe4113e45395e3bb52ae"
+    },
+    {
+      "bytes": 489,
+      "mode": "0644",
+      "path": "pilot/e1/configs/w0s_ar_reduced.json",
+      "sha256": "0251da68fc4fce2b58589192e290a19101f69f1ed9c7801883976ac60319ee1c"
+    },
+    {
+      "bytes": 520,
+      "mode": "0644",
+      "path": "pilot/e1/configs/w1l_prereg16.json",
+      "sha256": "63c5d5241cbcd739e244d3b85a2afe726ba5e16e3e7a47f026b7160bc3086f99"
+    },
+    {
+      "bytes": 515,
+      "mode": "0644",
+      "path": "pilot/e1/configs/w1l_reduced.json",
+      "sha256": "d728003792b8a07e07e4af1c7e7332b07db451756cf661e5f3c76f4929e48753"
+    },
+    {
+      "bytes": 13752,
+      "mode": "0644",
+      "path": "pilot/e1/data.py",
+      "sha256": "e6143e61f4cba744b29055e980e2db12fecdf87608b2fb48a13ba6cf9360382f"
+    },
+    {
+      "bytes": 13018,
+      "mode": "0644",
+      "path": "pilot/e1/e1common.py",
+      "sha256": "4c53626165c052f093db9d81e2e2b615cc773fd918623357159dcd619486d60a"
+    },
+    {
+      "bytes": 30775,
+      "mode": "0644",
+      "path": "pilot/e1/evaluate.py",
+      "sha256": "4f962d553067db8beb59aaad012931a57f783e84bc8c1c32e7de2e167cc701bb"
+    },
+    {
+      "bytes": 15504,
+      "mode": "0644",
+      "path": "pilot/e1/execution_seal.py",
+      "sha256": "fe5a1a1c9c549614d69ff6923d98e61a29b7ff9943d9ca7e8c18ffd505540a67"
+    },
+    {
+      "bytes": 12840,
+      "mode": "0644",
+      "path": "pilot/e1/generate_reduced_plans.py",
+      "sha256": "44864cfbd3adc2a1d45833c9d6ef989680ce2306face741e363f627cdf1f3bf3"
+    },
+    {
+      "bytes": 10579,
+      "mode": "0644",
+      "path": "pilot/e1/lewm_module.py",
+      "sha256": "818d095c283b7fcef36765a046ab0cd7235a6dc228424f7f4550c5f06da68748"
+    },
+    {
+      "bytes": 25756,
+      "mode": "0644",
+      "path": "pilot/e1/models.py",
+      "sha256": "bfe369024e4eb97ddf0880f19921959f318576f6e5947bc1ad52039d81a13e0e"
+    },
+    {
+      "bytes": 8087,
+      "mode": "0644",
+      "path": "pilot/e1/probes.py",
+      "sha256": "58bb50efd3c12ac1ee13686003abd54f677044263f4c0d66ba0cfb87be53efc7"
+    },
+    {
+      "bytes": 27595,
+      "mode": "0644",
+      "path": "pilot/e1/reduced_campaign_runner.py",
+      "sha256": "1c491f0621f77478f766ac7e57632bf4a0739df525297ccbb5f23e9ee0d4f95d"
+    },
+    {
+      "bytes": 6842,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/README.md",
+      "sha256": "21f4ceb15ba62a7560bc221e62838f58ce72c4a684c93ec46808aa05c91a91bd"
+    },
+    {
+      "bytes": 2005,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/bootstrap.py",
+      "sha256": "11b60e12e99a8afedfbe9db124cbc96930f947b487adbfaf1e734d10dfd459cd"
+    },
+    {
+      "bytes": 2370,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/calibration_smoke.sh",
+      "sha256": "5f74c5a3e2b05ee84abd927ff7cc7b8b9d8924e090272d64a13161a7b6795b0e"
+    },
+    {
+      "bytes": 2416,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/common.sh",
+      "sha256": "3e2574ea935f8cb5eea153ee36ca260ebd907664269cb8448362757b2043e5e0"
+    },
+    {
+      "bytes": 3605,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/entrypoint.sh",
+      "sha256": "00949d5da44c24fb42d8e80eef91316fd3beba56c05b65d6c935b03ab3d4886d"
+    },
+    {
+      "bytes": 2584,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/extract_code_once.sh",
+      "sha256": "b7f5f535bb4e58291025203de5dac21acdac3a3af864c14b9172ea540b496685"
+    },
+    {
+      "bytes": 1995,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/extract_once.sh",
+      "sha256": "ad4e9211d80172afee677f1799bcd9860025428733c3df81b7580b2165ee60a0"
+    },
+    {
+      "bytes": 2857,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/pod_create.sh",
+      "sha256": "8032abcc94759584bc1569918027223a4ae2c73c1a02229148d1e95988db987d"
+    },
+    {
+      "bytes": 3492,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/preflight.sh",
+      "sha256": "d57e96f45c230ca05621a45b061bb87b6103a5ea8c06fd3fd07924afcbe7fc76"
+    },
+    {
+      "bytes": 1196,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/prepare_bundle.sh",
+      "sha256": "d0a6be745779f8f7ce2dc62d5fc7872464483cc5f2b2ae24d5a92c740566c4b3"
+    },
+    {
+      "bytes": 15224,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/prepare_data.py",
+      "sha256": "4de7e85c9e8c7a6d1305c0a4b3328ef6a6087d7a077fc4fd6dbfe8f104f8e94f"
+    },
+    {
+      "bytes": 19494,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/runpod_bundle.py",
+      "sha256": "244e854d8850dc6a8ddbc8994409a3d06de558f9223cec1aca901cbadef5c6f1"
+    },
+    {
+      "bytes": 3596,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/sync.sh",
+      "sha256": "b6f116098b2d9a551678aef53667be1ad13cd5419dbdb58d76030b25fa2101c0"
+    },
+    {
+      "bytes": 5482,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/upload_s3.sh",
+      "sha256": "a3584d10916b491f710e476cd60ac5fd9ae03e171588b86b7d8215ebc97ab79a"
+    },
+    {
+      "bytes": 3069,
+      "mode": "0644",
+      "path": "pilot/e1/runpod/zstd_decompress.py",
+      "sha256": "8a479b0d75c1681478c95ce5ab035920d11f9dce09d534dbc24514f24b487645"
+    },
+    {
+      "bytes": 14059,
+      "mode": "0644",
+      "path": "pilot/e1/tests/test_e1.py",
+      "sha256": "fcd5e5fd5fd3190f085c6e29b01148f000e66f6c5bf39b3d0062ce319e5eef11"
+    },
+    {
+      "bytes": 9021,
+      "mode": "0644",
+      "path": "pilot/e1/tests/test_execution_seal.py",
+      "sha256": "f62ecba0dccd6e89e93e893bac16b2a603aaaf68cc3727fa9fc92a7010e9fd20"
+    },
+    {
+      "bytes": 17850,
+      "mode": "0644",
+      "path": "pilot/e1/tests/test_prereg16.py",
+      "sha256": "0258d413d66d8dbbd0647a5c3dc921c464beb89c0045ad3fc7f4baa7de36f4f6"
+    },
+    {
+      "bytes": 14244,
+      "mode": "0644",
+      "path": "pilot/e1/tests/test_reduced_campaign_runner.py",
+      "sha256": "1c908d6173ebfbaa381d4f67d2dd52e33486efb7fa1c82ccb5e35b15e968fceb"
+    },
+    {
+      "bytes": 14204,
+      "mode": "0644",
+      "path": "pilot/e1/tests/test_runpod_bundle.py",
+      "sha256": "e2905f8fa905f9d2d38bf7887dfc66616b15238542f24e8c14b67b549c130dc3"
+    },
+    {
+      "bytes": 39542,
+      "mode": "0644",
+      "path": "pilot/e1/train.py",
+      "sha256": "3b8fb5bae92259975e3925113fe7f80a9ee26e41cba5c52eda0b20c266d08d86"
+    },
+    {
+      "bytes": 3380,
+      "mode": "0644",
+      "path": "pilot/portable.py",
+      "sha256": "9908d3ff279320926e6d42d3e8c77ef2bd4b0d1709bbd5894e9ddc92c453d5bd"
+    }
+  ],
+  "format": "tar-posix-lf-v1",
+  "schema": "E1-campaign-snapshot-v1"
+}

@@ -3,21 +3,41 @@
 Para un agente que acaba de hacer `git pull`. Lee antes [`HECHO.md`](HECHO.md).
 El plan completo y sus puertas están en `deliverables/EXPERIMENT_PLAN.md` (§8) y `decision/DECISION.md` (§3).
 
-## Estado a 2026-11-21 (PC con GPU, Windows)
+## Estado a 2026-11-22 (GPU local y RTX 4090)
+
+El test A6 original de E1 está retirado. Durante un inventario se deserializó `meta_json` de sus 1.128 partidas para contar puertos físicos. La reserva independiente, elegida según el plan del commit `fe9ce2f`, quedó sellada con 822 partidas tras agotar los seis archivos previstos. Aplica el régimen reducido (mínimo 600). La evaluación final requiere congelar primero el plan de ejecuciones y los checkpoints. [Sello](evidence/E1/independent_test_seal.json) · [Registro del acceso administrativo](evidence/E1/administrative_access.jsonl) · [Procedimiento de apertura](pilot/e1/README.md)
 
 | Paso | Estado |
 |---|---|
 | 0. Preparar la máquina | **Hecho.** `evidence/E1/hardware.json`. En Windows: venv de datos en `$E0_DATA/venv-e0` (con `Scripts/python.exe`) y torch de otro venv local vía `PY=...`; no se instala torch por proyecto. Usa Git Bash y `-X utf8` |
 | 1. Regenerar E0 | **Hecho**, idéntico byte a byte al servidor |
 | 2.1 Semillas de humo | **Hecho** (3 por modelo) |
-| 2.2 Banco de latencia completo | **Pendiente.** Las medidas del PC solo sirven como razones: la CPU estaba estrangulada. Repetir con el portátil en modo rendimiento y enchufado. La ruta GPU existe (`--device cuda`), pero con K=4 la limita el lanzamiento de kernels; probar CUDA Graphs o `torch.compile`. Medir también el predictor directo (`--mode direct`) |
-| 2.3 Envoltorio a 60 Hz | **Hecho en modo hilo: no cumple** (5–7 ms de exceso p99). El modo proceso falla en Windows: la factory de `fake_runner.py` es una lambda y `spawn` no la serializa, y 3 tests de modo proceso no pasan |
-| 3. Ampliar corpus | **En curso**: ~2.000 de unos 3.000 dittos nuevos en `D:/melee-data/e1/slp` (se guardan los `.slp`, ~3,5 MB cada uno). Falta parsearlo a `D:/melee-data/e1/parsed` y rehacer splits y comprobaciones |
+| 2.2 Banco de latencia | Campaña turbo auditada. Hay 381 de 396 registros y nueve parciales por límite de tiempo. A dos hilos los predictores directos probados caben en 10 ms p99. Todas las configuraciones de rollout medidas superan el plazo. [Resultados por demora y repetición](evidence/E0/timing/pc/PC_TIMING_REPORT.md) |
+| 2.3 Envoltorio a 60 Hz | **Modo hilo medido: no cumple** (5–7 ms de exceso p99). **Arranque de proceso corregido en Windows**: factory importable, handshake de worker y tests de `spawn` pasan. Falta repetir la campaña hilo/proceso con la máquina descargada; la verificación completa bajo entrenamiento E1 dio 6/8 por 2 fallos temporales de hilo |
+| 3. Ampliar corpus | Completo. 3.372 partidas nuevas y 288 de E0. El split contiene 2.199 train, 333 val y 1.128 test antes de las exclusiones confirmatorias. La caché train/val verificada contiene 24.753.258 filas jugables y 179 acciones de train |
 | 4. Preregistro | **Sellado** (`evidence/E1/preregistration.sha256`). No cambiar umbrales; cualquier enmienda, antes de entrenar y con aprobación del usuario |
-| 5. E1 | Código en construcción en `pilot/e1/`. Sin ejecuciones de E1 todavía |
+| 5. E1 | **Parada por gate de cómputo.** Completaron 6/6 perfiles locales y 6/6 remotos para q/W0/W1 × dos encoders; el Pod está `EXITED`. La proyección prudente es **77,535 h**, sobre el stop de 75 h y bajo el tope absoluto de 80 h. No lanzar la campaña de 125 runs hasta cerrar los gates de abajo. [Contrato](evidence/E1/reduced_predictability/CONTRACT.md) · [Calibración 4090](evidence/E1/calibration/RUNPOD_4090_CAL_SUMMARY.md) · [Proyección](evidence/E1/reduced_predictability/VALIDATION_COST_PROJECTION.md) |
+| E1 exploratorio | Los seis checkpoints pagados de seed 0 se compararon localmente en 24 partidas val y 6.144 anclas comunes. q y error W1 favorecen descriptivamente al encoder base; W0/`present_q` son inciertos. No sustituye cinco seeds ni abre test. [Resultado](evidence/E1/reduced_predictability/cal_checkpoint_exploratory/README.md) |
+| Riesgo–cobertura | Completo en las 333 partidas val. A h=7 y umbral 0,95: riesgo 1,48 % con cobertura 15,86 %; a 0,99: riesgo 0,13 % con cobertura 8,63 %. Es diagnóstico train/val, no resultado independiente. [Curvas e IC](evidence/E1/predictability_reliability/RELIABILITY.md) |
 | Nuevo: E0c | Mapa de predecibilidad hecho. Propuesta abierta: enmendar G1-q (ii) para leerlo sobre frames comprometidos; decide el usuario |
 
 ## Reglas del proyecto
+
+El perfil en la RTX 4090 y las referencias locales terminaron 6/6; el Pod se paró y está confirmado `EXITED`. La
+proyección prudente conjunta es **77,535 h**: activa el stop de 75 h y mantiene bloqueada la campaña, aunque no
+rebasa el tope absoluto de 80 h. El coste de validación remoto se extrapoló desde solo dos partidas y no es un IC.
+
+Gates pendientes antes de reconsiderar la ejecución:
+
+1. Sellar un snapshot nuevo que incluya las correcciones de dispositivo del evaluador.
+2. Calibrar evaluación sobre una muestra más representativa y medir por separado cabezas frozen BC/q/Vhat.
+3. Recalcular la proyección y demostrar ≤75 h; estar bajo 80 h no basta para admitirla.
+4. Congelar runner/manifiesto reanudable y checkpoints antes de cualquier apertura del test independiente.
+5. Mantener la comparación local seed 0 como exploratoria; no usarla para seleccionar encoder ni alterar contrato.
+
+[Proyección de entrenamiento y validación](evidence/E1/reduced_predictability/VALIDATION_COST_PROJECTION.md) ·
+[Corrección de evaluación CPU/CUDA](evidence/E1/EVALUATION_DEVICE_FIX.md) ·
+[Comparación local de checkpoints](evidence/E1/reduced_predictability/cal_checkpoint_exploratory/README.md)
 
 - **Commits:** autor único Kripta-Studios. Sin `Co-Authored-By` ni líneas de atribución a IA.
 - **Evidencia:** toda cifra reportada sale de una ejecución registrada (comando, configuración, log). Las cifras de
@@ -28,6 +48,10 @@ El plan completo y sus puertas están en `deliverables/EXPERIMENT_PLAN.md` (§8)
 - **No cambies umbrales después de ver resultados.** Los umbrales se fijan en el preregistro (paso 4).
 
 ## Paso 0 — Preparar la máquina
+
+**Nota de navegación:** los pasos 0–4 que siguen se conservan como receta histórica de reproducción; ya están
+completados en el estado del 22 de noviembre y no son la cola de trabajo activa. Para continuar ahora, ve a
+**Paso 5** y resuelve sus gates de evaluación/coste antes de consumir GPU o abrir el test independiente.
 
 1. Registra el hardware real en `evidence/E1/hardware.json`: GPU y VRAM, RAM, CPU, disco libre, SO, versión de
    controladores, Python y torch (con CUDA). No lo des por supuesto.
@@ -79,8 +103,9 @@ Se cortó por falta de memoria en el servidor. En el PC son minutos.
    Pregunta a responder: ¿cabe el predictor del presente en 10 ms p99 con demora de 6, 12 y 18 frames? En el
    servidor no cabía (13–53 ms de mediana). El banco no tiene ruta GPU: hay que añadirla (incluye el coste de
    transferencia CPU↔GPU en la medida).
-3. **Verificar el envoltorio de plazo** a 60 Hz con la máquina descargada: "nunca bloquea el bucle más allá del
-   plazo" está **sin verificar**.
+3. **Verificar el envoltorio de plazo** a 60 Hz con la máquina descargada. El backend de proceso ya arranca bajo
+   `spawn` en Windows, pero falta ejecutar la campaña comparativa sin entrenamientos concurrentes. En hilo, la medida
+   existente refuta "nunca bloquea el bucle más allá del plazo" para agentes lentos.
 
 ## Paso 3 — Ampliar el corpus (necesario para E1)
 

@@ -1,0 +1,411 @@
+{
+  "status": "EXPLORATORIO; validación 20/6; no test",
+  "contrast": "prereg16_items - prereg",
+  "lower_is_better": true,
+  "bootstrap": {
+    "seed": 20261121,
+    "B": 10000
+  },
+  "summary": {
+    "I_full": {
+      "delta": -0.015474944444444465,
+      "ci95_games": [
+        -0.04504502777777783,
+        0.007977888888888902
+      ],
+      "ci95_hierarchical": [
+        -0.04765586111111107,
+        0.010637722222222293
+      ],
+      "by_seed": {
+        "0": -0.005839750000000181,
+        "1": -0.014452499999999794,
+        "2": -0.02613258333333342
+      },
+      "by_horizon": {
+        "7": -0.017324833333333442,
+        "13": -0.013625055555555488
+      },
+      "by_component": {
+        "buttons": {
+          "h7": -0.010006000000000015,
+          "h13": -0.006908333333333356,
+          "mean": -0.008457166666666686
+        },
+        "stick": {
+          "h7": -0.006223333333333371,
+          "h13": -0.0067483333333333805,
+          "mean": -0.0064858333333333755
+        },
+        "cstick": {
+          "h7": -0.001095500000000007,
+          "h13": 3.161111111111651e-05,
+          "mean": -0.0005319444444444452
+        }
+      },
+      "n_games": 6,
+      "n_seeds": 3
+    },
+    "I_human": {
+      "delta": -0.004262916666666722,
+      "ci95_games": [
+        -0.028149083333333325,
+        0.01601577777777758
+      ],
+      "ci95_hierarchical": [
+        -0.03763999999999997,
+        0.02808722222222209
+      ],
+      "by_seed": {
+        "0": -0.029586083333333273,
+        "1": 0.016922333333333223,
+        "2": -0.00012500000000011577
+      },
+      "by_horizon": {
+        "7": -0.0069091666666666945,
+        "13": -0.0016166666666667477
+      },
+      "by_component": {
+        "buttons": {
+          "h7": -0.006129444444444459,
+          "h13": -0.0035111111111111315,
+          "mean": -0.004820277777777795
+        },
+        "stick": {
+          "h7": 0.0014044444444444675,
+          "h13": 0.0018638888888888377,
+          "mean": 0.0016341666666666527
+        },
+        "cstick": {
+          "h7": -0.002184166666666663,
+          "h13": 3.055555555556144e-05,
+          "mean": -0.0010768055555555507
+        }
+      },
+      "n_games": 6,
+      "n_seeds": 3
+    }
+  },
+  "costs": [
+    {
+      "arm": "prereg",
+      "seed": 0,
+      "run": "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s0_20261121-184545",
+      "n_params": 1492116,
+      "train_seconds": 54.39855590002844,
+      "step_ms_p50": 145.89539999724366,
+      "samples_per_s": 705.9010917600466,
+      "vram_peak_mb": 168.08984375,
+      "eval_seconds": 3.590970754623413,
+      "flops_per_step": 7157710848,
+      "projected_hours_48828_steps": 2.459419155080175
+    },
+    {
+      "arm": "prereg",
+      "seed": 1,
+      "run": "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s1_20261121-184859",
+      "n_params": 1492116,
+      "train_seconds": 53.2250875000027,
+      "step_ms_p50": 141.37349999509752,
+      "samples_per_s": 721.4642906880717,
+      "vram_peak_mb": 168.08984375,
+      "eval_seconds": 3.5472805500030518,
+      "flops_per_step": 7157710848,
+      "projected_hours_48828_steps": 2.406365344861233
+    },
+    {
+      "arm": "prereg",
+      "seed": 2,
+      "run": "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s2_20261121-185209",
+      "n_params": 1492116,
+      "train_seconds": 56.36840640002629,
+      "step_ms_p50": 156.10269998433068,
+      "samples_per_s": 681.2326700792111,
+      "vram_peak_mb": 168.08984375,
+      "eval_seconds": 3.5471155643463135,
+      "flops_per_step": 7157710848,
+      "projected_hours_48828_steps": 2.548478284907855
+    },
+    {
+      "arm": "prereg16_items",
+      "seed": 0,
+      "run": "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s0_20261121-184718",
+      "n_params": 1540692,
+      "train_seconds": 63.604376400006004,
+      "step_ms_p50": 162.66609999001957,
+      "samples_per_s": 603.7320413064591,
+      "vram_peak_mb": 257.16650390625,
+      "eval_seconds": 4.29925274848938,
+      "flops_per_step": 9570484224,
+      "projected_hours_48828_steps": 2.8756245285736046
+    },
+    {
+      "arm": "prereg16_items",
+      "seed": 1,
+      "run": "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s1_20261121-185030",
+      "n_params": 1540692,
+      "train_seconds": 61.76329589996021,
+      "step_ms_p50": 157.72170000127517,
+      "samples_per_s": 621.7284787100349,
+      "vram_peak_mb": 257.16650390625,
+      "eval_seconds": 5.107364177703857,
+      "flops_per_step": 9570484224,
+      "projected_hours_48828_steps": 2.7923872335215347
+    },
+    {
+      "arm": "prereg16_items",
+      "seed": 2,
+      "run": "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s2_20261121-185341",
+      "n_params": 1540692,
+      "train_seconds": 58.67592319997493,
+      "step_ms_p50": 160.16994998790324,
+      "samples_per_s": 654.4421954662387,
+      "vram_peak_mb": 257.16650390625,
+      "eval_seconds": 4.962478160858154,
+      "flops_per_step": 9570484224,
+      "projected_hours_48828_steps": 2.6528036833410886
+    }
+  ],
+  "cost_summary": {
+    "prereg": {
+      "train_seconds": 54.39855590002844,
+      "step_ms_p50": 145.89539999724366,
+      "samples_per_s": 705.9010917600466,
+      "vram_peak_mb": 168.08984375,
+      "eval_seconds": 3.5472805500030518,
+      "flops_per_step": 7157710848.0,
+      "projected_hours_48828_steps": 2.459419155080175
+    },
+    "prereg16_items": {
+      "train_seconds": 61.76329589996021,
+      "step_ms_p50": 160.16994998790324,
+      "samples_per_s": 621.7284787100349,
+      "vram_peak_mb": 257.16650390625,
+      "eval_seconds": 4.962478160858154,
+      "flops_per_step": 9570484224.0,
+      "projected_hours_48828_steps": 2.7923872335215347
+    }
+  },
+  "manifest": {
+    "cache": "D:\\melee-data\\cache\\e1_smoke",
+    "projectiles": "D:\\melee-data\\cache\\e1_smoke_items\\projectiles.npy",
+    "split_counts": {
+      "train": 20,
+      "val": 6,
+      "test": 0
+    },
+    "n_rows": 235139,
+    "hashes": {
+      "D:\\melee-data\\cache\\e1_smoke\\index.json": "f35f78e6754338e1a2395991dfc58e5d9dd6a703f72bd66ca91e97b439da824c",
+      "D:\\melee-data\\cache\\e1_smoke\\vocab.json": "5cbe33d40f7a8f601493c574c27c32a45bbe0762ec324462ea774998d358e960",
+      "D:\\melee-data\\cache\\e1_smoke_items\\projectiles.npy": "017b6f8bf9610e88baa25f0b7ebd83d4685b099045946ec7cc7834febac75f71"
+    },
+    "games": [
+      {
+        "sha1": "0208a6ca6b3fc486feebc584320a983780191dc5",
+        "split": "train",
+        "start": 0,
+        "n": 6943
+      },
+      {
+        "sha1": "03bc7ed91a501d843d8ec48059512587723d8c0c",
+        "split": "train",
+        "start": 6943,
+        "n": 8742
+      },
+      {
+        "sha1": "03ef6057382269b8492e43404c66efed5ee90fe9",
+        "split": "train",
+        "start": 15685,
+        "n": 6569
+      },
+      {
+        "sha1": "04aab405e6caf33122d1974ade290115b7168d2f",
+        "split": "train",
+        "start": 22254,
+        "n": 8185
+      },
+      {
+        "sha1": "05784bd8b14ff6803d260266028ae6cedf4b8d21",
+        "split": "train",
+        "start": 30439,
+        "n": 10757
+      },
+      {
+        "sha1": "05830955e39bffc911813bb3de99b9a82f524fae",
+        "split": "train",
+        "start": 41196,
+        "n": 6233
+      },
+      {
+        "sha1": "059d07cfebfe83d241db5f8906e49d08adc357c4",
+        "split": "train",
+        "start": 47429,
+        "n": 5953
+      },
+      {
+        "sha1": "06988edad1370ce6f14cd706192c20346fde193b",
+        "split": "train",
+        "start": 53382,
+        "n": 13517
+      },
+      {
+        "sha1": "06b6a0ddcfec38aa5a67333f3a20db21b8e14ffd",
+        "split": "train",
+        "start": 66899,
+        "n": 9385
+      },
+      {
+        "sha1": "073ec5e079fa978d4ccd8dc68added91f1d562fb",
+        "split": "train",
+        "start": 76284,
+        "n": 3659
+      },
+      {
+        "sha1": "09059d403405f23f450180eebb3e43dcd8a807c9",
+        "split": "train",
+        "start": 79943,
+        "n": 8893
+      },
+      {
+        "sha1": "09f27daa6650d2a6708e1c167d681b6edd295d34",
+        "split": "train",
+        "start": 88836,
+        "n": 11177
+      },
+      {
+        "sha1": "0a8ba2e19be0c05d9d134fc5a36391c7e8781b11",
+        "split": "train",
+        "start": 100013,
+        "n": 7842
+      },
+      {
+        "sha1": "0c8c67ad93876200f9f86dca514ad6730eed1fdb",
+        "split": "train",
+        "start": 107855,
+        "n": 10210
+      },
+      {
+        "sha1": "0e17b5924ba7ad6b5af0c1aba4f08799d1cf4d97",
+        "split": "train",
+        "start": 118065,
+        "n": 6633
+      },
+      {
+        "sha1": "128143d7eb67a9fab4b3cf2ff574ada2a2ccde6f",
+        "split": "train",
+        "start": 124698,
+        "n": 8320
+      },
+      {
+        "sha1": "134c25b85558b1a74ae869166c3b1c73629b5f8a",
+        "split": "train",
+        "start": 133018,
+        "n": 11543
+      },
+      {
+        "sha1": "14dec5cc8bbe98adb0eea3df3eb73fc5e4f92804",
+        "split": "train",
+        "start": 144561,
+        "n": 10869
+      },
+      {
+        "sha1": "167ea4b18d1ba7a8f1c56a359bc5775e6ac4350b",
+        "split": "train",
+        "start": 155430,
+        "n": 7537
+      },
+      {
+        "sha1": "1986f4f27adc2519fa5d5c4ed9edfe31b4bbbef0",
+        "split": "train",
+        "start": 162967,
+        "n": 6096
+      },
+      {
+        "sha1": "00e4223851539c47b8022b05c7780328a7860e83",
+        "split": "val",
+        "start": 169063,
+        "n": 8817
+      },
+      {
+        "sha1": "09c2f315bd88d5103d14cf3fd39f524ac669a141",
+        "split": "val",
+        "start": 177880,
+        "n": 7554
+      },
+      {
+        "sha1": "09cb62539ca0df711a4d65a8226d2f564cc1a842",
+        "split": "val",
+        "start": 185434,
+        "n": 10961
+      },
+      {
+        "sha1": "17ee56c4b7f535b29b9c7d77ba701b6a7c5e773a",
+        "split": "val",
+        "start": 196395,
+        "n": 12711
+      },
+      {
+        "sha1": "1fd447f4c0ce3e1d8ca3ae8b4736d6fce70f4092",
+        "split": "val",
+        "start": 209106,
+        "n": 11757
+      },
+      {
+        "sha1": "35d4352e0333f64b0a82acbb406f94232bb32fe6",
+        "split": "val",
+        "start": 220863,
+        "n": 14276
+      }
+    ],
+    "run_hashes": {
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s0_20261121-184545": {
+        "config.json": "aa1ea00f8f6dc895d36bac6c76fce5622046586888e4c0fa534572d237f6a3ed",
+        "metrics_per_game.csv": "c1a0a936ce8faf6e1c4f62c7ac75eaba732066a6551ccb4a20e9991b0025f2b3",
+        "timing.json": "c98349692fa279403020088a1c39e73c1a5b268ce6ae300ff65ff1c7e6932f88",
+        "ckpt.pt": "8b4761b11d226a8df0a2fda573db1206fcaa8e045315ea5cfbb9e814e87453b4"
+      },
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s1_20261121-184859": {
+        "config.json": "c917fb9c734924fd65c561d14b033bf6daf27df36c9c2380f4e7914a13ab2fd2",
+        "metrics_per_game.csv": "2628b7f9f44ed287581dbdac55664f5114b371325404fffacf39bfe555a11fa7",
+        "timing.json": "d69e36c461fcf491b755f4eef1862ac8a53a470110df90478ad5332e421af95d",
+        "ckpt.pt": "81030792f4ca099b2de42b09398388d08411f1db7b957905d08aa53ceec5bbb8"
+      },
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s2_20261121-185209": {
+        "config.json": "750ece475b392c2386e2fbfc978ef8dcfb7af2741570a966f761dce6ac4ea91d",
+        "metrics_per_game.csv": "c772d1553653fa0f598a459655ba23317e570e06d10d20a8717df1dfc963cc12",
+        "timing.json": "91fb1b1cdf42a3fb83841731165b89fb8a1cce266e49769ad3452d3aec02ded6",
+        "ckpt.pt": "cc3f252df4a06a3c8f67f9830ca3ef1204d85fad9ac9642706662b6219edc0ac"
+      },
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s0_20261121-184718": {
+        "config.json": "af90e619053716d0fee627502d000503b484de82819f6a27bd86feef4b5367b0",
+        "metrics_per_game.csv": "2758c41eec7365821b0916db52b244c2e008623359812eca5da88b4c31edc198",
+        "timing.json": "290416101ae4ae60d8fe7f97b533a6f41ef10176512a05ba62496deac1f7e75f",
+        "ckpt.pt": "626b3cff6dbbea8da2f09861f17b8002ea7ab8b69695894cbaf7f4418143c9e5"
+      },
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s1_20261121-185030": {
+        "config.json": "99e0c8101049ce2089d35c3044ac5b7f72af024e94ddb67b9859f19c85ecdde3",
+        "metrics_per_game.csv": "b29632fe63c70fb87bd2dea79d050a2d15db070a9fa23a4551856cd9c944d99f",
+        "timing.json": "5cee5d73800ab5b03052eec7eb23022c52d6303b6aa0f5ab67e7682ed978b41e",
+        "ckpt.pt": "30bd1f3af3fa3501c44c154a881c45f06b753290b727938d3bcdf7e0a9f9a224"
+      },
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s2_20261121-185341": {
+        "config.json": "6822f2bb490246683a26b8c0172c216de823535122f87ce917e8de8b9d56d825",
+        "metrics_per_game.csv": "64a7f722a23798679ccb996c9ebc660bed361da8f5e10a1d2e278c0419800a95",
+        "timing.json": "7b325386154acb890b3f78559badfa1ff128f4038d5cc271a559be52d8e7122f",
+        "ckpt.pt": "779d0646abc2ce19e4b5dd8237f636043c98f96c87634da16d6495418be595db"
+      }
+    },
+    "base_runs": [
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s0_20261121-184545",
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s1_20261121-184859",
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg_s2_20261121-185209"
+    ],
+    "alt_runs": [
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s0_20261121-184718",
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s1_20261121-185030",
+      "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_q_prereg16_items_s2_20261121-185341"
+    ],
+    "note_costs": "prereg seed 2 tuvo salto de reloj/suspensión; costes de brazos no son comparables"
+  }
+}

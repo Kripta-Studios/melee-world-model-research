@@ -1,0 +1,54 @@
+{
+  "schema": "E1-original-budget-projection-historical-v1",
+  "status": "HISTORICAL_NOT_CURRENT_STOP_AUTHORITY",
+  "historical_snapshot_local": "2026-11-21T18:40:54+01:00",
+  "current_stop_authority": "evidence/E1/calibration/COST_VIABILITY.md",
+  "historical_inventory": {
+    "fixed_runs": 103,
+    "conditional_runs": 2,
+    "observed_gpu_hours": 1.58,
+    "fixed_planned_samples": 3562887168,
+    "fixed_remaining_samples": 3560839168
+  },
+  "historical_scenarios": [
+    {"id": "fixed_anc3_with_30pct", "remaining_hours": 345.50, "known_total_hours": 347.08, "within_70h": false, "within_80h": false},
+    {"id": "fixed_anc5_if_win", "remaining_hours": 351.22, "known_total_hours": 352.80, "within_70h": false, "within_80h": false},
+    {"id": "no_30pct_anc3", "remaining_hours": 310.25, "known_total_hours": 311.83, "within_70h": false, "within_80h": false},
+    {"id": "no_30pct_anc3_models_30m", "remaining_hours": 197.48, "known_total_hours": 199.06, "within_70h": false, "within_80h": false}
+  ],
+  "historical_fixed_stage_hours": {
+    "calibration": 13.65,
+    "core": 101.35,
+    "jepa": 52.34,
+    "anc": 8.59,
+    "policy": 1.60,
+    "rep": 129.11,
+    "descriptive_30pct": 35.25,
+    "descriptive": 3.62
+  },
+  "historical_measurement_state": {
+    "q": "REP full-cache available",
+    "w0": "EST from 20/6 smoke",
+    "w1": "EST from 20/6 smoke",
+    "bf16_savings_credited": false
+  },
+  "later_fp32_rep_update": {
+    "basis": "timing.json total_seconds/step times 48,828 steps",
+    "q_hours_per_50m": 2.2899602448643424,
+    "w0_hours_per_50m": 22.948367909471276,
+    "w1_hours_per_50m": 11.470280188687719,
+    "w0_change_from_smoke_percent": 26.62565750411783,
+    "w1_change_from_smoke_percent": 28.10230275505603,
+    "interpretation": "The already-infeasible historical scenarios do not improve; they are intentionally not silently recomputed."
+  },
+  "bf16_update": {
+    "savings_credited": false,
+    "reason": "slower for W0, W1 and q and non-comparable optimization in all four measured families"
+  },
+  "unquantified_in_historical_snapshot": [
+    "final evaluation/test and bootstrap",
+    "E1b final",
+    "retries/divergence",
+    "compute_log rows without process_seconds"
+  ]
+}

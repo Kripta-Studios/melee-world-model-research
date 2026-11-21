@@ -1,0 +1,210 @@
+{
+  "cache": "D:\\melee-data\\cache\\e1_smoke",
+  "projectiles": "D:\\melee-data\\cache\\e1_smoke_items\\projectiles.npy",
+  "split_counts": {
+    "train": 20,
+    "val": 6,
+    "test": 0
+  },
+  "cache_hashes": {
+    "index.json": "f35f78e6754338e1a2395991dfc58e5d9dd6a703f72bd66ca91e97b439da824c",
+    "vocab.json": "5cbe33d40f7a8f601493c574c27c32a45bbe0762ec324462ea774998d358e960"
+  },
+  "projectiles_sha256": "017b6f8bf9610e88baa25f0b7ebd83d4685b099045946ec7cc7834febac75f71",
+  "games": [
+    {
+      "sha1": "0208a6ca6b3fc486feebc584320a983780191dc5",
+      "split": "train",
+      "start": 0,
+      "n": 6943
+    },
+    {
+      "sha1": "03bc7ed91a501d843d8ec48059512587723d8c0c",
+      "split": "train",
+      "start": 6943,
+      "n": 8742
+    },
+    {
+      "sha1": "03ef6057382269b8492e43404c66efed5ee90fe9",
+      "split": "train",
+      "start": 15685,
+      "n": 6569
+    },
+    {
+      "sha1": "04aab405e6caf33122d1974ade290115b7168d2f",
+      "split": "train",
+      "start": 22254,
+      "n": 8185
+    },
+    {
+      "sha1": "05784bd8b14ff6803d260266028ae6cedf4b8d21",
+      "split": "train",
+      "start": 30439,
+      "n": 10757
+    },
+    {
+      "sha1": "05830955e39bffc911813bb3de99b9a82f524fae",
+      "split": "train",
+      "start": 41196,
+      "n": 6233
+    },
+    {
+      "sha1": "059d07cfebfe83d241db5f8906e49d08adc357c4",
+      "split": "train",
+      "start": 47429,
+      "n": 5953
+    },
+    {
+      "sha1": "06988edad1370ce6f14cd706192c20346fde193b",
+      "split": "train",
+      "start": 53382,
+      "n": 13517
+    },
+    {
+      "sha1": "06b6a0ddcfec38aa5a67333f3a20db21b8e14ffd",
+      "split": "train",
+      "start": 66899,
+      "n": 9385
+    },
+    {
+      "sha1": "073ec5e079fa978d4ccd8dc68added91f1d562fb",
+      "split": "train",
+      "start": 76284,
+      "n": 3659
+    },
+    {
+      "sha1": "09059d403405f23f450180eebb3e43dcd8a807c9",
+      "split": "train",
+      "start": 79943,
+      "n": 8893
+    },
+    {
+      "sha1": "09f27daa6650d2a6708e1c167d681b6edd295d34",
+      "split": "train",
+      "start": 88836,
+      "n": 11177
+    },
+    {
+      "sha1": "0a8ba2e19be0c05d9d134fc5a36391c7e8781b11",
+      "split": "train",
+      "start": 100013,
+      "n": 7842
+    },
+    {
+      "sha1": "0c8c67ad93876200f9f86dca514ad6730eed1fdb",
+      "split": "train",
+      "start": 107855,
+      "n": 10210
+    },
+    {
+      "sha1": "0e17b5924ba7ad6b5af0c1aba4f08799d1cf4d97",
+      "split": "train",
+      "start": 118065,
+      "n": 6633
+    },
+    {
+      "sha1": "128143d7eb67a9fab4b3cf2ff574ada2a2ccde6f",
+      "split": "train",
+      "start": 124698,
+      "n": 8320
+    },
+    {
+      "sha1": "134c25b85558b1a74ae869166c3b1c73629b5f8a",
+      "split": "train",
+      "start": 133018,
+      "n": 11543
+    },
+    {
+      "sha1": "14dec5cc8bbe98adb0eea3df3eb73fc5e4f92804",
+      "split": "train",
+      "start": 144561,
+      "n": 10869
+    },
+    {
+      "sha1": "167ea4b18d1ba7a8f1c56a359bc5775e6ac4350b",
+      "split": "train",
+      "start": 155430,
+      "n": 7537
+    },
+    {
+      "sha1": "1986f4f27adc2519fa5d5c4ed9edfe31b4bbbef0",
+      "split": "train",
+      "start": 162967,
+      "n": 6096
+    },
+    {
+      "sha1": "00e4223851539c47b8022b05c7780328a7860e83",
+      "split": "val",
+      "start": 169063,
+      "n": 8817
+    },
+    {
+      "sha1": "09c2f315bd88d5103d14cf3fd39f524ac669a141",
+      "split": "val",
+      "start": 177880,
+      "n": 7554
+    },
+    {
+      "sha1": "09cb62539ca0df711a4d65a8226d2f564cc1a842",
+      "split": "val",
+      "start": 185434,
+      "n": 10961
+    },
+    {
+      "sha1": "17ee56c4b7f535b29b9c7d77ba701b6a7c5e773a",
+      "split": "val",
+      "start": 196395,
+      "n": 12711
+    },
+    {
+      "sha1": "1fd447f4c0ce3e1d8ca3ae8b4736d6fce70f4092",
+      "split": "val",
+      "start": 209106,
+      "n": 11757
+    },
+    {
+      "sha1": "35d4352e0333f64b0a82acbb406f94232bb32fe6",
+      "split": "val",
+      "start": 220863,
+      "n": 14276
+    }
+  ],
+  "run_hashes": {
+    "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_w0direct_prereg_s0_20261121-185518": {
+      "config.json": "f32c9e713d0e27931ac8d27ac44acd8357433e85f4030c20eda9f24b4700c694",
+      "metrics_per_game.csv": "681ab9bfb84603750d0ce127c165755352721244f36e41474f2b560d72a7c8eb",
+      "timing.json": "42811dfc347266c6a2ad784789d99d151c5fa6650284d6455900bbbb9d4cebd5",
+      "ckpt.pt": "b7dea890be18cb1debe4007d6c659dafbfa35791ffbff93b34405ac1af805895"
+    },
+    "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_w0direct_prereg_s1_20261121-185836": {
+      "config.json": "c5f2ea70041a883cd84aa5ba97fca1e8c32040bdc88fa5ecfb2f5d2054ce7308",
+      "metrics_per_game.csv": "86fce13d15d1b827f5c74c04efe47426f2855f72a27fa2947c254bf9ffbb1720",
+      "timing.json": "d48f6e5d75847c9ed31755eaa8d264b8bedbb9b97589efe65a7a196ce5f6abb9",
+      "ckpt.pt": "503c01f37374e1a801be66fe479d3ba30dac1ad0628c8c5efe4c59b483e19347"
+    },
+    "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_w0direct_prereg_s2_20261121-190143": {
+      "config.json": "2c907819057af83dc2c7345fd7f081e548f9bb9225b7d426ca2421ff4efb4beb",
+      "metrics_per_game.csv": "827cc51601a93c1028930be4798e706938bc62a2b4d1d4210f9d39829d17b9d7",
+      "timing.json": "828d422d720f80b1ed8e58433771ba2ee18ddbac35047cd7c572332198483791",
+      "ckpt.pt": "2469285bcba52ce2756805128f0b67480de3dcf14feb07c151e099df697cd8e9"
+    },
+    "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_w0direct_prereg16_items_s0_20261121-185653": {
+      "config.json": "58ab2b4fe49260780439fd2872786d80393e1eb01d1dc499b8d96aa5eda3779a",
+      "metrics_per_game.csv": "cca2508716da3fa87ff793ccce644339053ccd6a98e2edc60ee105e4d408505a",
+      "timing.json": "7130025b2f3ea9a2a0803d00cc4d43337aad772d6ff5df4a9c96ed82bcc27b98",
+      "ckpt.pt": "dc18da20435d67f9a151d3d48012134b67d31c6240bcf815a5fba638a243701c"
+    },
+    "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_w0direct_prereg16_items_s1_20261121-190014": {
+      "config.json": "76d3699e8a958c1365c6c36e7bc3c1b6076b3b14dad0bf9106dd926e2363db94",
+      "metrics_per_game.csv": "acf85e1efe1dd58cf39cd564208448301fa4e3175368efa9dfad8ac89b7b8995",
+      "timing.json": "3ffcdf505a613eb7f9d7b3d490cb1cf0cd4045c26f5b27e2a71294304e3c249c",
+      "ckpt.pt": "a15734cb184219a77902b8f6d729274870af42136fa083f843f67e265b3f98de"
+    },
+    "D:\\melee-data\\encoder_replica\\replica_runs_aaad20c\\replica_w0direct_prereg16_items_s2_20261121-190309": {
+      "config.json": "6ec4821655441ec55f8424cfa2f9d1c95e70765e71d7edc4b48ccccb6cb75fd2",
+      "metrics_per_game.csv": "b766c65aed06caaaf1ba10b524468de70091c34b09da820b855ba0680f238232",
+      "timing.json": "2b7f70ac4d5805668d8f1a71251ec2f01a688cd8fdc33ec81d4f62bd9f77fe5b",
+      "ckpt.pt": "2fe88bbe6bab41cfffb877f881ca5098bd109bf016f168455ef0d61523b95fdb"
+    }
+  }
+}

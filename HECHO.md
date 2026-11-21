@@ -1,23 +1,25 @@
-# HECHO — estado del trabajo a 2026-11-21
+# HECHO — estado del trabajo a 2026-11-22
 
 Documento de traspaso. Dice qué existe, dónde está y cuánto se puede confiar en ello.
 Lo que falta está en [`PENDIENTE.md`](PENDIENTE.md).
+
+El historial público usa rutas relativas para reproducir el sello de las 822 partidas desde otro clon. Los sellos de ejecución conservan los identificadores de los commits locales usados en cada calibración. Los archivos `campaign_snapshot.tar` y sus manifiestos conservan el código exacto de esas ejecuciones. Los commits públicos que tienen un identificador distinto indican el original en `Original-local-commit`.
 
 ## Pregunta y respuesta actual
 
 **Pregunta:** ¿aporta valor medible un modelo del mundo aprendido (JEPA / LeJEPA / LeWorldModel) a un agente de
 Super Smash Bros. Melee, frente a imitación, RL sin dinámica explícita y búsqueda con el simulador exacto?
 
-**Respuesta hoy:** no se sabe. Nadie ha medido fuerza de juego. La decisión es no construir todavía un planificador
-(MPC) con dinámica aprendida, y probar primero un **predictor del presente bajo demora**: un modelo conjunto de
-dinámica + rival sobre estado estructurado (W0-S + q), con un gemelo latente tipo LeWorldModel (W1-L) como
-ablación. Solo W1-L es "JEPA" de verdad.
+**Respuesta hoy:** no se sabe si mejora la fuerza de juego. Sí hay ya mediciones offline train/val de q, W0-S-AR y
+W1-L en GPU local y RTX 4090, pero la campaña confirmatoria no está admitida: su proyección prudente es 77,535 h,
+por encima del stop de 75 h. La decisión sigue siendo no construir todavía un planificador (MPC) con dinámica
+aprendida y probar primero un **predictor del presente bajo demora**. Solo W1-L es "JEPA" de verdad.
 
 ## Límites que hay que tener presentes
 
-- **Nada se ha ejecutado en el juego.** No había ISO de Melee ni GPU. No hay ni una partida jugada.
-- Todo lo de la fase de investigación sale de leer código, documentación y papers en revisiones fijadas.
-- Las mediciones propias son de CPU en un servidor compartido y cargado (4 vCPU, 7,6 GiB): ruidosas.
+- **Nada se ha ejecutado en el juego.** Sigue sin aportarse una ISO de Melee; no hay ni una partida jugada.
+- La fase bibliográfica sale de fuentes fijadas; E0/E1 añade ejecuciones propias en CPU y GPU documentadas.
+- Las primeras mediciones CPU del servidor compartido eran ruidosas; no describen las calibraciones GPU posteriores.
 - Las cifras de papers y de autores de repos están atribuidas, no reproducidas.
 
 ## 1. Fase de investigación (cerrada)
@@ -66,13 +68,13 @@ Código en `pilot/e0/`, resultados en `evidence/E0/`, informe en `evidence/E0/E0
 
 **Los datos NO están en el repo** (1,7 GB en el servidor). Hay que regenerarlos; ver `PENDIENTE.md`.
 
-### 2.2 Líneas base triviales y prueba de humo — hecha a medias
+### 2.2 Líneas base triviales y prueba de humo — histórico inicial, completado después
 
 Código en `pilot/e0/models/`, informe en `evidence/E0/floors/FLOORS_REPORT.md`.
 
 - Líneas base completas (persistencia, velocidad constante, mayoritaria condicionada) por campo y horizonte.
-- Prueba de humo con modelos de 0,7 M de parámetros: **solo terminaron 3 de 6 ejecuciones** (2 semillas de W0-S,
-  1 de q). El servidor se quedó sin memoria. No hay desviación entre semillas.
+- En el servidor solo terminaron 3 de 6 ejecuciones (2 semillas de W0-S, 1 de q) por falta de memoria. Las tres
+  semillas restantes se completaron después en el PC; el estado final de 3 semillas por modelo está en §3.
 - Lectura provisional (12 partidas de validación; no decide ninguna puerta):
   - con mandos futuros reales, W0-S acierta la acción a 4 frames en 0,639 frente a 0,289 de la mejor línea base;
   - con la misma información que las líneas base, mejora solo un 4,9 % relativo (la puerta pide 10 %) y a 8 frames
@@ -89,7 +91,7 @@ Código en `pilot/e0_timing/`, informe en `evidence/E0/timing/TIMING_REPORT.md`.
   de 6 frames) da 13,0 ms de mediana y 19,5 ms p99; con 12 frames, 21–26 ms de mediana.
 - La caché KV del transformer da la misma salida numérica que sin caché (test) y divide el paso entre 5 y 9.
 
-## 3. Trabajo en el PC con GPU (2026-11-21)
+## 3. Trabajo en GPU local y RTX 4090 (2026-11-21–22)
 
 Máquina en `evidence/E1/hardware.json`: RTX 5070 Ti laptop de 12 GB, Ryzen 9 9955HX, 31 GiB y Windows 11. Datos en
 `E0_DATA=D:/melee-data`.
@@ -102,11 +104,20 @@ Máquina en `evidence/E1/hardware.json`: RTX 5070 Ti laptop de 12 GB, Ryzen 9 99
 | Mapa de predecibilidad (E0c) | `evidence/E0/predictability/PREDICTABILITY.md` | Hecho; ver abajo |
 | Revisión de 4 papers de 2611 | `research/sota_2611/SYNTHESIS.md` | Hecho: 2 útiles (Fast-JEPA, SADL) y 2 marginales; ninguno cambia la decisión |
 | Preregistro de E1 | `evidence/E1/PREREGISTRATION.md`, `preregistration.json`, `eval_schedule.csv`, `.sha256` | **Sellado**: el usuario aceptó los valores por defecto |
-| Envoltorio de plazo a 60 Hz | `evidence/E0/timing/pc_probe/README.md` | Verificado en modo hilo: **excede el plazo 5–7 ms p99 con agentes lentos**. El modo proceso queda pendiente en Windows |
+| Envoltorio de plazo a 60 Hz | `evidence/E0/timing/pc_probe/README.md` | Modo hilo medido: **excede el plazo 5–7 ms p99 con agentes lentos**. Corregido el arranque de proceso con `spawn` en Windows y pasan sus tests; queda pendiente medir hilo/proceso con la máquina descargada |
 | Predictor directo (P1 de Fast-JEPA) en el banco | `pilot/e0_timing/`, `pc_probe/` | Su coste no depende de D; 2,3–7× más rápido que el rollout (solo coste) |
-| Corpus para E1 | `evidence/E1/stream_manifest.jsonl` | Descarga en curso; ver PENDIENTE |
-| Código de entrenamiento de E1 | `pilot/e1/` | En construcción |
-| Panorama: repos de Mateo, leaderboard y competidores | `research/landscape_2611/` | En curso |
+| Corpus para E1 | `evidence/E1/stream_manifest.jsonl` | 3.660 partidas parseadas. Caché completa de train/val verificada |
+| Test confirmatorio independiente | [Sello de la cohorte](evidence/E1/independent_test_seal.json) | Los seis archivos del plan aportaron 822 partidas elegibles. Se cumple el mínimo de 600 para el régimen reducido. El test original de 1.128 partidas quedó retirado tras la lectura administrativa de metadatos |
+| Código de entrenamiento de E1 | `pilot/e1/` | Humo de GPU ejecutado sobre 20 partidas de train y 6 de val |
+| Coste medido en el portátil | [Calibraciones FP32 y pruebas BF16](evidence/E1/calibration/CAL01_W0_W1_BF16.md) | En FP32, con batch 1.024 y 2.000 pasos por modelo, W0 alcanzó 608 muestras/s y W1 alcanzó 1.274. El estudio reducido autorizado usa FP32 y cinco semillas por encoder |
+| Calibración en la RTX 4090 | [Tiempos de los seis modelos](evidence/E1/calibration/RUNPOD_4090_CAL_SUMMARY.md) | Los seis brazos completaron 2.000 pasos de 1.024 muestras. Con el encoder base se midieron 54.485 muestras/s para q, 8.239 para W0 y 15.540 para W1. El pod se paró tras una sonda de coste de validación |
+| Cierre 6/6 remoto + referencia local | [Resumen de calibración](evidence/E1/calibration/RUNPOD_4090_CAL_SUMMARY.md) | Completados los seis perfiles remotos y los seis perfiles locales emparejados (q/W0/W1 × dos encoders). El Pod está confirmado `EXITED`; no hay campaña activa |
+| Comparación local de checkpoints pagados | [Seed 0, 24 partidas val](evidence/E1/reduced_predictability/cal_checkpoint_exploratory/README.md) | Los seis checkpoints remotos se evaluaron localmente sobre 6.144 anclas comunes. q y el error W1 favorecen descriptivamente al encoder base; W0 y `present_q` son inciertos. Es exploratorio: una seed, no selecciona arquitectura |
+| Cobertura de las predicciones | [Riesgo y cobertura en 333 partidas](evidence/E1/predictability_reliability/RELIABILITY.md) | A 7 frames la tabla de estado alcanza el 98,52 % de acierto sobre el 15,86 % de los casos al exigir confianza de 0,95. Al exigir 0,99, acierta el 99,87 % sobre el 8,63 % |
+| Admisión por cómputo | [Proyección prudente](evidence/E1/reduced_predictability/VALIDATION_COST_PROJECTION.md) | 77,535 h incluyendo observado, entrenamiento, validación prudente y reserva: supera el stop de 75 h, aunque queda bajo el tope absoluto de 80 h. La campaña de 125 runs permanece bloqueada |
+| Encoders por bloques y de 16 frames con proyectiles | [Réplica de 12 corridas con código congelado](evidence/E1/encoder_comparison/replica_aaad20c/README.md) | En 6 partidas de val, la mejora del segundo encoder en dinámica directa fue de 0,74 y 0,78 puntos a 4 y 8 frames. Solo h=8 superó el criterio de intervalo individual. La comparación del mando del rival también quedó inconclusa |
+| Suelos del corpus ampliado | [Resultados de validación](evidence/E1/floors_full_trval_summary.json) | 2.199 partidas de entrenamiento, 333 de validación y 805.808 anclas por puerto. La mayoría condicionada acierta el 27,94 % de las acciones en eventos a 4 frames y el 27,77 % a 8 |
+| Panorama: repos de Mateo, leaderboard y competidores | `research/landscape_2611/` | [Síntesis e instantánea del leaderboard](research/landscape_2611/SYNTHESIS.md) |
 
 Hallazgos nuevos:
 
@@ -114,7 +125,7 @@ Hallazgos nuevos:
   - En los frames comprometidos (hitstun, lag, animaciones), el estado predice la acción ~99 % a cualquier horizonte
     y ningún mando añade nada. Son el 15 % del tiempo a 7 frames y el 8 % a 13.
   - Los mandos propios casi duplican el acierto en eventos; los del rival añaden ≤ 0,004.
-  - Del rival solo es predecible su ventana comprometida. En sus decisiones, lo honesto es medir calibración.
+  - La réplica en las 333 partidas de validación de E1 encuentra cobertura del 15,9 % a 7 frames y del 8,5 % a 13. A 7 frames la tabla acierta el 98,5 % dentro de la ventana y el 57,1 % fuera. La cobertura mide dónde esta tabla alcanza su umbral de confianza. [Réplica e intervalos por partida](evidence/E1/predictability/PREDICTABILITY.md)
 - **La CPU de este portátil rindió 4–10× por debajo de lo normal** durante la sesión (probable perfil de energía). Los
   milisegundos absolutos medidos aquí no valen; las razones entre variantes, sí.
 - **En GPU con K=4,** el predictor rollout es más lento que en CPU: está limitado por el lanzamiento de kernels.

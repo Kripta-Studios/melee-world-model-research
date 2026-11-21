@@ -1,0 +1,7 @@
+[   0.1s] fit h=4 port=0 rss=31.1 MB
+[  39.6s] fit h=4 port=1 rss=740.9 MB
+[  76.6s] fit h=7 port=0 rss=741.7 MB
+[ 116.6s] fit h=7 port=1 rss=743.0 MB
+[ 155.8s] fit h=13 port=0 rss=743.2 MB
+[ 194.2s] fit h=13 port=1 rss=743.3 MB
+{"seconds": 246.4, "peak_rss_mb": 1005.0}

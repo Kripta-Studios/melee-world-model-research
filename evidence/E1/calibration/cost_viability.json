@@ -1,0 +1,430 @@
+{
+  "inventory": {
+    "main_runs": 30,
+    "steps_per_main_run": 4883,
+    "families": [
+      "q",
+      "w0s_ar",
+      "w1l"
+    ],
+    "seeds": 5,
+    "frozen_head_runs": 60,
+    "frozen_head_steps": 4883,
+    "control_runs": 35,
+    "bc_e0_runs": 5,
+    "erand_runs": 30
+  },
+  "components": {
+    "observed": {
+      "hours": 3.60069153611102,
+      "evidence": "REP ledger + deduplicated CAL"
+    },
+    "main": {
+      "hours": 36.71011193147025,
+      "arms": {
+        "q": {
+          "runs": 10,
+          "base_runs": 5,
+          "alternative_runs": 5,
+          "steps_per_run": 4883,
+          "hours": 2.2900540418760924,
+          "alternative_rate_evidence": "EST proxy=base CAL"
+        },
+        "w0s_ar": {
+          "runs": 10,
+          "base_runs": 5,
+          "alternative_runs": 5,
+          "steps_per_run": 4883,
+          "hours": 22.949307877027163,
+          "alternative_rate_evidence": "EST proxy=base CAL"
+        },
+        "w1l": {
+          "runs": 10,
+          "base_runs": 5,
+          "alternative_runs": 5,
+          "steps_per_run": 4883,
+          "hours": 11.470750012566995,
+          "alternative_rate_evidence": "EST proxy=base CAL"
+        }
+      }
+    },
+    "alternative_recalibration": {
+      "hours": 1.5035884469166598,
+      "runs": 3,
+      "evidence": "EST proxy=base CAL"
+    },
+    "frozen_heads": {
+      "hours": 7.6,
+      "runs": 60,
+      "evidence": "EST"
+    },
+    "controls": {
+      "hours": 4.6,
+      "runs": 35,
+      "evidence": "EST"
+    },
+    "evaluation_bootstrap_reserve": {
+      "hours": 8.0,
+      "evidence": "RESERVE"
+    },
+    "failure_thermal_reserve": {
+      "hours": 8.0,
+      "evidence": "RESERVE"
+    }
+  },
+  "measured_base_arm_lower_bound_hours": 21.955747501846147,
+  "projected_total_hours": 70.01439191449793,
+  "known_lower_bound_hours": 21.955747501846147,
+  "budget_margin_to_projection_stop_hours": 4.985608085502065,
+  "alternative_rate_slowdown_headroom_fraction": 0.25105480424060433,
+  "uncertainty": [
+    "alternative main-arm rates use base CAL until paid recalibration",
+    "60 frozen heads use contract EST; no valid frozen-head CAL exists",
+    "35 controls use contract EST",
+    "evaluation and failure/thermal terms are reserves",
+    "3 ledger processes lack process_seconds: vhat_I_full_s0_20261121-142605, w0direct_prereg_s0_20261121-182314, cal01_w0s_ar_aaad20c_20261121-190625"
+  ],
+  "admission": {
+    "allowed": false,
+    "reasons": [
+      "reduced contract is not sealed",
+      "implementation gate is incomplete",
+      "mandatory alternative recalibration is missing"
+    ],
+    "soft_limit_hours": 75.0,
+    "hard_limit_hours": 80.0
+  },
+  "contract": {
+    "path": "evidence/E1/reduced_predictability/contract.json",
+    "schema": "E1-reduced-predictability-contract-v1",
+    "status": "PROPOSED_UNSEALED_DO_NOT_EXECUTE"
+  },
+  "observed": {
+    "hours": 3.60069153611102,
+    "run_dirs": [
+      "d:/melee-data/e1_calibration/cal01_bf16pair_bc_bf16_aaad20c_20261121-214846",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_bc_fp32_aaad20c_20261121-214654",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_q_bf16_aaad20c_20261121-215001",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_q_fp32_aaad20c_20261121-215116",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w0_bf16_aaad20c_20261121-212957",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w0_fp32_aaad20c_20261121-212532",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w1_bf16_aaad20c_20261121-213736",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w1_fp32_aaad20c_20261121-214249",
+      "d:/melee-data/e1_calibration/cal01_q_provisional_20261121-173208",
+      "d:/melee-data/e1_calibration/cal01_w0s_ar_aaad20c_retry1_20261121-195808",
+      "d:/melee-data/e1_calibration/cal01_w1l_aaad20c_20261121-205556",
+      "d:/melee-data/e1_encoder_comparison/q_prereg16_items_s0_20261121-181330",
+      "d:/melee-data/e1_encoder_comparison/q_prereg16_items_s1_20261121-181340",
+      "d:/melee-data/e1_encoder_comparison/q_prereg16_items_s2_20261121-181351",
+      "d:/melee-data/e1_encoder_comparison/q_prereg_s0_20261121-173849",
+      "d:/melee-data/e1_encoder_comparison/q_prereg_s1_20261121-174032",
+      "d:/melee-data/e1_encoder_comparison/q_prereg_s2_20261121-174207",
+      "d:/melee-data/e1_runs_dev/bc_i_full_s0_20261121-142533",
+      "d:/melee-data/e1_runs_dev/bc_mix_s0_20261121-145436",
+      "d:/melee-data/e1_runs_dev/q_i_full_s0_20261121-142457",
+      "d:/melee-data/e1_runs_dev/q_mix_s0_20261121-145243",
+      "d:/melee-data/e1_runs_dev/vhat_i_full_s0_20261121-142811",
+      "d:/melee-data/e1_runs_dev/vhat_mix_s0_20261121-145446",
+      "d:/melee-data/e1_runs_dev/w0s_direct_i_full_s0_20261121-142406",
+      "d:/melee-data/e1_runs_dev/w0s_direct_mix_s0_20261121-145400",
+      "d:/melee-data/e1_runs_dev/w0s_i_full_s0_20261121-141903",
+      "d:/melee-data/e1_runs_dev/w0s_i_full_s0_20261121-142249",
+      "d:/melee-data/e1_runs_dev/w0s_mix_s0_20261121-145253",
+      "d:/melee-data/e1_runs_dev/w1l_mix_s0_20261121-145457",
+      "d:/melee-data/e1_runs_smoke/bc_e0_s0_20261121-151726",
+      "d:/melee-data/e1_runs_smoke/bc_e0b_s0_20261121-151956",
+      "d:/melee-data/e1_runs_smoke/bc_e1_s0_20261121-151852",
+      "d:/melee-data/e1_runs_smoke/bc_e1s_s0_20261121-151922",
+      "d:/melee-data/e1_runs_smoke/bc_erand_s0_20261121-151818",
+      "d:/melee-data/e1_runs_smoke/direct_s0_20261121-150944",
+      "d:/melee-data/e1_runs_smoke/q_s0_20261121-145822",
+      "d:/melee-data/e1_runs_smoke/vhat_e0_s0_20261121-151627",
+      "d:/melee-data/e1_runs_smoke/w0s_s0_20261121-145906",
+      "d:/melee-data/e1_runs_smoke/w1l_s0_20261121-151143",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg16_items_final_s0_20261121-182905",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg16_items_final_s1_20261121-183211",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg16_items_final_s2_20261121-183511",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg_final_s0_20261121-182733",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg_final_s1_20261121-183039",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg_final_s2_20261121-183346",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg16_items_s0_20261121-184718",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg16_items_s1_20261121-185030",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg16_items_s2_20261121-185341",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg_s0_20261121-184545",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg_s1_20261121-184859",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg_s2_20261121-185209",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg16_items_s0_20261121-185653",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg16_items_s1_20261121-190014",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg16_items_s2_20261121-190309",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg_s0_20261121-185518",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg_s1_20261121-185836",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg_s2_20261121-190143"
+    ],
+    "sources": {
+      "d:/melee-data/e1_calibration/cal01_q_provisional_20261121-173208": "compute_log",
+      "d:/melee-data/e1_encoder_comparison/q_prereg16_items_s0_20261121-181330": "compute_log",
+      "d:/melee-data/e1_encoder_comparison/q_prereg16_items_s1_20261121-181340": "compute_log",
+      "d:/melee-data/e1_encoder_comparison/q_prereg16_items_s2_20261121-181351": "compute_log",
+      "d:/melee-data/e1_encoder_comparison/q_prereg_s0_20261121-173849": "compute_log",
+      "d:/melee-data/e1_encoder_comparison/q_prereg_s1_20261121-174032": "compute_log",
+      "d:/melee-data/e1_encoder_comparison/q_prereg_s2_20261121-174207": "compute_log",
+      "d:/melee-data/e1_runs_dev/bc_i_full_s0_20261121-142533": "compute_log",
+      "d:/melee-data/e1_runs_dev/bc_mix_s0_20261121-145436": "compute_log",
+      "d:/melee-data/e1_runs_dev/q_i_full_s0_20261121-142457": "compute_log",
+      "d:/melee-data/e1_runs_dev/q_mix_s0_20261121-145243": "compute_log",
+      "d:/melee-data/e1_runs_dev/vhat_i_full_s0_20261121-142811": "compute_log",
+      "d:/melee-data/e1_runs_dev/vhat_mix_s0_20261121-145446": "compute_log",
+      "d:/melee-data/e1_runs_dev/w0s_i_full_s0_20261121-141903": "compute_log",
+      "d:/melee-data/e1_runs_dev/w0s_i_full_s0_20261121-142249": "compute_log",
+      "d:/melee-data/e1_runs_dev/w0s_direct_i_full_s0_20261121-142406": "compute_log",
+      "d:/melee-data/e1_runs_dev/w0s_direct_mix_s0_20261121-145400": "compute_log",
+      "d:/melee-data/e1_runs_dev/w0s_mix_s0_20261121-145253": "compute_log",
+      "d:/melee-data/e1_runs_dev/w1l_mix_s0_20261121-145457": "compute_log",
+      "d:/melee-data/e1_runs_smoke/bc_e0_s0_20261121-151726": "compute_log",
+      "d:/melee-data/e1_runs_smoke/bc_e0b_s0_20261121-151956": "compute_log",
+      "d:/melee-data/e1_runs_smoke/bc_e1s_s0_20261121-151922": "compute_log",
+      "d:/melee-data/e1_runs_smoke/bc_e1_s0_20261121-151852": "compute_log",
+      "d:/melee-data/e1_runs_smoke/bc_erand_s0_20261121-151818": "compute_log",
+      "d:/melee-data/e1_runs_smoke/direct_s0_20261121-150944": "compute_log",
+      "d:/melee-data/e1_runs_smoke/q_s0_20261121-145822": "compute_log",
+      "d:/melee-data/e1_runs_smoke/vhat_e0_s0_20261121-151627": "compute_log",
+      "d:/melee-data/e1_runs_smoke/w0s_s0_20261121-145906": "compute_log",
+      "d:/melee-data/e1_runs_smoke/w1l_s0_20261121-151143": "compute_log",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg16_items_final_s0_20261121-182905": "compute_log",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg16_items_final_s1_20261121-183211": "compute_log",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg16_items_final_s2_20261121-183511": "compute_log",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg_final_s0_20261121-182733": "compute_log",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg_final_s1_20261121-183039": "compute_log",
+      "d:/melee-data/e1_w0_direct_encoder_diag/w0direct_prereg_final_s2_20261121-183346": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg16_items_s0_20261121-184718": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg16_items_s1_20261121-185030": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg16_items_s2_20261121-185341": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg_s0_20261121-184545": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg_s1_20261121-184859": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_q_prereg_s2_20261121-185209": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg16_items_s0_20261121-185653": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg16_items_s1_20261121-190014": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg16_items_s2_20261121-190309": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg_s0_20261121-185518": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg_s1_20261121-185836": "compute_log",
+      "d:/melee-data/encoder_replica/replica_runs_aaad20c/replica_w0direct_prereg_s2_20261121-190143": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_bc_bf16_aaad20c_20261121-214846": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_bc_fp32_aaad20c_20261121-214654": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_q_bf16_aaad20c_20261121-215001": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_q_fp32_aaad20c_20261121-215116": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w0_bf16_aaad20c_20261121-212957": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w0_fp32_aaad20c_20261121-212532": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w1_bf16_aaad20c_20261121-213736": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_bf16pair_w1_fp32_aaad20c_20261121-214249": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_w0s_ar_aaad20c_retry1_20261121-195808": "compute_log",
+      "d:/melee-data/e1_calibration/cal01_w1l_aaad20c_20261121-205556": "compute_log"
+    },
+    "compute_log_records": 60,
+    "quantified_processes": 57,
+    "unquantified_records": [
+      "vhat_I_full_s0_20261121-142605",
+      "w0direct_prereg_s0_20261121-182314",
+      "cal01_w0s_ar_aaad20c_20261121-190625"
+    ]
+  },
+  "rates": {
+    "q": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_q_provisional_20261121-173208",
+      "steps": 2000,
+      "total_seconds": 337.66924229997676,
+      "train_seconds": 316.6625706999912,
+      "seconds_per_step": 0.16883462114998837,
+      "train_seconds_per_step": 0.1583312853499956,
+      "basis": "timing.json.total_seconds / steps",
+      "includes_periodic_validation": true,
+      "no_final_eval": true,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "peak_vram_mib": 563.10986328125
+    },
+    "w0": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_w0s_ar_aaad20c_retry1_20261121-195808",
+      "steps": 2000,
+      "total_seconds": 3383.883201199991,
+      "train_seconds": 3366.675412700046,
+      "seconds_per_step": 1.6919416005999957,
+      "train_seconds_per_step": 1.683337706350023,
+      "basis": "timing.json.total_seconds / steps",
+      "includes_periodic_validation": true,
+      "no_final_eval": true,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "peak_vram_mib": 4114.099609375
+    },
+    "w1": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_w1l_aaad20c_20261121-205556",
+      "steps": 2000,
+      "total_seconds": 1691.3659654000076,
+      "train_seconds": 1607.0981382000027,
+      "seconds_per_step": 0.8456829827000037,
+      "train_seconds_per_step": 0.8035490691000013,
+      "basis": "timing.json.total_seconds / steps",
+      "includes_periodic_validation": true,
+      "no_final_eval": true,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "peak_vram_mib": 4958.91650390625
+    }
+  },
+  "head_rates": {},
+  "scenarios": {
+    "reduced_contract": {
+      "inventory": {
+        "main_runs": 30,
+        "steps_per_main_run": 4883,
+        "families": [
+          "q",
+          "w0s_ar",
+          "w1l"
+        ],
+        "seeds": 5,
+        "frozen_head_runs": 60,
+        "frozen_head_steps": 4883,
+        "control_runs": 35,
+        "bc_e0_runs": 5,
+        "erand_runs": 30
+      },
+      "components": {
+        "observed": {
+          "hours": 3.60069153611102,
+          "evidence": "REP ledger + deduplicated CAL"
+        },
+        "main": {
+          "hours": 36.71011193147025,
+          "arms": {
+            "q": {
+              "runs": 10,
+              "base_runs": 5,
+              "alternative_runs": 5,
+              "steps_per_run": 4883,
+              "hours": 2.2900540418760924,
+              "alternative_rate_evidence": "EST proxy=base CAL"
+            },
+            "w0s_ar": {
+              "runs": 10,
+              "base_runs": 5,
+              "alternative_runs": 5,
+              "steps_per_run": 4883,
+              "hours": 22.949307877027163,
+              "alternative_rate_evidence": "EST proxy=base CAL"
+            },
+            "w1l": {
+              "runs": 10,
+              "base_runs": 5,
+              "alternative_runs": 5,
+              "steps_per_run": 4883,
+              "hours": 11.470750012566995,
+              "alternative_rate_evidence": "EST proxy=base CAL"
+            }
+          }
+        },
+        "alternative_recalibration": {
+          "hours": 1.5035884469166598,
+          "runs": 3,
+          "evidence": "EST proxy=base CAL"
+        },
+        "frozen_heads": {
+          "hours": 7.6,
+          "runs": 60,
+          "evidence": "EST"
+        },
+        "controls": {
+          "hours": 4.6,
+          "runs": 35,
+          "evidence": "EST"
+        },
+        "evaluation_bootstrap_reserve": {
+          "hours": 8.0,
+          "evidence": "RESERVE"
+        },
+        "failure_thermal_reserve": {
+          "hours": 8.0,
+          "evidence": "RESERVE"
+        }
+      },
+      "measured_base_arm_lower_bound_hours": 21.955747501846147,
+      "projected_total_hours": 70.01439191449793,
+      "known_lower_bound_hours": 21.955747501846147,
+      "budget_margin_to_projection_stop_hours": 4.985608085502065,
+      "alternative_rate_slowdown_headroom_fraction": 0.25105480424060433,
+      "uncertainty": [
+        "alternative main-arm rates use base CAL until paid recalibration",
+        "60 frozen heads use contract EST; no valid frozen-head CAL exists",
+        "35 controls use contract EST",
+        "evaluation and failure/thermal terms are reserves",
+        "3 ledger processes lack process_seconds: vhat_I_full_s0_20261121-142605, w0direct_prereg_s0_20261121-182314, cal01_w0s_ar_aaad20c_20261121-190625"
+      ],
+      "admission": {
+        "allowed": false,
+        "reasons": [
+          "reduced contract is not sealed",
+          "implementation gate is incomplete",
+          "mandatory alternative recalibration is missing"
+        ],
+        "soft_limit_hours": 75.0,
+        "hard_limit_hours": 80.0
+      }
+    },
+    "original_preregistered_30m": {
+      "components": {
+        "observed": {
+          "hours": 3.60069153611102
+        },
+        "core_reduced": {
+          "hours": 110.12657682329345,
+          "arms": {
+            "q": {
+              "runs": 5,
+              "steps_per_run": 29297,
+              "hours": 6.869927633098902
+            },
+            "w0": {
+              "runs": 5,
+              "steps_per_run": 29297,
+              "hours": 68.84557371219177
+            },
+            "w1": {
+              "runs": 5,
+              "steps_per_run": 29297,
+              "hours": 34.411075478002786
+            }
+          }
+        },
+        "frozen_heads": {
+          "hours": null,
+          "runs": 36,
+          "steps_per_run": 9766,
+          "note": "16 BC (10 JEPA + 6 rep), 10 q, 10 Vhat; every run executes frozen encoder forward"
+        }
+      },
+      "known_lower_bound_hours": 113.72726835940446,
+      "projected_total_hours": null,
+      "unquantified": [
+        "anc×3",
+        "E0/Erand/E0b",
+        "final val/test evaluation and bootstrap",
+        "E1b",
+        "retries/divergence",
+        "remaining E1-P sweeps",
+        "36 frozen heads (awaiting comparable BC and q calibration)"
+      ],
+      "admission": {
+        "allowed": false,
+        "reasons": [
+          "known lower bound exceeds soft limit 75 h",
+          "projection is incomplete; unquantified work remains"
+        ],
+        "soft_limit_hours": 75,
+        "hard_limit_hours": 80
+      }
+    }
+  },
+  "assumptions": {
+    "no_test_opened": true,
+    "total_is_precal_projection": true,
+    "original_diagnostic_model_steps": 29297,
+    "original_diagnostic_seeds": 5
+  }
+}

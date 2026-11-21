@@ -1,0 +1,86 @@
+{
+  "schema": "E1-reduced-alternative-calibration-results-v1",
+  "status": "COMPLETE_REQUIRES_NEW_MAIN_SEAL",
+  "sealed_commit": "752af011b9844051d60de95e0b11c84b27ca47e7",
+  "snapshot_sha256": "6025c6941a31da6a917050d61628140d86eb6d4ef3fe73dba3a9800e2ac11fb3",
+  "seal": "evidence/E1/reduced_predictability/seal_calibration.json",
+  "scope": {
+    "phase": "calibration_only",
+    "architecture": "prereg16_items",
+    "seed": 0,
+    "steps": 2000,
+    "batch": 1024,
+    "precision": "fp32",
+    "attention": "math",
+    "tf32": false,
+    "data_device": "cpu",
+    "threads": 4,
+    "splits": ["train", "val"],
+    "test_opened": false
+  },
+  "runs": [
+    {
+      "id": "cal_alt_q_s0",
+      "run_dir": "D:/melee-data/e1_reduced_calibration/cal_alt_q_s0_20261121-221309",
+      "start_utc": "2026-11-21T21:13:07.353467Z",
+      "end_utc": "2026-11-21T21:19:26.971137Z",
+      "process_seconds": 365.38855470001,
+      "train_seconds": 307.6886346999672,
+      "train_samples_per_second": 6656.079455118783,
+      "peak_vram_mib": 848.0400390625,
+      "peak_rss_mib": 17151.9609375,
+      "timing_sha256": "46a3af3cd953c5302232fde951e24fec2c1a60d08aa1c8fc8088c25f8ce7b5fa"
+    },
+    {
+      "id": "cal_alt_w0s_ar_s0",
+      "run_dir": "D:/melee-data/e1_reduced_calibration/cal_alt_w0s_ar_s0_20261121-222123",
+      "start_utc": "2026-11-21T21:20:28.966411Z",
+      "end_utc": "2026-11-21T22:15:12.810657Z",
+      "process_seconds": 3215.006458899996,
+      "train_seconds": 3149.1451821000082,
+      "train_samples_per_second": 650.3352121207352,
+      "peak_vram_mib": 6475.08056640625,
+      "peak_rss_mib": 15553.7109375,
+      "timing_sha256": "bb55f46ca6b4ef74b21466e0475b7fbf45c4631d321169b903ebf613f7319d89",
+      "thermal_note": "Manual nvidia-smi observation during the slowest interval: 86 C with software thermal slowdown active; all elapsed time is retained."
+    },
+    {
+      "id": "cal_alt_w1l_s0",
+      "run_dir": "D:/melee-data/e1_reduced_calibration/cal_alt_w1l_s0_20261121-232001",
+      "start_utc": "2026-11-21T22:19:57.778562Z",
+      "end_utc": "2026-11-21T22:53:14.987624Z",
+      "process_seconds": 1980.5549720000126,
+      "train_seconds": 1926.7041922999779,
+      "train_samples_per_second": 1062.955075400146,
+      "peak_vram_mib": 7062.5078125,
+      "peak_rss_mib": 14245.6953125,
+      "timing_sha256": "f4f86a07972b36dd6bffa62d8c3ef5b24392de0a7ca4621d000d4bb2a288ed3d"
+    }
+  ],
+  "accounting": {
+    "calibration_ledger": "D:/melee-data/e1_reduced_calibration/calibration_ledger.jsonl",
+    "calibration_ledger_sha256": "57ba91dc5e7bdaa919dc15381573ca5b6a649eeaea13a50730cd5b834be5b74a",
+    "calibration_process_hours": 1.54470832933334,
+    "global_compute_log": "evidence/E1/compute_log.jsonl",
+    "global_compute_log_sha256": "3bac6ccb6a4b055d48338d14e1c67f7af77adb20cbfa75a9ff6bb86b45e346f6",
+    "global_rows": 63,
+    "global_completed": 60,
+    "global_observed_completed_process_hours": 5.145399865444358
+  },
+  "reprojection": {
+    "basis": "replace the three alternative recalibration proxies and five main alternative rates with measured process_seconds/step",
+    "previous_proxy_hours": 70.01439191449793,
+    "calibration_delta_hours": 0.0411198824166786,
+    "five_seed_alternative_main_delta_hours": 0.501970964601604,
+    "projected_total_hours": 70.5574827615162,
+    "soft_stop_hours": 75.0,
+    "margin_to_soft_stop_hours": 4.44251723848377,
+    "exceeds_soft_stop": false,
+    "interpretation": "Calibration phase is complete. Main training remains unauthorized until an authoritative calibration aggregate, cost contract and new main-phase seal are issued."
+  },
+  "execution_notes": [
+    "q and W0 ran in the initially sealed checkout before the shared HEAD advanced.",
+    "W1 ran from an isolated local clone at the same sealed commit with the archived sealed snapshot overlaid; all runner hashes and gates passed.",
+    "The linked worktree route was rejected because the sealed runner treats a worktree .git file as a non-Git snapshot; no gate was bypassed."
+  ]
+}

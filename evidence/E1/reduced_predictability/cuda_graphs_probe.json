@@ -1,0 +1,40 @@
+{
+  "schema": "E1-cuda-graphs-benchmark-v1",
+  "classification": "benchmark_nonconfirmatory",
+  "synthetic_only": true,
+  "trains_dataset": false,
+  "contains_test": false,
+  "arm": "q",
+  "batch": 1024,
+  "precision": "fp32",
+  "tf32": false,
+  "attention": "math",
+  "warmup": 5,
+  "replays": 80,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.10.0+cu128",
+  "status": "PARITY_FAIL",
+  "loss_abs_diff": 7.121586799621582,
+  "max_parameter_abs_diff": 0.0010158270597457886,
+  "parity_atol": 1e-06,
+  "eager_step_ms": 57.821448749746196,
+  "graph_replay_ms": 18.645548749918817,
+  "speedup": 3.101085922719113,
+  "captured": [
+    "q forward",
+    "controller loss",
+    "backward",
+    "clip_grad_norm foreach",
+    "AdamW step"
+  ],
+  "outside_graph": [
+    "Block gather and static-buffer copy",
+    "Stepper perspective/regime RNG and rival-UNK RNG",
+    "OneCycleLR host-side update",
+    "validation, checkpointing and logging"
+  ],
+  "arms_not_claimed": {
+    "w0s_ar": "scheduled-sampling CUDA RNG uses an explicit Generator and changes with progress; it must be registered/aligned before capture of the eight-step rollout",
+    "w1l": "SIGReg allocates random projection A with torch.randn every step; RNG replay parity and allocation must be validated before capturing the full objective"
+  }
+}

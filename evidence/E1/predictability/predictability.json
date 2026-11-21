@@ -1,0 +1,483 @@
+{
+ "config": {
+  "cache": "D:\\melee-data\\cache\\e1_v1_trval",
+  "cache_display": "D:/melee-data/cache/e1_v1_trval",
+  "split_key": "split_v1_E1",
+  "contains_test": false,
+  "fields": [
+   "action",
+   "action_frame",
+   "airborne",
+   "hitlag_left",
+   "hitstun_left"
+  ],
+  "horizons": [
+   7,
+   13
+  ],
+  "commit": 0.95,
+  "min_n": 20,
+  "n_train_actions": 179,
+  "bootstrap": {
+   "reps": 10000,
+   "seed": 20261121,
+   "unit": "game"
+  },
+  "games": {
+   "train": 2199,
+   "val": 333
+  },
+  "n_rows": 24753258,
+  "script_sha256": "5b9160dcd0b02972933ea5830f5eee24f2b9967faf0a5d7cd97cdfd3306e6dc6"
+ },
+ "by_h": {
+  "7": {
+   "train": {
+    "port0": {
+     "point": {
+      "coverage_committed": 0.16191286885722847,
+      "accuracy_committed": 0.9851512851611672,
+      "accuracy_decision": 0.5710329448700734,
+      "delta_accuracy": 0.41411834029109384
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.16086498038661773,
+       0.16291984934053166
+      ],
+      "accuracy_committed": [
+       0.9848565079600705,
+       0.9854439896737051
+      ],
+      "accuracy_decision": [
+       0.569886289167722,
+       0.572176464493865
+      ],
+      "delta_accuracy": [
+       0.41294192335780494,
+       0.4153060828202749
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 2199,
+     "counts": {
+      "committed_correct": 3429353,
+      "committed_n": 3481042,
+      "decision_correct": 10289120,
+      "decision_n": 18018435
+     }
+    },
+    "port1": {
+     "point": {
+      "coverage_committed": 0.1580489143991735,
+      "accuracy_committed": 0.9854527807640387,
+      "accuracy_decision": 0.5721141023167794,
+      "delta_accuracy": 0.41333867844725936
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.15706955376873472,
+       0.15905736664215078
+      ],
+      "accuracy_committed": [
+       0.9851572430877519,
+       0.9857522225333352
+      ],
+      "accuracy_decision": [
+       0.5710197167866099,
+       0.5732675289292309
+      ],
+      "delta_accuracy": [
+       0.41215844551310205,
+       0.41447089599584136
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 2199,
+     "counts": {
+      "committed_correct": 3348538,
+      "committed_n": 3397969,
+      "decision_correct": 10356128,
+      "decision_n": 18101508
+     }
+    },
+    "combined": {
+     "point": {
+      "coverage_committed": 0.159980891628201,
+      "accuracy_committed": 0.9853002124869403,
+      "accuracy_decision": 0.5715747668815535,
+      "delta_accuracy": 0.4137254456053868
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.15914052871187026,
+       0.16080160591479245
+      ],
+      "accuracy_committed": [
+       0.9850790511838073,
+       0.9855243672953243
+      ],
+      "accuracy_decision": [
+       0.5708447861883962,
+       0.5723416290149843
+      ],
+      "delta_accuracy": [
+       0.4129553631182686,
+       0.4144695354173288
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 2199,
+     "counts": {
+      "committed_correct": 6777891,
+      "committed_n": 6879011,
+      "decision_correct": 20645248,
+      "decision_n": 36119943
+     }
+    }
+   },
+   "val": {
+    "port0": {
+     "point": {
+      "coverage_committed": 0.15937327432736814,
+      "accuracy_committed": 0.9851592175142174,
+      "accuracy_decision": 0.5698705591556275,
+      "delta_accuracy": 0.41528865835858997
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.15655130976641843,
+       0.16226573600231328
+      ],
+      "accuracy_committed": [
+       0.9843861978212651,
+       0.9858985313118473
+      ],
+      "accuracy_decision": [
+       0.5666293004723999,
+       0.5731124397584536
+      ],
+      "delta_accuracy": [
+       0.4119668840429359,
+       0.41863290130198966
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 333,
+     "counts": {
+      "committed_correct": 508087,
+      "committed_n": 515741,
+      "decision_correct": 1550228,
+      "decision_n": 2720316
+     }
+    },
+    "port1": {
+     "point": {
+      "coverage_committed": 0.1577401139720345,
+      "accuracy_committed": 0.9852367295124359,
+      "accuracy_decision": 0.5712908822678008,
+      "delta_accuracy": 0.4139458472446351
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.15512558043632058,
+       0.16042894811373523
+      ],
+      "accuracy_committed": [
+       0.9844804647914829,
+       0.9859902371629097
+      ],
+      "accuracy_decision": [
+       0.568538583934226,
+       0.5740677947223763
+      ],
+      "delta_accuracy": [
+       0.41115180219220965,
+       0.4167637465632433
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 333,
+     "counts": {
+      "committed_correct": 502920,
+      "committed_n": 510456,
+      "decision_correct": 1557111,
+      "decision_n": 2725601
+     }
+    },
+    "combined": {
+     "point": {
+      "coverage_committed": 0.1585566941497013,
+      "accuracy_committed": 0.9851977739167042,
+      "accuracy_decision": 0.5705814098892803,
+      "delta_accuracy": 0.41461636402742386
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.1563149452012876,
+       0.16091242688426696
+      ],
+      "accuracy_committed": [
+       0.984618352435269,
+       0.9857643423915369
+      ],
+      "accuracy_decision": [
+       0.5686287209077134,
+       0.5725431104849454
+      ],
+      "delta_accuracy": [
+       0.41262530424587784,
+       0.4166164577510636
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 333,
+     "counts": {
+      "committed_correct": 1011007,
+      "committed_n": 1026197,
+      "decision_correct": 3107339,
+      "decision_n": 5445917
+     }
+    }
+   }
+  },
+  "13": {
+   "train": {
+    "port0": {
+     "point": {
+      "coverage_committed": 0.0863800406985238,
+      "accuracy_committed": 0.9871173597214634,
+      "accuracy_decision": 0.4253355412809088,
+      "delta_accuracy": 0.5617818184405546
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.08565490099960726,
+       0.08707071501791387
+      ],
+      "accuracy_committed": [
+       0.9867060855222215,
+       0.9875233942388046
+      ],
+      "accuracy_decision": [
+       0.4239561181609341,
+       0.4266816797439793
+      ],
+      "delta_accuracy": [
+       0.5603841810831439,
+       0.563205132663757
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 2199,
+     "counts": {
+      "committed_correct": 1832076,
+      "committed_n": 1855986,
+      "decision_correct": 8349463,
+      "decision_n": 19630297
+     }
+    },
+    "port1": {
+     "point": {
+      "coverage_committed": 0.08486805279442704,
+      "accuracy_committed": 0.9869936863140588,
+      "accuracy_decision": 0.4252207113702719,
+      "delta_accuracy": 0.561772974943787
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.08417801314630326,
+       0.08556574161957355
+      ],
+      "accuracy_committed": [
+       0.9865413460648329,
+       0.9874478293471182
+      ],
+      "accuracy_decision": [
+       0.4239066146349956,
+       0.42660654143129917
+      ],
+      "delta_accuracy": [
+       0.5603538826908178,
+       0.563131617802647
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 2199,
+     "counts": {
+      "committed_correct": 1799782,
+      "committed_n": 1823499,
+      "decision_correct": 8361023,
+      "decision_n": 19662784
+     }
+    },
+    "combined": {
+     "point": {
+      "coverage_committed": 0.08562404674647542,
+      "accuracy_committed": 0.9870560689879154,
+      "accuracy_decision": 0.42527807885566415,
+      "delta_accuracy": 0.5617779901322513
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.08503416553386997,
+       0.08620092463044154
+      ],
+      "accuracy_committed": [
+       0.9867385326224347,
+       0.9873668550025193
+      ],
+      "accuracy_decision": [
+       0.4243939971278515,
+       0.426198814405875
+      ],
+      "delta_accuracy": [
+       0.5608509091757661,
+       0.5626902690606174
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 2199,
+     "counts": {
+      "committed_correct": 3631858,
+      "committed_n": 3679485,
+      "decision_correct": 16710486,
+      "decision_n": 39293081
+     }
+    }
+   },
+   "val": {
+    "port0": {
+     "point": {
+      "coverage_committed": 0.08469820742293199,
+      "accuracy_committed": 0.9869779022265707,
+      "accuracy_decision": 0.42382218408588784,
+      "delta_accuracy": 0.5631557181406828
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.0826864613630977,
+       0.08672960268201743
+      ],
+      "accuracy_committed": [
+       0.9859512629308816,
+       0.9879800925671547
+      ],
+      "accuracy_decision": [
+       0.41997278534811355,
+       0.4276576367548649
+      ],
+      "delta_accuracy": [
+       0.559213919756245,
+       0.5670597817334739
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 333,
+     "counts": {
+      "committed_correct": 270352,
+      "committed_n": 273919,
+      "decision_correct": 1254573,
+      "decision_n": 2960140
+     }
+    },
+    "port1": {
+     "point": {
+      "coverage_committed": 0.08458101722943212,
+      "accuracy_committed": 0.9864188052935585,
+      "accuracy_decision": 0.4250541881339049,
+      "delta_accuracy": 0.5613646171596536
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.08288909036634683,
+       0.08636001854310323
+      ],
+      "accuracy_committed": [
+       0.9853295513588933,
+       0.987475305362187
+      ],
+      "accuracy_decision": [
+       0.4217183559734145,
+       0.42841970704502363
+      ],
+      "delta_accuracy": [
+       0.5578270694727284,
+       0.5648837409452803
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 333,
+     "counts": {
+      "committed_correct": 269825,
+      "committed_n": 273540,
+      "decision_correct": 1258381,
+      "decision_n": 2960519
+     }
+    },
+    "combined": {
+     "point": {
+      "coverage_committed": 0.08463961232618206,
+      "accuracy_committed": 0.9866985472884727,
+      "accuracy_decision": 0.4244382255421229,
+      "delta_accuracy": 0.5622603217463498
+     },
+     "ci95": {
+      "coverage_committed": [
+       0.08308029298275152,
+       0.0862623635225075
+      ],
+      "accuracy_committed": [
+       0.985962722057429,
+       0.9874384857414261
+      ],
+      "accuracy_decision": [
+       0.422133643883388,
+       0.42677168874938864
+      ],
+      "delta_accuracy": [
+       0.5599304679188556,
+       0.5645841952761717
+      ]
+     },
+     "unit": "game",
+     "reps": 10000,
+     "seed": 20261121,
+     "n_games": 333,
+     "counts": {
+      "committed_correct": 540177,
+      "committed_n": 547459,
+      "decision_correct": 2512954,
+      "decision_n": 5920659
+     }
+    }
+   }
+  }
+ },
+ "runtime": {
+  "seconds": 191.6,
+  "peak_rss_mb": 1008.3
+ }
+}

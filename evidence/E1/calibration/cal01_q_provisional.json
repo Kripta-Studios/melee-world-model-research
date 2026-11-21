@@ -1,0 +1,81 @@
+{
+  "id": "CAL-01-q-provisional",
+  "status": "completed_with_thermal_throttling",
+  "evidence_class": "REP",
+  "provisional_reason": "arquitectura q actual antes de cerrar la comparacion de encoder",
+  "command": "python -X utf8 pilot/e1/train.py --config pilot/e1/configs/q.json --cache D:/melee-data/cache/e1_v1_trval --runs-root D:/melee-data/e1_calibration --name cal01_q_provisional --label cal01_q_provisional --seed 0 --max-steps 2000 --batch 1024 --precision fp32 --attn math --log-every 100 --no-eval",
+  "run_dir": "D:/melee-data/e1_calibration/cal01_q_provisional_20261121-173208",
+  "cache": {
+    "path": "D:/melee-data/cache/e1_v1_trval",
+    "index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "splits": ["train", "val"],
+    "contains_test": false,
+    "rows": 24753258,
+    "train_games": 2199,
+    "val_games": 333
+  },
+  "configuration": {
+    "arm": "q",
+    "seed": 0,
+    "steps": 2000,
+    "batch": 1024,
+    "precision": "fp32",
+    "attention_backend": "math",
+    "tf32": false,
+    "device": "cuda",
+    "data_device": "cpu",
+    "parameters": 1492660,
+    "trainable_parameters": 1492660,
+    "code_sha256_16": "dbc5579b8c777e3b"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpu_vram_mib": 12227,
+    "driver": "591.86"
+  },
+  "preflight": {
+    "free_ram_gib": 11.64,
+    "free_vram_mib": 9382,
+    "other_e1_training_process": false
+  },
+  "result": {
+    "completed_steps": 2000,
+    "load_seconds": 9.593207800004166,
+    "train_seconds": 316.6625706999912,
+    "total_seconds": 337.66924229997676,
+    "step_ms_p50": 134.37245003296994,
+    "step_ms_p90": 192.08495002239945,
+    "step_ms_mean": 158.3312853499956,
+    "samples_per_second_overall": 6467.452075162658,
+    "vram_peak_alloc_mib": 563.10986328125,
+    "vram_peak_reserved_mib": 696.0,
+    "peak_rss_mib": 10351.6640625,
+    "train_flops_total": 114523373568000,
+    "final_train_loss": 15.06979248046875,
+    "final_validation_loss": 15.193151354789734,
+    "nan_or_oom": false
+  },
+  "projection_est": {
+    "target_samples": 50000000,
+    "target_steps_preregistered": 48828,
+    "hours_from_mean_step": 2.1475000002971067,
+    "hours_from_p50_step": 1.822538330613849,
+    "hours_from_p90_step": 2.605312205470478,
+    "warning": "no usar como presupuesto estable: hubo thermal throttling de software y una caida transitoria de throughput"
+  },
+  "diagnostics": {
+    "throughput_range_logged_samples_per_s": [3772.1934, 9203.8205],
+    "post_run_gpu_temperature_c": 91,
+    "post_run_sw_thermal_slowdown": true,
+    "interpretation": "la corrida es valida para compatibilidad, memoria y orden de magnitud; la proyeccion temporal es conservadora/inestable hasta repetir en condiciones termicas controladas"
+  },
+  "artifact_sha256": {
+    "config.json": "3f3a604ba8858845142c99f448f42072e14add9e2095e788c3866492ed269e6f",
+    "timing.json": "be37ab48305c6a9134b9f03a35a1ad260bd8ed2e1c4862fa67b2d3cade5ee23d",
+    "train_log.jsonl": "3780e953da00c09006ef12b298df61b7b48e0d6b5f0016695607285c794ffa8f"
+  }
+}

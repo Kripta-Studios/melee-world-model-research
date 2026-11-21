@@ -1,0 +1,81 @@
+{
+ "repo": "erickfm/melee-ranked-replays",
+ "revision": "ef54ddc230e01373ff2a179b49a7e559af788081",
+ "tarballs": [
+  {
+   "tarball": "FOX/FOX_diamond-diamond_a2.tar.gz",
+   "url": "https://huggingface.co/datasets/erickfm/melee-ranked-replays/resolve/ef54ddc230e01373ff2a179b49a7e559af788081/FOX/FOX_diamond-diamond_a2.tar.gz",
+   "members_seen": 5233,
+   "bytes_streamed": 4450384478,
+   "read_to_end": true,
+   "http_retries": 0,
+   "http_errors": []
+  },
+  {
+   "tarball": "FOX/FOX_diamond-diamond_a3.tar.gz",
+   "url": "https://huggingface.co/datasets/erickfm/melee-ranked-replays/resolve/ef54ddc230e01373ff2a179b49a7e559af788081/FOX/FOX_diamond-diamond_a3.tar.gz",
+   "members_seen": 3300,
+   "bytes_streamed": 2721679360,
+   "read_to_end": true,
+   "http_retries": 0,
+   "http_errors": []
+  },
+  {
+   "tarball": "FOX/FOX_diamond-diamond_a4.tar.gz",
+   "url": "https://huggingface.co/datasets/erickfm/melee-ranked-replays/resolve/ef54ddc230e01373ff2a179b49a7e559af788081/FOX/FOX_diamond-diamond_a4.tar.gz",
+   "members_seen": 3944,
+   "bytes_streamed": 3330274481,
+   "read_to_end": true,
+   "http_retries": 0,
+   "http_errors": []
+  },
+  {
+   "tarball": "FOX/FOX_master-master_a1.tar.gz",
+   "url": "https://huggingface.co/datasets/erickfm/melee-ranked-replays/resolve/ef54ddc230e01373ff2a179b49a7e559af788081/FOX/FOX_master-master_a1.tar.gz",
+   "members_seen": 7911,
+   "bytes_streamed": 6723053662,
+   "read_to_end": true,
+   "http_retries": 0,
+   "http_errors": []
+  },
+  {
+   "tarball": "FOX/FOX_master-master_a2.tar.gz",
+   "url": "https://huggingface.co/datasets/erickfm/melee-ranked-replays/resolve/ef54ddc230e01373ff2a179b49a7e559af788081/FOX/FOX_master-master_a2.tar.gz",
+   "members_seen": 5866,
+   "bytes_streamed": 4941611851,
+   "read_to_end": true,
+   "http_retries": 3,
+   "http_errors": [
+    "3964442569:OSError:premature EOF",
+    "3964442569:reopen:URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+    "3964442569:OSError:premature EOF",
+    "3964442569:reopen:URLError:<urlopen error [Errno 11001] getaddrinfo failed>",
+    "3964442569:OSError:premature EOF"
+   ]
+  },
+  {
+   "tarball": "FOX/FOX_platinum-platinum_a1.tar.gz",
+   "url": "https://huggingface.co/datasets/erickfm/melee-ranked-replays/resolve/ef54ddc230e01373ff2a179b49a7e559af788081/FOX/FOX_platinum-platinum_a1.tar.gz",
+   "members_seen": 12245,
+   "bytes_streamed": 10514816626,
+   "read_to_end": true,
+   "http_retries": 0,
+   "http_errors": []
+  }
+ ],
+ "stop_reason": "tarballs_exhausted",
+ "accepted": 3372,
+ "saved_bytes": 12484901838,
+ "bytes_streamed_total": 32681820458,
+ "reason_counts": {
+  "not_fox_ditto": 33743,
+  "no_game_end": 1330,
+  "accepted": 3372,
+  "no_contest": 40,
+  "non_human_player": 12,
+  "too_short": 2
+ },
+ "elapsed_s": 4737.1,
+ "min_last_frame": 1500,
+ "dry_run": false
+}

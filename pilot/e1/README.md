@@ -209,4 +209,3 @@ Con batch 1.024 se midieron 766 muestras/s para W0-S y 1.551 para W1-L. Las diez
 
 Offline staging, S3 preloading, immutable image/profile checks, extraction, and
 the GPU smoke gate are documented in [runpod/README.md](runpod/README.md).
-

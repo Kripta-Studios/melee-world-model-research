@@ -1,8 +1,8 @@
 """Unit tests for the RT-strict wrapper (stdlib unittest; pytest is not installed).
 Run: nice -n 19 python3 -I -m unittest discover -s pilot/e0_timing/tests -v
 Timing tolerances are loose on purpose: the server is shared (see TIMING_REPORT.md)."""
-from functools import partial  # picklable con spawn (Windows), igual que la lambda
-import os, sys, time, unittest
+from functools import partial  # picklable con spawn (Windows)
+import json, os, subprocess, sys, tempfile, time, unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from rt_strict import RTStrict, NEUTRAL  # noqa: E402
@@ -115,6 +115,23 @@ class TestRTStrict(unittest.TestCase):
         self.assertTrue(all(r["deadline_missed"] for r in tr[1:]))
         self.assertTrue(all(r["fallback_used"] != "none" or r["answer_after_deadline"] for r in tr[1:]))
         self.assertLess(lat[len(lat) // 2], 10 + TOL_MS)
+
+    def test_fake_runner_process_mode_starts_under_spawn(self):
+        """The CLI factory must cross the Windows spawn boundary and produce a run."""
+        script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fake_runner.py")
+        with tempfile.TemporaryDirectory() as td:
+            out = os.path.join(td, "trace.jsonl")
+            proc = subprocess.run(
+                [sys.executable, "-I", script, "--agent", "zero", "--mode", "process",
+                 "--frames", "1", "--out", out],
+                capture_output=True, text=True, timeout=10,
+            )
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+            with open(out, encoding="utf-8") as f:
+                records = [json.loads(line) for line in f]
+            self.assertEqual(records[0]["kind"], "run")
+            self.assertEqual(records[0]["mode"], "process")
+            self.assertTrue(any(r["kind"] == "decision" for r in records))
 
 
 if __name__ == "__main__":

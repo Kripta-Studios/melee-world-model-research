@@ -1,0 +1,128 @@
+{
+  "schema": "E1-cal01-w0-w1-bf16-v1",
+  "status": "PROVISIONAL_TRAIN_VAL_ONLY_NOT_A_GATE",
+  "created_utc": "2026-11-21T20:55:00Z",
+  "snapshot": {
+    "path": "D:/melee-data/encoder_replica/aaad20c30723230b7ff73cfff5e19d9b3266f72c897b96a95a09040f1be7a2e8",
+    "aggregate_sha256": "aaad20c30723230b7ff73cfff5e19d9b3266f72c897b96a95a09040f1be7a2e8",
+    "code_sha256_16": "6f3ec61d96e3d8bb"
+  },
+  "data": {
+    "cache": "D:/melee-data/cache/e1_v1_trval",
+    "split": "A6-split-v1-E1",
+    "train_games": 2199,
+    "val_games": 333,
+    "test_games": 0,
+    "index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c"
+  },
+  "fp32_rep": {
+    "common": {
+      "batch": 1024,
+      "precision": "fp32",
+      "attention": "math",
+      "tf32": false,
+      "data_device": "cpu",
+      "steps": 2000,
+      "no_final_eval": true,
+      "periodic_validation": "10 fixed selections of 16 val batches; included in train_seconds and total_seconds"
+    },
+    "w0s_ar": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_w0s_ar_aaad20c_retry1_20261121-195808",
+      "start_utc": "2026-11-21T18:58:06.3438735Z",
+      "end_utc": "2026-11-21T19:54:45.2400950Z",
+      "parameters": 2179058,
+      "train_seconds": 3366.675412700046,
+      "total_seconds": 3383.883201199991,
+      "samples_per_second": 608.3152513825266,
+      "step_ms_p50": 1055.1840999978594,
+      "step_ms_p90": 1619.8357099958232,
+      "peak_vram_alloc_mib": 4114.099609375,
+      "peak_rss_mib": 10351.6953125,
+      "selected_val_loss": 1.2516493424773216,
+      "thermal_note": "Large block-to-block variation; software thermal slowdown was observed active at 87 C during the run. Final sampled state was 81 C with slowdown inactive."
+    },
+    "w1l": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_w1l_aaad20c_20261121-205556",
+      "start_utc": "2026-11-21T19:55:30.8737151Z",
+      "end_utc": "2026-11-21T20:24:18.8067895Z",
+      "parameters": 2326468,
+      "train_seconds": 1607.0981382000027,
+      "total_seconds": 1691.3659654000076,
+      "samples_per_second": 1274.3465591957656,
+      "step_ms_p50": 608.5635000199545,
+      "step_ms_p90": 847.4697499778122,
+      "peak_vram_alloc_mib": 4958.91650390625,
+      "peak_rss_mib": 10350.5859375,
+      "selected_val_loss": 5.988271176815033,
+      "thermal_note": "Throughput fell from 1668 samples/s in the first block to 873-958 in the warm interval and recovered to 1647-1766 in the final blocks."
+    },
+    "excluded_attempt": {
+      "run_dir": "D:/melee-data/e1_calibration/cal01_w0s_ar_aaad20c_20261121-190625",
+      "reason": "Laptop suspension / clock jump from approximately 19:18 to 19:56 local time left the CUDA child stalled after step 100. The exact owned PIDs were terminated; this attempt is technical-only and excluded from throughput."
+    }
+  },
+  "bf16_pairs": {
+    "protocol": {
+      "steps": 200,
+      "batch": 1024,
+      "attention": "math",
+      "tf32": false,
+      "data_device": "cpu",
+      "val_every_frac": 0,
+      "no_final_eval": true,
+      "purpose": "Matched provisional precision benchmark; BC and q are end-to-end, not frozen-head calibrations."
+    },
+    "w0s_ar": {
+      "order": ["fp32", "bf16"],
+      "fp32": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_w0_fp32_aaad20c_20261121-212532", "train_seconds": 207.12043989996891, "total_seconds": 224.68356549995486, "samples_per_second": 988.7966332103499, "peak_vram_alloc_mib": 4114.099609375, "final_train_loss": 5.295, "temperature_start_end_c": [74, 80]},
+      "bf16": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_w0_bf16_aaad20c_20261121-212957", "train_seconds": 357.73664570000255, "total_seconds": 388.82645779999485, "samples_per_second": 572.4876155198447, "peak_vram_alloc_mib": 2869.78955078125, "final_train_loss": 20.6828, "temperature_start_end_c": [78, 83]},
+      "bf16_throughput_change_percent": -42.101,
+      "bf16_vram_change_percent": -30.245
+    },
+    "w1l": {
+      "order": ["bf16", "fp32"],
+      "bf16": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_w1_bf16_aaad20c_20261121-213736", "train_seconds": 157.92699989996618, "total_seconds": 273.7691587999584, "samples_per_second": 1296.8020968261948, "peak_vram_alloc_mib": 4266.99755859375, "final_train_loss": 33.2033, "temperature_start_end_c": [82, 83]},
+      "fp32": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_w1_fp32_aaad20c_20261121-214249", "train_seconds": 125.80259549996117, "total_seconds": 185.14630489999615, "samples_per_second": 1627.946549856199, "peak_vram_alloc_mib": 4958.91650390625, "final_train_loss": 7.5859, "temperature_start_end_c": [81, 85]},
+      "bf16_throughput_change_percent": -20.341,
+      "bf16_vram_change_percent": -13.953
+    },
+    "bc_e0b_end_to_end": {
+      "order": ["fp32", "bf16"],
+      "fp32": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_bc_fp32_aaad20c_20261121-214654", "train_seconds": 27.194632600003388, "total_seconds": 78.40212669999199, "samples_per_second": 7530.89783821477, "peak_vram_alloc_mib": 533.09814453125, "final_train_loss": 2.3841, "temperature_start_end_c": [81, 78]},
+      "bf16": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_bc_bf16_aaad20c_20261121-214846", "train_seconds": 23.005144499999005, "total_seconds": 42.0739853000124, "samples_per_second": 8902.357389635574, "peak_vram_alloc_mib": 393.8046875, "final_train_loss": 13.0032, "temperature_start_end_c": [77, 77]},
+      "bf16_throughput_change_percent": 18.211,
+      "bf16_vram_change_percent": -26.129
+    },
+    "q_end_to_end": {
+      "order": ["bf16", "fp32"],
+      "bf16": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_q_bf16_aaad20c_20261121-215001", "train_seconds": 31.17766559997108, "total_seconds": 44.325815799995325, "samples_per_second": 6568.804810706007, "peak_vram_alloc_mib": 421.72119140625, "final_train_loss": 58.2234, "temperature_start_end_c": [75, 78]},
+      "fp32": {"run_dir": "D:/melee-data/e1_calibration/cal01_bf16pair_q_fp32_aaad20c_20261121-215116", "train_seconds": 28.99957079999149, "total_seconds": 42.17776259998232, "samples_per_second": 7062.173482909703, "peak_vram_alloc_mib": 563.10986328125, "final_train_loss": 17.6718, "temperature_start_end_c": [76, 78]},
+      "bf16_throughput_change_percent": -6.986,
+      "bf16_vram_change_percent": -25.109
+    },
+    "conclusion": "BF16 is not a usable protocol cut in this implementation: it is slower for W0, W1 and q, and all four BF16 runs have materially non-comparable optimization/loss trajectories. The BC speed gain cannot be credited to the campaign."
+  },
+  "reduced_contract_partial_projection": {
+    "steps_per_run": 4883,
+    "samples_per_run": 5000192,
+    "seeds": 5,
+    "architectures": 2,
+    "basis": "timing.json total_seconds/step from full-cache FP32 REP; alternative temporarily proxied at base rate until mandatory post-seal recalibration",
+    "q_ten_runs_hours": 2.290054041876092,
+    "w0_ten_runs_hours": 22.949307877027163,
+    "w1_ten_runs_hours": 11.470750012566995,
+    "core_proxy_hours": 36.71011193147025,
+    "contract_total_proxy_hours": 69.71011193147027,
+    "projection_stop_hours": 75,
+    "absolute_cap_hours": 80,
+    "decision": "PARTIAL_ONLY_DO_NOT_ADMIT: alternative W0/W1 support and sealed alternative recalibration are still missing; frozen heads, controls, evaluation and reserves remain estimates."
+  },
+  "ledger": {
+    "path": "evidence/E1/compute_log.jsonl",
+    "rows": 60,
+    "completed_observed": 57,
+    "observed_completed_process_hours": 3.60069153611102,
+    "warning": "Observed completed runs only; not an exact cumulative GPU quota."
+  }
+}

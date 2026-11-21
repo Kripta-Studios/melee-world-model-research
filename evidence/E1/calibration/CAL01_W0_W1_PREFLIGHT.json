@@ -1,0 +1,65 @@
+{
+  "id": "CAL-01-W0-W1-preflight",
+  "status": "paused_before_gpu_by_user_adjudication",
+  "evidence_class": "REP for cache/resources/ledger; EST for W0-S-AR and W1-L projections",
+  "utc": "2026-11-21T17:37:36Z",
+  "pause_reason": "Pending user adjudication of metadata-only access to test NPZ files; no W0-S-AR or W1-L CAL-01 process was started.",
+  "prerequisites": {
+    "paired_q_completed": 6,
+    "paired_dynamics_completed": 6,
+    "paired_dynamics_partial_aborted_not_counted": 1,
+    "gpu_training_process_active": false
+  },
+  "cache": {
+    "path": "D:/melee-data/cache/e1_v1_trval",
+    "index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "split_key": "split_v1_E1",
+    "splits": ["train", "val"],
+    "contains_test": false,
+    "games": 2532,
+    "train_games": 2199,
+    "val_games": 333,
+    "test_games": 0,
+    "rows": 24753258,
+    "starts_contiguous": true
+  },
+  "planned_commands_not_executed": [
+    "python -X utf8 pilot/e1/train.py --config pilot/e1/configs/w0s_ar.json --cache D:/melee-data/cache/e1_v1_trval --runs-root D:/melee-data/e1_calibration --name cal01_w0s_ar --label cal01_w0s_ar --seed 0 --max-steps 2000 --batch 1024 --precision fp32 --attn math --data-device cpu --log-every 100 --no-eval",
+    "python -X utf8 pilot/e1/train.py --config pilot/e1/configs/w1l.json --cache D:/melee-data/cache/e1_v1_trval --runs-root D:/melee-data/e1_calibration --name cal01_w1l --label cal01_w1l --seed 0 --max-steps 2000 --batch 1024 --precision fp32 --attn math --data-device cpu --log-every 100 --no-eval"
+  ],
+  "configuration": {
+    "steps_each": 2000,
+    "batch": 1024,
+    "precision": "fp32",
+    "attention_backend": "math",
+    "tf32": false,
+    "data_device": "cpu",
+    "no_eval": true,
+    "w0s_ar": {"enc_kind": "prereg", "rollout_steps": 8, "rho": 0.5, "config_sha256": "25486b6bcf4f758885a6d8eb66a5351fd6cc3eea3d68a2ff411898c92fd63298"},
+    "w1l": {"enc_kind": "prereg", "ar_blocks": 2, "sigreg_lambda": 0.09, "sigreg_proj": 1024, "sadl": false, "config_sha256": "94cb7991c485bdf94659924747c321d601d10a7f89e39a86dab541b9fb3c2f0d"}
+  },
+  "resources_at_pause": {
+    "free_ram_gib": 12.18,
+    "free_vram_mib": 9002,
+    "free_disk_d_gib": 88.41,
+    "gpu_temperature_c": 86,
+    "software_thermal_slowdown": false,
+    "thermally_ready_for_rep": false
+  },
+  "compute_ledger": {
+    "path": "evidence/E1/compute_log.jsonl",
+    "rows": 37,
+    "completed_observed": 35,
+    "observed_completed_process_hours": 1.5827795410277192,
+    "warning": "Lower-bound inventory of runs with timing.json, not exact cumulative quota."
+  },
+  "partial_projection_est": {
+    "source": "existing smoke throughput for W0-S-AR/W1-L and full-cache CAL-01 q REP; replacement by full-cache 2000-step REP is pending",
+    "w0s_ar_hours_per_50m": 18.12296119520393,
+    "w1l_hours_per_50m": 8.954295939129034,
+    "q_hours_per_50m": 2.1475000002971067,
+    "five_seeds_each_three_arms_hours": 146.12378567315037,
+    "interpretation": "This provisional subset alone exceeds the 80 h cap, but it is not a gate or final pruning decision because W0-S-AR/W1-L still use smoke estimates and prior runs showed thermal instability."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "status": "preliminary_reproduced_exactly_by_immutable_replica",
+  "protocol": "evidence/E1/encoder_comparison/PROTOCOL_W0_DIRECT.md",
+  "contrast": "prereg16+items minus prereg",
+  "runs_root": "D:/melee-data/e1_w0_direct_encoder_diag",
+  "bootstrap": {"replicates": 10000, "seed": 20261121, "cluster": "game", "paired_seeds": [0, 1, 2]},
+  "games": ["00e4223851", "09c2f315bd", "09cb62539c", "17ee56c4b7", "1fd447f4c0", "35d4352e03"],
+  "horizons": {
+    "4": {
+      "prereg_mean_acc_event": 0.44061866666666666,
+      "prereg16_items_mean_acc_event": 0.4479929444444444,
+      "delta": 0.007374277777777771,
+      "delta_by_seed": [0.01774099999999999, 0.0019779999999999984, 0.0024038333333333273],
+      "ci95_game_cluster": [0.0005177222222222141, 0.016129833333333326],
+      "ci97_5_game_cluster": [-0.00009100000000000774, 0.016804999999999994],
+      "ci95_hierarchical_sensitivity": [-0.004741111111111103, 0.019078712499999977]
+    },
+    "8": {
+      "prereg_mean_acc_event": 0.3939676111111111,
+      "prereg16_items_mean_acc_event": 0.4017493888888889,
+      "delta": 0.00778177777777777,
+      "delta_by_seed": [0.0156665, 0.005458499999999977, 0.0022203333333333333],
+      "ci95_game_cluster": [0.002100555555555553, 0.01541766666666665],
+      "ci97_5_game_cluster": [0.0019837777777777666, 0.017028777777777768],
+      "ci95_hierarchical_sensitivity": [-0.0017152569444444485, 0.017541055555555535]
+    }
+  },
+  "paired_deltas": [
+    {"seed": 0, "game": "00e4223851", "h4": 0.034436, "h8": 0.024713},
+    {"seed": 0, "game": "09c2f315bd", "h4": 0.013644, "h8": 0.015736},
+    {"seed": 0, "game": "09cb62539c", "h4": 0.018758, "h8": 0.011140},
+    {"seed": 0, "game": "17ee56c4b7", "h4": 0.013393, "h8": 0.022668},
+    {"seed": 0, "game": "1fd447f4c0", "h4": 0.015728, "h8": 0.005586},
+    {"seed": 0, "game": "35d4352e03", "h4": 0.010487, "h8": 0.014156},
+    {"seed": 1, "game": "00e4223851", "h4": 0.037138, "h8": 0.032656},
+    {"seed": 1, "game": "09c2f315bd", "h4": -0.012841, "h8": 0.004568},
+    {"seed": 1, "game": "09cb62539c", "h4": -0.004690, "h8": -0.000372},
+    {"seed": 1, "game": "17ee56c4b7", "h4": 0.002232, "h8": 0.000582},
+    {"seed": 1, "game": "1fd447f4c0", "h4": -0.009132, "h8": -0.003615},
+    {"seed": 1, "game": "35d4352e03", "h4": -0.000839, "h8": -0.001068},
+    {"seed": 2, "game": "00e4223851", "h4": 0.009453, "h8": 0.018976},
+    {"seed": 2, "game": "09c2f315bd", "h4": -0.008829, "h8": -0.014720},
+    {"seed": 2, "game": "09cb62539c", "h4": -0.011137, "h8": -0.005941},
+    {"seed": 2, "game": "17ee56c4b7", "h4": 0.010714, "h8": 0.013078},
+    {"seed": 2, "game": "1fd447f4c0", "h4": -0.005073, "h8": 0.004600},
+    {"seed": 2, "game": "35d4352e03", "h4": 0.019295, "h8": -0.002671}
+  ],
+  "cost": {
+    "prereg": {"parameters": 2841648, "train_seconds": [53.93567620002432, 56.72900809999555, 49.881699400022626], "step_ms_p50": [142.08849999704398, 145.60490002622828, 139.41890001296997], "samples_per_second": [711.9591837059918, 676.9023694599555, 769.821406685727], "vram_mib": 210.9951171875},
+    "prereg16_items": {"parameters": 2890224, "train_seconds": [59.01483260001987, 60.07517009996809, 54.727897500037216], "step_ms_p50": [161.56855001463555, 158.16334998817183, 140.38319999235682], "samples_per_second": [650.6838757005484, 639.1991888845338, 701.6531194163614], "vram_mib": 297.66259765625}
+  },
+  "interpretation": {
+    "direction": "positive at both horizons",
+    "protocol_hypothesis_supported": false,
+    "reason": "h4 CI97.5 includes zero; hierarchical sensitivity intervals include zero at both horizons",
+    "formal_gate_impact": "none"
+  },
+  "integrity": {
+    "sidecar_sha256": "017b6f8bf9610e88baa25f0b7ebd83d4685b099045946ec7cc7834febac75f71",
+    "evaluate_py_sha256": "178d2d0942e9a56295f9c5ee5dc15547d7c6737822d540bf6fb5e1c5e01e22e5",
+    "evaluate_py_last_modified_local": "2026-11-21 18:25:55 +01:00",
+    "note": "preliminary global code_sha differed because shared files changed concurrently; immutable replica aaad20c reproduced all six model states tensor-exactly and metrics_per_game byte-exactly",
+    "replica_snapshot_sha256": "aaad20c30723230b7ff73cfff5e19d9b3266f72c897b96a95a09040f1be7a2e8",
+    "replica_code_sha256_16": "6f3ec61d96e3d8bb"
+  },
+  "partial_technical_run": {
+    "run": "w0direct_prereg_s0_20261121-182314",
+    "reason": "aborted before final evaluation to correct UNKNOWN/OTHER action scoring",
+    "last_logged_step": 100,
+    "logged_elapsed_seconds": 17.64902929996606,
+    "logged_vram_mib": 210.9951171875,
+    "process_total_seconds": null
+  }
+}

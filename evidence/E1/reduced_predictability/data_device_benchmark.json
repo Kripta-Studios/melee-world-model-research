@@ -1,0 +1,25 @@
+{
+  "schema": "E1-data-device-benchmark-v1",
+  "classification": "benchmark_nonconfirmatory",
+  "synthetic_only": true,
+  "trains_model": false,
+  "contains_test": false,
+  "seed": 20261121,
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "batch": 1024,
+  "window_frames": 24,
+  "stats_bitwise_equal": true,
+  "gathered_rows_bitwise_equal": true,
+  "sampled_batch_bitwise_equal": true,
+  "predictions_bitwise_equal": true,
+  "cpu_resident_gather_h2d_ms": 2.161796666526546,
+  "cuda_resident_gather_ms": 0.04709999969539543,
+  "speedup": 45.89801869442233,
+  "limits": [
+    "microbenchmark sintético; no mide un paso de entrenamiento ni coste de evaluación",
+    "la GPU local no es la RTX 4090 de RunPod",
+    "no valida CUDA Graphs, pinned staging, optimizer, clipping ni batch final",
+    "la recomendación de residencia CUDA requiere preflight de VRAM y benchmark completo post-sello"
+  ],
+  "command": "py -3.14 -X utf8 pilot/e1/benchmark_data_device.py"
+}

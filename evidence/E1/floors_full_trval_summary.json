@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "scope": "E1 floors fit=train, eval=val; no test access",
+  "external_run_id": "floors_e1_trval_full_20261121",
+  "command_logical": "python -X utf8 pilot/e1/floors_e1.py --cache <e1_v1_trval> --run-dir <external_run> --anchor-stride 4",
+  "exit_code": 0,
+  "stderr_bytes": 0,
+  "protocol": {
+    "split": "A6-split-v1-E1",
+    "cache_rows": 24753258,
+    "train_games": 2199,
+    "val_games": 333,
+    "test_games": 0,
+    "anchor_stride": 4,
+    "anchor_history": 16,
+    "max_horizon": 32,
+    "val_anchors_per_port": 805808
+  },
+  "cost": {
+    "benchmark_seconds": 2627.5,
+    "process_wall_seconds": 2660.7,
+    "process_cpu_seconds": 2582.8,
+    "process_cpu_hours": 0.7174,
+    "cpu_budget_hours": 20.0,
+    "cpu_budget_used_pct": 3.587,
+    "threads": 1,
+    "device": "cpu",
+    "peak_rss_mb": 3762.3
+  },
+  "action_event_floors": {
+    "h4": {
+      "n": 530244,
+      "best_by_accuracy": "majority",
+      "majority": {"accuracy": 0.279368, "nll": 2.28007},
+      "marginal": {"accuracy": 0.134266, "nll": 4.11326},
+      "persist": {"accuracy": 0.0503127, "nll": 5.10835}
+    },
+    "h8": {
+      "n": 830142,
+      "best_by_accuracy": "majority",
+      "majority": {"accuracy": 0.277662, "nll": 2.48786},
+      "marginal": {"accuracy": 0.130363, "nll": 4.11592},
+      "persist": {"accuracy": 0.0507287, "nll": 4.6947}
+    }
+  },
+  "q_marginal_nll_total": {
+    "definition": "buttons joint NLL (sum of 8 button-bit NLLs) + stick NLL + cstick NLL; subset=all",
+    "h7": {"n": 1611616, "buttons": 1.27967, "stick": 3.42031, "cstick": 0.315793, "total": 5.015773},
+    "h13": {"n": 1611616, "buttons": 1.27973, "stick": 3.41807, "cstick": 0.315274, "total": 5.013074}
+  },
+  "memory_safety": {
+    "commit_table": "incremental sparse histograms, raw buffer capped at 1048576 context/action pairs",
+    "equivalence_test": "exact match against the original concat + table_fit formulation on synthetic games for h=1,4,13",
+    "targeted_tests": "2 passed",
+    "full_e1_suite": "57 passed, 3 pre-existing unrelated errors (missing update_compute_log; two argparse help strings containing an unescaped percent sign)"
+  },
+  "sha256": {
+    "cache_index": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "cache_vocab": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "external_floors_csv": "d5a1c90806c2c334eb378921a9f88a2c41ced99f55a9161c32f2d37db34b08f8",
+    "external_floors_per_game_csv": "6cf3e53a759f395f99934f5149ab6dee705cd2661a8465ad3bb04f29cfc1d9df",
+    "external_floors_side_json": "3dcf4f2e7518b24442f43f12ef5de69d9dda59cb5ef475ec418dee6a3ae8e81d",
+    "evaluate_py": "178d2d0942e9a56295f9c5ee5dc15547d7c6737822d540bf6fb5e1c5e01e22e5",
+    "floors_e1_py": "c7c9e73fa2b5786fbe2b19be8855a2825813efdf74c3133e6f4cb3c1c12ef0f1"
+  }
+}

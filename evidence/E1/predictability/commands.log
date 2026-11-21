@@ -1,0 +1,2 @@
+cwd=.
+$PY -X utf8 pilot/e1/predictability_e1.py --cache D:/melee-data/cache/e1_v1_trval --out evidence/E1/predictability

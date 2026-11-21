@@ -244,7 +244,10 @@ def eval_w0s(model, blk, V, rec, args, name="w0s", q_model=None, q_hide=False):
                 nlls = {h: [] for h in hs}
                 action_classes = {h: [] for h in hs}
                 mix = {h: [] for h in hs} if K > 1 else None
-                gen = torch.Generator(device=blk.R.device).manual_seed(hash((args.seed, gi, p)) % (2**31))
+                # sample_q consume tensores del modelo; el generador debe vivir en ese mismo dispositivo,
+                # aunque Block/idx permanezcan en CPU para ahorrar VRAM.
+                gen = model_generator(q_model if q_model is not None else model,
+                                      hash((args.seed, gi, p)) % (2**31))
                 for c0 in range(0, len(f), args.eval_batch):
                     idx = idx_all[c0:c0 + args.eval_batch]
                     B = len(idx)
@@ -316,6 +319,11 @@ def eval_w0s(model, blk, V, rec, args, name="w0s", q_model=None, q_hide=False):
                                         g["sha1"][:10], nll)
     model.train()
     return dict(eval_seconds=time.time() - t0, eval_forward_samples=n_fwd)
+
+
+def model_generator(model, seed):
+    """Generador en el dispositivo real del modelo, independiente de dónde resida Block."""
+    return torch.Generator(device=next(model.parameters()).device).manual_seed(seed)
 
 
 def sample_q(q_model, win, stage, V, prev_u, gen, hide):

@@ -18,3 +18,9 @@ evidence/E1/runpod_source_lock.json text eol=lf
 evidence/E1/runpod_bundle.json text eol=lf
 evidence/E1/runpod_bundle_verification.json text eol=lf
 evidence/E1/reduced_predictability/** text eol=lf
+
+# CSV/JSONL de evidencia: sus SHA-256 describen los bytes publicados. No
+# normalizar CRLF/LF al crear el blob ni al reconstruir otro checkout.
+evidence/E1/**/*.csv -text -eol
+evidence/E1/**/*.jsonl -text -eol
+evidence/E1/reduced_predictability/**/*.tar -text -eol

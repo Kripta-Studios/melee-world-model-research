@@ -126,11 +126,14 @@ def gather(R: torch.Tensor, idx: torch.Tensor, lo: int, hi: int) -> torch.Tensor
 
 def persp(x: torch.Tensor, self_port: torch.Tensor) -> torch.Tensor:
     """Pone el puerto `self_port` (por muestra, [B]) en la ranura 0. x [B, ..., 2, F]. Involutiva."""
-    sw = self_port.bool().view(-1, *([1] * (x.dim() - 1)))
+    # En evaluación oficial Block puede residir en CPU mientras las predicciones ya están en CUDA.
+    # La perspectiva es un índice/máscara; se alinea con el tensor transformado, nunca al revés.
+    ports = self_port.to(device=x.device)
+    sw = ports.bool().view(-1, *([1] * (x.dim() - 1)))
     out = torch.where(sw, x.flip(-2), x)
     if out.shape[-1] >= E.NC_WITH_ITEMS:
         out = out.clone()
-        sw_owner = self_port.bool().view(-1, *([1] * (out.dim() - 2)))
+        sw_owner = ports.bool().view(-1, *([1] * (out.dim() - 2)))
         for slot in range(E.ITEM_SLOTS):
             base = E.ITEM0 + slot * E.ITEM_DIM
             active = out[..., base + E.ITEM_FIELDS.index("active")] > 0.5

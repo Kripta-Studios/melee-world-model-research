@@ -1,0 +1,16 @@
+{
+ "schema": "E1-predictability-reliability-artifacts-v1",
+ "inputs": {
+  "index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+  "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+  "script_sha256": "b571edd94900534f76a1a92ec87c73f46109ba9e7d5b9dbd7883a4f8db083850",
+  "source_lock_sha256": null,
+  "preflight_sha256": null
+ },
+ "outputs": {
+  "per_game_reliability.csv": "6157adc2ae27ce507272680d487e1fb5ca7d0989935072ebba0a6d8909772e0a",
+  "reliability.json": "0505bfc63d09a019bf6c0c48d88c29cb311c6eed7a5f809b5929ff7cf4f6dcd0",
+  "RELIABILITY.md": "ed7d29e5b8057ba0b756d5beac4b25182914bcaadbb6efba977bbe7b2b50db59",
+  "execution.json": "403cb3d960a67b8b30e9b74adb68f59aef9371c3d7d99b9745d45fefd9a29bc8"
+ }
+}

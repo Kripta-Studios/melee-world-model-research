@@ -1,0 +1,22 @@
+{
+  "command": "python -X utf8 pilot/e1/build_cache.py --out $E0_DATA/cache/e1_v1_trval",
+  "split_manifest_sha256_lf": "286093c7f548c498ce8a2ceb90dc3c83e92c3ae603580c764e3e76462475d479",
+  "available_after_dataset_dedup": {
+    "train": 2199,
+    "test": 1128,
+    "val": 333
+  },
+  "excluded_e0_val_from_confirmatory": 12,
+  "eligible_confirmatory_test_games": 1116,
+  "eligible_sensitivity_test_games": 1062,
+  "cache_games": 2532,
+  "cache_frames": 24753258,
+  "cache_actions_from_train": 179,
+  "cache_games_by_split": {
+    "train": 2199,
+    "val": 333
+  },
+  "cache_game_ids_match_all_manifest_train_val": true,
+  "elapsed_s": 82.2,
+  "peak_rss_mb": 3315.6
+}

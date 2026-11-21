@@ -1,0 +1,135 @@
+{
+  "schema": "E1-runpod-4090-calibration-summary-v1",
+  "status": "COMPLETE_POD_STOPPED_COST_BOUNDED",
+  "created_utc": "2026-11-21T22:55:00Z",
+  "scope": "train/val calibration only; no test, weights, or final evaluation",
+  "pod": {
+    "name": "melee-e1-4090",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "usd_per_hour": 0.89,
+    "created_utc": "2026-11-21T22:21:17.690Z",
+    "profile_pass_utc": "2026-11-21T22:48:57Z",
+    "profile_pass_elapsed_seconds": 1659.31,
+    "cost_to_profile_pass_usd": 0.4102183056,
+    "stop_observation_utc_interval": ["2026-11-21T22:56:45Z", "2026-11-21T22:58:41Z"],
+    "stop_observation_basis": "last confirmed accessible and idle; first auditor API GET returning EXITED; provider v2 did not expose stoppedAt",
+    "final_elapsed_seconds_interval": [2127.31, 2243.31],
+    "final_gpu_cost_usd_interval": [0.525918306, 0.554596083],
+    "storage_cost_included": false,
+    "cost_attribution": "The total Pod interval includes smoke, CAL, post-CAL microprofile and idle time. Only cost_to_profile_pass_usd is the milestone estimate; the microprofile is not attributed to the six CAL runs."
+  },
+  "limits": {
+    "provider_stop_after_seconds": 10800,
+    "maximum_usd_per_hour": 1.0,
+    "maximum_gpu_cost_usd": 3.0,
+    "campaign_soft_hours": 75.0,
+    "campaign_hard_hours": 80.0,
+    "forecast_total_hours_after_cal": 68.5108034676,
+    "profiling_phase_cost_usd_from_runner": 0.3915187018
+  },
+  "identity": {
+    "seal_commit": "5552a3fdd0e187df92371457ae5fb72b4479a03c",
+    "precision": "fp32",
+    "attention": "math",
+    "tf32": false,
+    "steps": 2000,
+    "batch": 1024,
+    "threads": 4,
+    "anchor_stride": 4,
+    "train_games": 2199,
+    "val_games": 333,
+    "test_games": 0,
+    "index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "projectiles_sha256": "555ff48893706988a441fb04f91e3753cd20fdc3b9e782d65f0eb88ba9300a2a"
+  },
+  "portable_reference": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "environment": "Windows, Python 3.12, Torch 2.10.0+cu128",
+    "q": {"train_seconds": 316.6625707, "samples_per_second": 6467.4520752},
+    "w0s_ar": {"train_seconds": 3366.6754127, "samples_per_second": 608.3152514},
+    "w1l": {"train_seconds": 1607.0981382, "samples_per_second": 1274.3465592},
+    "alternative": {
+      "source": "evidence/E1/reduced_predictability/CALIBRATION_RESULTS_LOCAL.json",
+      "q": {"train_seconds": 307.6886347, "samples_per_second": 6656.0794551, "runpod_rate_ratio": 6.582548825},
+      "w0s_ar": {"train_seconds": 3149.1451821, "samples_per_second": 650.3352121, "runpod_rate_ratio": 10.843432429},
+      "w1l": {"train_seconds": 1926.7041923, "samples_per_second": 1062.9550754, "runpod_rate_ratio": 9.711827219}
+    },
+    "comparability": "Both local and Runpod measurements use FP32/math, TF32 disabled, batch 1024, 2000 steps, four threads, train/val data and no evaluation. Hardware and software environments differ: local Windows/Torch 2.10.0+cu128 versus Runpod Linux/Torch 2.9.1+cu128, so ratios are operational cross-environment rates rather than isolated GPU-only effects."
+  },
+  "runs": [
+    {
+      "id": "profile_4090_q_prereg_base_s0", "model": "q", "encoder": "prereg_base", "status": "completed",
+      "train_seconds": 37.588404873, "total_seconds": 45.063884598, "samples_per_second": 54484.8872124,
+      "portable_speedup": 8.424474829, "thermal_speedup_interval": [5.650729179, 15.670730043],
+      "block_sps_p10_p90": [52008.297062, 59113.024443], "block_sps_cv": 0.052144451,
+      "temperature_c_min_max": [42, 47], "peak_vram_mib": 563.1098633,
+      "hashes": {"config": "332f77019dca27120a9ea54bcd3350faef90a775063acca9466430ab834d4154", "timing": "7bf2c89534203583c849a5eac108fbd0b99cd91ce099e1b1d1743f9653088615", "train_log": "902b86934d144cf34c53606bfc158420a896343f4344265cd37769ecc5523d95"}
+    },
+    {
+      "id": "profile_4090_q_prereg16_items_s0", "model": "q", "encoder": "prereg16_items", "status": "completed",
+      "train_seconds": 46.743084312, "total_seconds": 56.387829993, "samples_per_second": 43813.9679943,
+      "portable_speedup": 6.582548825, "base_encoder_train_time_overhead_percent": 24.35506234,
+      "block_sps_p10_p90": [39396.417801, 48994.403783], "block_sps_cv": 0.077526582,
+      "temperature_c_min_max": [43, 53], "peak_vram_mib": 848.0400391,
+      "hashes": {"config": "8a634ea65f90f44f9e35220e9ae1771d647c1c8177caf5adba0506ea7e2a9237", "timing": "28f1eba3f13086f448d87ab2073077c5a073bb76733a168b8134d79355c8f690", "train_log": "8f25542cddff92141b2927a94fd8624f9bd12787ada5a6d17d1d53e435bf50e9"}
+    },
+    {
+      "id": "profile_4090_w0s_ar_prereg_base_s0", "model": "w0s_ar", "encoder": "prereg_base", "status": "completed",
+      "train_seconds": 248.561374441, "total_seconds": 255.93947638, "samples_per_second": 8239.4137247,
+      "portable_speedup": 13.544644337, "thermal_speedup_interval": [13.106219963, 14.270543984],
+      "block_sps_p10_p90": [7972.713491, 8680.989551], "block_sps_cv": 0.037307035,
+      "temperature_c_min_max": [38, 62], "peak_vram_mib": 4114.0996094,
+      "hashes": {"config": "a0e6c09b0e38b816da71e9e37f2a8af80e7381d8c983c181d237730f334ba350", "timing": "c8df4685b93550b8aa14928df0347e3634b2bc894f139137881f1c921a49c105", "train_log": "9cfe38fb26823c7ebbfd6e91a6a002781aa43a6147cd018f377863b0b19c45b3"}
+    },
+    {
+      "id": "profile_4090_w0s_ar_prereg16_items_s0", "model": "w0s_ar", "encoder": "prereg16_items", "status": "completed",
+      "train_seconds": 290.419588323, "total_seconds": 301.351765456, "samples_per_second": 7051.865929,
+      "portable_speedup": 10.843432429, "base_encoder_train_time_overhead_percent": 16.84019248,
+      "block_sps_p10_p90": [6806.392028, 7371.370544], "block_sps_cv": 0.031434625,
+      "temperature_c_min_max": [38, 62], "peak_vram_mib": 6476.0805664,
+      "hashes": {"config": "0871535a5d6bf32859bec3b8be62797c994c5841a56d903b2ecaeba1e783e2a7", "timing": "19b84adcb64ad2ad292065baa6874c25b5847b6cb67dd4eca91c73350a7979aa", "train_log": "08a3634e0872ff06167d26836b4db88597cfa13edbcc74e65e715e3a925ec48d"}
+    },
+    {
+      "id": "profile_4090_w1l_prereg_base_s0", "model": "w1l", "encoder": "prereg_base", "status": "completed",
+      "train_seconds": 131.790071558, "total_seconds": 139.673620134, "samples_per_second": 15539.8656044,
+      "portable_speedup": 12.194379434, "thermal_speedup_interval": [8.596991415, 18.724249888],
+      "block_sps_p10_p90": [15182.286838, 16346.270152], "block_sps_cv": 0.032745101,
+      "temperature_c_min_max": [42, 63], "peak_vram_mib": 4958.9165039,
+      "hashes": {"config": "e0c72b1fcdc28b0791ae4103460b0e7112f50d1b61694284fbbc2472c7762907", "timing": "515bd15d4112da06893fef9053729b4e0347f4d50ab9a10aad31906013cca920", "train_log": "6e9c7b945798266b351f3ba7975455e24704e7a7ff5a4f1ee2546caf6cfff4c8"}
+    },
+    {
+      "id": "profile_4090_w1l_prereg16_items_s0", "model": "w1l", "encoder": "prereg16_items", "status": "completed",
+      "train_seconds": 198.387404223, "total_seconds": 208.66919805, "samples_per_second": 10323.2360342,
+      "portable_speedup": 9.711827219, "base_encoder_train_time_overhead_percent": 50.53289059,
+      "block_sps_p10_p90": [9936.730916, 10882.614166], "block_sps_cv": 0.037248258,
+      "temperature_c_min_max": [42, 62], "peak_vram_mib": 7062.5078125,
+      "hashes": {"config": "0a95488ce2c454b6ac3bf0306dfb03ae080093d1286263da92a7bb3ee4c87275", "timing": "f999614d96a5b89168f4dc38b134e5a9618a5214cb91e63ffb5c088623c68585", "train_log": "67c788141b08e7a4774053d1bb9835ee6befdb72f4298419f8d172f2b7de5e85"}
+    }
+  ],
+  "smoke": [
+    {"id":"runpod_smoke_q_base","status":"completed","steps":5,"train_seconds":1.61645716,"total_seconds":9.038202516,"hashes":{"config":"dee03abfecdb00c1b7edd5693ac588363799c6b8bac2ad748a05371bb4ab3569","timing":"cac06ed58b4459b6f983dba4f3ba8bd0babecc217105410e47a658de28356d7a","train_log":"7e82a6dfe8f20a7642606eb1bd732c137e4023f530982944301080ecadf959a9"}},
+    {"id":"runpod_smoke_q_prereg16_items","status":"completed","steps":5,"train_seconds":1.725248874,"total_seconds":11.497001718,"hashes":{"config":"6f0ee0f2d94b60b51a357df4d851bc66571ddb04f1cfc21e7dc69d01b966018a","timing":"938a9c55d297b25cc951879ce932d2f2a51fd8c6d3b508d5262c7044072f464b","train_log":"f435d9d872c5eba4a288d960dab882fbc2d1bb3f5098f420f9b5db18cd32421f"}},
+    {"id":"runpod_smoke_w0s_ar_base","status":"completed","steps":5,"train_seconds":5.407051026,"total_seconds":12.868687008,"hashes":{"config":"1b15b7cd205f05acfc0b6c1a8065d56631c0165220cedc9bec1b79b09f1e36aa","timing":"5056a727488005daaae1d3641e7ecb18c755b2a41210aadb990e556fc4914b02","train_log":"232baca5ea3f7649d78cfca6fdba736ced08104353da333032eb52f2fa59add8"}},
+    {"id":"runpod_smoke_w0s_ar_prereg16_items","status":"completed","steps":5,"train_seconds":6.093718192,"total_seconds":16.725938945,"hashes":{"config":"43ae9073680d773487d69657ec39fa113094cd4145c925488cb241167dcb397d","timing":"76ace346fb0eec37532486418d45265453e560e296fec9b1412725922401a4ce","train_log":"f762f47a18e78556e653a0824b0e69ddd2b2dacdf8055855762c3bfab2874b55"}},
+    {"id":"runpod_smoke_w1l_base","status":"completed","steps":5,"train_seconds":3.005750923,"total_seconds":11.427622004,"hashes":{"config":"b7b6b4a43e22f4250f44fec45020b4f3146eeb2eb2e663588e3d029b65a57ffc","timing":"fa2c8a9d33e585220b26fa47d903f29f8d5cf8e919840d70e36f5eb5425ac8d8","train_log":"5708bf541f98f9d5213ff355033d1e040ad882a5f3fd00344eb7d5e088b72de8"}},
+    {"id":"runpod_smoke_w1l_prereg16_items","status":"completed","steps":5,"train_seconds":4.385165091,"total_seconds":15.337365665,"hashes":{"config":"cd9ee8cc444258f00ddab1d5166be65629ab5ea875f0602ab2e46ab1189c2856","timing":"a94d2e9b4e93cbf7ca150b6bc9530b4c564475e56f91ed03976a52308dcebea8","train_log":"b58985d571b891ed325fe5ef23c03c68569e32b5fd08e1be6a3f5cc6d38df9d9"}}
+  ],
+  "thermal_uncertainty": {
+    "telemetry_samples": 68,
+    "telemetry_interval_seconds": 20,
+    "pod_temperature_c_min_max": [26, 63],
+    "gpu_utilization_percent_mean_max": [50.147058824, 91],
+    "power_w_mean_max": [201.591029412, 324.11],
+    "vram_used_mib_max": 7774,
+    "host_ram_used_bytes_max": 21351157760,
+    "interpretation": "Remote block-rate CV was 3.1%-7.8% and no high-temperature throttling was observed. Speedup intervals combine remote block p10/p90 with available portable thermal ranges; q and w1l are wide because the laptop reference throttled. W0 interval reflects remote variation only because no numeric portable block range was preserved."
+  },
+  "evidence": {
+    "rescued_files": 43,
+    "rescued_bytes": 1594124,
+    "contains_weights": false,
+    "contains_test": false,
+    "contains_full_stdout": false
+  }
+}

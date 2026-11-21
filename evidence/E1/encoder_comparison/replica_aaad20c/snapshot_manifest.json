@@ -1,0 +1,1098 @@
+{
+  "schema": "encoder-replica-snapshot-v1",
+  "created_local": "2026-11-21T18:44:05.0365926+01:00",
+  "aggregate_sha256": "aaad20c30723230b7ff73cfff5e19d9b3266f72c897b96a95a09040f1be7a2e8",
+  "aggregate_rule": "sha256 of sorted UTF-8 lines: relative/path two-spaces file_sha256 newline; excludes snapshot_manifest.json",
+  "files": [
+    {
+      "path": "evidence/E0/splits.jsonl",
+      "sha256": "32197bc8b44887a16d52bb8bc4da37b865ebf0752947b97b32178bd285f1b1d4",
+      "bytes": 114329
+    },
+    {
+      "path": "evidence/E1/preregistration.json",
+      "sha256": "07f1e094e2b63a8d90e5bce67f079a4f5b406678c253f7bfa5e02265c56c90b6",
+      "bytes": 39484
+    },
+    {
+      "path": "evidence/E1/splits.jsonl",
+      "sha256": "a73ce85857b301094f3daee859e151201a45852fc2fef3ad383cb64862e95a6c",
+      "bytes": 1453057
+    },
+    {
+      "path": "metadata/e1_smoke_vocab.json",
+      "sha256": "5cbe33d40f7a8f601493c574c27c32a45bbe0762ec324462ea774998d358e960",
+      "bytes": 6956
+    },
+    {
+      "path": "pilot/__pycache__/portable.cpython-312.opt-1.pyc",
+      "sha256": "b36e42a97b1b9279f8ed1a23b322178f32e4fce4bb71cb39eda581882846bda3",
+      "bytes": 6087
+    },
+    {
+      "path": "pilot/__pycache__/portable.cpython-312.pyc",
+      "sha256": "b36e42a97b1b9279f8ed1a23b322178f32e4fce4bb71cb39eda581882846bda3",
+      "bytes": 6087
+    },
+    {
+      "path": "pilot/__pycache__/portable.cpython-314.opt-1.pyc",
+      "sha256": "4d1def47485f69c70b28774f5de3be1b6ea917ec81b5455b1ffbaeb82b2c1bef",
+      "bytes": 6961
+    },
+    {
+      "path": "pilot/__pycache__/portable.cpython-314.pyc",
+      "sha256": "26e272761f33c9274718a8f0299c1d6d5e3e0d46c9ad7ff8c467b20a05787e24",
+      "bytes": 6974
+    },
+    {
+      "path": "pilot/a7_bench/__pycache__/a7common.cpython-312.pyc",
+      "sha256": "ab407107677857594cfa29f21cb5591d7d42515c72b0e73a64086e6602040920",
+      "bytes": 5737
+    },
+    {
+      "path": "pilot/a7_bench/a7common.py",
+      "sha256": "57a9eeaa3ad53fe54a8234d9fbb597b22cbaf998fb0b3c2f6481e98e1602ee26",
+      "bytes": 2665
+    },
+    {
+      "path": "pilot/a7_bench/a7models.py",
+      "sha256": "e2be1a26b5f0b4b519a1ec04515e898ce855f62a9008fa2738c9307ce097cdc7",
+      "bytes": 7006
+    },
+    {
+      "path": "pilot/a7_bench/bench_infer.py",
+      "sha256": "033c22344d832ea887e62efb96cf60ddab0450893196117e5a109a9f7f6083ce",
+      "bytes": 4561
+    },
+    {
+      "path": "pilot/a7_bench/bench_sigreg.py",
+      "sha256": "0f87b66f1e13447fe9d20771a2e2c9fb9a7180bfc25c249c3b48b0f7c5b91b13",
+      "bytes": 2594
+    },
+    {
+      "path": "pilot/a7_bench/bench_train.py",
+      "sha256": "5145c347b772e78c26564b9bbdb54f6e9e3ec23e27e941d8912d815370612fd9",
+      "bytes": 3817
+    },
+    {
+      "path": "pilot/a7_bench/estimate.py",
+      "sha256": "03b8bb60b32505a0c44ee31df1ba8a2bc1d733087b0ce1ea114d19cb5d0f7840",
+      "bytes": 7024
+    },
+    {
+      "path": "pilot/a7_bench/run_all.sh",
+      "sha256": "0c890660d389b0702a3abd21a1194d9bdd48ad3c39752ead6af7a28ce7c9571b",
+      "bytes": 2676
+    },
+    {
+      "path": "pilot/a7_bench/summarize.py",
+      "sha256": "62369268c4df34db0d4776af93e2d11fa18e8191c4059c8c467653bb4daacd01",
+      "bytes": 4375
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/bench_present.cpython-312.pyc",
+      "sha256": "c149b206b46dc158b3fc653bb15da49305654bb40d21fbd7f2b8364efd940c32",
+      "bytes": 17939
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/compile_probe.cpython-312.pyc",
+      "sha256": "a6c3779c7cff34c2df8eefdfe43cbb6186ea40dba9ddc68ea5954529da736834",
+      "bytes": 11750
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/fake_runner.cpython-312.pyc",
+      "sha256": "52dfa7786d83998bd75f87c2e24210b243635ad4a21579f57145db646a56ae40",
+      "bytes": 9984
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/fake_runner.cpython-314.pyc",
+      "sha256": "6b6eabaf3503574ee110e32b8f46f40b0cee3a0780ccdbd96eee624e97f22bf7",
+      "bytes": 10583
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/present_agent.cpython-312.pyc",
+      "sha256": "577d7ada94aad99794e9bfe0c8c3b07b12cd090c9f7d02016dcc1a43e3be4cae",
+      "bytes": 6360
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/rt_strict.cpython-312.pyc",
+      "sha256": "95d6087fa44da6206bd9be206390b32441ddbe8a99af1f711ade6b522661d069",
+      "bytes": 22410
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/rt_strict.cpython-314.pyc",
+      "sha256": "aef47f4aaba51332925cfdce021a8741128a6b68e775284cdd34545d132a9a3d",
+      "bytes": 23571
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/summarize_timing.cpython-312.pyc",
+      "sha256": "bbe58d0849a329c3fe584dcaea47d89f7f8b3bfafe169555224e5f0799b3c0d3",
+      "bytes": 21344
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/synthetic_agents.cpython-312.pyc",
+      "sha256": "48c7ddd60736e88ed991b9faa90efde7cdcc026cdba73de28e976ad686308a89",
+      "bytes": 5569
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/synthetic_agents.cpython-314.pyc",
+      "sha256": "f6d7cf7bbbe56a5497479954f2c1337bcf79186de395e6743beefe686a0c1d29",
+      "bytes": 5862
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/wm_models.cpython-312.pyc",
+      "sha256": "781b8a228eb1719358d214511df375acc605fbd85effc46cdffe32be2c4b1e60",
+      "bytes": 53898
+    },
+    {
+      "path": "pilot/e0_timing/__pycache__/wm_models.cpython-314.pyc",
+      "sha256": "5e97a982e963fc491615d39323f811aa155e3a17792cad7e11f722d95560babd",
+      "bytes": 55718
+    },
+    {
+      "path": "pilot/e0_timing/bench_present.py",
+      "sha256": "9498fae6b1ef57c3ea7e99b2014e1d4e4b43949222214c06a76b400dd68894d2",
+      "bytes": 8620
+    },
+    {
+      "path": "pilot/e0_timing/compile_probe.py",
+      "sha256": "0cad5ef1f17e3605951e467678beefb7fc387f4d8b17540390748b4329b9c7be",
+      "bytes": 4312
+    },
+    {
+      "path": "pilot/e0_timing/fake_runner.py",
+      "sha256": "26f8c4357460aa345d87a4e469f177a6b15180139d2a457cdb45b64da2b8b287",
+      "bytes": 5929
+    },
+    {
+      "path": "pilot/e0_timing/present_agent.py",
+      "sha256": "b1ccc69534dccaa00486f6ea9c293cdcfaa6c938a00354e345b665bdec5aedc8",
+      "bytes": 2659
+    },
+    {
+      "path": "pilot/e0_timing/rt_strict.py",
+      "sha256": "2ff51f0769fef66db5432a6f76b048b3e05ab423fab7bed26db9eec4eac1f8d5",
+      "bytes": 16039
+    },
+    {
+      "path": "pilot/e0_timing/run_e0_timing.sh",
+      "sha256": "f30553a5722bbca78a4d37fe45254988db7eb9a5c651e899d1524d931712db94",
+      "bytes": 4152
+    },
+    {
+      "path": "pilot/e0_timing/run_pc_campaign.sh",
+      "sha256": "c2594b846e4855de4dc7054da26d8862e36e70e79183dbcd672b4745b3c383d5",
+      "bytes": 2034
+    },
+    {
+      "path": "pilot/e0_timing/summarize_timing.py",
+      "sha256": "e39df8c05d0a89326761038af9c1f37c977409aa266dd4527f39356210f31392",
+      "bytes": 10880
+    },
+    {
+      "path": "pilot/e0_timing/synthetic_agents.py",
+      "sha256": "d98ea2ad5377671474fa16b2c8f41f2629dfdd980fce8e8549418f9f3c69a26d",
+      "bytes": 3500
+    },
+    {
+      "path": "pilot/e0_timing/tests/__pycache__/test_kv_cache.cpython-312.pyc",
+      "sha256": "a6059468c2c02805e22ee623a0b021776c5a1ca12cc11664bfdc2a5cbea087d8",
+      "bytes": 9776
+    },
+    {
+      "path": "pilot/e0_timing/tests/__pycache__/test_kv_cache.cpython-314.pyc",
+      "sha256": "443aba68f3a206c55776b7f3327cd52d76dd41d1f3911ce490468c90cc8e5436",
+      "bytes": 10058
+    },
+    {
+      "path": "pilot/e0_timing/tests/__pycache__/test_rt_strict.cpython-312.pyc",
+      "sha256": "01bc3ebfc2d7f2f88bde1b6c4f0cc97a8275fdeff085a402dfa5c7e74d463a22",
+      "bytes": 11911
+    },
+    {
+      "path": "pilot/e0_timing/tests/__pycache__/test_rt_strict.cpython-314.pyc",
+      "sha256": "f33944bd236134d71d9e6b0903d471a2016fb453de61b48a4c4f784da6a9089f",
+      "bytes": 12761
+    },
+    {
+      "path": "pilot/e0_timing/tests/test_kv_cache.py",
+      "sha256": "93b0b0e0b285952f75ca32f08211ebd875078f8095de42785526a3a749e56ee5",
+      "bytes": 4294
+    },
+    {
+      "path": "pilot/e0_timing/tests/test_rt_strict.py",
+      "sha256": "e2a0c5999b6b62bf2502739bd34772fd49fa14e79220926e9a48a85ded25538d",
+      "bytes": 6366
+    },
+    {
+      "path": "pilot/e0_timing/wm_models.py",
+      "sha256": "399866693f031c0436085d10a20ddc7e4db808f1b8ec3c56f290f371e960c40f",
+      "bytes": 24707
+    },
+    {
+      "path": "pilot/e0/__pycache__/a6io.cpython-312.opt-1.pyc",
+      "sha256": "c9231f2251cd1e80db811d9bbf46cd25de0012510ad470cdb4fb5ab57f521f96",
+      "bytes": 1458
+    },
+    {
+      "path": "pilot/e0/__pycache__/a6io.cpython-312.pyc",
+      "sha256": "c9231f2251cd1e80db811d9bbf46cd25de0012510ad470cdb4fb5ab57f521f96",
+      "bytes": 1458
+    },
+    {
+      "path": "pilot/e0/__pycache__/a6io.cpython-314.opt-1.pyc",
+      "sha256": "52daea60f03bee13bccaf426796c6db98a57372d6424c3367f8dec59b864a8dc",
+      "bytes": 1831
+    },
+    {
+      "path": "pilot/e0/__pycache__/a6io.cpython-314.pyc",
+      "sha256": "52daea60f03bee13bccaf426796c6db98a57372d6424c3367f8dec59b864a8dc",
+      "bytes": 1831
+    },
+    {
+      "path": "pilot/e0/__pycache__/adapter_checks.cpython-312.pyc",
+      "sha256": "1cc690237978801e859831285a194b05732cb47bfe9ec4947697f0d557551a84",
+      "bytes": 21788
+    },
+    {
+      "path": "pilot/e0/__pycache__/parse_a6.cpython-312.pyc",
+      "sha256": "f318a902f0cb7de632311ae359cd00c34e0bdeb4a40250ef0204c1881ab27945",
+      "bytes": 15337
+    },
+    {
+      "path": "pilot/e0/__pycache__/predictability.cpython-312.pyc",
+      "sha256": "ca8740d9d23acc85b8161eea4ed16f2cabb41d7adbc4756483ff2fa5e6a9bfbc",
+      "bytes": 15272
+    },
+    {
+      "path": "pilot/e0/__pycache__/predictability.cpython-314.pyc",
+      "sha256": "2b2e16ee68e80443f94c6c517c8d4fd6e59eb6ae2bb658b1c2e231e703edea03",
+      "bytes": 16543
+    },
+    {
+      "path": "pilot/e0/__pycache__/schema_a6.cpython-312.pyc",
+      "sha256": "0d6723321ce16009752a09b7d8c0af267364381d9990fd88cbb9a4e0157ea303",
+      "bytes": 7137
+    },
+    {
+      "path": "pilot/e0/__pycache__/slpraw.cpython-312.pyc",
+      "sha256": "db6d3e15f2ca299c0780d4a8e759a597b5259862219bf34e79d00992ee7720d3",
+      "bytes": 8633
+    },
+    {
+      "path": "pilot/e0/__pycache__/splits.cpython-312.opt-1.pyc",
+      "sha256": "1f28abbb86de2342860c717c91d90eb1c0770f3e2308f47c80016cd78f818830",
+      "bytes": 7267
+    },
+    {
+      "path": "pilot/e0/__pycache__/splits.cpython-312.pyc",
+      "sha256": "1f28abbb86de2342860c717c91d90eb1c0770f3e2308f47c80016cd78f818830",
+      "bytes": 7267
+    },
+    {
+      "path": "pilot/e0/__pycache__/splits.cpython-314.opt-1.pyc",
+      "sha256": "7b850c290dfb5bb39d910b01bfb070f979fcc4b4f8afb4b3333229df7da31aa4",
+      "bytes": 8171
+    },
+    {
+      "path": "pilot/e0/__pycache__/splits.cpython-314.pyc",
+      "sha256": "7b850c290dfb5bb39d910b01bfb070f979fcc4b4f8afb4b3333229df7da31aa4",
+      "bytes": 8171
+    },
+    {
+      "path": "pilot/e0/__pycache__/stream_filter.cpython-312.pyc",
+      "sha256": "1d237faac320649c29ff2f825f617402c3ba73fd660cd90aef02895718297af4",
+      "bytes": 16431
+    },
+    {
+      "path": "pilot/e0/a6io.py",
+      "sha256": "0d99318d4fe213595a4af819ca0bd16928f1a8de8ad818541a8d9f46e537f636",
+      "bytes": 585
+    },
+    {
+      "path": "pilot/e0/adapter_checks.py",
+      "sha256": "4b503cab2759c1edddeb8a72391593505e8c8a66140e447aeba088ffd78dfe34",
+      "bytes": 13187
+    },
+    {
+      "path": "pilot/e0/dataset_card.py",
+      "sha256": "e37ac969f225618858739c848d66820cfddf900c79c56d53bdf956e73913e10d",
+      "bytes": 6979
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/common.cpython-312.opt-1.pyc",
+      "sha256": "16070c676352b5960e540abdabeacc28e8986a3feaf87a9224ff5d8f6b4d2c3f",
+      "bytes": 8235
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/common.cpython-312.pyc",
+      "sha256": "c7b86194d19d0750b34d9f9656891923dc1874fc2c879c194647496298e67586",
+      "bytes": 8495
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/common.cpython-314.opt-1.pyc",
+      "sha256": "e79dbb6ea915c423db789251e7c798eb65edeb38c24651daa1757eef906582e2",
+      "bytes": 10075
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/common.cpython-314.pyc",
+      "sha256": "209e9d25ab381aa119cc5cfbf695cd2b4f8eec23f26d3f326b1aec0e48d7b932",
+      "bytes": 10399
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/export_cache.cpython-312.pyc",
+      "sha256": "2aaaf600411a0cc2285ba17f1953318c811e867a56853584ad0225b9ba7fa7fc",
+      "bytes": 8515
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/export_cache.cpython-314.pyc",
+      "sha256": "7ce7d8de47deea81951402ba7667168f1372e7183f9e15f9eca1ef7a059ea056",
+      "bytes": 9134
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/floors.cpython-312.pyc",
+      "sha256": "f77a7079c741647266a187a6db58a952fa47bb6019a3fc53b576d4b98b828cd8",
+      "bytes": 29286
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/floors.cpython-314.pyc",
+      "sha256": "aae83bc3b254801b0cb827504af31cbeaa3236aa8962f2cb458249fa702ca97b",
+      "bytes": 31777
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/metrics.cpython-312.opt-1.pyc",
+      "sha256": "f6622651df6e94e7093be8257f5f0c8b97096a6714954750e0b62405251277a9",
+      "bytes": 13924
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/metrics.cpython-312.pyc",
+      "sha256": "f6622651df6e94e7093be8257f5f0c8b97096a6714954750e0b62405251277a9",
+      "bytes": 13924
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/metrics.cpython-314.opt-1.pyc",
+      "sha256": "ecee5f5443a8e164d6312b3342c39b00be6667252e5c6d73d0e8b02d5125de7b",
+      "bytes": 16736
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/metrics.cpython-314.pyc",
+      "sha256": "ecee5f5443a8e164d6312b3342c39b00be6667252e5c6d73d0e8b02d5125de7b",
+      "bytes": 16736
+    },
+    {
+      "path": "pilot/e0/models/__pycache__/smoke.cpython-312.pyc",
+      "sha256": "87397eb7f15227e32fdf1c02f45b376ee9064abeecef316330905988df6ed8ad",
+      "bytes": 44198
+    },
+    {
+      "path": "pilot/e0/models/common.py",
+      "sha256": "785ae1ab06e269929766fd34cd631adb360958d0f80366e75976fd3572e5860b",
+      "bytes": 5340
+    },
+    {
+      "path": "pilot/e0/models/export_cache.py",
+      "sha256": "c0e123a74c2a3e319df2ebdaf219c26b0781c2f230e16fbb675da4bbf35003a0",
+      "bytes": 3770
+    },
+    {
+      "path": "pilot/e0/models/floors.py",
+      "sha256": "cb555f34dcff784012561eaf84382be3c762a02bf9046aceded660a25083d8fb",
+      "bytes": 15466
+    },
+    {
+      "path": "pilot/e0/models/logrun.sh",
+      "sha256": "e5358de95ac6df33c18d4a92bfee6f4643c316a47ff6673e08aab37adf96c21f",
+      "bytes": 1773
+    },
+    {
+      "path": "pilot/e0/models/metrics.py",
+      "sha256": "39c2176696654c4e59f62685346d22d1f33722bafbaaf8ea7eda33507f10f2ef",
+      "bytes": 7061
+    },
+    {
+      "path": "pilot/e0/models/run_smoke_rest.sh",
+      "sha256": "9536346ef41a3e0b6c16530f8588d226b6218d6589943b315c52b1cf14f128d8",
+      "bytes": 532
+    },
+    {
+      "path": "pilot/e0/models/run_smoke.sh",
+      "sha256": "14b57f0589915ba0ea80f1dba66c0be525b23d6fd3442cf5400607a6de721729",
+      "bytes": 389
+    },
+    {
+      "path": "pilot/e0/models/smoke.py",
+      "sha256": "8960985e2a9bcb42e70626425a00b5d400d4f30dde838bd259b23f1def5f0a6d",
+      "bytes": 22799
+    },
+    {
+      "path": "pilot/e0/models/summarize.py",
+      "sha256": "106f24f5ceb6e674244f50a46a49ab991e861a58226f2af71e04df28497bff6b",
+      "bytes": 12747
+    },
+    {
+      "path": "pilot/e0/parse_a6.py",
+      "sha256": "84aa04bf83a9031c87ffd21ae90f061a6551f2cae03c6229e8bdec8c1de3ef05",
+      "bytes": 8230
+    },
+    {
+      "path": "pilot/e0/predictability.py",
+      "sha256": "6034c0ad74e9743ddbcce6181b1505f60cf70d32f7e8a475461289da4249c073",
+      "bytes": 8591
+    },
+    {
+      "path": "pilot/e0/README.md",
+      "sha256": "71de56530d0e813ff01a816dab9600802429ad21988a5348a980ed396c823bd6",
+      "bytes": 6351
+    },
+    {
+      "path": "pilot/e0/run_all.sh",
+      "sha256": "72340110bc5a4823917abad464b7bb6c978ce32199c8d8ef72dd2f2fe207d089",
+      "bytes": 1631
+    },
+    {
+      "path": "pilot/e0/schema_a6.py",
+      "sha256": "77f42dfaa9d7b8f778777d32c5504749b1681e477cf09ab0d62f3784cd36cdb3",
+      "bytes": 9028
+    },
+    {
+      "path": "pilot/e0/slpraw.py",
+      "sha256": "b1074e218d53caa47511cb8adf4de9b2b323ca2fa6b11930588896638ef6e088",
+      "bytes": 5363
+    },
+    {
+      "path": "pilot/e0/splits.py",
+      "sha256": "ed014645e56ffc5b26b110061a996b401cfa2cb3dc3080cea5f97b04c9b139d4",
+      "bytes": 4217
+    },
+    {
+      "path": "pilot/e0/stream_filter.py",
+      "sha256": "892153ed2e91d61b0ed22696df4a9d569246867dd9077fe4c6f59b887f9a5e09",
+      "bytes": 10503
+    },
+    {
+      "path": "pilot/e0/tests/__pycache__/synth.cpython-312.pyc",
+      "sha256": "f0100714ab1d0e7bf9dd37d62944d2ff0b1c00af3e3c060865e3a7895ab60fe2",
+      "bytes": 5119
+    },
+    {
+      "path": "pilot/e0/tests/__pycache__/test_checks_splits.cpython-312.pyc",
+      "sha256": "f10c49e4ea084cda7f1d116d2ca916ba49e5ea0920ee2b9f932fd89032686fe6",
+      "bytes": 4470
+    },
+    {
+      "path": "pilot/e0/tests/__pycache__/test_floors_metrics.cpython-312.pyc",
+      "sha256": "4f1a3d96ad3facebcb30f05a4f2a629fbcbf14270297970faaead86f69cf01e9",
+      "bytes": 13183
+    },
+    {
+      "path": "pilot/e0/tests/__pycache__/test_real_data.cpython-312.pyc",
+      "sha256": "a8c40a20b71f5566fbb44b5caf6f0dc270d097eda68f6a3ae3d3066aa7636dc0",
+      "bytes": 3724
+    },
+    {
+      "path": "pilot/e0/tests/__pycache__/test_slpraw.cpython-312.pyc",
+      "sha256": "33fad84b1dd1d8ba5e66997f4540578a0f8bcaf18fdccd525cee31065315edfd",
+      "bytes": 6068
+    },
+    {
+      "path": "pilot/e0/tests/synth.py",
+      "sha256": "a6a54315618ea0ffe7467d1788e6bcaaf4ca17a3f1666427994dff7b50b5a738",
+      "bytes": 2552
+    },
+    {
+      "path": "pilot/e0/tests/test_checks_splits.py",
+      "sha256": "148c14d61bcf098d4ea9920fe3d04de6fcac7a500aa42d28e7077c02daac1bfb",
+      "bytes": 2049
+    },
+    {
+      "path": "pilot/e0/tests/test_floors_metrics.py",
+      "sha256": "2776ef544da6ec34e3b7037c46a4a0670eb68f91f2943a18f070c051fe7faeb8",
+      "bytes": 5920
+    },
+    {
+      "path": "pilot/e0/tests/test_real_data.py",
+      "sha256": "476e64c59d2b19fcf3d85c367af7e008d32fd1eb21d33bb360fac48b8871d077",
+      "bytes": 1616
+    },
+    {
+      "path": "pilot/e0/tests/test_slpraw.py",
+      "sha256": "a34edade0a2dd28a26d8c8280fc664fc497be5938f5db5789fa28b7f7c889820",
+      "bytes": 2647
+    },
+    {
+      "path": "pilot/e1/__pycache__/budget_projection.cpython-312.pyc",
+      "sha256": "a11b64d5b508980612f6ac4d5d2f3558559fa523e8b0fda394c255c255230ae8",
+      "bytes": 19718
+    },
+    {
+      "path": "pilot/e1/__pycache__/budget_projection.cpython-314.pyc",
+      "sha256": "77364f1830f1ab8e5d49f744542ecae5d362af3ba852ead6cbe81fa906949bcb",
+      "bytes": 20925
+    },
+    {
+      "path": "pilot/e1/__pycache__/build_cache.cpython-312.pyc",
+      "sha256": "1e4449303b48d1f7d4c97185a2c216fe350d4b629a72a4ce59975360475d6cb1",
+      "bytes": 19456
+    },
+    {
+      "path": "pilot/e1/__pycache__/build_cache.cpython-314.pyc",
+      "sha256": "f7322482ad2643f69ab437fc92a365871a74b452e7920718bfc573f6b2fcd87a",
+      "bytes": 20684
+    },
+    {
+      "path": "pilot/e1/__pycache__/data.cpython-312.pyc",
+      "sha256": "6e79beb43eddd0c0c45ed91e6a65b6e35f715629eea32c1b9308c4f1eb9a2a84",
+      "bytes": 24501
+    },
+    {
+      "path": "pilot/e1/__pycache__/data.cpython-314.pyc",
+      "sha256": "2de2ec4a1d83f64593087d4d543dc54949f7250c6263a1b96605616b3da6ad24",
+      "bytes": 28833
+    },
+    {
+      "path": "pilot/e1/__pycache__/e1b_throughput.cpython-312.pyc",
+      "sha256": "299e6f280d10d644fc2f1366c8534f237a93b92944df52c94196fa8dc53c19e2",
+      "bytes": 18284
+    },
+    {
+      "path": "pilot/e1/__pycache__/e1common.cpython-312.opt-1.pyc",
+      "sha256": "dd8de12b2ebad33c0e19623b1f16bb7647a8ccc3a062da395beda8b04e710a48",
+      "bytes": 20348
+    },
+    {
+      "path": "pilot/e1/__pycache__/e1common.cpython-312.pyc",
+      "sha256": "2785f49176a018d5de8ee2ea46c50b6ade3ae83bacac35e4929d07876a2d6b80",
+      "bytes": 20269
+    },
+    {
+      "path": "pilot/e1/__pycache__/e1common.cpython-314.opt-1.pyc",
+      "sha256": "7a0312bd2df9d9c7a89e84200e4dfbd4cc2f004399411d28e0c2473c673ce58b",
+      "bytes": 23876
+    },
+    {
+      "path": "pilot/e1/__pycache__/e1common.cpython-314.pyc",
+      "sha256": "7da3f1480675bff200f3866ba85133ca7c8b9b1263a3dcf73e8b226a908fc788",
+      "bytes": 23876
+    },
+    {
+      "path": "pilot/e1/__pycache__/encoder_comparison.cpython-312.pyc",
+      "sha256": "5d7d3298215dc4a218be5753dd859331bfa27ea408c9da87c7ccbbf4e6a8c5e9",
+      "bytes": 25068
+    },
+    {
+      "path": "pilot/e1/__pycache__/encoder_comparison.cpython-314.pyc",
+      "sha256": "79299daf21b4d5d1ba29f43c3a641e3cf6876ffd27500ffd972e166161fa8c75",
+      "bytes": 27857
+    },
+    {
+      "path": "pilot/e1/__pycache__/evaluate.cpython-312.pyc",
+      "sha256": "bec9413a8fd678a25878f9b46a901a25af23b5e91f76191a8fd9fd7b8a707c67",
+      "bytes": 51835
+    },
+    {
+      "path": "pilot/e1/__pycache__/evaluate.cpython-314.pyc",
+      "sha256": "3f0014e84d13dcbc7438c31314e59fd28a1375366dd9cfce77835e45e105de48",
+      "bytes": 54819
+    },
+    {
+      "path": "pilot/e1/__pycache__/final_eval.cpython-312.pyc",
+      "sha256": "9e73ca2fcdb5c709d3cff5c7d0e11f2097dff607079e1e6a0f87531cc4636857",
+      "bytes": 25143
+    },
+    {
+      "path": "pilot/e1/__pycache__/final_eval.cpython-314.pyc",
+      "sha256": "b1f7f5e04f75556db0f853be6d2323fce31ebf44dcbc7117425d0383e35b4895",
+      "bytes": 26471
+    },
+    {
+      "path": "pilot/e1/__pycache__/floors_e1.cpython-312.pyc",
+      "sha256": "1f7a0158d67922244758c16a99dd1c2c9d033bee98fdceca5689ff5e1b5877d4",
+      "bytes": 8275
+    },
+    {
+      "path": "pilot/e1/__pycache__/floors_e1.cpython-314.pyc",
+      "sha256": "755e561f15dffe6c2647c8e78565cab684d412d21388ff8b4673f383e2aaf5ac",
+      "bytes": 8663
+    },
+    {
+      "path": "pilot/e1/__pycache__/independent_test.cpython-312.pyc",
+      "sha256": "e72eda3c9da3994dbb95d51a59802b08e80d97cd0f0531297a8782789052eba8",
+      "bytes": 25160
+    },
+    {
+      "path": "pilot/e1/__pycache__/lewm_module.cpython-312.pyc",
+      "sha256": "668f51d6140e4777246e6bce0b3214d247cca790548bdd785cf09cea5d4d1deb",
+      "bytes": 15211
+    },
+    {
+      "path": "pilot/e1/__pycache__/lewm_module.cpython-314.pyc",
+      "sha256": "e30397fb6d6803ad5091374891640f8345e23c7318391eef60f037bcdd9ba0d6",
+      "bytes": 15936
+    },
+    {
+      "path": "pilot/e1/__pycache__/models.cpython-312.pyc",
+      "sha256": "7f56237b23b8efe6ecb0ad0ccb5d30ec2339dbec695519d8dde8372fd5dcc49b",
+      "bytes": 47601
+    },
+    {
+      "path": "pilot/e1/__pycache__/models.cpython-314.pyc",
+      "sha256": "16b151975c18c5059bc2cdbd74a707ec039200e8899195ca3b369f6b2c9f411a",
+      "bytes": 51202
+    },
+    {
+      "path": "pilot/e1/__pycache__/predictability_e1.cpython-312.pyc",
+      "sha256": "6365911948f81085b690fad752e3a7c0ae93f9c3c8d9043cd8a478028f4f2291",
+      "bytes": 27490
+    },
+    {
+      "path": "pilot/e1/__pycache__/predictability_e1.cpython-314.pyc",
+      "sha256": "a53db82c164659432843da0ad7340d7fb5351a48f704c89e16b5a1f3287f189e",
+      "bytes": 31487
+    },
+    {
+      "path": "pilot/e1/__pycache__/probes.cpython-312.pyc",
+      "sha256": "cf183b1d38aa980194f45f943fa9518d312e9c9155dc6043d20ad3cac719e84f",
+      "bytes": 16009
+    },
+    {
+      "path": "pilot/e1/__pycache__/probes.cpython-314.pyc",
+      "sha256": "2098a386394e5942c88fd77f9b9f9520f27376d3121f86da923e940171192b70",
+      "bytes": 18054
+    },
+    {
+      "path": "pilot/e1/__pycache__/report.cpython-312.pyc",
+      "sha256": "b9d2dca9685896469d7a51de75d7e5b9062b3c8510f9e9beee3c59bda9f0acbc",
+      "bytes": 17035
+    },
+    {
+      "path": "pilot/e1/__pycache__/report.cpython-314.pyc",
+      "sha256": "e400121d00ef83bf797c9bab9f737014be3dfaa77c8ce391ce5b18bb0b2aa1fd",
+      "bytes": 18716
+    },
+    {
+      "path": "pilot/e1/__pycache__/smoke_summary.cpython-312.pyc",
+      "sha256": "bc8f154c600c9e2cc414049f1e5d921ee14a8c8b62c70097c31a2ba727b24c99",
+      "bytes": 6206
+    },
+    {
+      "path": "pilot/e1/__pycache__/train.cpython-312.pyc",
+      "sha256": "4640c3ca5c44e135e668943b2e832d0d0fa634b73394c18c7ff80fca436e6f40",
+      "bytes": 65208
+    },
+    {
+      "path": "pilot/e1/__pycache__/train.cpython-314.pyc",
+      "sha256": "20dd2de847645307679b1dab396530f4bd6c5439f25f86bce8f38d92c2a6009b",
+      "bytes": 68561
+    },
+    {
+      "path": "pilot/e1/__pycache__/update_compute_log.cpython-312.pyc",
+      "sha256": "bfcaaf962243610222d1b35c29f0efa40a10b44e68fb093cb410697e7f4cd5b2",
+      "bytes": 14655
+    },
+    {
+      "path": "pilot/e1/__pycache__/update_compute_log.cpython-314.pyc",
+      "sha256": "a46805348c3dbf198d6a0c03e9e1e2d9f8c6726d913757de4ce3153e5feb11f1",
+      "bytes": 17367
+    },
+    {
+      "path": "pilot/e1/__pycache__/update_dataset_card_sources.cpython-312.pyc",
+      "sha256": "fb1f168063813508e46ed7dc0f55ec573ecd53e1e8697854bbe2249b47c04885",
+      "bytes": 9311
+    },
+    {
+      "path": "pilot/e1/budget_projection.py",
+      "sha256": "3bd9d246316af82f9324c1b126d7f8a8c684e9f46b200c903a5346603433d468",
+      "bytes": 14278
+    },
+    {
+      "path": "pilot/e1/build_cache.py",
+      "sha256": "f33dccfeeaae08f868afbe74039b82988c792464cfcdd4fd3242fb9bd781acea",
+      "bytes": 13304
+    },
+    {
+      "path": "pilot/e1/configs/bc_e2e.json",
+      "sha256": "2d1f097bc6c1f1d0704c79a90589cbfaa7c773b25133bc2a5458a963ac226ebb",
+      "bytes": 586
+    },
+    {
+      "path": "pilot/e1/configs/head_frozen.json",
+      "sha256": "72ad13cbbae72549e4f1fedff8a9e50af2b6af46bb8b98ef67bb73a33e0f95ea",
+      "bytes": 590
+    },
+    {
+      "path": "pilot/e1/configs/q_prereg16.json",
+      "sha256": "027a5b2e1d4c0313ca41e4ab3e6a8699113b3fe768d0f56060657d4b2e6aeee9",
+      "bytes": 479
+    },
+    {
+      "path": "pilot/e1/configs/q.json",
+      "sha256": "c9e28ae061be40f3c618f0321c704fa24347d1a622fd46af61f14e56bf0d8b32",
+      "bytes": 480
+    },
+    {
+      "path": "pilot/e1/configs/w0s_anc.json",
+      "sha256": "27a0f2fda8fc61dafdbff46ce5f64f359cb39a80e39f600d2a9ab1a410aabee1",
+      "bytes": 539
+    },
+    {
+      "path": "pilot/e1/configs/w0s_ar.json",
+      "sha256": "25486b6bcf4f758885a6d8eb66a5351fd6cc3eea3d68a2ff411898c92fd63298",
+      "bytes": 520
+    },
+    {
+      "path": "pilot/e1/configs/w0s_direct_prereg_diag.json",
+      "sha256": "0481da5e241a33a12d4182b0e5ace833f9fab7c64b2d66b048a6d82d38cc7097",
+      "bytes": 471
+    },
+    {
+      "path": "pilot/e1/configs/w0s_direct_prereg16_diag.json",
+      "sha256": "4e79b238ea0e27bc66468c87c5f22d3cdc8885a2dca2d272cf29c8d2c275df92",
+      "bytes": 481
+    },
+    {
+      "path": "pilot/e1/configs/w1l.json",
+      "sha256": "94cb7991c485bdf94659924747c321d601d10a7f89e39a86dab541b9fb3c2f0d",
+      "bytes": 653
+    },
+    {
+      "path": "pilot/e1/data.py",
+      "sha256": "f54f3b5bb2793bdea382f73a5805cc9162469c3c4d250f8e4fbf363972453a5e",
+      "bytes": 13867
+    },
+    {
+      "path": "pilot/e1/e1b_throughput.py",
+      "sha256": "3069f65f76a51af913060c398f48afcb49596f4d1677f980e23efe180c42fd67",
+      "bytes": 9218
+    },
+    {
+      "path": "pilot/e1/e1common.py",
+      "sha256": "35f2d88ac97e2512d09f126a479b01f01634fad125a610afc7b410642ba00986",
+      "bytes": 12996
+    },
+    {
+      "path": "pilot/e1/encoder_comparison.py",
+      "sha256": "4afb48ee5e65323d5f01f464e8d22bb015ad8b54586ea6802e6ed324bbe3cecb",
+      "bytes": 13898
+    },
+    {
+      "path": "pilot/e1/evaluate.py",
+      "sha256": "178d2d0942e9a56295f9c5ee5dc15547d7c6737822d540bf6fb5e1c5e01e22e5",
+      "bytes": 30157
+    },
+    {
+      "path": "pilot/e1/final_eval.py",
+      "sha256": "aa54c8e021e7dc61e2992d30370b823899968825f83844b1a9102cd8c929688e",
+      "bytes": 16414
+    },
+    {
+      "path": "pilot/e1/floors_e1.py",
+      "sha256": "470ef65e92f52c129bd4f099f1d3c6a3e8a30c0f5f368cd7018305acdba3e94a",
+      "bytes": 5183
+    },
+    {
+      "path": "pilot/e1/independent_test.py",
+      "sha256": "3749fec7aabb8083109fe04bad904f3f2884ecad73287356891edae523d7c0db",
+      "bytes": 16882
+    },
+    {
+      "path": "pilot/e1/lewm_module.py",
+      "sha256": "818d095c283b7fcef36765a046ab0cd7235a6dc228424f7f4550c5f06da68748",
+      "bytes": 10579
+    },
+    {
+      "path": "pilot/e1/models.py",
+      "sha256": "9086c29904d6f32c4884ace6e7f40b9ad8c5e39ba1e249e5da5e01a5f8d693c6",
+      "bytes": 25596
+    },
+    {
+      "path": "pilot/e1/predictability_e1.py",
+      "sha256": "5b9160dcd0b02972933ea5830f5eee24f2b9967faf0a5d7cd97cdfd3306e6dc6",
+      "bytes": 17123
+    },
+    {
+      "path": "pilot/e1/probes.py",
+      "sha256": "a3ee1c4cff93693b6ac6caee93bf4db8f9b6f43067f3ce0d030d1893efe1cf0f",
+      "bytes": 8259
+    },
+    {
+      "path": "pilot/e1/README.md",
+      "sha256": "31b106dd00724b1ebfc027fee2551e61e3907570261c572118e96e09c485d79b",
+      "bytes": 12890
+    },
+    {
+      "path": "pilot/e1/report.py",
+      "sha256": "01bc08264679fd7d18bb889a0b663626aef5cc36200e150feece876aaedb347c",
+      "bytes": 9624
+    },
+    {
+      "path": "pilot/e1/smoke_all.sh",
+      "sha256": "20691c6d02220d76f7594a4094836e7e0f31bc8ea275863e4716b1f497e17118",
+      "bytes": 2772
+    },
+    {
+      "path": "pilot/e1/smoke_summary.py",
+      "sha256": "3bce59a5642c4b209a1fdc581f092f2c3191e4f9406f31cab555124322f871e8",
+      "bytes": 3276
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_budget_projection.cpython-312.pyc",
+      "sha256": "d0b94a2e5b9b4599ee2992cb987b3573ca60a3e0101e5f1689bc8eaefa3f8272",
+      "bytes": 3760
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_budget_projection.cpython-314.pyc",
+      "sha256": "fbd6c1694b68b69b1576a6b50d2ac1302200bab9db83def77852d4efa20ac63d",
+      "bytes": 3734
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_compute_log.cpython-312.pyc",
+      "sha256": "348411c5edd2252168e1d4b74f75f979c594bfd6c3b7f554478f1c9cd0924322",
+      "bytes": 6284
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_compute_log.cpython-314.pyc",
+      "sha256": "61fdf63882cf7e3593f2f0e5e7fcd23a4db00d1c08acc4b73dcbcf327904545b",
+      "bytes": 6687
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_dataset_card_sources.cpython-312.pyc",
+      "sha256": "bed19eaebbddfb752fb6d4e5c088cf636be9b83f198b1ad650762e8475f3897e",
+      "bytes": 3518
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_e0b_flops.cpython-312.pyc",
+      "sha256": "53b97e1da2d0a5db6e97d8ec91af14d8f83bcb965a0079995f8c149d716b2041",
+      "bytes": 2695
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_e0b_flops.cpython-314.pyc",
+      "sha256": "3fe2cfd73a218dc7948f19a9a61b72eb11dafbbc7523e77e9f10063f8916b331",
+      "bytes": 2823
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_e1.cpython-312.pyc",
+      "sha256": "7d09a10bd3c5ca332ddc9e62b046882c372616628e5bb09a30892efceebe8e17",
+      "bytes": 33535
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_e1.cpython-314.pyc",
+      "sha256": "7eac43a9915eb5b9fad9bda4171846e8d430cd613ab1d1377ec5b6234beb2713",
+      "bytes": 34437
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_encoder_comparison.cpython-312.pyc",
+      "sha256": "a485c4c6a0a867c4d9c68f99f978e5ada7b1fdd0b887d1d8ed44d2196f128708",
+      "bytes": 4469
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_encoder_comparison.cpython-314.pyc",
+      "sha256": "ad4e9e64b2f18dc3b87b385372e349e5bd849289a45084b3d3e2d810cb6a2a74",
+      "bytes": 4670
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_final_guards.cpython-312.pyc",
+      "sha256": "f9dcd41642702e8dad5aef1067311151290b458f9297692525ee1832db01afb8",
+      "bytes": 19062
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_final_guards.cpython-314.pyc",
+      "sha256": "faf9fbda102fb33d975db11e9234e38fa747cffb4e5d58d2f0795f88dc31cdf3",
+      "bytes": 20811
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_independent_test.cpython-312.pyc",
+      "sha256": "cbba6897f94420b3b62ceb362f503923972c74cf2a6e0b71baedec8be3b1b50e",
+      "bytes": 8841
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_items_cache.cpython-312.pyc",
+      "sha256": "d05956a65f2f67b06096d62bf19a78bf8df83af5b11116b07f69f0d02c34b73e",
+      "bytes": 7851
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_items_cache.cpython-314.pyc",
+      "sha256": "768f1122c15a4b1c29bcc796168d7e36719890f9c8a9f2b56cd08f0bf9136f01",
+      "bytes": 8113
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_predictability_e1.cpython-312.pyc",
+      "sha256": "f2683176879284137b268d8297df3b7924060f722435a82fdb369767e87d2403",
+      "bytes": 5676
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_predictability_e1.cpython-314.pyc",
+      "sha256": "fa9f40ff58bcbbbe07a919f1bdef33dafb41f24536d8589f44cad3e1e9e91f41",
+      "bytes": 5895
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_prereg16.cpython-312.pyc",
+      "sha256": "8954fbf54406c334454eb7105d0e3ea29985aaf57d67603a75410dda1a330b5c",
+      "bytes": 24025
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_prereg16.cpython-314.pyc",
+      "sha256": "23a1a56ee7e628a0e8e1e82b52b9585f890005367824e09a1c68545f0b98f131",
+      "bytes": 24492
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_probe_sample.cpython-312.pyc",
+      "sha256": "976001e803969f37d51eae5ea826363b084f920d9a7095e0fb1a58ea31c4ea96",
+      "bytes": 2816
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_probe_sample.cpython-314.pyc",
+      "sha256": "549c2fa9f27c63ea135aeaf534e384d613cf973680f7845b55add3846bed5fc6",
+      "bytes": 2933
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_report_total.cpython-312.pyc",
+      "sha256": "a02e33d2b627a0fe86bb3785414ceb43c00fc7b34af6a7cbf62a5640430fd35b",
+      "bytes": 3590
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_report_total.cpython-314.pyc",
+      "sha256": "b02e2311bc4b9d2781d033b74485358295579e800fc969448d0f19f66826acd0",
+      "bytes": 3890
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_sadl.cpython-312.pyc",
+      "sha256": "3f6cb959e06c0ac1a941208b5c69198163c4fb852e4eb98284c7a4cc0f91988f",
+      "bytes": 7133
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_sadl.cpython-314.pyc",
+      "sha256": "eff9831be21b000c67191f051699f39c00df77513206e7148548b58d38f77fbd",
+      "bytes": 7232
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_subset.cpython-312.pyc",
+      "sha256": "f35cd54b1acfc302db9ee16933569af241b4f6b484640e33399c3112ab0915f0",
+      "bytes": 2775
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_subset.cpython-314.pyc",
+      "sha256": "f4e149ade209e83276ef2a3ee8fedb31428989c7a17be4fd06d5605f7b5f1d83",
+      "bytes": 2998
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_value_floor.cpython-312.pyc",
+      "sha256": "b10c4c853247c7a56d8d97e59e241245163c804335e1afede605eca46970501d",
+      "bytes": 3961
+    },
+    {
+      "path": "pilot/e1/tests/__pycache__/test_value_floor.cpython-314.pyc",
+      "sha256": "9034c54c9aa7d02bb4172121e45210a32268a98d625430f41722c0adedff125e",
+      "bytes": 4226
+    },
+    {
+      "path": "pilot/e1/tests/test_budget_projection.py",
+      "sha256": "de38b114a9e6b5619daf833c3b5dfb4127301e5e509bd08a84ed78dfe428341e",
+      "bytes": 1514
+    },
+    {
+      "path": "pilot/e1/tests/test_compute_log.py",
+      "sha256": "71b17c15ad5d0f49aca7931a3fe6844874233a8809df9902f41d8cc3bdf2cdc2",
+      "bytes": 3284
+    },
+    {
+      "path": "pilot/e1/tests/test_dataset_card_sources.py",
+      "sha256": "3821e9f64220a0fd19e26372b83cfefa1327d1fcbdd4102119bacb871617da79",
+      "bytes": 2506
+    },
+    {
+      "path": "pilot/e1/tests/test_e0b_flops.py",
+      "sha256": "6ccd3824e3ef75c9a8dd83b057a222f2b26c63eb1cc8127741eda0e26929738e",
+      "bytes": 1429
+    },
+    {
+      "path": "pilot/e1/tests/test_e1.py",
+      "sha256": "3d9e87f7795ff83c100b5cdf33116382e9abeeb17243ff721dac7e3fd5f0f3c8",
+      "bytes": 14003
+    },
+    {
+      "path": "pilot/e1/tests/test_encoder_comparison.py",
+      "sha256": "9d68fd9b6f49a0e42db2e83aacff1f26e86bec47d8b6cb0440a92fd3208ff082",
+      "bytes": 2360
+    },
+    {
+      "path": "pilot/e1/tests/test_final_guards.py",
+      "sha256": "03d2303228532b1cb0715e6e4e0f9536d183e827a553c6ee6e06472059c0b7d9",
+      "bytes": 9644
+    },
+    {
+      "path": "pilot/e1/tests/test_independent_test.py",
+      "sha256": "a2ec285ce576b41012c2de16da95e407c2b087196b5061ce9e246c95247e2ffc",
+      "bytes": 5634
+    },
+    {
+      "path": "pilot/e1/tests/test_items_cache.py",
+      "sha256": "11d95a7e506f968569794c9c4455f315499bd90878d636a6223cfcbfdc0caa4d",
+      "bytes": 4030
+    },
+    {
+      "path": "pilot/e1/tests/test_predictability_e1.py",
+      "sha256": "369d302fb8f3113fa248fde54b183581ab01001d3c15a2fbc36a88566352bf67",
+      "bytes": 3188
+    },
+    {
+      "path": "pilot/e1/tests/test_prereg16.py",
+      "sha256": "96970b75ba2eea0dcb4a4273610ec8d1dd99d49d14e38aae59c1daa512e4f3cc",
+      "bytes": 10135
+    },
+    {
+      "path": "pilot/e1/tests/test_probe_sample.py",
+      "sha256": "829e722b96641a2bcdf81556646ff1f68992433010006cf6be28374c253dbb21",
+      "bytes": 1110
+    },
+    {
+      "path": "pilot/e1/tests/test_report_total.py",
+      "sha256": "ae622c2bc71a031ff03d7b7a1305a6d31b8ac4bde18ca36d049c1b8155c8a7ee",
+      "bytes": 1445
+    },
+    {
+      "path": "pilot/e1/tests/test_sadl.py",
+      "sha256": "3b1a20e9647df443121dffc668e79c53be9246435ff836478e7d29ffadf839c7",
+      "bytes": 3021
+    },
+    {
+      "path": "pilot/e1/tests/test_subset.py",
+      "sha256": "f8c35bbd33e24fa99ebe301b87d8ead15965d40a80e8f9eac21f7713ba944c39",
+      "bytes": 1129
+    },
+    {
+      "path": "pilot/e1/tests/test_value_floor.py",
+      "sha256": "58029eee0de32327d08b0cf93f961f21045a633088d02911f43b8e211758d349",
+      "bytes": 1744
+    },
+    {
+      "path": "pilot/e1/train.py",
+      "sha256": "c7865ff10004ec1668a1f9c88a5f3056b80488028265d00b02accae4c01a36dd",
+      "bytes": 38168
+    },
+    {
+      "path": "pilot/e1/update_compute_log.py",
+      "sha256": "5f39a838527e1ac36c6df5f53c2f14217a5bdb02c0c2669677a91e02d10948be",
+      "bytes": 8540
+    },
+    {
+      "path": "pilot/e1/update_dataset_card_sources.py",
+      "sha256": "e9c89d5132f833388f7379088a2b5e7de03a0ff6366556914cf7812b27be6a51",
+      "bytes": 6120
+    },
+    {
+      "path": "pilot/e1/w0_direct_comparison.py",
+      "sha256": "ccd345293d076df80a23e65fef0e7dfac80bf83298003dadc09bf4e6119a76f2",
+      "bytes": 5292
+    },
+    {
+      "path": "pilot/portable.py",
+      "sha256": "9908d3ff279320926e6d42d3e8c77ef2bd4b0d1709bbd5894e9ddc92c453d5bd",
+      "bytes": 3380
+    },
+    {
+      "path": "pilot/timev.py",
+      "sha256": "7f1dd204227248376886247ab5df137d6403e3971b83ea56d2b633754e3bd6d1",
+      "bytes": 1496
+    }
+  ]
+}

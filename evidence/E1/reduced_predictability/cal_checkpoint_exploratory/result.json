@@ -1,0 +1,387 @@
+{
+  "schema": "E1-cal-checkpoint-exploratory-v1",
+  "status": "EXPLORATORY_ONE_SEED",
+  "contains_test": false,
+  "cache_splits": [
+    "train",
+    "val"
+  ],
+  "evaluation_split": "val",
+  "games": [
+    "f8511401cb",
+    "a2dfc7d9de",
+    "acbd55f130",
+    "3bc53fe5b1",
+    "e63e76ce2a",
+    "e2e0cb5134",
+    "09d708b748",
+    "b1c2bc7d18",
+    "ef4a8bf9d7",
+    "c76413647a",
+    "85564c4c94",
+    "09cb62539c",
+    "cadb864814",
+    "250e5fb952",
+    "60fa6a5efe",
+    "8889894400",
+    "64451d392e",
+    "9fb8ee0d9e",
+    "c7380eb9df",
+    "2dd43cd24c",
+    "86e7d497dc",
+    "0b585caac7",
+    "f39118eea9",
+    "5be3763231"
+  ],
+  "game_id_policy": "sha1[:10]",
+  "anchors_per_game": 256,
+  "seed": 0,
+  "metrics": [
+    {
+      "family": "q",
+      "metric": "controller_nll",
+      "variant": "I_full",
+      "n_games": 24,
+      "delta_mean": 0.014463009933630625,
+      "ci95_low": 0.007315169833600521,
+      "ci95_high": 0.020768460010488828,
+      "seed": 20261121,
+      "bootstrap": 10000
+    },
+    {
+      "family": "w0s_ar",
+      "metric": "action_error",
+      "variant": "oracle_u",
+      "n_games": 24,
+      "delta_mean": 0.004347049245762072,
+      "ci95_low": -0.0024367462141699136,
+      "ci95_high": 0.01070905292270601,
+      "seed": 20261121,
+      "bootstrap": 10000
+    },
+    {
+      "family": "w0s_ar",
+      "metric": "action_error",
+      "variant": "present_q_mix",
+      "n_games": 24,
+      "delta_mean": 0.001509607079116804,
+      "ci95_low": -0.004186326590312817,
+      "ci95_high": 0.006763153268030212,
+      "seed": 20261121,
+      "bootstrap": 10000
+    },
+    {
+      "family": "w0s_ar",
+      "metric": "action_nll",
+      "variant": "oracle_u",
+      "n_games": 24,
+      "delta_mean": 0.024911742629755835,
+      "ci95_low": -0.007985198710868164,
+      "ci95_high": 0.05729352687042187,
+      "seed": 20261121,
+      "bootstrap": 10000
+    },
+    {
+      "family": "w0s_ar",
+      "metric": "action_nll",
+      "variant": "present_q_mix",
+      "n_games": 24,
+      "delta_mean": 0.0027607427561188815,
+      "ci95_low": -0.023365847438654025,
+      "ci95_high": 0.02628410340936485,
+      "seed": 20261121,
+      "bootstrap": 10000
+    },
+    {
+      "family": "w1l",
+      "metric": "action_error",
+      "variant": "oracle_u",
+      "n_games": 24,
+      "delta_mean": 0.01440104904631769,
+      "ci95_low": 0.0072570344926335345,
+      "ci95_high": 0.02170729039086729,
+      "seed": 20261121,
+      "bootstrap": 10000
+    },
+    {
+      "family": "w1l",
+      "metric": "action_nll",
+      "variant": "oracle_u",
+      "n_games": 24,
+      "delta_mean": 0.02656361359083371,
+      "ci95_low": -0.0013750031721890632,
+      "ci95_high": 0.054651754923309356,
+      "seed": 20261121,
+      "bootstrap": 10000
+    }
+  ],
+  "timing": [
+    {
+      "run": "profile_4090_q_prereg_base_s0",
+      "family": "q",
+      "architecture": "prereg_base",
+      "seconds": 2.8679667999967933,
+      "anchors": 6144,
+      "forward_samples": 12288,
+      "forward_samples_per_s": 4284.568426668586
+    },
+    {
+      "run": "profile_4090_q_prereg16_items_s0",
+      "family": "q",
+      "architecture": "prereg16_items",
+      "seconds": 2.8009662999538705,
+      "anchors": 6144,
+      "forward_samples": 12288,
+      "forward_samples_per_s": 4387.05742379063
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg_base_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg_base",
+      "seconds": 7.833999600028619,
+      "anchors": 6144,
+      "forward_samples": 49152,
+      "forward_samples_per_s": 6274.189751020723
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg16_items_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg16_items",
+      "seconds": 8.807815800013486,
+      "anchors": 6144,
+      "forward_samples": 49152,
+      "forward_samples_per_s": 5580.498175259834
+    },
+    {
+      "run": "profile_4090_w1l_prereg_base_s0",
+      "family": "w1l",
+      "architecture": "prereg_base",
+      "seconds": 3.6752913999953307,
+      "anchors": 6144,
+      "forward_samples": 12288,
+      "forward_samples_per_s": 3343.4083621275886
+    },
+    {
+      "run": "profile_4090_w1l_prereg16_items_s0",
+      "family": "w1l",
+      "architecture": "prereg16_items",
+      "seconds": 3.983328400005121,
+      "anchors": 6144,
+      "forward_samples": 12288,
+      "forward_samples_per_s": 3084.8573770578905
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg_base_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg_base",
+      "variant": "present_q_mix",
+      "seconds": 112.47972150001442,
+      "anchors": 6144,
+      "paired_model_forward_samples": 1572864,
+      "paired_model_forward_samples_per_s": 13983.533911930946
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg16_items_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg16_items",
+      "variant": "present_q_mix",
+      "seconds": 101.3202671999461,
+      "anchors": 6144,
+      "paired_model_forward_samples": 1572864,
+      "paired_model_forward_samples_per_s": 15523.685867271743
+    }
+  ],
+  "total_seconds": 246.8500331999967,
+  "device": "cuda",
+  "torch": "2.10.0+cu128",
+  "threads": 2,
+  "batch": 512,
+  "peak_vram_mib": 134.619140625,
+  "peak_rss_mib": 1700.9453125,
+  "billable_cost_usd": 0.0,
+  "bootstrap_rng": {
+    "seed": 20261121,
+    "scheme": "single NumPy generator consumed in sorted family/metric/variant order"
+  },
+  "present_q": {
+    "status": "COMPLETED",
+    "K": 8,
+    "rng_seed": 20261121,
+    "seconds": 214.30748620000668,
+    "aggregation": "mean probability across K; both perspectives and ports"
+  },
+  "artifacts": [
+    {
+      "run": "profile_4090_q_prereg_base_s0",
+      "family": "q",
+      "architecture": "prereg_base",
+      "file": "ckpt.pt",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_q_prereg_base_s0\\ckpt.pt",
+      "bytes": 6651989,
+      "sha256": "d0bdefd13593199bca8ddb143df71153c2af2488d602b030713b29e6fb3751ad"
+    },
+    {
+      "run": "profile_4090_q_prereg_base_s0",
+      "family": "q",
+      "architecture": "prereg_base",
+      "file": "config.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_q_prereg_base_s0\\config.json",
+      "bytes": 119734,
+      "sha256": "332f77019dca27120a9ea54bcd3350faef90a775063acca9466430ab834d4154"
+    },
+    {
+      "run": "profile_4090_q_prereg_base_s0",
+      "family": "q",
+      "architecture": "prereg_base",
+      "file": "timing.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_q_prereg_base_s0\\timing.json",
+      "bytes": 1162,
+      "sha256": "7bf2c89534203583c849a5eac108fbd0b99cd91ce099e1b1d1743f9653088615"
+    },
+    {
+      "run": "profile_4090_q_prereg16_items_s0",
+      "family": "q",
+      "architecture": "prereg16_items",
+      "file": "ckpt.pt",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_q_prereg16_items_s0\\ckpt.pt",
+      "bytes": 6848741,
+      "sha256": "9cfc6e2b2c0f6de3fd70dd88978da0da31babf90ff767a29523d627f69aa830d"
+    },
+    {
+      "run": "profile_4090_q_prereg16_items_s0",
+      "family": "q",
+      "architecture": "prereg16_items",
+      "file": "config.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_q_prereg16_items_s0\\config.json",
+      "bytes": 119866,
+      "sha256": "8a634ea65f90f44f9e35220e9ae1771d647c1c8177caf5adba0506ea7e2a9237"
+    },
+    {
+      "run": "profile_4090_q_prereg16_items_s0",
+      "family": "q",
+      "architecture": "prereg16_items",
+      "file": "timing.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_q_prereg16_items_s0\\timing.json",
+      "bytes": 1163,
+      "sha256": "28f1eba3f13086f448d87ab2073077c5a073bb76733a168b8134d79355c8f690"
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg_base_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg_base",
+      "file": "ckpt.pt",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w0s_ar_prereg_base_s0\\ckpt.pt",
+      "bytes": 9397531,
+      "sha256": "385f2dadab6c3a413f8cafae5c51bcb004e4eb7061e1133e7138b77070942a7c"
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg_base_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg_base",
+      "file": "config.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w0s_ar_prereg_base_s0\\config.json",
+      "bytes": 119765,
+      "sha256": "a0e6c09b0e38b816da71e9e37f2a8af80e7381d8c983c181d237730f334ba350"
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg_base_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg_base",
+      "file": "timing.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w0s_ar_prereg_base_s0\\timing.json",
+      "bytes": 1161,
+      "sha256": "c8df4685b93550b8aa14928df0347e3634b2bc894f139137881f1c921a49c105"
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg16_items_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg16_items",
+      "file": "ckpt.pt",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w0s_ar_prereg16_items_s0\\ckpt.pt",
+      "bytes": 9594283,
+      "sha256": "f30a472540cb2b51549f4947a2ec3259d9715e2a6821f5aa45126acb2808bd03"
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg16_items_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg16_items",
+      "file": "config.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w0s_ar_prereg16_items_s0\\config.json",
+      "bytes": 119889,
+      "sha256": "0871535a5d6bf32859bec3b8be62797c994c5841a56d903b2ecaeba1e783e2a7"
+    },
+    {
+      "run": "profile_4090_w0s_ar_prereg16_items_s0",
+      "family": "w0s_ar",
+      "architecture": "prereg16_items",
+      "file": "timing.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w0s_ar_prereg16_items_s0\\timing.json",
+      "bytes": 1167,
+      "sha256": "19b84adcb64ad2ad292065baa6874c25b5847b6cb67dd4eca91c73350a7979aa"
+    },
+    {
+      "run": "profile_4090_w1l_prereg_base_s0",
+      "family": "w1l",
+      "architecture": "prereg_base",
+      "file": "ckpt.pt",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w1l_prereg_base_s0\\ckpt.pt",
+      "bytes": 10017796,
+      "sha256": "07961d2971ba34b93c7cf6e42c86580f41e4572f8d3ae5d2a656dd3ee8b4fbd3"
+    },
+    {
+      "run": "profile_4090_w1l_prereg_base_s0",
+      "family": "w1l",
+      "architecture": "prereg_base",
+      "file": "config.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w1l_prereg_base_s0\\config.json",
+      "bytes": 119753,
+      "sha256": "e0c72b1fcdc28b0791ae4103460b0e7112f50d1b61694284fbbc2472c7762907"
+    },
+    {
+      "run": "profile_4090_w1l_prereg_base_s0",
+      "family": "w1l",
+      "architecture": "prereg_base",
+      "file": "timing.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w1l_prereg_base_s0\\timing.json",
+      "bytes": 1151,
+      "sha256": "515bd15d4112da06893fef9053729b4e0347f4d50ab9a10aad31906013cca920"
+    },
+    {
+      "run": "profile_4090_w1l_prereg16_items_s0",
+      "family": "w1l",
+      "architecture": "prereg16_items",
+      "file": "ckpt.pt",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w1l_prereg16_items_s0\\ckpt.pt",
+      "bytes": 10214556,
+      "sha256": "5749ccd0b998592ef850b25f9963ac71ed7f8d3703ecff55d360e44d30ede879"
+    },
+    {
+      "run": "profile_4090_w1l_prereg16_items_s0",
+      "family": "w1l",
+      "architecture": "prereg16_items",
+      "file": "config.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w1l_prereg16_items_s0\\config.json",
+      "bytes": 119877,
+      "sha256": "0a95488ce2c454b6ac3bf0306dfb03ae080093d1286263da92a7bb3ee4c87275"
+    },
+    {
+      "run": "profile_4090_w1l_prereg16_items_s0",
+      "family": "w1l",
+      "architecture": "prereg16_items",
+      "file": "timing.json",
+      "path": "D:\\melee-data\\runpod_cal_checkpoint\\profile_4090_w1l_prereg16_items_s0\\timing.json",
+      "bytes": 1151,
+      "sha256": "f999614d96a5b89168f4dc38b134e5a9618a5214cb91e63ffb5c088623c68585"
+    }
+  ],
+  "evidence_outputs": {
+    "metrics_per_game.csv": {
+      "sha256": "5b0babf8731d04b4989734036cb3e4c363ad19c418a59d9b5257705ba32ff833",
+      "rows": 672
+    },
+    "paired_deltas.csv": {
+      "sha256": "f9812c9a6aa3ae9e16bffea0e112461158b6581d6128937ef6689b66d1c458e5",
+      "rows": 336
+    }
+  }
+}

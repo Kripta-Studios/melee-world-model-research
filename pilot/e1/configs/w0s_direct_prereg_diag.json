@@ -1,0 +1,22 @@
+{
+ "batch": 128,
+ "lr": 0.001,
+ "wd": 0.01,
+ "warmup_frac": 0.02,
+ "clip": 1.0,
+ "precision": "fp32",
+ "attn": "math",
+ "tf32": false,
+ "hist": 16,
+ "k": 4,
+ "enc_kind": "prereg",
+ "regime": "I_full",
+ "eval_regimes": "I_full",
+ "eval_variants": "oracle_u",
+ "anchor_stride": 4,
+ "offsets": "4,8",
+ "_status": "diagnostico exploratorio aislado; no sustituye w0s_anc.json ni enmienda el preregistro",
+ "arm": "w0s_direct",
+ "label": "w0direct_prereg",
+ "max_steps": 300
+}

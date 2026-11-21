@@ -1,0 +1,64 @@
+{
+  "authorized_by": "user-approved-reduced-amendment",
+  "authorized_execution_profiles": [
+    "local-windows-calibration-v1"
+  ],
+  "authorized_phases": [
+    "calibration_only"
+  ],
+  "bindings": {
+    "calibration": "evidence/E1/reduced_predictability/calibration.json",
+    "contract": "evidence/E1/reduced_predictability/calibration_budget_export.json",
+    "plan": "evidence/E1/reduced_predictability/calibration_plan.json",
+    "runner": "pilot/e1/reduced_campaign_runner.py"
+  },
+  "code_sha256": "6025c6941a31da6a917050d61628140d86eb6d4ef3fe73dba3a9800e2ac11fb3",
+  "cpu_validation": {
+    "command": "python -m unittest discover -s pilot/e1/tests -q",
+    "status": "passed",
+    "tests": 143
+  },
+  "files": {
+    ".gitattributes": "b023ff775d7d11dfb0d1385478f86c914ebcb57c0c01f5e52446bd3c2b020eef",
+    "evidence/E1/reduced_predictability/CONTRACT.md": "511d15f060ece23d960885318d12fc2fcd167bef12fe15be4549ae9a64ddfaed",
+    "evidence/E1/reduced_predictability/IMPLEMENTATION_STATUS.md": "71583686519eba306489403945787efc0be1e71986d0b07a2ae94ed7c2783296",
+    "evidence/E1/reduced_predictability/calibration.json": "a5fcf0c474c6170d2a6a012d7437e11b903b726a31c6fa635f867a9a6ff20176",
+    "evidence/E1/reduced_predictability/calibration_budget_export.json": "6636dbd0a7723e52868ea67a6891af9d51b2e63c0364b776f4d4b233ff4abd1e",
+    "evidence/E1/reduced_predictability/calibration_plan.json": "a4f2316ffc63661c88fc184ad8ac3e7c521f7f2317f754752c2df81f78f8bdae",
+    "evidence/E1/reduced_predictability/contract.json": "9f991ab20057363d2e069b2471d951567e46e775006f1b632321fcf2d2d63274",
+    "evidence/E1/reduced_predictability/snapshot_files_calibration.json": "912188a138333462a884607cc256bf27ebf6a0604f13a14ae3203cca0ceafbbb",
+    "pilot/e0/a6io.py": "3e4cbf17b75065f1da4eef4b3a671816b6113ed95f80492a91382185ba032a0f",
+    "pilot/e0/models/common.py": "60fb5aafc53e2e0a63bd7e6e26b3c1480f06ee3f04c74d7864198583bfdbea63",
+    "pilot/e0/models/floors.py": "cb555f34dcff784012561eaf84382be3c762a02bf9046aceded660a25083d8fb",
+    "pilot/e0/models/metrics.py": "faffa5ee45749df5411be2743a3995ef134e5ed370deb65cab0292576c70dda3",
+    "pilot/e0/predictability.py": "6034c0ad74e9743ddbcce6181b1505f60cf70d32f7e8a475461289da4249c073",
+    "pilot/e0/splits.py": "f3094b7126cfcd076b95af0e220a4ee40965c3525adfc473b205bc983ee91724",
+    "pilot/e1/configs/q_prereg16.json": "027a5b2e1d4c0313ca41e4ab3e6a8699113b3fe768d0f56060657d4b2e6aeee9",
+    "pilot/e1/configs/w0s_ar_prereg16.json": "2570affcf3641816e7c03e5e0729068a454345517adfbe4113e45395e3bb52ae",
+    "pilot/e1/configs/w1l_prereg16.json": "63c5d5241cbcd739e244d3b85a2afe726ba5e16e3e7a47f026b7160bc3086f99",
+    "pilot/e1/data.py": "e6143e61f4cba744b29055e980e2db12fecdf87608b2fb48a13ba6cf9360382f",
+    "pilot/e1/e1common.py": "4c53626165c052f093db9d81e2e2b615cc773fd918623357159dcd619486d60a",
+    "pilot/e1/evaluate.py": "4f962d553067db8beb59aaad012931a57f783e84bc8c1c32e7de2e167cc701bb",
+    "pilot/e1/execution_seal.py": "fe5a1a1c9c549614d69ff6923d98e61a29b7ff9943d9ca7e8c18ffd505540a67",
+    "pilot/e1/lewm_module.py": "818d095c283b7fcef36765a046ab0cd7235a6dc228424f7f4550c5f06da68748",
+    "pilot/e1/models.py": "bfe369024e4eb97ddf0880f19921959f318576f6e5947bc1ad52039d81a13e0e",
+    "pilot/e1/probes.py": "58bb50efd3c12ac1ee13686003abd54f677044263f4c0d66ba0cfb87be53efc7",
+    "pilot/e1/reduced_campaign_runner.py": "d1d0c06828ececbd67205bf80cdbf1e11c66cfc537536b7e9282fc9858185231",
+    "pilot/e1/tests/test_e1.py": "fcd5e5fd5fd3190f085c6e29b01148f000e66f6c5bf39b3d0062ce319e5eef11",
+    "pilot/e1/tests/test_execution_seal.py": "f62ecba0dccd6e89e93e893bac16b2a603aaaf68cc3727fa9fc92a7010e9fd20",
+    "pilot/e1/tests/test_prereg16.py": "0258d413d66d8dbbd0647a5c3dc921c464beb89c0045ad3fc7f4baa7de36f4f6",
+    "pilot/e1/tests/test_reduced_campaign_runner.py": "2747117cdc36dfc5bf1357d28728db268c25989e7fa3d8d2fac80f2bf2731b2b",
+    "pilot/e1/train.py": "3b8fb5bae92259975e3925113fe7f80a9ee26e41cba5c52eda0b20c266d08d86",
+    "pilot/portable.py": "9908d3ff279320926e6d42d3e8c77ef2bd4b0d1709bbd5894e9ddc92c453d5bd"
+  },
+  "git_commit": "752af011b9844051d60de95e0b11c84b27ca47e7",
+  "schema": "E1-reduced-predictability-seal-v1",
+  "sealed_utc": "2026-11-21T21:12:21Z",
+  "snapshot": {
+    "manifest_path": "manifest.json",
+    "manifest_sha256": "84482f2da341969ad7436141c5e189dd59a03748dbb8b31a026c973efed2d0be",
+    "path": "campaign_snapshot.tar",
+    "sha256": "6025c6941a31da6a917050d61628140d86eb6d4ef3fe73dba3a9800e2ac11fb3"
+  },
+  "status": "SEALED"
+}

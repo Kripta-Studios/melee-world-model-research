@@ -1,0 +1,22 @@
+{
+  "schema": "E1-predictability-reliability-execution-v1",
+  "status": "complete",
+  "machine": "local_pc_fallback",
+  "fallback_reason": "RunPod was reserved for sealed profiling and a final cost probe, then scheduled for shutdown; local CAL completed before this diagnostic started",
+  "started_utc": "2026-11-21T22:53:47.8081569Z",
+  "ended_utc": "2026-11-21T22:57:59.6795582Z",
+  "process_seconds": 246.4,
+  "process_priority": "BelowNormal",
+  "threads": {
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1
+  },
+  "device": "cpu_numpy_only",
+  "gpu_used_by_process": false,
+  "peak_rss_mb": 1005.0,
+  "cache_splits": ["train", "val"],
+  "test_accessed": false,
+  "stderr_bytes": 0,
+  "coordination": "RunPod window was withheld while profiling/cost telemetry ran; local execution began only after the competing CAL process completed"
+}

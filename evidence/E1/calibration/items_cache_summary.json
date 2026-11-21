@@ -1,0 +1,96 @@
+{
+  "schema": "e1-items-cache-summary-v1",
+  "created_utc": "2026-11-21T17:16:33Z",
+  "scope": [
+    "train",
+    "val"
+  ],
+  "contains_test": false,
+  "reference_cache": "D:/melee-data/cache/e1_v1_trval",
+  "items_cache": "D:/melee-data/cache/e1_v1_trval_items",
+  "projectiles_path": "D:/melee-data/cache/e1_v1_trval_items/projectiles.npy",
+  "command": "D:/melee-data/venv-e0/Scripts/python.exe -X utf8 pilot/e1/build_cache.py --parsed-dir D:/melee-data/parsed --parsed-dir D:/melee-data/e1/parsed --splits-file evidence/E0/splits.jsonl --splits-file evidence/E1/splits.jsonl --out D:/melee-data/cache/e1_v1_trval_items --projectiles --reference-cache D:/melee-data/cache/e1_v1_trval",
+  "format": {
+    "shape": [
+      24753258,
+      4,
+      7
+    ],
+    "dtype": "float32",
+    "fields": [
+      "active",
+      "owner",
+      "type",
+      "pos_x",
+      "pos_y",
+      "vel_x",
+      "vel_y"
+    ],
+    "slot_order": "ascending item_spawn_id within each frame",
+    "filter": "frame_id >= 0 and physical item_owner belongs to meta_json.ports; owner is remapped to model slot 0/1",
+    "overflow": "keep the first four slots after sorting; count the rest as dropped",
+    "padding": "all-zero row with active=0"
+  },
+  "counts": {
+    "games": 2532,
+    "train_games": 2199,
+    "val_games": 333,
+    "rows": 24753258,
+    "active_slots_kept": 2278194,
+    "frames_with_projectiles": 1552518,
+    "owned_item_rows_total": 2280639,
+    "owned_item_rows_dropped_over_four_slots": 2445,
+    "unowned_item_rows_ignored": 13485623,
+    "all_item_rows_seen": 15766262
+  },
+  "validation": {
+    "layout_matches_reference_sha1_split_start_n": true,
+    "layout_contiguous": true,
+    "duplicate_sha1": 0,
+    "padding_is_zero": true,
+    "active_values_are_binary": true,
+    "active_owner_values": [
+      0,
+      1
+    ],
+    "vocab_indices_equal": true,
+    "vocab_sizes": {
+      "actions": 179,
+      "sticks": 512,
+      "csticks": 64
+    },
+    "common_base_npy_files_compared": 26,
+    "common_base_npy_files_byte_identical": true,
+    "physical_port_audit": {
+      "D:/melee-data/parsed": {
+        "npz": 288,
+        "ports_0_1": 288
+      },
+      "D:/melee-data/e1/parsed": {
+        "npz": 3372,
+        "ports_0_1": 3372
+      },
+      "missing_ports": 0,
+      "effect_on_projectiles_bytes": "none",
+      "administrative_access_log": "evidence/E1/administrative_access.jsonl",
+      "split_counts": {
+        "train": 2199,
+        "val": 333,
+        "test_metadata_only": 1128
+      }
+    }
+  },
+  "sha256": {
+    "reference_index_json": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "items_index_json": "890a5d0ef5fa75bb64e3964c254a826205b0fd75a271359c6b3d314f59ee889c",
+    "reference_vocab_json": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "items_vocab_json": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "projectiles_npy": "555ff48893706988a441fb04f91e3753cd20fdc3b9e782d65f0eb88ba9300a2a",
+    "layout_sha1_split_start_n": "4dd34be5ceb942dc88a077e4ef74e4339710374b04fbef728efe2ed0f97acaae",
+    "build_cache_py": "eb4eaccad21407cde7bf1387496da354f359669729ef9a8b69f1eed72bc9a323",
+    "test_items_cache_py": "11d95a7e506f968569794c9c4455f315499bd90878d636a6223cfcbfdc0caa4d"
+  },
+  "bytes": {
+    "projectiles_npy": 2772365024
+  }
+}

@@ -14,6 +14,7 @@ port 2 = a trivial unwrapped agent, both called in runner order.
 CLI: python3 -I fake_runner.py --agent heavytail --mode thread --frames 1800 --out raw.jsonl
 """
 import argparse, json, os, sys, time
+from functools import partial
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import portable as _P  # noqa: E402  (Linux/Windows)
 
@@ -76,6 +77,14 @@ class Noop:
         pass
 
 
+def make_agent(spec, seed):
+    """Importable agent factory for multiprocessing's Windows spawn backend."""
+    if spec.startswith("present:"):
+        import present_agent
+        return present_agent.from_spec(spec, seed=seed)
+    return synthetic_agents.make(spec, seed=seed)
+
+
 def run_loop(wrapped, frames, emu_ms=3.3, other=None, loadavg_every_s=1.0):
     c1, c2 = FakeController(), FakeController()
     wrapped.setup(c1)
@@ -116,11 +125,7 @@ def main():
     if a.switch_ms is not None:
         sys.setswitchinterval(a.switch_ms / 1000)
     label = f"{a.agent}|{a.mode}|sw={a.switch_ms}|rep{a.rep}"
-    if a.agent.startswith("present:"):
-        import present_agent
-        factory = lambda: present_agent.from_spec(a.agent, seed=a.rep)
-    else:
-        factory = lambda: synthetic_agents.make(a.agent, seed=a.rep)
+    factory = partial(make_agent, a.agent, a.rep)
     w = RTStrict(factory=factory, budget_ms=a.budget_ms, mode=a.mode,
                  chain=a.chain.split(","), label=label)
     up0 = _P.loadavg()

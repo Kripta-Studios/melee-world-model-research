@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-11-21T21:37:04.964233Z",
+  "campaign": "e1_reduced_predictability",
+  "seal_commit": "92566814b65746a395681d08da8621f485aed82c",
+  "mode": "dry_run",
+  "allowed": true,
+  "reasons": [],
+  "observed_hours": 3.60069153611102,
+  "projected_remaining_hours": 3.0071768938333197,
+  "other_planned_hours": 0.0,
+  "forecast_total_hours": 72.27294656781278,
+  "soft_limit_hours": 75.0,
+  "hard_limit_hours": 80.0,
+  "next_run_id": "profile_4090_q_prereg_base_s0",
+  "next_run_upper_hours": 0.11734520217324182,
+  "phase_remaining_seconds": 10800.0,
+  "projected_phase_cost_usd": 3.0,
+  "resume_scope": "between runs only; interrupted runs become new attempts"
+}

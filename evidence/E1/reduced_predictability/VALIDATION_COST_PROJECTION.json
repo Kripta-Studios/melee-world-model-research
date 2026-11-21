@@ -1,0 +1,78 @@
+{
+  "schema": "E1-validation-cost-projection-v1",
+  "status": "DIAGNOSTIC_NOT_ADMITTED",
+  "currency": {
+    "remote_rate_usd_per_gpu_hour": 0.89,
+    "eur_conversion_applied": false,
+    "storage_included": false
+  },
+  "inventory": {
+    "main_runs": 30,
+    "frozen_head_runs": 60,
+    "control_runs": 35,
+    "total_runs": 125,
+    "non_main_by_architecture": {
+      "prereg_base": 50,
+      "prereg16_items": 45
+    }
+  },
+  "training": {
+    "main_hours_rep_extrapolated": {
+      "q": 0.34401994607501946,
+      "w0s_ar": 1.8897591207535263,
+      "w1l": 1.1812208202726455,
+      "total": 3.414999887101191
+    },
+    "frozen_heads_hours_est": 7.6,
+    "controls_hours_est": 4.6,
+    "point_hours": 15.61499988710119,
+    "prudent_hours": 19.535220626974436,
+    "point_future_usd": 13.897349899520059,
+    "prudent_future_usd": 17.38634635800725
+  },
+  "validation": {
+    "probe_games": 2,
+    "probe_anchors": 4179,
+    "full_val_games": 333,
+    "full_val_anchors": 805808,
+    "extrapolation": "probe_seconds * 805808 / 4179",
+    "statistical_ci": null,
+    "headroom_is_not_ci": true,
+    "main_hours": {
+      "q": 0.3607418079645678,
+      "w0s_ar": 23.953175359629885,
+      "w1l": 7.8403679034001295
+    },
+    "heads_and_controls_hours_est": 3.4487833530226144,
+    "heads_and_controls_architecture_counts": {
+      "prereg_base": 50,
+      "prereg16_items": 45
+    },
+    "point_hours": 35.603068424017195,
+    "prudent_hours": 44.54138979757367,
+    "point_future_usd": 31.686730897375303,
+    "prudent_future_usd": 39.64183691984057
+  },
+  "gate": {
+    "historical_local_hours_not_runpod_spend": 5.1454,
+    "pod_profile_hours": 0.27974604850306706,
+    "pod_probe_hours": 0.03335106062776402,
+    "observed_hours_for_gate": 5.458497109130831,
+    "failure_thermal_reserve_hours": 8.0,
+    "point_total_hours": 64.67656542024922,
+    "prudent_total_hours": 77.53510753367894,
+    "projection_stop_hours": 75.0,
+    "absolute_cap_hours": 80.0,
+    "admitted": false,
+    "reason": "prudent total exceeds the 75 hour projection stop"
+  },
+  "cost_interpretation": {
+    "future_training_plus_validation_point_usd": 45.584080796895364,
+    "future_training_plus_validation_prudent_usd": 57.028183277847816,
+    "all_gate_hours_remote_equivalent_point_usd": 57.5621432240218,
+    "all_gate_hours_remote_equivalent_prudent_usd": 69.00624570497426,
+    "all_gate_hours_remote_equivalent_is_invoice": false,
+    "actual_profile_pod_rental_usd_range": [0.53, 0.55],
+    "persistent_storage_usd": null
+  }
+}

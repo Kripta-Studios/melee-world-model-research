@@ -1,0 +1,12 @@
+# Evidencias cuyo sello depende de bytes reproducibles en checkouts con core.autocrlf=true.
+evidence/E1/independent_test_plan.json text eol=lf
+evidence/E1/independent_archive_lock.json text eol=lf
+evidence/E1/independent_test_inventory.jsonl text eol=lf
+evidence/E1/independent_test_seal.json text eol=lf
+evidence/E1/independent_test_seal.json.sha256 text eol=lf
+evidence/E1/splits.jsonl text eol=lf
+evidence/E1/frozen_models.sha256 text eol=lf
+evidence/E1/final_run_plan.json text eol=lf
+evidence/E1/final_run_plan.json.sha256 text eol=lf
+evidence/E1/independent_test_opening.json text eol=lf
+evidence/E1/independent_test_opening.json.sha256 text eol=lf

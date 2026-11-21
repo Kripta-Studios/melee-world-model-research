@@ -1,0 +1,50 @@
+{
+  "schema": "E1-independent-archive-lock-v1",
+  "dataset": "erickfm/melee-ranked-replays",
+  "revision": "ef54ddc230e01373ff2a179b49a7e559af788081",
+  "source_api": "https://huggingface.co/api/datasets/erickfm/melee-ranked-replays/tree/ef54ddc230e01373ff2a179b49a7e559af788081/FOX?limit=1000",
+  "archives": [
+    {
+      "tarball": "FOX/FOX_diamond-diamond_a5.tar.gz",
+      "size_bytes": 2719529395,
+      "lfs_oid_sha256": "e6926372f5091e12b4233943c95b7f7e279e9a4102b90c66a4454b627c1525f0",
+      "xet_hash": "704a6887a1c6e8746e9fc421722d7ebca2c852e4b349cd1c552adca0be1d6711",
+      "git_pointer_oid": "f72e521b3dbaea682cec7dbe92f6d2b109f1ab30"
+    },
+    {
+      "tarball": "FOX/FOX_master-master_a3.tar.gz",
+      "size_bytes": 7366921318,
+      "lfs_oid_sha256": "9f0d122fa095afbd393db30b7644137cb827526fd3ec1b0e5caa5d818eaa2de5",
+      "xet_hash": "1ac68134f2f855aa9c6529a73217317c3dd1c297923d0e50ec533d6d3df1ce4e",
+      "git_pointer_oid": "ff114195c1309f6614db7be49c91826d273239f3"
+    },
+    {
+      "tarball": "FOX/FOX_platinum-platinum_a2.tar.gz",
+      "size_bytes": 16827094727,
+      "lfs_oid_sha256": "6b04cab7b186f7c4a546a90fde3868046878ce75620e15393d0ee94ac5582ba2",
+      "xet_hash": "13ffaa2fb1f52cb14536fc04650f3ef0f94cb36cc59f0716b387212c133a5c02",
+      "git_pointer_oid": "9418184d3609bd553ab98d6860503cd2dc12a1b5"
+    },
+    {
+      "tarball": "FOX/FOX_diamond-diamond_a6.tar.gz",
+      "size_bytes": 4236933983,
+      "lfs_oid_sha256": "9a8984d6c1111ce4694def222dea692efc2e7e580eb017fa30011bd284d07585",
+      "xet_hash": "14e5d129d3f6aa66d973e1d8037dfd1e36ed0bef6f796e83e9d0be641b48d4e3",
+      "git_pointer_oid": "569e3d85761a71a397ddb4191353ab729ca3a260"
+    },
+    {
+      "tarball": "FOX/FOX_master-master_a4.tar.gz",
+      "size_bytes": 8553741557,
+      "lfs_oid_sha256": "11b91fe63cc857ea4bdd1a6842d24b51c5e271ae082f1ef788132958dc31b6c4",
+      "xet_hash": "a0ca1fa6c9f35f54af1097b609b353ea77923f78f401b39812f407de467aa0d8",
+      "git_pointer_oid": "8d9653c9030f05342610e1c2bddc8e9524067a53"
+    },
+    {
+      "tarball": "FOX/FOX_platinum-platinum_a3.tar.gz",
+      "size_bytes": 11236101877,
+      "lfs_oid_sha256": "dbaa4ab2c73b5faab4372732acdfd68be2d0d7e41defbfdd1b0f1fe89a983d28",
+      "xet_hash": "240f3390b36c4372ebf5cf9fefca06f23edebd3cdc60e17d9c8667439e4bea4e",
+      "git_pointer_oid": "63d2b1ebb70185825306eb59a02b24f7dcbb3059"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "E1-calibration-budget-v1",
+  "phase": "calibration_only",
+  "observed": {
+    "hours": 3.60069153611102,
+    "run_dirs": [],
+    "source": "authoritative compute ledger fixed by sha256; local paths intentionally omitted"
+  },
+  "compute_log_sha256": "6a496b4dfc9c3d8b11271ba54f6a956cf418338edd57835bbdb2ca80cc694848",
+  "projected_total_hours": 70.01439191449793,
+  "components": {
+    "alternative_recalibration": {
+      "hours": 1.5035884469166598,
+      "runs": 3,
+      "evidence": "EST proxy=base CAL"
+    }
+  },
+  "phase_budget_hours": 1.9,
+  "soft_limit_hours": 75.0,
+  "hard_limit_hours": 80.0,
+  "admission": {
+    "allowed": false,
+    "reasons": ["requires calibration-only execution seal"]
+  }
+}

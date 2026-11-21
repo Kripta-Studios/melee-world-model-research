@@ -1,0 +1,23 @@
+{
+ "batch": 1024,
+ "lr": 0.001,
+ "wd": 0.01,
+ "warmup_frac": 0.02,
+ "clip": 1.0,
+ "precision": "fp32",
+ "attn": "math",
+ "tf32": false,
+ "hist": 16,
+ "k": 4,
+ "enc_kind": "prereg16",
+ "regime": "mix",
+ "regime_p": 0.5,
+ "eval_regimes": "I_full,I_human",
+ "K": 8,
+ "val_every_frac": 0.1,
+ "anchor_stride": 4,
+ "_status": "alternativa experimental para comparar solo en validacion; no sustituye q.json ni la calibracion",
+ "arm": "q",
+ "label": "q_prereg16",
+ "max_steps": 48828
+}

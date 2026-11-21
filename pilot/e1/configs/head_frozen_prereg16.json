@@ -1,0 +1,22 @@
+{
+ "batch": 1024,
+ "lr": 0.001,
+ "wd": 0.01,
+ "warmup_frac": 0.02,
+ "clip": 1.0,
+ "precision": "fp32",
+ "attn": "math",
+ "tf32": false,
+ "hist": 16,
+ "k": 4,
+ "enc_kind": "prereg16",
+ "regime": "mix",
+ "regime_p": 0.5,
+ "eval_regimes": "I_full,I_human",
+ "K": 8,
+ "val_every_frac": 0.1,
+ "anchor_stride": 4,
+ "max_steps": 4883,
+ "freeze_encoder": true,
+ "_origen": "enmienda reducida pendiente de sello; usar con --arm bc|q|vhat, --init-encoder y --projectiles"
+}

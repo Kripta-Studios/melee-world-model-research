@@ -31,13 +31,15 @@ class TestReducedCampaignRunner(unittest.TestCase):
     def test_seal_is_required_and_every_hash_is_verified(self):
         with tempfile.TemporaryDirectory() as td:
             contract = os.path.join(td, "contract.json")
-            dump(contract, {"admission": {"allowed": True}})
+            with open(contract, "wb") as fh:
+                fh.write(b'{"admission":{"allowed":true}}\r\n')
             seal = os.path.join(td, "seal.json")
             dump(seal, {"schema": "E1-reduced-predictability-seal-v1", "status": "SEALED",
                         "git_commit": "abc", "code_sha256": "f" * 64,
                         "snapshot": {"sha256": "f" * 64},
                         "bindings": {k: "contract.json" for k in ("contract", "plan", "calibration", "runner")},
-                        "files": {"contract.json": sha(contract)}})
+                        "files": {"contract.json": hashlib.sha256(
+                            b'{"admission":{"allowed":true}}\n').hexdigest()}})
 
             verified = R.verify_seal(seal, td)
             self.assertEqual(verified["verified_commit"], "abc")
@@ -63,7 +65,7 @@ class TestReducedCampaignRunner(unittest.TestCase):
                 R.require_sealed_inputs(seal, arbitrary)
 
     def test_calibration_must_match_run_input_hashes(self):
-        run = self.run("q0", calibration="q")
+        run = self.run_spec("q0", calibration="q")
         run["input_hashes"] = {"cache_index": "a" * 64, "code": "b" * 64}
         plan = R.validate_plan({"campaign": "x", "cache_splits": ["train", "val"], "runs": [run]})
         R.validate_calibration_bindings(plan, {"rates": {"q": {"seconds_per_step": 1,
@@ -118,7 +120,7 @@ class TestReducedCampaignRunner(unittest.TestCase):
     def test_projection_over_75_stops_before_executor(self):
         plan = R.validate_plan({
             "campaign": "synthetic", "cache_splits": ["train", "val"],
-            "runs": [self.run("q0", steps=100, calibration="q")],
+            "runs": [self.run_spec("q0", steps=100, calibration="q")],
         })
         called = []
         decision = R.admission_decision(
@@ -133,7 +135,7 @@ class TestReducedCampaignRunner(unittest.TestCase):
         self.assertEqual(called, [])
 
     def test_calibration_only_gate_does_not_unlock_main_campaign(self):
-        cal_run = self.run("cal", steps=2_000, upper_seconds=1_000)
+        cal_run = self.run_spec("cal", steps=2_000, upper_seconds=1_000)
         cal_run["projected_seconds"] = 900
         cal = R.validate_plan({"campaign": "x", "phase_scope": "calibration_only",
                                "phase_budget_hours": 0.30, "cache_splits": ["train", "val"],
@@ -148,7 +150,7 @@ class TestReducedCampaignRunner(unittest.TestCase):
 
     def test_next_run_upper_bound_cannot_cross_hard_80(self):
         plan = R.validate_plan({"campaign": "synthetic", "cache_splits": ["train", "val"],
-                                "runs": [self.run("q0", upper_seconds=8 * 3600)]})
+                                "runs": [self.run_spec("q0", upper_seconds=8 * 3600)]})
         decision = R.admission_decision(
             plan, {}, {"observed_hours": 73.0, "other_planned_hours": 0,
                        "projected_total_hours": 73.1, "unquantified": [],
@@ -159,7 +161,7 @@ class TestReducedCampaignRunner(unittest.TestCase):
 
     def test_resume_skips_completed_run_and_dry_run_never_executes(self):
         plan = R.validate_plan({"campaign": "synthetic", "cache_splits": ["train", "val"],
-                                "runs": [self.run("q0"), self.run("q1")]})
+                                "runs": [self.run_spec("q0"), self.run_spec("q1")]})
         rows = [{"run_id": "q0", "attempt": 1, "status": "completed", "process_seconds": 2.0}]
         decision = R.admission_decision(
             plan, {}, {"observed_hours": 0, "other_planned_hours": 0,
@@ -180,7 +182,7 @@ class TestReducedCampaignRunner(unittest.TestCase):
                 "train_seconds": 10.0, "vram_peak_alloc_mb": 222,
                 "peak_rss_mb": 333,
             })
-            row = R.completed_receipt(self.run("q0"), td, attempt=2,
+            row = R.completed_receipt(self.run_spec("q0"), td, attempt=2,
                                       started_utc="2026-01-01T00:00:00Z",
                                       ended_utc="2026-01-01T00:00:13Z")
             self.assertEqual(row["samples"], 5_000_192)
@@ -190,21 +192,21 @@ class TestReducedCampaignRunner(unittest.TestCase):
             self.assertEqual(len(row["timing_sha256"]), 64)
 
     def test_plan_rejects_test_access_wrong_stride_and_shell_commands(self):
-        bad = self.run("q0")
+        bad = self.run_spec("q0")
         bad["command"] += ["--allow-test"]
         with self.assertRaisesRegex(R.PlanError, "test"):
             R.validate_plan({"campaign": "x", "cache_splits": ["train", "val"], "runs": [bad]})
-        bad = self.run("q0")
+        bad = self.run_spec("q0")
         bad["command"][bad["command"].index("--anchor-stride") + 1] = "8"
         with self.assertRaisesRegex(R.PlanError, "stride"):
             R.validate_plan({"campaign": "x", "cache_splits": ["train", "val"], "runs": [bad]})
-        bad = self.run("q0")
+        bad = self.run_spec("q0")
         bad["command"] = "python pilot/e1/train.py && echo unsafe"
         with self.assertRaisesRegex(R.PlanError, "argv"):
             R.validate_plan({"campaign": "x", "cache_splits": ["train", "val"], "runs": [bad]})
 
     @staticmethod
-    def run(run_id, steps=4_883, calibration=None, upper_seconds=60.0):
+    def run_spec(run_id, steps=4_883, calibration=None, upper_seconds=60.0):
         row = {
             "id": run_id, "arm": "q", "architecture": "prereg", "seed": 0,
             "phase": "paired", "steps": steps, "batch": 1_024,

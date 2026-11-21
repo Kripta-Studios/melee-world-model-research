@@ -17,6 +17,7 @@ from pathlib import Path
 
 SOFT_LIMIT_HOURS = 75.0
 HARD_LIMIT_HOURS = 80.0
+SEALED_TEXT_SUFFIXES = {".py", ".json", ".jsonl", ".md", ".txt", ".csv", ".toml", ".yaml", ".yml", ".sh"}
 
 
 class GateError(RuntimeError):
@@ -33,6 +34,15 @@ def sha256(path):
         for chunk in iter(lambda: fh.read(1024 * 1024), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def sealed_sha256(path):
+    """Hash de los bytes LF canónicos usados por execution_seal en Windows/Linux."""
+    if Path(path).suffix.lower() in SEALED_TEXT_SUFFIXES or Path(path).name == ".gitattributes":
+        with open(path, "rb") as fh:
+            data = fh.read().decode("utf-8").replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
+        return hashlib.sha256(data).hexdigest()
+    return sha256(path)
 
 
 def load(path):
@@ -70,7 +80,7 @@ def verify_seal(seal_path, root):
             raise GateError("invalid sealed path/hash")
         if not os.path.isfile(target):
             raise GateError(f"sealed file missing: {rel}")
-        if sha256(target).lower() != expected:
+        if sealed_sha256(target).lower() != expected:
             raise GateError(f"hash mismatch for sealed file: {rel}")
     seal["verified_commit"] = commit
     seal["verified_files"] = [os.path.abspath(os.path.join(root, row["path"])) for row in files]
@@ -262,7 +272,7 @@ def admission_decision(plan, calibration, contract, rows):
     # Only add processes not already included in the authoritative sealed baseline.
     new_rows = [r for r in rows if str(r.get("run_dir", "")).replace("\\", "/").lower() not in baseline_dirs]
     actual_new = sum(float(r.get("process_seconds") or 0) for r in new_rows
-                     if r.get("status") in ("completed", "failed", "hard_stopped")) / 3600
+                     if r.get("status") in ("completed", "failed", "hard_stopped", "phase_stopped")) / 3600
     completed = {r.get("run_id") for r in rows if r.get("status") == "completed"}
     pending = [r for r in plan["runs"] if r["id"] not in completed]
     estimates = [projected_seconds(r, calibration) for r in pending]
@@ -304,6 +314,11 @@ def admission_decision(plan, calibration, contract, rows):
         elif phase_used_seconds + (float(pending[0].get("upper_seconds", 0)) if pending else 0) > float(phase_stop):
             allowed = False
             reasons.append("next profiling run could cross phase time stop")
+        projected_cost = ((phase_used_seconds + sum(float(r.get("upper_seconds", 0)) for r in pending))
+                          / 3600 * float(hourly or 0))
+        if max_cost and projected_cost > float(max_cost):
+            allowed = False
+            reasons.append("projected profiling cost exceeds authorized cost stop")
     if forecast > soft:
         allowed = False
         reasons.append(f"forecast total {forecast:.6f} h exceeds soft limit 75 h")
@@ -397,11 +412,11 @@ def _launch_one(run, decision, cwd, started_utc):
     before = {str(p) for p in Path(root).glob("*")} if root and os.path.isdir(root) else set()
     started = time.monotonic()
     proc = subprocess.Popen(run["command"], cwd=cwd, shell=False)
-    hard_stopped = False
+    stop_reason = None
     while proc.poll() is None:
         elapsed_h = (time.monotonic() - started) / 3600
         if decision["observed_hours"] + elapsed_h >= decision["hard_limit_hours"]:
-            hard_stopped = True
+            stop_reason = "hard_cap"
             proc.terminate()
             try:
                 proc.wait(timeout=30)
@@ -409,7 +424,7 @@ def _launch_one(run, decision, cwd, started_utc):
                 proc.kill()
         elif (decision.get("phase_remaining_seconds") is not None
               and time.monotonic() - started >= decision["phase_remaining_seconds"]):
-            hard_stopped = True
+            stop_reason = "phase_cap"
             proc.terminate()
             try:
                 proc.wait(timeout=30)
@@ -417,7 +432,7 @@ def _launch_one(run, decision, cwd, started_utc):
                 proc.kill()
         else:
             time.sleep(2)
-    return proc.returncode, hard_stopped, started_utc, now_utc(), started, before
+    return proc.returncode, stop_reason, started_utc, now_utc(), started, before
 
 
 def build_parser():
@@ -464,9 +479,9 @@ def main(argv=None):
                 "command": run["command"], "start_utc": start_utc, "status": "starting",
                 "process_seconds": None, "preflight_receipt_sha256": preflight_sha256}
     write_atomic(args.ledger, rows + [starting], jsonl=True)
-    code, stopped, start_utc, end_utc, started, before = _launch_one(
+    code, stop_reason, start_utc, end_utc, started, before = _launch_one(
         run, decision, args.seal_root, start_utc)
-    if code == 0 and not stopped:
+    if code == 0 and not stop_reason:
         receipt = completed_receipt(run, _new_run_dir(run, before), attempt, start_utc, end_utc)
     else:
         receipt = {"campaign": plan["campaign"], "run_id": run["id"], "attempt": attempt,
@@ -474,7 +489,8 @@ def main(argv=None):
                    "command": run["command"], "start_utc": start_utc, "end_utc": end_utc,
                    "preflight_receipt_sha256": preflight_sha256,
                    "process_seconds": time.monotonic() - started,
-                   "status": "hard_stopped" if stopped else "failed", "exit_code": code,
+                   "status": ({"hard_cap": "hard_stopped", "phase_cap": "phase_stopped"}.get(stop_reason)
+                              if stop_reason else "failed"), "stop_reason": stop_reason, "exit_code": code,
                    "samples": None, "last_batch_size": None,
                    "note": "partial progress not inferred; train.py has no checkpoint-resume CLI"}
     write_atomic(args.ledger, rows + [receipt], jsonl=True)

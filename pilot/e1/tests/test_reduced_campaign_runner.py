@@ -8,6 +8,7 @@ import sys
 import tempfile
 import unittest
 import datetime as dt
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
@@ -28,6 +29,16 @@ def sha(path):
 
 
 class TestReducedCampaignRunner(unittest.TestCase):
+    def test_no_git_checkout_binds_snapshot_via_snapshot_identity_not_files_list(self):
+        with tempfile.TemporaryDirectory() as td:
+            snapshot = os.path.join(td, "campaign_snapshot.tar")
+            with open(snapshot, "wb") as fh:
+                fh.write(b"sealed snapshot bytes")
+            seal = {"verified_files": [], "snapshot": {
+                "path": "campaign_snapshot.tar", "sha256": sha(snapshot),
+                "manifest_sha256": "a" * 64}}
+            self.assertEqual(R.verify_checkout(seal, td), "sealed_snapshot")
+
     def test_seal_is_required_and_every_hash_is_verified(self):
         with tempfile.TemporaryDirectory() as td:
             contract = os.path.join(td, "contract.json")
@@ -88,6 +99,23 @@ class TestReducedCampaignRunner(unittest.TestCase):
             with self.assertRaisesRegex(R.GateError, "did not pass"):
                 R.authorize_execution_profile(
                     plan, {"authorized_execution_profiles": ["runpod-linux-e1-v1"]})
+
+    def test_runpod_profiling_rejects_expensive_offer_or_missing_authority(self):
+        with tempfile.TemporaryDirectory() as td:
+            receipt = os.path.join(td, "preflight.json")
+            dump(receipt, {"status": "PASS", "execution_profile": "runpod-linux-e1-v1",
+                           "gpu": "NVIDIA GeForce RTX 4090", "torch": "2.9.1+cu128",
+                           "generated_utc": dt.datetime.now(dt.timezone.utc).isoformat()})
+            plan = {"execution_profile": "runpod-linux-e1-v1", "phase_scope": "runpod_profiling",
+                    "preflight_receipt": receipt, "expected_gpu": "NVIDIA GeForce RTX 4090",
+                    "expected_torch": "2.9.1+cu128", "usd_per_hour": 1.0}
+            seal = {"authorized_execution_profiles": ["runpod-linux-e1-v1"]}
+            with mock.patch.dict(os.environ, {}, clear=True), self.assertRaisesRegex(R.GateError, "AUTHORIZED"):
+                R.authorize_execution_profile(plan, seal)
+            env = {"RUNPOD_AUTHORIZED": "YES", "RUNPOD_AUTHORIZED_BY": "user",
+                   "RUNPOD_NETWORK_VOLUME_ID": "volume", "RUNPOD_ACTUAL_USD_PER_HOUR": "1.01"}
+            with mock.patch.dict(os.environ, env, clear=True), self.assertRaisesRegex(R.GateError, "exceeds"):
+                R.authorize_execution_profile(plan, seal)
 
     def test_generator_defines_full_slim_inventory_without_host_paths(self):
         configs = {p: "a" * 64 for v in G.FAMILIES.values() for p in v[1:]}

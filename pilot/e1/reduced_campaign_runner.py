@@ -118,7 +118,8 @@ def verify_checkout(seal, root):
                 or len(str(snapshot.get("manifest_sha256", ""))) != 64):
             raise GateError("no git checkout and no sealed snapshot identity")
         target = os.path.abspath(os.path.join(root, snap_path))
-        require_sealed_inputs(seal, target)
+        if os.path.commonpath([os.path.abspath(root), target]) != os.path.abspath(root):
+            raise GateError("sealed snapshot path escapes checkout root")
         if sha256(target) != snapshot["sha256"]:
             raise GateError("snapshot hash differs from sealed snapshot identity")
         return "sealed_snapshot"

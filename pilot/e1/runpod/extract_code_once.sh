@@ -19,6 +19,9 @@ ARCHIVE="$SNAPSHOT_DIR/campaign_snapshot.tar"; MANIFEST="$SNAPSHOT_DIR/manifest.
   --archive "$ARCHIVE" --manifest "$MANIFEST" >/dev/null
 SHA=$(sha256sum "$ARCHIVE" | awk '{print $1}'); MARKER="$DEST/.campaign-snapshot.sha256"
 if [[ -f $MARKER && $(<"$MARKER") == "$SHA" ]]; then
+  [[ -f $DEST/campaign_snapshot.tar ]] || die "restored checkout lacks runner snapshot identity"
+  [[ $(sha256sum "$DEST/campaign_snapshot.tar" | awk '{print $1}') == "$SHA" ]] ||
+    die "runner snapshot identity changed"
   "$PYTHON_BIN" -X utf8 "$DEST/pilot/e1/train.py" --help >/dev/null
   echo "REUSED: code snapshot already restored and import-checked"
   exit 0
@@ -35,6 +38,11 @@ tar -xf "$ARCHIVE" -C "$TMP"
   --root "$TMP" --manifest "$MANIFEST" --archive "$ARCHIVE" \
   --execution-profile "$RUNPOD_EXECUTION_PROFILE" --phase runpod_profiling >/dev/null
 "$PYTHON_BIN" -X utf8 "$TMP/pilot/e1/train.py" --help >/dev/null
+# The runner's no-.git checkout guard resolves seal.snapshot.path relative to
+# --seal-root. Preserve the already verified archive as that immutable identity.
+cp -- "$ARCHIVE" "$TMP/campaign_snapshot.tar"
+[[ $(sha256sum "$TMP/campaign_snapshot.tar" | awk '{print $1}') == "$SHA" ]] ||
+  die "copied runner snapshot identity changed"
 printf '%s\n' "$SHA" > "$TMP/.campaign-snapshot.sha256"
 mv -- "$TMP" "$DEST"
 trap - EXIT

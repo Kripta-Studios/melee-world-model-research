@@ -16,18 +16,18 @@ echo "entrypoint mode=$MODE utc=$(date -u +%Y-%m-%dT%H:%M:%SZ) log=$LOG"
 case "$MODE" in
   preflight)
     bash "$BOOT/extract_code_once.sh" --seal "$SEAL" --execute
-    bash "$BOOT/extract_once.sh" --bundle "$BUNDLE" --seal "$SEAL" --execute
+    bash /workspace/src/melee-world-model-research/pilot/e1/runpod/extract_once.sh --bundle "$BUNDLE" --seal "$SEAL" --execute
     exec bash /workspace/src/melee-world-model-research/pilot/e1/runpod/preflight.sh --bundle "$BUNDLE" --seal "$SEAL" --write-receipt
     ;;
   smoke)
     bash "$BOOT/extract_code_once.sh" --seal "$SEAL" --execute
-    bash "$BOOT/extract_once.sh" --bundle "$BUNDLE" --seal "$SEAL" --execute
+    bash /workspace/src/melee-world-model-research/pilot/e1/runpod/extract_once.sh --bundle "$BUNDLE" --seal "$SEAL" --execute
     bash /workspace/src/melee-world-model-research/pilot/e1/runpod/preflight.sh --bundle "$BUNDLE" --seal "$SEAL" --write-receipt
     exec bash /workspace/src/melee-world-model-research/pilot/e1/runpod/calibration_smoke.sh --seal "$SEAL" --execute
     ;;
   profile)
     bash "$BOOT/extract_code_once.sh" --seal "$SEAL" --execute
-    bash "$BOOT/extract_once.sh" --bundle "$BUNDLE" --seal "$SEAL" --execute
+    bash /workspace/src/melee-world-model-research/pilot/e1/runpod/extract_once.sh --bundle "$BUNDLE" --seal "$SEAL" --execute
     REPO=/workspace/src/melee-world-model-research
     PREFLIGHT="$REPO/pilot/e1/runpod/preflight.sh"
     SMOKE="$REPO/pilot/e1/runpod/calibration_smoke.sh"

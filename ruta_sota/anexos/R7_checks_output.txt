@@ -1,0 +1,178 @@
+
+====================================================================================================
+1. Recalculo de las estimaciones EST de RUTA_SOTA_TRABAJO.md
+====================================================================================================
+result.json: total=246.850s  core(6 ckpt)=29.969s  present_q(bloque)=214.307s  present_q(suma 2 ckpt)=213.800s  resto (carga cache, inventario, bootstrap)=2.573s
+fraccion de present_q W0-S-AR en el total: 0.8682
+EST 57 min: 246.850 * 333/24 = 3425.0 s = 57.08 min; x5 semillas = 4.757 h
+  subconjunto solo q base                             :   2.868 s/24 partidas ->    39.8 s/semilla en 333 -> x5 =   3.32 min
+  subconjunto q base + W1-L base                      :   6.543 s/24 partidas ->    90.8 s/semilla en 333 -> x5 =   7.57 min
+  subconjunto q base + W1-L base + W0-AR base oracle  :  14.377 s/24 partidas ->   199.5 s/semilla en 333 -> x5 =  16.62 min
+forwards W0+q por ancla con variantes por defecto (2 regimenes): 1487.9 (W0 912.0, q 575.9)
+  derivacion: por regimen, sim 3 var x 32 pasos = 96; asim 2 var x 2 persp x 18 = 72; present_q 2 x K8 x 18 = 288 -> 456 W0 y 288 q; x2 regimenes = 912 W0 y 576 q
+  ritmo 4090 sonda W0 base (eval_batch 256): 164,828 forwards/s; ritmo local present_q (batch 64): 13,984 y 15,524 forwards/s; cociente ~11.2x
+proyeccion anterior de validacion (125 runs, 805.808 anclas): 35.603 h; W0 main 23.953 h
+
+q base 4090 a 50M muestras = 48,828.1 pasos de 1.024
+  formula del contrato total/2000*pasos: 45.064/2000*48,828.1 = 1100.2 s = 18.34 min; x5 = 1.528 h
+  fijo+variable: (45.064-37.588) + 37.588/2000*pasos = 925.2 s = 15.42 min; x5 = 1.285 h
+  banda por throughput de bloque p10/p90 (52,008-59,113 muestras/s): 14.10-16.02 min de entrenamiento puro por run
+  q base local 5070 Ti (cal01_q_provisional): 337.7/2000*pasos = 2.290 h/run; x5 = 11.45 h
+  coste 5 semillas a 0.89 USD/h (formula contrato): 1.36 USD
+  coste 5 semillas a 0.34 USD/h (formula contrato): 0.52 USD
+W1-L base 4090 a 50M: 56.8 min/run; x5 = 4.736 h; 4.22 USD a 0,89
+humo local (e1_smoke, batch 1024, 300 pasos, stride 25): w0s_direct train 63.3s, q train 28.0s -> cociente 2.26
+  EST predictor directo 4090 a 50M (cociente x paso de q): 34.7 min/run; x5 = 2.89 h; 2.58 USD (INFERIDO: maquina, cache y batch distintos)
+
+aceleracion 4090/portatil: min 6.58x max 13.54x; q base 8.42x
+precio observado: 0.89 USD/h; coste total pod [0.525918306, 0.554596083]
+segundos de pod hasta profile.PASS: 1659.31; suma total_seconds 6 CAL = 1007.1; suma smoke = 76.9
+proyeccion 125 runs: 5.458 + 15.615 + 35.603 + 8 = 64.677 h ; prudente 77.535 h
+reproyeccion local tras recalibrar: 70.5575 h
+
+====================================================================================================
+2. Fisher exacto 0/48 frente a k/48 y potencia de 400 partidas por brazo
+====================================================================================================
+  3/48 frente a 0/48: p bilateral = 0.24211
+  4/48 frente a 0/48: p bilateral = 0.11715
+  5/48 frente a 0/48: p bilateral = 0.05603
+  6/48 frente a 0/48: p bilateral = 0.02647
+  7/48 frente a 0/48: p bilateral = 0.01235
+  8/48 frente a 0/48: p bilateral = 0.00569
+  9/48 frente a 0/48: p bilateral = 0.00259
+  36/48 frente a 42/48: p bilateral = 0.1902
+  38/48 frente a 42/48: p bilateral = 0.4121
+  40/48 frente a 42/48: p bilateral = 0.7735
+  n por brazo para 10 pp con p=0,5, alfa 0,05 bilateral, potencia 0,8: 392.4
+  semiamplitud IC95 de una diferencia de proporciones con 48 por brazo y p=0,5: 0.200; con 400: 0.069
+
+====================================================================================================
+3. Muestreo de anclas por partida: tabla mecanica (per_game_reliability.csv, solo val)
+====================================================================================================
+partidas val: 333
+frames por partida (estimados de denominador h=4 + 4): min 2567 mediana 9632 max 15981 suma 3,238,388
+anclas contrato ceil((n-47)/4): suma 805,808 (evidencia: 805.808), min 630, fraccion que representan 256 anclas por partida: 0.1058
+partidas con menos de 256 anclas a paso 4: 0; con menos de 256 frames candidatos: 0
+
+h=7 umbral 0.95: todos los frames -> cobertura 0.1586 IC95 [0.1562,0.1608] riesgo 0.0148 IC95 [0.0142,0.0154]
+  cobertura por partida: media simple 0.1592, sd entre partidas 0.0207
+  m=   64/puerto: cobertura IC95 [0.1550,0.1635] semiamp 0.0042 | riesgo IC95 [0.0122,0.0182] semiamp 0.0030 | cobertura peso igual semiamp 0.0042 | anclas-puerto seleccionadas esperadas 6,758, errores esperados 100
+  m=  128/puerto: cobertura IC95 [0.1560,0.1623] semiamp 0.0032 | riesgo IC95 [0.0130,0.0173] semiamp 0.0022 | cobertura peso igual semiamp 0.0032 | anclas-puerto seleccionadas esperadas 13,517, errores esperados 200
+  m=  256/puerto: cobertura IC95 [0.1564,0.1620] semiamp 0.0028 | riesgo IC95 [0.0135,0.0167] semiamp 0.0016 | cobertura peso igual semiamp 0.0028 | anclas-puerto seleccionadas esperadas 27,033, errores esperados 400
+  m=  512/puerto: cobertura IC95 [0.1567,0.1618] semiamp 0.0025 | riesgo IC95 [0.0139,0.0163] semiamp 0.0012 | cobertura peso igual semiamp 0.0025 | anclas-puerto seleccionadas esperadas 54,067, errores esperados 800
+  m= 1024/puerto: cobertura IC95 [0.1569,0.1616] semiamp 0.0023 | riesgo IC95 [0.0142,0.0160] semiamp 0.0009 | cobertura peso igual semiamp 0.0023 | anclas-puerto seleccionadas esperadas 108,133, errores esperados 1,601
+
+h=13 umbral 0.95: todos los frames -> cobertura 0.0846 IC95 [0.0830,0.0863] riesgo 0.0133 IC95 [0.0126,0.0141]
+  cobertura por partida: media simple 0.0850, sd entre partidas 0.0146
+  m=   64/puerto: cobertura IC95 [0.0819,0.0880] semiamp 0.0030 | riesgo IC95 [0.0098,0.0174] semiamp 0.0038 | cobertura peso igual semiamp 0.0030 | anclas-puerto seleccionadas esperadas 3,608, errores esperados 48
+  m=  128/puerto: cobertura IC95 [0.0825,0.0875] semiamp 0.0025 | riesgo IC95 [0.0109,0.0164] semiamp 0.0027 | cobertura peso igual semiamp 0.0025 | anclas-puerto seleccionadas esperadas 7,215, errores esperados 96
+  m=  256/puerto: cobertura IC95 [0.0829,0.0871] semiamp 0.0021 | riesgo IC95 [0.0115,0.0156] semiamp 0.0020 | cobertura peso igual semiamp 0.0021 | anclas-puerto seleccionadas esperadas 14,431, errores esperados 192
+  m=  512/puerto: cobertura IC95 [0.0831,0.0868] semiamp 0.0018 | riesgo IC95 [0.0120,0.0151] semiamp 0.0015 | cobertura peso igual semiamp 0.0018 | anclas-puerto seleccionadas esperadas 28,861, errores esperados 384
+  m= 1024/puerto: cobertura IC95 [0.0833,0.0866] semiamp 0.0017 | riesgo IC95 [0.0123,0.0147] semiamp 0.0012 | cobertura peso igual semiamp 0.0017 | anclas-puerto seleccionadas esperadas 57,723, errores esperados 768
+
+h=7 umbral 0.99: todos los frames -> cobertura 0.0863 IC95 [0.0845,0.0880] riesgo 0.0013 IC95 [0.0011,0.0015]
+  cobertura por partida: media simple 0.0868, sd entre partidas 0.0163
+  m=   64/puerto: cobertura IC95 [0.0835,0.0900] semiamp 0.0032 | riesgo IC95 [0.0003,0.0027] semiamp 0.0012 | cobertura peso igual semiamp 0.0032 | anclas-puerto seleccionadas esperadas 3,678, errores esperados 5
+  m=  128/puerto: cobertura IC95 [0.0843,0.0893] semiamp 0.0025 | riesgo IC95 [0.0006,0.0023] semiamp 0.0009 | cobertura peso igual semiamp 0.0025 | anclas-puerto seleccionadas esperadas 7,356, errores esperados 10
+  m=  256/puerto: cobertura IC95 [0.0847,0.0890] semiamp 0.0022 | riesgo IC95 [0.0008,0.0020] semiamp 0.0006 | cobertura peso igual semiamp 0.0022 | anclas-puerto seleccionadas esperadas 14,713, errores esperados 19
+  m=  512/puerto: cobertura IC95 [0.0848,0.0888] semiamp 0.0020 | riesgo IC95 [0.0009,0.0019] semiamp 0.0005 | cobertura peso igual semiamp 0.0020 | anclas-puerto seleccionadas esperadas 29,425, errores esperados 39
+  m= 1024/puerto: cobertura IC95 [0.0849,0.0887] semiamp 0.0019 | riesgo IC95 [0.0011,0.0018] semiamp 0.0004 | cobertura peso igual semiamp 0.0019 | anclas-puerto seleccionadas esperadas 58,850, errores esperados 77
+
+====================================================================================================
+4. Varianza entre partidas en la evaluacion exploratoria (24 partidas, 256 anclas)
+====================================================================================================
+q/prereg_base/controller_nll/I_full                  G=24 media 3.7001 sd_partida 0.4270 semiamp IC95 G=24 0.1708 -> G=333 0.0459
+w0s_ar/prereg_base/action_error/oracle_u             G=24 media 0.2252 sd_partida 0.0319 semiamp IC95 G=24 0.0128 -> G=333 0.0034 | var obs 1.02e-03, binomial dentro 4.05e-04 (40%); semiamp G=333 si m=256: 0.0034, m=1024: 0.0029, m=anclas de contrato (media 2.420): 0.0028
+w0s_ar/prereg_base/action_error/present_q_mix        G=24 media 0.4130 sd_partida 0.0264 semiamp IC95 G=24 0.0105 -> G=333 0.0028 | var obs 6.95e-04, binomial dentro 2.82e-04 (41%); semiamp G=333 si m=256: 0.0028, m=1024: 0.0024, m=anclas de contrato (media 2.420): 0.0023
+w0s_ar/prereg_base/action_nll/oracle_u               G=24 media 0.9410 sd_partida 0.1390 semiamp IC95 G=24 0.0556 -> G=333 0.0149
+w0s_ar/prereg_base/action_nll/present_q_mix          G=24 media 1.7533 sd_partida 0.1094 semiamp IC95 G=24 0.0438 -> G=333 0.0117
+w1l/prereg_base/action_error/oracle_u                G=24 media 0.8489 sd_partida 0.0312 semiamp IC95 G=24 0.0125 -> G=333 0.0034 | var obs 9.76e-04, binomial dentro 2.95e-04 (30%); semiamp G=333 si m=256: 0.0034, m=1024: 0.0030, m=anclas de contrato (media 2.420): 0.0029
+w1l/prereg_base/action_nll/oracle_u                  G=24 media 3.5708 sd_partida 0.1384 semiamp IC95 G=24 0.0554 -> G=333 0.0149
+
+deltas emparejados (prereg16_items - base), sd entre partidas y semiamplitud proyectada:
+  q/controller_nll/I_full                  media +0.01446 sd 0.01692 semiamp G=24 0.00677 -> G=333 0.00182; MDE 80% G=333 0.00260
+  w0s_ar/action_error/oracle_u             media +0.00435 sd 0.01703 semiamp G=24 0.00681 -> G=333 0.00183; MDE 80% G=333 0.00261
+  w0s_ar/action_error/present_q_mix        media +0.00151 sd 0.01395 semiamp G=24 0.00558 -> G=333 0.00150; MDE 80% G=333 0.00214
+  w0s_ar/action_nll/oracle_u               media +0.02491 sd 0.08419 semiamp G=24 0.03368 -> G=333 0.00904; MDE 80% G=333 0.01292
+  w0s_ar/action_nll/present_q_mix          media +0.00276 sd 0.06335 semiamp G=24 0.02534 -> G=333 0.00680; MDE 80% G=333 0.00972
+  w1l/action_error/oracle_u                media +0.01440 sd 0.01823 semiamp G=24 0.00730 -> G=333 0.00196; MDE 80% G=333 0.00280
+  w1l/action_nll/oracle_u                  media +0.02656 sd 0.07096 semiamp G=24 0.02839 -> G=333 0.00762; MDE 80% G=333 0.01089
+
+====================================================================================================
+5. Proyeccion de horas y coste de la fase 1 (4090) y aritmetica de partidas (fases 2, 3 y 5)
+====================================================================================================
+sobrecoste de sesion de pod: arranque/datos 0.160 h + cola hasta EXITED 0.130-0.162 h (incluye microperfil) -> se usa 0.322 h por sesion
+
+PUNTUAL
+  q 5 semillas x 50M                                                   1.528 h
+  q curva 10% y 30% (pasos proporcionales a datos), 5 semillas         0.611 h
+  perfil 2.000 pasos del predictor directo                             0.026 h
+  predictor directo 5 semillas x 50M                                   2.895 h
+  evaluacion q + directo variante una pasada (333 x 256)               0.100 h
+  una sesion de pod                                                    0.322 h
+  TOTAL sin W1-L                                                       5.482 h  ->   4.88 USD a 0,89 |   1.86 USD a 0,34
+  W1-L condicional 5 semillas                                          4.736 h  ->   4.22 USD a 0,89
+  TOTAL con W1-L                                                      10.218 h  ->   9.09 USD a 0,89 |   3.47 USD a 0,34
+
+PRUDENTE
+  q 5 semillas x 50M                                                   1.912 h
+  q curva 10% y 30% (mismos pasos que 100%), 5 semillas                3.823 h
+  perfil 2.000 pasos del predictor directo                             0.026 h
+  predictor directo 5 semillas x 50M, coste x2                         7.243 h
+  un reintento tecnico de un run del directo (x2)                      1.449 h
+  evaluacion directo en lazo cerrado D pasos (5 ckpt x 215 s)          0.374 h
+  tres sesiones de pod                                                 0.966 h
+  TOTAL sin W1-L                                                      15.791 h  ->  14.05 USD a 0,89 |   5.37 USD a 0,34
+  W1-L condicional 5 semillas                                          5.925 h  ->   5.27 USD a 0,89
+  TOTAL con W1-L                                                      21.717 h  ->  19.33 USD a 0,89 |   7.38 USD a 0,34
+
+alternativa local (5070 Ti): q 5 semillas 11.45 h; curva 10/30 4.58 h; directo 24.4-39.2 h (x8,42-x13,54); W1-L 57.7 h (x12,19)
+  evaluacion por checkpoint, una pasada: 2 persp x (1 q + 8 directo): 1.53 M forwards -> local 1.7-4.3 min, 4090 ~0.2 min
+  evaluacion por checkpoint, lazo cerrado 13 pasos: 2 x 8 x 13 x (q+directo): 35.46 M forwards -> local 39.4-98.5 min, 4090 ~3.6 min
+
+longitud de partida proxy (corpus val humano): 9,725 frames; tope de reglas 8 min = 28,800 frames
+cribado fase 3: brazos b (3) x D (5) x rivales (3) x 48 = 2160; a, a' x 5 x 3 x 48 + d 3 x 48 = 1584; total 3744 partidas = 36.4 M frames
+  a 650 frames/s (farm del autor, E29): sin multiplicador K 15.6 h; con K=8 evaluaciones de politica en los brazos b 78.4 h
+  a 3700 frames/s (farm del autor, E29): sin multiplicador K 2.7 h; con K=8 evaluaciones de politica en los brazos b 13.8 h
+  rollouts del simulador exacto en b-exacto (K=8, sum D=42, 17.500 frames/s de un nucleo): 7.5 h-nucleo
+  HIP de DECISION (30-60 h-nucleo por 2.000 partidas): 56-112 h-nucleo
+  Dolphin tiempo real, arranque 5s: 2.78 min/partida (proxy) y 8.08 (tope); fase 5 600 partidas 27.8 h serie, 7.0 h con 4 en paralelo; tope 80.8 h serie
+  Dolphin tiempo real, arranque 20s: 3.03 min/partida (proxy) y 8.33 (tope); fase 5 600 partidas 30.3 h serie, 7.6 h con 4 en paralelo; tope 83.3 h serie
+  confirmacion por celda (400 b + 400 a'): 40.5 h Dolphin en serie con arranque 20 s; farm 15.0-2.6 h
+  fase 4 (E32 del autor: 25,5 h por 1.000 pasos PPO) a 0,89 USD/h si una 4090 igualase ese ritmo: 1 run 22.7 USD; 3 runs 68.1 USD
+almacenamiento: volumen de red >=50 GB a 0,07 USD/GB-mes = 3.50 USD/mes (tarifa web 2026-11-22)
+
+====================================================================================================
+6. Segunda pasada: A0, A1, E3 con los tamanos de 05, fase 5 con RC-5 y conciliacion con 06
+====================================================================================================
+longitud de partida entre bots (E31: 3.418.227 frames / 512 partidas) = 6,676; humana val = 9,725
+A0: 2016 partidas (1344 contra Phillip, 672 contra Faynt-Expert)
+  formula R10: 2.016 x 10.000 / 1.000 = 5.60 h
+  L bots      6,676: 0.87-4.03 h de pared
+  L humana    9,725: 1.27-5.87 h de pared
+  L tope     28,800: 3.75-17.39 h de pared
+A1: 1152 partidas (864 contra Phillip, 288 contra Faynt-Expert)
+  L bots  : juego 0.52-2.55 h; rollouts persist 0.15 h-nucleo; imitacion K=4 (politica+simulador) 2.40 h; total 3.06-5.10 h
+  L humana: juego 0.75-3.71 h; rollouts persist 0.22 h-nucleo; imitacion K=4 (politica+simulador) 3.49 h; total 4.46-7.42 h
+  L tope  : juego 2.23-11.00 h; rollouts persist 0.64 h-nucleo; imitacion K=4 (politica+simulador) 10.34 h; total 13.22-21.98 h
+E3 cribado (05 §4): 3264 partidas; equivalentes con K=4 de Faynt en b-dir K4 y b-exacto: 6144
+E3 confirmacion (05 §7.1): 12480 partidas en dos D; equivalentes: 26880
+  L bots  : cribado 1.6-17.5 h; confirmacion 6.3-76.7 h  (raw a 3.700 fps - eq a 650 fps)
+  L humana: cribado 2.4-25.5 h; confirmacion 9.1-111.7 h  (raw a 3.700 fps - eq a 650 fps)
+  L tope  : cribado 7.1-75.6 h; confirmacion 27.0-330.8 h  (raw a 3.700 fps - eq a 650 fps)
+  rollouts b-exacto en el cribado (K=4, sum D=42, 39.300 fps): 0.76 h-nucleo (L bots)
+  Dolphin RT-slow L bots: a' 14.6 h, b-directo K=4 con Faynt CPU 8,1-11,5 ms 26.3-36.3 h (serie)
+  Dolphin RT-slow L humana: a' 20.2 h, b-directo K=4 con Faynt CPU 8,1-11,5 ms 37.2-51.9 h (serie)
+  fase 5 (400 partidas Dolphin tiempo real) L bots: 14.6 h serie, 3.6 h con 4 en paralelo
+  fase 5 (400 partidas Dolphin tiempo real) L humana: 20.2 h serie, 5.1 h con 4 en paralelo
+  fase 5 (400 partidas Dolphin tiempo real) L tope: 55.6 h serie, 13.9 h con 4 en paralelo
+
+06 §4.7 recalculado: F1Q 1.528, F1QC 1.834, F1P 8.678, perfiles 0.150, eval 2.500; subtotal 14.69; x1,251 = 18.38; +3 = 21.38 h
+R7 puntual (inventario de 06): F1Q 1.528, F1QC 1.834, perfil_P 0.026, perfil_q_route 0.013, F1P 2.895, eval 0.100, sesion 0.322 -> 6.72 h, 5.98 USD
+R7 prudente (inventario de 06): F1Q 1.912, F1QC 2.294, perfil_P 0.026, perfil_q_route 0.013, F1P 7.243, reintento 1.449, eval 0.374, sesiones 0.966 -> 14.27 h, 12.70 USD
+  sobrecoste de cabezas q_route x=0.15: 06 -> 22.01 h; R7 prudente -> 14.91 h
+  sobrecoste de cabezas q_route x=0.50: 06 -> 23.48 h; R7 prudente -> 16.38 h
+  sobrecoste de cabezas q_route x=1.00: 06 -> 25.58 h; R7 prudente -> 18.48 h
+  x que lleva 06 a su stop S1 de 22 h: 0.148
+
+Fin. Duracion observada en el portatil del proyecto: unos 40 s de CPU.

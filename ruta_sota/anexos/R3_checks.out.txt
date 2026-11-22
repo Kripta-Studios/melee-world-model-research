@@ -1,0 +1,24 @@
+== 1. Fisher exacto bilateral, n = 48 por celda
+  2/48 frente a 0/48: p = 0.49474
+  3/48 frente a 0/48: p = 0.24211
+  4/48 frente a 0/48: p = 0.11715
+  5/48 frente a 0/48: p = 0.05603
+  6/48 frente a 0/48: p = 0.02647
+  7/48 frente a 0/48: p = 0.01235
+  8/48 frente a 0/48: p = 0.00569
+  9/48 frente a 0/48: p = 0.00259
+  42/48 frente a 30/48: p = 0.0087
+  42/48 frente a 32/48: p = 0.0274
+  42/48 frente a 33/48: p = 0.0466
+  42/48 frente a 34/48: p = 0.0769
+  42/48 frente a 36/48: p = 0.1902
+== 2. Reglas de consumo de K hipótesis (ejemplo sintético, 3 acciones)
+  distribución exacta E_s[pi(a|s)] = [0.44, 0.25, 0.31]
+  K=1 muestreo_de_la_media -> [0.44, 0.251, 0.309]
+  K=4 muestreo_de_la_media -> [0.44, 0.249, 0.311]
+  K=8 muestreo_de_la_media -> [0.44, 0.25, 0.311]
+  K=1 media_argmax          -> [0.6, 0.0, 0.401]
+  K=4 media_argmax          -> [0.821, 0.0, 0.179]
+  K=8 media_argmax          -> [0.827, 0.0, 0.173]
+  K=4 log_media_argmax      -> [0.476, 0.345, 0.18]
+  K=8 log_media_argmax      -> [0.592, 0.233, 0.175]

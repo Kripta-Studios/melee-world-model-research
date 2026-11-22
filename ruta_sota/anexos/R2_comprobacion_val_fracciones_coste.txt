@@ -1,0 +1,21 @@
+{
+ "splits": {
+  "train": 2199,
+  "val": 333
+ },
+ "val": 333,
+ "val_A_bucket_lt_0_6515": 163,
+ "val_B": 170,
+ "inspected_cal_games_in_val": 24,
+ "inspected_in_A": 11,
+ "inspected_in_B": 13,
+ "train": 2199,
+ "train_frac10_games": 216,
+ "train_frac30_games": 613,
+ "train_frames_10": 2120781,
+ "train_frames_30": 5991770,
+ "train_frames_100": 21514870
+}
+q_50M_run_s 1100.2 h 0.306 min 18.3
+q_11runs_h 3.36 usd_0.89 2.99
+q_local_run_h(x8.42) 2.57 11runs_local_h 28.3

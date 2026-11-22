@@ -1,0 +1,73 @@
+R4 — salida resumida de consultas externas de solo lectura (2026-11-22). Sin datos propios enviados.
+
+## gh api repos/mateo19182/melee-llm/commits?sha=main&per_page=15
+ef8ff4ac180722a63bc623c90b3e0f57395bb0d6 2026-11-22T10:25:28Z Merge pull request #114 from mateo19182/t3/rl-delay-adaptive
+1fbcd124ba60cd7fc4ac9fb54c3a87fcb29254d8 2026-11-22T10:24:58Z Farm RL: adaptive delay ladder (--advance, --window)
+a36c1c376ba9fdb72e6ad12fe41d38110937d2df 2026-11-21T22:34:25Z Merge pull request #113 from mateo19182/fig-yoshi-rl
+c7b8b8bb0eefeb1c94541e65641756df8bdc75f2 2026-11-21T22:33:34Z Blog figure: Yoshi RL win rate (E32)
+e8dc8a4090b5c7c90b8b7c940b63e496018b27cb 2026-11-21T21:49:14Z Merge pull request #112 from mateo19182/t3/rl-delay
+234ee6e8f0f04971c315ceac38b4810e091ea27c 2026-11-21T21:48:39Z Farm RL with input delay: delay curriculum, own-pad input, evals at the run's delay
+f274f930508af32498912d4583ed6040c7d196b9 2026-11-21T11:50:11Z Merge pull request #111 from mateo19182/t3/yoshi-stomped   <- HEAD del clon local
+339b6a0baf82e8390eccf472b83ca647c876da2c 2026-11-21T11:49:54Z E32 results; Faynt under delay in the farm and on stomped
+191eb326b16e18cbc10799d1b54bf51ce0da518f 2026-11-19T14:33:52Z Merge pull request #110 (SEO)
+912602e64afee352cba935e776330495a58ec5cc 2026-11-19T12:38:39Z SEO basics
+7e179081c6cbab139d860c998b1452ad3dee047c 2026-11-19T11:21:38Z Merge pull request #109 from mateo19182/t3/yoshi-rl   <- SHA en ops/clone_inventory.txt
+
+## git -C sources/mateo19182__melee-llm rev-parse HEAD
+f274f930508af32498912d4583ed6040c7d196b9   (el inventario dice 7e179081...; el clon está 2 merges por delante)
+
+## git diff --stat 7e179081..f274f930 (local)
+docs/bots.md (+1), docs/experiments/E32-yoshi-rl.md (+96 -?), melee_llm/bots/bot_faynt.py (+24: own=1, controller_of, NEUTRAL),
+train/farm/faynt.py (+22: delay=N, own=1, cola queued), train/farm/run.py (doc de delay=N), train/meleebot/stomped.py, web/writeup.
+=> La demora impuesta (farm.faynt delay=N) y own=1 NO existen en 7e179081; aparecen en f274f930.
+
+## gh api repos/mateo19182/melee-llm/compare/f274f930...ef8ff4ac
+ahead_by 6. Ficheros: train/farm/rl.py (+91 -13), train/farm/rl_eval.py (+12 -5), writeup/make_figures.py (+50 -1),
+writeup/yoshi-rl-1-evals.jsonl (+84). Ningún cambio en melee_llm/bots/agent.py, melee_llm/sim/runner.py,
+melee_llm/bench/entrants.py, melee_llm/bots/bot_faynt.py, train/farm/faynt.py, train/farm/run.py ni docs/.
+rl.py: --delay N | STEP:N,... (currículo) | N1,N2,... con --advance W --window S (escalera); --own por defecto activo si hay demora;
+  Seats.pads [seat, max_delay+1, pad]; se pulsa pads[:, -1-delay]. "Actions keep the credit of the frame they were chosen on".
+rl_eval.py: --delay (por defecto la demora final de la ejecución); añade ",delay=N,own=1" al spec del aprendiz; filas con campo delay.
+docs/experiments en main: E30, E31, E32 (no hay E33).
+writeup/yoshi-rl-1-evals.jsonl @ ef8ff4ac: 84 filas agregadas (step, opponent, games=48, wins, margin, minutes 4.4-5.4); ninguna fila con demora.
+
+## Ramas / PR
+student 963f3dda98f3b10967d871659133110d53654476: ahead 8 / behind 29 respecto a main; ficheros: docs/experiments/E25-student.md,
+  docs/experiments/README.md, train/haltrain/{distill,farm,own,relabel,student}.py. No toca agent.py, sim/runner.py, entrants.py ni farm/.
+PR #99 "Small student of HAL: model, cached inference, speed (E25)": open, head student, updated 2026-11-18T15:28:25Z.
+PR #112, #113, #114: cerrados y fusionados 2026-11-21/22.
+
+## gh api repos/<r> (licencia SPDX y HEAD por defecto)
+mateo19182/melee-llm      NONE  head=ef8ff4ac180722a63bc623c90b3e0f57395bb0d6
+mateo19182/melee-brute    NONE  head=9662ec973b9e077ff7b0ff89d6db950f53c11653
+kyhavlov/melee-sim-light  NONE  head=eea7b5fbcd0243baf4c1956d52f3e1d0f536edc4
+erickfm/MIMIC             MIT   head=3691f534194f9c2ec52f131c8ab96e3d8674c3fa
+Na00s/Faynt-Tournament    MIT   head=d20961761814caf01f5db19c945d00ab757730ea
+vladfi1/slippi-ai         MIT   head=5ada33e90c6c87fe83a1fb2d1a8105a96fd7b05b
+
+## API de Hugging Face (metadatos, sin descargar pesos)
+frisson-labs/Faynt-10M-Arena  sha=96929127f522c3fe3fc4721bb6fd6f0236e06888 license:mit gated=False lastModified 2026-09-30
+frisson-labs/Faynt-10M-Expert sha=2314a8c675503f8325653b6dc407b8d4ef6d62c4 license:mit gated=False
+vladfi/phillip-models         sha=a5045c5347ec6788a0d6f0801cb8483b3e8d47ce license:mit gated=False 191 ficheros (188 .onnx + index-v1.json)
+erickfm/MIMIC                 sha=992200ab91bd402894b0e9d5183304c956aaa15d license:mit gated=False lastModified 2026-11-22
+Faynt-10M-Arena README.md L33: "**Offline use only.** Do not use or adapt Faynt for Slippi Online. [...] Use local matches and offline research environments."
+Faynt-10M-Arena LICENSE: texto MIT estándar, "Copyright (c) 2026 Frisson Labs", sin cláusula adicional.
+Faynt-10M-Arena ficheros: LICENSE, README.md, THIRD_PARTY_NOTICES.md, config.json, configuration_faynt.py, controller_codec.py,
+  faynt_native.py, model.safetensors, modeling_faynt.py, tensor_batch.py, checkpoint.pt, provenance.json, runtime_provenance.json, ...
+Búsqueda HF author=mateo19182: 0 modelos. (El checkpoint step-1000 de yoshi-rl-1 no está publicado en HF bajo ese autor.)
+
+phillip-models index-v1.json (campo delay, ratings.FOX tal como los publica el índice):
+fox_d18_ditto_v4     delay=18 RL size=21367974  FOX=3214
+fox_d18_vs_yoshi_v3  delay=18 RL size=21244928  FOX=2607
+fox_d21_ditto_v6.2   delay=21 RL size=89631659  FOX=3048
+fox_d24_ditto_v4     delay=24 RL size=21367988  FOX=2694
+fox_d21_v6.2         delay=21 RL size=89631918  FOX=2577
+gm                   delay=21 RL size=195786742 FOX=2428
+super-gm             delay=21 RL size=195786742 FOX=2460
+plat                 delay=21 RL size=195786742 FOX=1423
+silver               delay=21 RL size=195786811 FOX=528
+También existen: yoshi_d18_ditto.onnx, marth_d18_vs_yoshi_v3.onnx (rivales de E32).
+
+## Comprobación aritmética (a mano, sin ejecutar): Fisher exacto bilateral 8/48 frente a 0/48
+P(tabla observada) = C(48,8)·C(48,0)/C(96,8) = 377.348.994 / 1,32601e11 = 0,00285; por simetría bilateral p ≈ 0,0057 < 0,01.
+(El intento de ejecutarlo con py en esta máquina abortó por falta de memoria del proceso; no se reintentó.)

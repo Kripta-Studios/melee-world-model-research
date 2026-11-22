@@ -1,0 +1,80 @@
+R1 - Registro de consultas de solo lectura del panorama (2026-11-22, ~11:40-12:30 UTC)
+Herramientas: gh api (cuenta autenticada, solo GET), curl a la API pública de Hugging Face y a melee.m19182.dev.
+Ningún dato del proyecto se envió a servicios externos (User-Agent genérico).
+
+== mateo19182/melee-llm ==
+pushed_at 2026-11-22T10:25:30Z
+main = ef8ff4ac180722a63bc623c90b3e0f57395bb0d6 (2026-11-22T10:25:28Z, merge PR #114)
+compare f274f930508af32498912d4583ed6040c7d196b9...main: ahead_by 6
+  234ee6e8f0f04971c315ceac38b4810e091ea27c 2026-11-21T21:48:39Z Farm RL with input delay: delay curriculum, own-pad input, evals at the run's delay
+  e8dc8a4090b5c7c90b8b7c940b63e496018b27cb 2026-11-21T21:49:14Z Merge PR #112
+  c7b8b8bb0eefeb1c94541e65641756df8bdc75f2 2026-11-21T22:33:34Z Blog figure: Yoshi RL win rate (E32)
+  a36c1c376ba9fdb72e6ad12fe41d38110937d2df 2026-11-21T22:34:25Z Merge PR #113
+  1fbcd124ba60cd7fc4ac9fb54c3a87fcb29254d8 2026-11-22T10:24:58Z Farm RL: adaptive delay ladder (--advance, --window)
+  ef8ff4ac180722a63bc623c90b3e0f57395bb0d6 2026-11-22T10:25:28Z Merge PR #114
+  ficheros: train/farm/rl.py +91 -13; train/farm/rl_eval.py +12 -5; writeup/make_figures.py +50 -1; writeup/yoshi-rl-1-evals.jsonl +84
+  -> no hay docs/experiments/E33*.md en main (árbol recursivo de ef8ff4ac: último experimento E32-yoshi-rl.md)
+PR #99  OPEN  head 963f3dda98f3b10967d871659133110d53654476 (student), creado 2026-11-17T23:37:42Z, actualizado 2026-11-18T15:28:25Z, 8 commits
+PR #112 MERGED head 234ee6e8f0f04971c315ceac38b4810e091ea27c merge e8dc8a4090b5c7c90b8b7c940b63e496018b27cb
+PR #113 MERGED head c7b8b8bb0eefeb1c94541e65641756df8bdc75f2 merge a36c1c376ba9fdb72e6ad12fe41d38110937d2df
+PR #114 MERGED head 1fbcd124ba60cd7fc4ac9fb54c3a87fcb29254d8 merge ef8ff4ac180722a63bc623c90b3e0f57395bb0d6
+  cuerpo de #114 (autor): "The fixed 60-steps-per-level schedule in yoshi-rl-2-delay raised the delay faster than the
+  learner adapted: it improved within each level (2 frames 0.66 -> 0.78 wins, 4 frames 0.07 -> 0.15) but won nothing
+  from 6 frames on."
+docs/status.md @ ef8ff4ac L51: "Mateo gives the project one or two more weeks (decided 2026-11-14)"; L60: "Next: the same RL at delay 10 (E33)"
+ramas relevantes: student 963f3dda98f3b10967d871659133110d53654476 (2026-11-18T15:28:20Z, "E25: training results of the four students")
+  delay-research 5d52fbccaf0de1901ecc71b345a9c6c9931c25eb (2026-11-17) ; own-bot-delay 99f26afa72766662ddb96c26d7b64017386b0b6e (2026-11-15)
+  hal-delay 74c383f738d1c04f94c817b914cd75ff2675c520 (2026-11-17) ; hal-dida 71cd295daf20bd0179939645ff77d8fc81fbabcb (2026-11-17)
+HF: ningún modelo bajo author=mateo19182 (yoshi-rl-1 no publicado en HF).
+
+== vladfi1/slippi-ai ==
+pushed_at 2026-11-21T19:49:53Z (rama pr-eppie-56 d1994810d8c7039f1ef1e3dcc58a0ef3533a3c96, "[jax] Fall back to XLA ... ffw_pallas")
+main        5ada33e90c6c87fe83a1fb2d1a8105a96fd7b05b 2026-10-20T16:37:49Z
+rl          de37acf9f550f90b34fe2c09d55ce068fb17049a 2026-11-20T00:07:49Z (ahead 28 / behind 1 de main)
+mamba       59121895d86b3ee7a9e9dbc5c3edd2be4aaccdec 2026-11-04T21:22:54Z
+netplay-dev a2758eaa618589a4e0fbbb864ba6694af614c5ea 2026-11-20T19:17:08Z
+PR #56 OPEN (no fusionado) head b7ca2c856deba21938516b16f06f0bd01f111c4b "Faster LSTM imitation training ..."
+docs en rl: docs/plans/nash_policy_delay.md, q_function_delay.md, windows_install.md (sin informe de resultados con demora)
+
+== ericyuegu/hal ==
+pushed_at 2026-11-15T06:00:16Z ; main 37045d974116405dd690efea6109a1d83a2da868 (2026-10-15)
+o63-delay-posttrain 2121c13da407a17986ca5cf97ea0771b2cbde4d0 2026-11-15T06:00:10Z "Add delay-16 exploiter arms with a per-exploiter timing" (ahead 276)
+  3d43e777a769c2069833894d98cc4ea706dfdb72 2026-11-14T18:10:41Z "Add the delay-16 Fox ditto arm"
+  tests/test_o65_fox_ditto.py @2121c13d: brazo fox-ditto-delay16 con --timing 16 4; fox-delay16-exploiters con alumno DelayReplan(16,4) y explotador DelayReplan(8,4)
+o65-exploit-probe 3140049ad6943bdffc086cca03a3dbfb777c6f53 2026-11-13
+codex/o64-production-20261017 6e38a89ac31558253efc389638dd222d13f82dba 2026-10-17
+experiments/o65/plan.md @2121c13d L33-40: (D=8,R=4) y (D=10,R=2) "do not establish production gameplay performance"; O64 production muestrea D de 16 a 21
+Ningún .md de experiments/o63|o64|o65 ni hal/eval/O65.md @2121c13d publica resultados de los brazos de demora 16 (grep de delay/result/win/net_stock).
+HF ericyuegu/hal-base-250m-rc sha e7fb8378ae15011cb0a414c16a8e5ac8b951fa63 (2026-10-15)
+
+== erickfm/MIMIC ==
+pushed_at 2026-11-17T22:01:05Z ; main 3691f534194f9c2ec52f131c8ab96e3d8674c3fa ; coach 6f4e80d6981fe09908e08fd9c2981caf528332c1 (2026-11-17T21:55:49Z, ahead 84 / behind 1)
+HF erickfm/MIMIC sha 992200ab91bd402894b0e9d5183304c956aaa15d (2026-11-22T04:45:59Z, "coach models: ... FOX ...") ; antes f49879b67abb64cd7fa76ea033f846fee45571e5 (2026-11-17)
+  árbol HF: coach/<personaje>/policy para 23 personajes; checkpoints/no-opp-inputs (contenido no inspeccionado)
+
+== kyhavlov/melee-sim-light ==
+main eea7b5fbcd0243baf4c1956d52f3e1d0f536edc4 (2026-10-20) ; pushed_at 2026-11-19T03:56:13Z
+PR #102 OPEN "In-place checkpoint and rollback of one environment", autor mateo19182, head 8e9879ed95a6fd6fce42f2da143b6f120a7fbb21, creado/actualizado 2026-11-16T19:20:51Z, sin fusionar
+
+== mrcal17/melee-sim ==
+creado 2026-11-18T01:10:24Z ; pushed 2026-11-21T02:33:12Z ; licencia (API): none ; 0 estrellas
+main a6fa8d6bcc3b6b246b6a86413963a31a4710f729 (2026-11-21) ; commits: b605caafeb (11-18 public snapshot), f2b0aa6dcc (11-19 "rl licence"), a6fa8d6bcc (11-21)
+README/rl/README.md @a6fa8d6b: PPO de autojuego y liga con exploiters (Marth como jugador 1); sin resultados de fuerza ni demora en el README.
+
+== Otros sin cambios ==
+Na00s/Faynt-Tournament d20961761814caf01f5db19c945d00ab757730ea (2026-09-29) ; Na00s/Faynt-Benchmarks 39bc007537501c16d6e2dac6f2bcaafe3b84a8c9
+frisson-labs/Reyn 93fa52742e43a3115a990211b3aebb31671d8fdc (2026-11-13) ; vladfi1/phillip 114aea4c446b31359c5637b271db52b200440caa
+HF frisson-labs/Faynt-10M-Arena 96929127f522c3fe3fc4721bb6fd6f0236e06888 (2026-09-30) ; Faynt-10M-Expert 2314a8c675503f8325653b6dc407b8d4ef6d62c4
+HF vladfi/phillip-models a5045c5347ec6788a0d6f0801cb8483b3e8d47ce (2026-10-31)
+arXiv 2610.02144 (Faynt): solo v1 (2026-10-01), "Preprint, in review"
+
+== Leaderboard https://melee.m19182.dev/api/bench ==
+descargado 2026-11-22 12:04:24 UTC, HTTP 200, 226673 bytes, SHA-256 7ef47a46f83b35bd4a639265b31556fb064a06b4e34adae413e1f4332af44242
+  (copia en el scratchpad de la sesión, no versionada)
+standings.generated = 1794914445.3 = 2026-11-17T11:20:45Z ; status.updated = 2026-11-15T22:41:22Z ; phase done, "max games played"
+standings.games.rated = 4082 ; bench 3466 ; imported 1327
+ConvertTo-Json(standings) del JSON nuevo == el de research/landscape_2611/leaderboard_snapshot.json (payload.standings): True (225484 caracteres ambos)
+Campos sobre demora: solo los textos "about" de phillip:* ("18-24 frame built-in reaction delay"). Ningún campo de demora impuesta.
+
+== Comprobación aritmética (Fisher exacto, k/48 frente a 0/48, bilateral = 2 x unilateral por simetría con grupos iguales) ==
+4/48 p=0.11715 ; 5/48 p=0.05603 ; 6/48 p=0.02647 ; 7/48 p=0.01235 ; 8/48 p=0.00569

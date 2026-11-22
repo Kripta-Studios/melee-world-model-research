@@ -1,0 +1,33 @@
+== 1. Fisher exacto bilateral x/48 frente a 0/48
+  5/48 vs 0/48: p = 0.05603
+  6/48 vs 0/48: p = 0.02647
+  7/48 vs 0/48: p = 0.01235
+  8/48 vs 0/48: p = 0.00569
+  9/48 vs 0/48: p = 0.00259
+  10/48 vs 0/48: p = 0.00116
+== 1b. Potencia de 'ver >= 8/48' si la tasa real es p
+  p=0.10: 0.102
+  p=0.15: 0.433
+  p=0.20: 0.771
+  p=0.30: 0.989
+== 1c. Bonferroni con 60 contrastes de cribado: alfa = 0.00083
+  8/48: p = 0.005691
+  9/48: p = 0.002587
+  10/48: p = 0.001160
+  11/48: p = 0.000512
+  12/48: p = 0.000223
+== 2. Desglose de los 246,85 s de la evaluación exploratoria
+  q                            5.67 s  (  2.3 %)
+  w0s_ar                      16.64 s  (  6.7 %)
+  w0s_ar/present_q_mix       213.80 s  ( 86.6 %)
+  w1l                          7.66 s  (  3.1 %)
+  total 246.85 s -> x333/24 = 57.1 min; x5 semillas = 4.76 h
+  sin W0-S-AR (brazo abandonado): 16.41 s -> x333/24 = 3.8 min
+  anclas: 256 x 333 = 85248 frente a 805.808 de la validación completa (0.106)
+== 3. Extrapolación de q a 50 M de muestras (4090, encoder base)
+  pasos = 48828
+  con total_seconds: 18.3 min/run, 5 semillas 1.53 h
+  con train_seconds + arranque único: 15.4 min/run
+  sobre el contrato reducido (4.883 pasos): x10.0
+== 4. Diferencia de Elo Faynt - Phillip gm (cota inferior)
+  3326 - 2549 = 777 (Faynt solo tiene cota inferior)

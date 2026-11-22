@@ -1,0 +1,6 @@
+# R9 comprobación de campos personales en .slp de E0 (solo train/val en split_v1 y split_v1_E1). 2026-11-22
+# Selección: grep '"split_v1": "(train|val)", "split_v1_E1": "(train|val)"' evidence/E0/splits.jsonl -> D:/melee-data/slp/<sha1>.slp
+# Comando: $E0_DATA/venv-e0/Scripts/python.exe -I ruta_sota/anexos/R9_pii_check.py <repo>/pilot/e0 --agg <lista>
+# No se imprimen valores, solo conteos. Offsets Game Start: nametag 0x161, display name 0x1A5, connect code 0x221, UID 0x249 (slippi-wiki SPEC 3a85ce8b).
+{'games': 204, 'players': 408, 'display_name_anon_tier': 408, 'connect_code_nonempty': 0, 'uid_nonempty': 0, 'nametag_nonempty': 0, 'meta_has_startAt': 0, 'meta_has_playedOn': 0, 'meta_has_netplay': 0, 'meta_has_code': 0, 'meta_has_names': 0}
+exit=0

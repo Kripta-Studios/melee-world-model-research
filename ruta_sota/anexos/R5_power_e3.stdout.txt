@@ -1,0 +1,36 @@
+== A. verificaciones ==
+fisher_8_de_48_frente_0_de_48 {'bilateral': 0.0056914947474074554, 'unilateral': 0.0028457473737037277}
+min_x_de_48_frente_0_de_48_bilateral_p<0.05 6
+min_x_de_48_frente_0_de_48_unilateral_p<0.05 5
+min_x_de_48_frente_0_de_48_bilateral_p<0.01 8
+min_x_de_48_frente_0_de_48_unilateral_p<0.01 7
+min_x_de_48_frente_0_de_48_bilateral_p<0.05/40 10
+rango_compatible_replica_48_partidas_fisher_0.05 {'0/48': [0, 5], '11/48': [4, 21], '20/48': [11, 30], '42/48': [34, 47], '48/48': [43, 48]}
+D5_tost_victoria_margen_10pp_p0.5 {'P_sin_efecto_n400_delta0': 0.6148591576276421, 'n_por_brazo_80pct_delta0': 526, 'P_sin_efecto_n1000_delta0': 0.9880009399720475}
+== B. cribado (selección) ==
+n=48_alpha1=0.10000_p0=0.0_delta=0.15 0.943
+n=48_alpha1=0.10000_p0=0.25_delta=0.2 0.721
+n=48_alpha1=0.10000_p0=0.5_delta=0.2 0.688
+n=96_alpha1=0.10000_p0=0.25_delta=0.2 0.933
+n=48_alpha1=0.00625_p0=0.0_delta=0.2 0.871
+MDE margen n=96_alpha1=0.1_sigma=2.0_rho_b=0.0 0.613
+MDE margen n=96_alpha1=0.1_sigma=2.0_rho_b=0.3 0.699
+MDE margen n=48_alpha1=0.1_sigma=2.0_rho_b=0.0 0.867
+P selección {'sigma=1.5_delta_m=0.25': 0.45, 'sigma=1.5_delta_m=0.5': 0.848, 'sigma=1.5_delta_m=0.75': 0.985, 'sigma=1.5_delta_m=1.0': 1.0, 'sigma=2.0_delta_m=0.25': 0.339, 'sigma=2.0_delta_m=0.5': 0.674, 'sigma=2.0_delta_m=0.75': 0.906, 'sigma=2.0_delta_m=1.0': 0.985, 'sigma=2.5_delta_m=0.25': 0.278, 'sigma=2.5_delta_m=0.5': 0.541, 'sigma=2.5_delta_m=0.75': 0.787, 'sigma=2.5_delta_m=1.0': 0.932, 'sigma=3.0_delta_m=0.25': 0.241, 'sigma=3.0_delta_m=0.5': 0.45, 'sigma=3.0_delta_m=0.75': 0.674, 'sigma=3.0_delta_m=1.0': 0.848}
+== C. confirmación ==
+n margen delta_m=0.5_sigma=2.0_alpha2=0.05000_deff=1.0 252
+n margen delta_m=0.5_sigma=2.0_alpha2=0.00833_deff=1.0 388
+n margen delta_m=0.5_sigma=2.5_alpha2=0.00833_deff=1.3 788
+n margen delta_m=0.5_sigma=3.0_alpha2=0.00833_deff=1.3 1134
+n victoria {'p0=0.0_delta=0.10_alpha2=0.05000': 74, 'p0=0.0_delta=0.10_alpha2=0.00833': 114, 'p0=0.05_delta=0.10_alpha2=0.05000': 141, 'p0=0.05_delta=0.10_alpha2=0.00833': 217, 'p0=0.1_delta=0.10_alpha2=0.05000': 199, 'p0=0.1_delta=0.10_alpha2=0.00833': 308, 'p0=0.25_delta=0.10_alpha2=0.05000': 329, 'p0=0.25_delta=0.10_alpha2=0.00833': 508, 'p0=0.45_delta=0.10_alpha2=0.05000': 392, 'p0=0.45_delta=0.10_alpha2=0.00833': 605}
+n fijo 1000 {'MDE_margen_sigma=2.0_rho_b=0.0_alpha2=0.05000': np.float64(0.251), 'MDE_margen_sigma=2.0_rho_b=0.0_alpha2=0.00833': np.float64(0.311), 'potencia_delta_m=0.5_sigma=2.0_rho_b=0.0_alpha2=0.05/6': 0.998, 'P_sin_efecto_margen_0.5_delta0_sigma=2.0_rho_b=0.0': 1.0, 'P_sin_efecto_margen_0.5_delta0.25_sigma=2.0_rho_b=0.0': 0.798, 'MDE_margen_sigma=2.0_rho_b=0.1_alpha2=0.05000': np.float64(0.263), 'MDE_margen_sigma=2.0_rho_b=0.1_alpha2=0.00833': np.float64(0.326), 'potencia_delta_m=0.5_sigma=2.0_rho_b=0.1_alpha2=0.05/6': 0.996, 'P_sin_efecto_margen_0.5_delta0_sigma=2.0_rho_b=0.1': 0.999, 'P_sin_efecto_margen_0.5_delta0.25_sigma=2.0_rho_b=0.1': 0.76, 'MDE_margen_sigma=2.0_rho_b=0.3_alpha2=0.05000': np.float64(0.286), 'MDE_margen_sigma=2.0_rho_b=0.3_alpha2=0.00833': np.float64(0.355), 'potencia_delta_m=0.5_sigma=2.0_rho_b=0.3_alpha2=0.05/6': 0.988, 'P_sin_efecto_margen_0.5_delta0_sigma=2.0_rho_b=0.3': 0.997, 'P_sin_efecto_margen_0.5_delta0.25_sigma=2.0_rho_b=0.3': 0.688, 'MDE_victoria_p=0.1_alpha2=0.05': np.float64(0.0376), 'MDE_victoria_p=0.1_alpha2=0.05/6': np.float64(0.0467), 'P_sin_efecto_victoria_10pp_delta0_p=0.1': 1.0, 'MDE_victoria_p=0.25_alpha2=0.05': np.float64(0.0543), 'MDE_victoria_p=0.25_alpha2=0.05/6': np.float64(0.0674), 'P_sin_efecto_victoria_10pp_delta0_p=0.25': 0.999, 'MDE_victoria_p=0.5_alpha2=0.05': np.float64(0.0626), 'MDE_victoria_p=0.5_alpha2=0.05/6': np.float64(0.0778), 'P_sin_efecto_victoria_10pp_delta0_p=0.5': 0.988}
+TOST n margen 0,5 {'sigma=1.5': 190, 'sigma=2.0': 337, 'sigma=2.5': 526, 'sigma=3.0': 757}
+HP-2 {'victoria_S=5_sigma_s=0.03_G=200_alpha2=0.05000_t': 9.4, 'victoria_S=5_sigma_s=0.03_G=200_alpha2=0.00833_t': 13.1, 'victoria_S=5_sigma_s=0.05_G=200_alpha2=0.05000_t': 12.4, 'victoria_S=5_sigma_s=0.05_G=200_alpha2=0.00833_t': 17.3, 'victoria_S=5_sigma_s=0.08_G=200_alpha2=0.05000_t': 17.7, 'victoria_S=5_sigma_s=0.08_G=200_alpha2=0.00833_t': 24.8, 'margen_S=5_sigma_s=0.1_sigma=2.0_G=200_alpha2=0.05000_t': 0.351, 'margen_S=5_sigma_s=0.1_sigma=2.0_G=200_alpha2=0.00833_t': 0.49, 'margen_S=5_sigma_s=0.2_sigma=2.0_G=200_alpha2=0.05000_t': 0.496, 'margen_S=5_sigma_s=0.2_sigma=2.0_G=200_alpha2=0.00833_t': 0.693, 'margen_S=5_sigma_s=0.3_sigma=2.0_G=200_alpha2=0.05000_t': 0.671, 'margen_S=5_sigma_s=0.3_sigma=2.0_G=200_alpha2=0.00833_t': 0.939, 'victoria_S=10_sigma_s=0.03_G=200_alpha2=0.05000_t': 6.1, 'victoria_S=10_sigma_s=0.03_G=200_alpha2=0.00833_t': 8.0, 'victoria_S=10_sigma_s=0.05_G=200_alpha2=0.05000_t': 8.1, 'victoria_S=10_sigma_s=0.05_G=200_alpha2=0.00833_t': 10.6, 'victoria_S=10_sigma_s=0.08_G=200_alpha2=0.05000_t': 11.6, 'victoria_S=10_sigma_s=0.08_G=200_alpha2=0.00833_t': 15.1, 'margen_S=10_sigma_s=0.1_sigma=2.0_G=200_alpha2=0.05000_t': 0.229, 'margen_S=10_sigma_s=0.1_sigma=2.0_G=200_alpha2=0.00833_t': 0.299, 'margen_S=10_sigma_s=0.2_sigma=2.0_G=200_alpha2=0.05000_t': 0.325, 'margen_S=10_sigma_s=0.2_sigma=2.0_G=200_alpha2=0.00833_t': 0.423, 'margen_S=10_sigma_s=0.3_sigma=2.0_G=200_alpha2=0.05000_t': 0.439, 'margen_S=10_sigma_s=0.3_sigma=2.0_G=200_alpha2=0.00833_t': 0.572, 'control_power_py_z_S=5_sigma_s=0.05_G=200_pp': np.float64(10.9)}
+HP-1 por semilla {'margen_sigma_s=0.1_alpha2=0.05000_t_df4': 0.376, 'margen_sigma_s=0.1_alpha2=0.00833_t_df4': 0.617, 'margen_sigma_s=0.2_alpha2=0.05000_t_df4': 0.476, 'margen_sigma_s=0.2_alpha2=0.00833_t_df4': 0.78, 'margen_sigma_s=0.3_alpha2=0.05000_t_df4': 0.606, 'margen_sigma_s=0.3_alpha2=0.00833_t_df4': 0.995}
+== D. dos fases ==
+nulo_global {'P_rechazo_HP1a_por_D': {'4': 0.0004, '6': 0.0004, '12': 0.0076, '18': 0.0003}, 'P_D_confirmada': {'4': 0.0907, '6': 0.0918, '12': 1.0, '18': 0.09}, 'FWER': 0.0411}
+efecto_0.5_solo_en_D6 {'P_rechazo_HP1a_por_D': {'4': 0.0002, '6': 0.6373, '12': 0.0061, '18': 0.0002}, 'P_D_confirmada': {'4': 0.0478, '6': 0.6382, '12': 1.0, '18': 0.0481}, 'FWER': 0.0435}
+efecto_0.5_solo_en_D12 {'P_rechazo_HP1a_por_D': {'4': 0.0004, '6': 0.0005, '12': 0.9991, '18': 0.0006}, 'P_D_confirmada': {'4': 0.0907, '6': 0.0908, '12': 1.0, '18': 0.0892}, 'FWER': 0.0481}
+efecto_0.5_en_D4_D6_0.3_en_D12_0_en_D18 {'P_rechazo_HP1a_por_D': {'4': 0.4412, '6': 0.4352, '12': 0.7862, '18': 0.0002}, 'P_D_confirmada': {'4': 0.4417, '6': 0.4358, '12': 1.0, '18': 0.0275}, 'FWER': 0.0462}
+supuestos {'sigma_margen': 2.0, 'n_cribado_por_brazo_y_D': 96, 'n_confirmacion_por_brazo': 1000, 'replicas': 200000, 'rho_b': 0, 'rho_x': 0, 'semilla_rng': 20261122, 'nota': 'HP-1 y HP-2 se simulan nulas e independientes de HP-1a; aproximación normal'}
+== E. partidas == {'cribado_brazos_con_D': 2880, 'cribado_d_D0': 96, 'arnes_reproduccion_E32_publica': 192, 'arnes_identidad_oraculo_exacto': 96, 'cribado_total': 3264, 'confirmacion_por_D': {'a_prima': 1000, 'a': 1000, 'b_directo': 1000, 'c': 1000, 'b_exacto': 1000, 'd': 200}, 'confirmacion_total_2_D': 10400, 'confirmacion_por_D_bloques_240': {'a_prima': 1200, 'a': 1200, 'b_directo': 1200, 'c': 1200, 'b_exacto': 1200, 'd': 240}, 'confirmacion_total_2_D_bloques_240': 12480, 'dolphin_RT_slow_por_D_confirmada': 400}

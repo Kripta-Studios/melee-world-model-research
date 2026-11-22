@@ -1,0 +1,28 @@
+== 1. Regla de parada del contrato reducido (VALIDATION_COST_PROJECTION.json)
+observado=5.4585 h = ledger 5.1454 + perfiles pod 0.2797 + sonda 0.0334
+puntual  = 64.677 h (json 64.677)
+prudente = 77.535 h (json 77.535); stop 75.0 h; tope 80.0 h; admitted=False
+factor 'prudente' usado: entrenamiento 1.251055, validación 1.251055; cost_viability.alternative_rate_slowdown_headroom_fraction = 0.2510548
+proyección de cost_viability.json previa a la recalibración: 70.0144 h; admisión: False ['reduced contract is not sealed', 'implementation gate is incomplete', 'mandatory alternative recalibration is missing']
+validación W0 principal = 23.953 h de 35.603 h (67.3 %)
+prudente sin validación W0 principal: 47.568 h (INFERIDO, aritmética)
+
+== 2. Ledger de cómputo (compute_log.jsonl)
+filas=63; suma process_seconds = 18523.4 s = 5.1454 h
+¿aparece la evaluación local exploratoria (cal_checkpoint_eval) en el ledger? False
+¿aparecen procesos del pod 4090 en el ledger? False
+observado actualizado EST = 5.4585 + 246.85/3600 = 5.5271 h
+
+== 3. Cifras de RUTA_SOTA_TRABAJO.md
+q 50 M (48.828 pasos) en 4090: 1100.2 s = 18.34 min; 5 semillas = 1.528 h; con factor 1.2511: 1.912 h
+muestras por run = 48828*1024 = 49999872
+curva q 10 % y 30 % x 3 semillas (mismas muestras vistas): 1.834 h; x5 semillas: 3.056 h
+cota heurística predictor directo con tasa W0-S-AR 4090: 6248.5 s/run = 1.736 h; 5 semillas = 8.678 h
+evaluación exploratoria 6 ckpt x 24 partidas: 246.85 s -> x333/24 = 3425.0 s = 57.1 min; 5 semillas = 4.76 h
+present_q W0-AR por checkpoint en 333 partidas (2 ckpt en 214.307 s): 1486.8 s = 0.413 h
+resto (q, W0 oracle, W1) por semilla en 333 partidas: 451.5 s
+
+== 4. Proyección local de la recalibración (CALIBRATION_RESULTS_LOCAL.json)
+projected_total_hours [70.5574827615162]
+margin_to_projection_stop_hours []
+phase_ledger_hours []

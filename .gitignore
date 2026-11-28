@@ -7,4 +7,12 @@ pilot/**/data/
 pilot/**/*.pt
 ops/stopped_*.txt
 ops/stopped_at.txt
+research/fox_neutral2/confirm192/master.pid
 ops/restore_services.sh
+
+# Imágenes de disco: nunca se versionan
+*.iso
+*.ciso
+*.gcm
+*.rvz
+MELEE-GALE01-dumpinfo.txt

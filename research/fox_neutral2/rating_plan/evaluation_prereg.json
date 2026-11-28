@@ -1,0 +1,30 @@
+{
+  "schema": "fox_neutral2_local_rating_evaluation_prereg.v1",
+  "frozen_before_new_results": true,
+  "scope": "Local publication in this repository only; never submit to or mutate the public leaderboard.",
+  "public_graph": {
+    "api": "https://melee.m19182.dev/api/bench",
+    "snapshot_sha256": "7ef47a46f83b35bd4a639265b31556fb064a06b4e34adae413e1f4332af44242",
+    "rated_games": 4082,
+    "players": 70,
+    "leader": {"id": "faynt", "published_elo": 3403, "record": "370-0-0"}
+  },
+  "method": {
+    "fit": "Same Bradley-Terry MAP equations as pinned official code; Gaussian prior sd 2.0 per log strength; draws half-win; cpu:9 anchored at 1500.",
+    "ranking_target": "neutral2 has the largest point-estimate Elo after refitting the same public graph plus eligible local games; exceeding the old frozen 3403 is not required.",
+    "uncertainty": "For delta versus the highest-rated incumbent at the point fit, report 300-game-bootstrap percentile CI and Laplace CI; also report their conservative envelope.",
+    "bootstrap_seed": 0,
+    "bootstrap_replicates": 300
+  },
+  "local_games": {
+    "prior_manifest": "../dolphin4/manifest.json",
+    "prior_manifest_sha256": "8b9c577e7d19a639b86d1bad711d5c69635116e53e9b0ca5a9bfd43b80977a40",
+    "prior_expected": "four Faynt games; exclude bf_p1 because wall_seconds=1756.441 > 1500; retain the other three (2-1)",
+    "new_expected": {"faynt": 32, "phillip:gm": 4},
+    "eligibility": "Natural completed Fox ditto on Battlefield/Final Destination, valid winner/score, and wall_seconds <= 1500. Preserve and report every loss and exclusion.",
+    "primary": "public graph + all eligible new games + the three eligible prior Faynt games",
+    "sensitivity_new_only": "public graph + eligible new games only",
+    "never_use": "simulator confirm192 games; local exploratory/smoke games; excluded prior bf_p1; any technical failure"
+  },
+  "interpretation": "A local graph overlay, not an official rating. Public and local execution conditions may differ; the result is conditional on treating eligible local Dolphin games as additional edges."
+}

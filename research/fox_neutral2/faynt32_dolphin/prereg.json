@@ -1,0 +1,371 @@
+{
+  "attempt_policy": {
+    "accepted": "exit 0, result, telemetry, exactly one replay, then full replay validation",
+    "complete_game_retry": "never",
+    "duplicate_game_rng": "retain; never exclusion or retry trigger",
+    "infrastructure_failure": "retain attempt and retry the same planned game once",
+    "max_attempts_per_planned_game": 2,
+    "official_process_limit_seconds": 1500,
+    "outcome_based_exclusion": "forbidden",
+    "term_then_kill_after_seconds": 30
+  },
+  "design": {
+    "accepted_games": 32,
+    "all_complete_games_included": true,
+    "early_stopping": false,
+    "games_per_stage_candidate_port_cell": 8,
+    "order": "eight four-cell rounds with a rotating within-round order",
+    "slippi_rng": "game-owned random_seed read from replay; duplicates retained and reported"
+  },
+  "frozen_before_play": "2026-11-29T00:18:16+01:00",
+  "frozen_hashes": {
+    "installer": "3c38ceb4d2d22987ecc193d50a709a0543d1a491d3e097d7bac7eb59c2f1600b",
+    "iso": "0de05981a34156b9cedcef73c73d4244ac05cf6149ab3c9cfed917698819e464",
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "orchestrate.py": "4c96bcf77c8af23b8ad795c4f9ea48ce3f1e518736574f33ce9bb6c3ae444fef",
+    "protocol.py": "b2fe947ba5d904c8a4b5a1efddb6893a4662b9e9c62bce3f5a7268c2f2a70a43",
+    "run_game.py": "eecb23116193014eb3e2f6e791d594a370b3034d0e4d503646d79ce4e7247f6b",
+    "runtime_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+    "runtime_bots_init.py": "53c84d440a75a6a5be5d83fa8e73bc2c554929b92e3ee93e97c336fda8ad87c5",
+    "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "technical_parity": "08da2a292267c896e2753d6c5bb91bb575ba089bcc9ddc8baa5fbe9549524f49",
+    "validate_campaign.py": "606d9e1b7411a28f0f0ad8702d901613f601125ebdfe5e5892eb7ef429bc7fbd"
+  },
+  "game_rules": {
+    "mode": "fast",
+    "stages": [
+      "BATTLEFIELD",
+      "FINAL_DESTINATION"
+    ],
+    "stocks": 4,
+    "timer_minutes": 8,
+    "ucf": true
+  },
+  "local_top1_gate": {
+    "all_32_valid": true,
+    "primary": "one-sided 95% Student-t lower bound of game score > 0.5",
+    "publication": "publish portable evidence to Kripta-Studios without PR only after full validation",
+    "secondary": "mean stock margin > 0 and at least 3 wins in every 8-game cell"
+  },
+  "policies": {
+    "candidate": "faynt:10M-Arena,neutral2=1,device=cpu,threads=1/FOX",
+    "comparator": "faynt:10M-Arena,device=cpu,threads=1/FOX",
+    "policy_seed": 0,
+    "policy_seed_source": "implicit Faynt default; seed option omitted for both bots",
+    "temperature": 1.0,
+    "tuning_after_freeze": false
+  },
+  "purpose": "prospective local #1 confirmation against frozen Faynt Arena leader",
+  "resources": {
+    "core_sets": [
+      "8-11",
+      "12-15"
+    ],
+    "evidence": "/home/alvaro/melee-data/neutral2_faynt32_dolphin/campaign",
+    "gpu": false,
+    "load_1m_serial_threshold": 12.0,
+    "max_parallel_games": 2,
+    "nice": 15,
+    "runtime": "/home/alvaro/melee-data/neutral2_faynt32_dolphin/runtime",
+    "slippi_ports": "52100-52131",
+    "threads_per_bot": 1
+  },
+  "schedule": [
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r01_bf_p1",
+      "index": 0,
+      "repetition": 1,
+      "slippi_port": 52100,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r01_fd_p2",
+      "index": 1,
+      "repetition": 1,
+      "slippi_port": 52101,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r01_bf_p2",
+      "index": 2,
+      "repetition": 1,
+      "slippi_port": 52102,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r01_fd_p1",
+      "index": 3,
+      "repetition": 1,
+      "slippi_port": 52103,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r02_fd_p2",
+      "index": 4,
+      "repetition": 2,
+      "slippi_port": 52104,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r02_bf_p2",
+      "index": 5,
+      "repetition": 2,
+      "slippi_port": 52105,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r02_fd_p1",
+      "index": 6,
+      "repetition": 2,
+      "slippi_port": 52106,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r02_bf_p1",
+      "index": 7,
+      "repetition": 2,
+      "slippi_port": 52107,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r03_bf_p2",
+      "index": 8,
+      "repetition": 3,
+      "slippi_port": 52108,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r03_fd_p1",
+      "index": 9,
+      "repetition": 3,
+      "slippi_port": 52109,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r03_bf_p1",
+      "index": 10,
+      "repetition": 3,
+      "slippi_port": 52110,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r03_fd_p2",
+      "index": 11,
+      "repetition": 3,
+      "slippi_port": 52111,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r04_fd_p1",
+      "index": 12,
+      "repetition": 4,
+      "slippi_port": 52112,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r04_bf_p1",
+      "index": 13,
+      "repetition": 4,
+      "slippi_port": 52113,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r04_fd_p2",
+      "index": 14,
+      "repetition": 4,
+      "slippi_port": 52114,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r04_bf_p2",
+      "index": 15,
+      "repetition": 4,
+      "slippi_port": 52115,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r05_bf_p1",
+      "index": 16,
+      "repetition": 5,
+      "slippi_port": 52116,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r05_fd_p2",
+      "index": 17,
+      "repetition": 5,
+      "slippi_port": 52117,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r05_bf_p2",
+      "index": 18,
+      "repetition": 5,
+      "slippi_port": 52118,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r05_fd_p1",
+      "index": 19,
+      "repetition": 5,
+      "slippi_port": 52119,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r06_fd_p2",
+      "index": 20,
+      "repetition": 6,
+      "slippi_port": 52120,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r06_bf_p2",
+      "index": 21,
+      "repetition": 6,
+      "slippi_port": 52121,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r06_fd_p1",
+      "index": 22,
+      "repetition": 6,
+      "slippi_port": 52122,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r06_bf_p1",
+      "index": 23,
+      "repetition": 6,
+      "slippi_port": 52123,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r07_bf_p2",
+      "index": 24,
+      "repetition": 7,
+      "slippi_port": 52124,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r07_fd_p1",
+      "index": 25,
+      "repetition": 7,
+      "slippi_port": 52125,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r07_bf_p1",
+      "index": 26,
+      "repetition": 7,
+      "slippi_port": 52126,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r07_fd_p2",
+      "index": 27,
+      "repetition": 7,
+      "slippi_port": 52127,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "8-11",
+      "id": "r08_fd_p1",
+      "index": 28,
+      "repetition": 8,
+      "slippi_port": 52128,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "core_set": "12-15",
+      "id": "r08_bf_p1",
+      "index": 29,
+      "repetition": 8,
+      "slippi_port": 52129,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "8-11",
+      "id": "r08_fd_p2",
+      "index": 30,
+      "repetition": 8,
+      "slippi_port": 52130,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "core_set": "12-15",
+      "id": "r08_bf_p2",
+      "index": 31,
+      "repetition": 8,
+      "slippi_port": 52131,
+      "stage": "BATTLEFIELD"
+    }
+  ],
+  "schema": "fox_neutral2_faynt32_dolphin_prereg.v1",
+  "scope": "local approved assets only; no accounts, uploads, cloud or external data",
+  "validation": {
+    "replay": "Game End GAME/TIME, no LRAS, stage/rules/UCF, exact PostFrame stocks and percent",
+    "time": "TIME ends at frame 28800; GAME no later than 28800",
+    "winner": "runner winner equals replay placement; stock/percent tiebreak checked"
+  }
+}

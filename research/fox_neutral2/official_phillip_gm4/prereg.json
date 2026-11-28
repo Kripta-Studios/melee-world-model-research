@@ -1,0 +1,69 @@
+{
+  "schema": "fox_neutral2_official_phillip_gm4_prereg.v1",
+  "frozen_before_play": "2026-11-29",
+  "purpose": "directed local validation under official realtime-board rules; not publication or official registration",
+  "rules_audit": {
+    "upstream_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "standard_game": "Fox ditto, Battlefield/Final Destination, alternating ports, 4 stocks, 8 minutes",
+    "candidate_registry_analogue": "faynt: learned, active, main, track both, wall_clock false",
+    "opponent": "phillip:gm: learned, active, main, track both, wall_clock false",
+    "game_track": "shared",
+    "mode": "fast",
+    "why_not_realtime_mode": "upstream game_mode returns realtime only if either entrant is wall-clock; both act every frame",
+    "table_basis": "docs/status.md: Phillip GM 2546; Faynt leader >3300 as of 2026-11-15",
+    "seed_semantics": "bench scheduler passes no policy seed; Faynt defaults to torch manual_seed(0); candidate does the same",
+    "rating_scope": "local evidence only; neutral2 is not registered and results are not appended"
+  },
+  "candidate_spec": "faynt:10M-Arena,neutral2=1,device=cpu,threads=1",
+  "opponent_spec": "phillip:gm",
+  "policy_seed_faynt": 0,
+  "cells": [
+    {"id": "bf_p1", "stage": "BATTLEFIELD", "candidate_port": 1, "slippi_port": 52024},
+    {"id": "bf_p2", "stage": "BATTLEFIELD", "candidate_port": 2, "slippi_port": 52025},
+    {"id": "fd_p1", "stage": "FINAL_DESTINATION", "candidate_port": 1, "slippi_port": 52026},
+    {"id": "fd_p2", "stage": "FINAL_DESTINATION", "candidate_port": 2, "slippi_port": 52027}
+  ],
+  "resources": {
+    "schedule": "sequential",
+    "logical_cpus_total": [28, 29, 30, 31],
+    "nice": 15,
+    "candidate_torch_threads": 1,
+    "process_environment_threads": 1,
+    "gpu_expected": false,
+    "phillip_onnx_providers_expected": ["AzureExecutionProvider", "CPUExecutionProvider"],
+    "wallclock_limit_seconds": 1500,
+    "isolated_replay_directory_and_slippi_port_per_cell": true
+  },
+  "frozen_hashes": {
+    "docs/bench.md": "6561b9ce137fc91cf249fb1bb28cf9db1303248619c58cf5af0ab2a776e60ed2",
+    "docs/status.md": "f8c6ae7c98672c0c4d4e2c190549e6751d2c4ed9876da1535454e5ae6f403929",
+    "melee_llm/bench/entrants.py": "cf04f50f7150c0f7180a064850188da21157e7ccfbfcc03b84c64f3900f03423",
+    "melee_llm/bench/game.py": "1e717cc55d94bd964d0c3390384b0a001967bbb60c3567c6cb04ed4883a0fb6b",
+    "run_game.py": "321a77cf0bebc7ba519961e7da4c42d5f5f0d699a2dea420b489a898fae76e55",
+    "faynt_neutral2_override.py": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "install_faynt_dolphin_neutral2.py": "3c38ceb4d2d22987ecc193d50a709a0543d1a491d3e097d7bac7eb59c2f1600b",
+    "phillip_gm.onnx": "dd4112b3e1fe83aa56a7c74ae365e35d21401f87d7bc78a17ff1fcc105c57b66"
+  },
+  "measurements": [
+    "raw replay and Game End",
+    "rules/stage/port/stocks/winner from replay",
+    "candidate telemetry",
+    "per-bot model and round-trip latency summaries",
+    "bot errors and effective provider/device info",
+    "artifact and runtime hashes"
+  ],
+  "preplay_amendment": {
+    "date": "2026-11-29",
+    "reason": "docs/bench.md isolation section fixes an official 25-minute process wall timeout",
+    "decision": "apply 1500 seconds to each process; a cut or incomplete replay is preserved but excluded from compatible scoring"
+  },
+  "post_first_game_performance_amendment": {
+    "date": "2026-11-29",
+    "evidence": "BF/P1 completed ok but Phillip ORT spawned an oversized CPU pool: model p99 361.26 ms, neutral2 p99 522.0 ms",
+    "decision": "for remaining cells pass upstream bot_phillip.py config threads=1 before setup; registry spec, weights, seed, delay and policy remain unchanged",
+    "scope": ["bf_p2", "fd_p1", "fd_p2"],
+    "first_game_runner_sha256": "321a77cf0bebc7ba519961e7da4c42d5f5f0d699a2dea420b489a898fae76e55",
+    "remaining_games_runner_sha256": "a33779c5e43b189996276020001889fbd7866cdd21fb5df34df4d0ebd13f69ad"
+  },
+  "interpretation": "four new balanced games against a registered higher-tier challenger; descriptive only"
+}

@@ -24,3 +24,13 @@ evidence/E1/reduced_predictability/** text eol=lf
 evidence/E1/**/*.csv -text -eol
 evidence/E1/**/*.jsonl -text -eol
 evidence/E1/reduced_predictability/**/*.tar -text -eol
+research/**/results.jsonl -text -eol
+research/**/*.py text eol=lf
+ops/route_lock.json text eol=lf
+ops/wsl/*.sh text eol=lf
+ops/wsl/*.py text eol=lf
+
+# Protocolos, manifiestos y replays se verifican contra los bytes de ejecución.
+research/fox_neutral2/** -text -eol
+research/fox_bench/** -text -eol
+ops/mac/** -text -eol

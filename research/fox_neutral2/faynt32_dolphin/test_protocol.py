@@ -1,0 +1,80 @@
+import importlib.util
+from pathlib import Path
+
+
+HERE = Path(__file__).parent
+
+
+def load(name):
+    spec = importlib.util.spec_from_file_location(name, HERE / f"{name}.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_schedule_is_8_per_cell_with_unique_ports_and_interleaved_order():
+    m = load("protocol")
+    schedule = m.build_schedule()
+    assert len(schedule) == 32
+    assert {row["slippi_port"] for row in schedule} == set(range(52100, 52132))
+    cells = {(row["stage"], row["candidate_port"]) for row in schedule}
+    assert cells == {(s, p) for s in m.STAGES for p in (1, 2)}
+    assert all(sum((r["stage"], r["candidate_port"]) == cell for r in schedule) == 8
+               for cell in cells)
+    assert all(len({(r["stage"], r["candidate_port"]) for r in schedule[i:i + 4]}) == 4
+               for i in range(0, 32, 4))
+
+
+def test_policy_specs_omit_seed_and_freeze_one_thread():
+    m = load("run_game")
+    specs = m.policy_specs(candidate_port=2, metrics=Path("/tmp/metrics.json"),
+                           selector=Path("/tmp/selector.py"))
+    assert "seed=" not in specs[1] and "seed=" not in specs[2]
+    assert "threads=1" in specs[1] and "threads=1" in specs[2]
+    assert "neutral2=1" in specs[2] and "neutral2=1" not in specs[1]
+
+
+def test_duplicate_game_rng_is_reported_but_never_excluded():
+    m = load("validate_campaign")
+    duplicates = m.rng_duplicate_groups([
+        {"id": "a", "game_random_seed_replay": 7},
+        {"id": "b", "game_random_seed_replay": 8},
+        {"id": "c", "game_random_seed_replay": 7},
+    ])
+    assert duplicates == [{"random_seed": 7, "game_ids": ["a", "c"], "count": 2}]
+
+
+def test_replay_winner_uses_placement_and_timeout_tiebreak_uses_stocks_then_percent():
+    m = load("validate_campaign")
+    assert m.tiebreak_winner({1: 2, 2: 1}, {1: 99.0, 2: 0.0}) == 1
+    assert m.tiebreak_winner({1: 2, 2: 2}, {1: 99.0, 2: 12.5}) == 2
+    assert m.tiebreak_winner({1: 2, 2: 2}, {1: 12.5, 2: 12.5}) is None
+
+
+def test_strength_gate_requires_lcb_margin_and_cell_floor():
+    m = load("validate_campaign")
+    assert m.strength_gate(0.61, 0.04, {"a": 3, "b": 4, "c": 5, "d": 6}) is True
+    assert m.strength_gate(0.50, 1.0, {"a": 8, "b": 8, "c": 8, "d": 8}) is False
+    assert m.strength_gate(0.61, -0.1, {"a": 8, "b": 8, "c": 8, "d": 8}) is False
+    assert m.strength_gate(0.61, 0.1, {"a": 2, "b": 8, "c": 8, "d": 8}) is False
+
+
+def test_attempt_acceptance_requires_clean_exit_result_metrics_and_one_replay(tmp_path):
+    m = load("orchestrate")
+    attempt = tmp_path / "attempt_1"
+    (attempt / "replays").mkdir(parents=True)
+    (attempt / "result.json").write_text("{}")
+    (attempt / "candidate_metrics.json").write_text("{}")
+    (attempt / "replays" / "game.slp").write_bytes(b"slp")
+    assert m.attempt_acceptable(attempt, 0) is True
+    assert m.attempt_acceptable(attempt, 124) is False
+    (attempt / "replays" / "duplicate.slp").write_bytes(b"slp")
+    assert m.attempt_acceptable(attempt, 0) is False
+
+
+def test_child_env_prepends_isolated_runtime_to_pythonpath():
+    m = load("orchestrate")
+    env = m.child_env(Path("/private/runtime"), {"PYTHONPATH": "/shared"})
+    assert env["PYTHONPATH"] == "/private/runtime:/shared"
+    assert env["OMP_NUM_THREADS"] == "1"
+

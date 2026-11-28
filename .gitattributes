@@ -34,3 +34,4 @@ ops/wsl/*.py text eol=lf
 research/fox_neutral2/** -text -eol
 research/fox_bench/** -text -eol
 ops/mac/** -text -eol
+deliverables/neutral2_upstream/*.patch -text -eol

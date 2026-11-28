@@ -417,11 +417,137 @@ class CtrlHeads(nn.Module):
         return l + Fn.cross_entropy(outs[1][:, hi].float(), st) + Fn.cross_entropy(outs[2][:, hi].float(), cs)
 
 
+# ---------------------------------------------------------------- q_route: q-seq y q-act (02 §3.2–§4.1)
+def hide_rival_ctrl_rows(win: torch.Tensor, hide) -> torch.Tensor:
+    """Borra el mando crudo del rival (ranura 1) en TODAS las filas [B, .., 2, NC] (régimen I_human). Equivale a
+    `data.hide_rival_rows`; se repite aquí para que la interfaz pública de q (sample_chains, chain_logprob,
+    action_probs) aplique el régimen por sí misma aunque el llamador olvide hacerlo."""
+    if hide is None or (isinstance(hide, bool) and not hide):
+        return win
+    w = win.clone()
+    if isinstance(hide, bool):
+        w[..., 1, E.CTRL0:E.CTRL0 + E.N_CTRL] = 0
+        return w
+    keep = (~hide.bool()).to(w.dtype).view(-1, *([1] * (w.dim() - 2)))
+    w[..., 1, E.CTRL0:E.CTRL0 + E.N_CTRL] = w[..., 1, E.CTRL0:E.CTRL0 + E.N_CTRL] * keep
+    return w
+
+
+def regime_hide(regime):
+    """'I_full'/'I_human', bool o tensor bool [B] -> argumento hide de los modelos."""
+    if isinstance(regime, str):
+        assert regime in ("I_full", "I_human"), regime
+        return regime == "I_human"
+    return regime
+
+
+def ctrl_classes(u: torch.Tensor, V):
+    """Mandos crudos [.., 14] -> (bits [.., 8] float, clase de stick [..], clase de C-stick [..]) con el códec de q."""
+    return u[..., :8].float(), V.stick(u[..., 8], u[..., 9]), V.cstick(u[..., 10], u[..., 11])
+
+
+def ctrl_step_nll(bits_logit, st_logit, cs_logit, u_true, V) -> torch.Tensor:
+    """ℓ_ctrl por elemento (02 §3.3): Σ_8 BCE(bit) + CE(stick) + CE(C-stick). Logits [.., C], u_true [.., 14] -> [..].
+    Con reducción media sobre el lote coincide con `CtrlHeads.loss`."""
+    bits, st, cs = ctrl_classes(u_true, V)
+    l = Fn.binary_cross_entropy_with_logits(bits_logit.float(), bits, reduction="none").sum(-1)
+    l = l + Fn.cross_entropy(st_logit.float().reshape(-1, st_logit.shape[-1]), st.reshape(-1),
+                             reduction="none").reshape(st.shape)
+    return l + Fn.cross_entropy(cs_logit.float().reshape(-1, cs_logit.shape[-1]), cs.reshape(-1),
+                                reduction="none").reshape(cs.shape)
+
+
+def sample_ctrl(bits_logit, st_logit, cs_logit, prev_u, V, gen) -> torch.Tensor:
+    """Muestra un mando crudo [B, 14] con el códec de q (mismo orden de sorteos que `evaluate.sample_q`): bits
+    Bernoulli, después stick y C-stick categóricos. Una celda OTHER conserva la celda previa de `prev_u`; los
+    gatillos analógicos (que q no modela) se copian de `prev_u`."""
+    pb = torch.sigmoid(bits_logit.float())
+    bits = (torch.rand(pb.shape, generator=gen, device=pb.device) < pb).float()
+    st = torch.multinomial(Fn.softmax(st_logit.float(), -1), 1, generator=gen)[:, 0]
+    cs = torch.multinomial(Fn.softmax(cs_logit.float(), -1), 1, generator=gen)[:, 0]
+    u = prev_u.clone()
+    u[:, :8] = bits
+    for cls, cells, col in ((st, V.st_cells, 8), (cs, V.cs_cells, 10)):
+        cell = cells[cls]
+        c0 = cell.clamp_min(0)
+        x, y = (c0 // 161 - 80).to(u.dtype), (c0 % 161 - 80).to(u.dtype)
+        other = cell < 0
+        u[:, col] = torch.where(other, prev_u[:, col], x)
+        u[:, col + 1] = torch.where(other, prev_u[:, col + 1], y)
+    return u
+
+
+class QSeqDecoder(nn.Module):
+    """q-seq (02 §3.2): cadena autorregresiva del mando del rival u_{f+1..f+L} en LAZO ABIERTO, condicionada solo al
+    tronco c_f (historia <= f). Paso k: GRU(du) con h_0 = Linear(c_f) y entrada Linear(ctrl_feat(u_{f+k-1}, vis)).
+    En k = 1 la entrada es u^riv_f con visibilidad 1 (I_full) o ceros con visibilidad 0 (I_human); en k >= 2, el
+    mando anterior de la cadena (real en teacher forcing, muestreado en `sample`) con visibilidad 1.
+
+    Desviación declarada (Q_ROUTE.md): en k >= 2 los gatillos analógicos de la entrada se ponen a 0, porque q no
+    los predice y en muestreo solo podrían copiarse de u_f; así entrenamiento y muestreo ven la misma entrada.
+    Salida: mismo códec que q-ctrl (8 bits, stick top-K + OTHER, C-stick top-K + OTHER)."""
+
+    def __init__(self, din, n_st, n_cs, L=19, du=128):
+        super().__init__()
+        self.L, self.du = int(L), int(du)
+        self.sizes = [8, n_st, n_cs]
+        self.h0 = nn.Linear(din, du)
+        self.inp = nn.Linear(CTRL_DIM, du)
+        self.gru = nn.GRU(du, du, batch_first=True)
+        self.out = nn.Linear(du, sum(self.sizes))
+
+    def step_input(self, u_prev, vis, first):
+        """u_prev [.., 14], vis [..] (0/1) -> rasgo [.., 15]. `first` indica k = 1 (conserva gatillos reales)."""
+        u = u_prev * vis[..., None]
+        if not first:
+            u = torch.cat([u[..., :12], torch.zeros_like(u[..., 12:14])], -1)
+        return ctrl_feat(torch.cat([u, vis[..., None]], -1))
+
+    def _inputs(self, u_true, u0, vis0):
+        """Entradas de teacher forcing [B, L, 15]: (u_f, u_{f+1}, …, u_{f+L-1})."""
+        L = u_true.shape[1]
+        first = self.step_input(u0, vis0.to(u0.dtype), True)[:, None]
+        if L == 1:
+            return first
+        rest = self.step_input(u_true[:, :L - 1], torch.ones_like(u_true[:, :L - 1, 0]), False)
+        return torch.cat([first, rest], 1)
+
+    def logits(self, c, u_true, u0, vis0):
+        """Logits por paso (bits [B,L,8], stick [B,L,n_st], C-stick [B,L,n_cs]). El paso k (0-indexado) solo ve c,
+        u0 y u_true[:, :k] (GRU causal): nunca su propio objetivo ni mandos posteriores."""
+        o, _ = self.gru(self.inp(self._inputs(u_true, u0, vis0)), self.h0(c)[None].contiguous())
+        return torch.split(self.out(o), self.sizes, -1)
+
+    def nll(self, c, u_true, u0, vis0, V) -> torch.Tensor:
+        """NLL de cadena por paso en teacher forcing: [B, L] con ℓ_ctrl(k) del mando u_true[:, k]."""
+        bits, st, cs = self.logits(c, u_true, u0, vis0)
+        return ctrl_step_nll(bits, st, cs, u_true, V)
+
+    @torch.no_grad()
+    def sample(self, c, K, gen, u0, vis0, V, L=None) -> torch.Tensor:
+        """K cadenas por muestra -> [B·K, L, 14] crudo (las K de cada muestra, contiguas: repeat_interleave)."""
+        L = self.L if L is None else int(L)
+        assert 1 <= L <= self.L, (L, self.L)
+        c = c.repeat_interleave(K, 0)
+        prev = (u0 * vis0.to(u0.dtype)[:, None]).repeat_interleave(K, 0)
+        vis = vis0.to(u0.dtype).repeat_interleave(K, 0)
+        h = self.h0(c)[None].contiguous()
+        out = []
+        for k in range(L):
+            o, h = self.gru(self.inp(self.step_input(prev, vis, k == 0))[:, None], h)
+            bits, st, cs = torch.split(self.out(o[:, 0]), self.sizes, -1)
+            u = sample_ctrl(bits, st, cs, prev, V, gen)
+            out.append(u)
+            prev, vis = u, torch.ones_like(vis)
+        return torch.stack(out, 1)
+
+
 class QModel(TaskBase):
     kind = "q"
     slot = 1
 
-    def __init__(self, enc, n_st, n_cs, horizons=(1, 7, 13, 19), hist=16, hid=256):
+    def __init__(self, enc, n_st, n_cs, horizons=(1, 7, 13, 19), hist=16, hid=256, seq_h=0, act_h=(), n_act=None,
+                 seq_du=128):
         super().__init__(enc, hist, hid)
         self.horizons = list(horizons)
         self.heads = CtrlHeads(hid, n_st, n_cs, len(self.horizons))
@@ -433,9 +559,69 @@ class QModel(TaskBase):
         self.copy_cs = nn.Parameter(torch.zeros(len(self.horizons)))
         self.vocab = None          # data.Vocab, lo fija el llamador (necesario para la celda actual)
 
+        # q_route (02 §3.2). Con seq_h = 0 y act_h = () no se crea ningún módulo ni se consume RNG: el modelo es
+        # exactamente el de configs/q.json (prueba T1). Se crean DESPUÉS de los módulos existentes, así que su
+        # inicialización tampoco altera la de q-ctrl con la misma semilla.
+        self.seq_h = int(seq_h or 0)
+        self.act_h = [int(h) for h in (act_h or ())]
+        self.route = bool(self.seq_h or self.act_h)
+        if self.seq_h:
+            self.seq = QSeqDecoder(hid, n_st, n_cs, L=self.seq_h, du=seq_du)
+        if self.act_h:
+            if n_act is None:
+                raise ValueError("q-act exige n_act (vocabulario de acciones de train + OTHER)")
+            self.n_act = int(n_act)
+            self.act_head = nn.Linear(hid, len(self.act_h) * self.n_act)
+
     def forward(self, win, stage, hide_rival_ctrl=False):
         x, h, z = self.encode(win, stage, hide_rival_ctrl)
-        bits, st, cs = self.heads(self.trunk(x))
+        return self._ctrl(self.trunk(x), win, hide_rival_ctrl)
+
+    def forward_route(self, win, stage, hide_rival_ctrl=False):
+        """Una pasada del encoder y del tronco -> dict(ctrl=(bits, st, cs) idéntico a forward, c=tronco [B, hid],
+        act=logits de q-act [B, len(act_h), n_act] o None)."""
+        x, h, z = self.encode(win, stage, hide_rival_ctrl)
+        c = self.trunk(x)
+        act = self.act_head(c).reshape(len(c), len(self.act_h), self.n_act) if self.act_h else None
+        return dict(ctrl=self._ctrl(c, win, hide_rival_ctrl), c=c, act=act)
+
+    def rival_u0(self, win, hide_rival_ctrl=False):
+        """Mando del rival en f y su visibilidad: (u0 [B, 14] puesto a 0 si no es visible, vis0 [B])."""
+        cur = win[:, -1, self.slot, E.CTRL0:E.CTRL0 + E.N_CTRL]
+        vis = hide_slot1(torch.ones_like(win[:, -1, :, :1]), hide_rival_ctrl)[:, self.slot, 0]
+        return cur * vis[:, None], vis
+
+    # ---- interfaz con el predictor del presente (02 §4.1). `regime`: 'I_full'/'I_human', bool o tensor [B].
+    def _route_inputs(self, win, stage, regime):
+        hide = regime_hide(regime)
+        win = hide_rival_ctrl_rows(win, hide)
+        return win, hide, self.forward_route(win, stage, hide)
+
+    @torch.no_grad()
+    def sample_chains(self, win, stage, regime, D, K, gen) -> torch.Tensor:
+        """Q-OPEN-SEQ: K cadenas coherentes del mando del rival u_{f+1..f+D+1} -> [B·K, D+1, 14] crudo (ranura 1).
+        Solo usa la historia <= f; el predictor directo consume los pasos 1..D (RES-2)."""
+        assert self.seq_h, "sample_chains exige q-seq (q_seq_h > 0)"
+        win, hide, r = self._route_inputs(win, stage, regime)
+        u0, vis0 = self.rival_u0(win, hide)
+        return self.seq.sample(r["c"], K, gen, u0, vis0, self.vocab, L=D + 1)
+
+    def chain_logprob(self, win, stage, regime, u_riv_true) -> torch.Tensor:
+        """NLL por paso de la cadena real u_riv_true [B, L, 14] bajo q-seq en teacher forcing -> [B, L] (positiva;
+        el nombre sigue a 02 §4.1)."""
+        assert self.seq_h, "chain_logprob exige q-seq (q_seq_h > 0)"
+        win, hide, r = self._route_inputs(win, stage, regime)
+        u0, vis0 = self.rival_u0(win, hide)
+        return self.seq.nll(r["c"], u_riv_true, u0, vis0, self.vocab)
+
+    def action_probs(self, win, stage, regime, h) -> torch.Tensor:
+        """q-act: P(acción del rival en f+h) sobre el vocabulario de train + OTHER -> [B, n_act]."""
+        assert self.act_h, "action_probs exige q-act (q_act_h no vacío)"
+        _, _, r = self._route_inputs(win, stage, regime)
+        return Fn.softmax(r["act"][:, self.act_h.index(int(h))].float(), -1)
+
+    def _ctrl(self, c, win, hide_rival_ctrl):
+        bits, st, cs = self.heads(c)
         if self.vocab is not None:
             cur = win[:, -1, self.slot]
             vis = hide_slot1(torch.ones_like(win[:, -1, :, :1]), hide_rival_ctrl)[:, self.slot]   # [B, 1]

@@ -5,6 +5,7 @@ import os
 import sys
 import tempfile
 import unittest
+from unittest import mock
 import json
 
 import numpy as np
@@ -258,7 +259,8 @@ class TestPrereg16Encoder(unittest.TestCase):
                     self.assertTrue(all(not p.requires_grad for p in target.enc.parameters()))
                     self.assertEqual(info["n_tensors"], len(self.enc.state_dict()))
 
-    def test_data_placement_preflight_accounts_for_items_and_reserve(self):
+    @mock.patch.object(torch.cuda, "is_available", return_value=True)
+    def test_data_placement_preflight_accounts_for_items_and_reserve(self, _cuda_available):
         nframes = 24_753_258
         block_bytes = nframes * 2 * E.NC_WITH_ITEMS * np.dtype(np.float32).itemsize
         with self.assertRaises(MemoryError):

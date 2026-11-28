@@ -118,6 +118,19 @@ class Block:
         return np.concatenate([g["lstart"] + np.arange(hist - 1, g["n"] - h_after) for g in self.games])
 
 
+def anchors_in_games(blk: Block, anchors: np.ndarray, keep_sha1: set) -> np.ndarray:
+    """Subconjunto de anclas globales de `blk` cuya partida está en `keep_sha1` (p. ej. solo V_a).
+
+    Cada ancla pertenece a una sola partida y sus ventanas nunca cruzan partidas (`train_anchors`), así que filtrar
+    por partida basta para que ninguna fila de otra partida entre en la pérdida."""
+    anchors = np.asarray(anchors)
+    keep = np.zeros(len(anchors), bool)
+    for g in blk.games:
+        if g["sha1"] in keep_sha1:
+            keep |= (anchors >= g["lstart"]) & (anchors < g["lstart"] + g["n"])
+    return anchors[keep]
+
+
 def gather(R: torch.Tensor, idx: torch.Tensor, lo: int, hi: int) -> torch.Tensor:
     """R[idx + k] para k ∈ [lo, hi) -> [B, hi-lo, 2, NC]."""
     off = torch.arange(lo, hi, device=R.device)
@@ -238,6 +251,12 @@ def q_targets(row: torch.Tensor, V: Vocab, slot: int):
     st = V.stick(r[:, E.CTRL0 + 8], r[:, E.CTRL0 + 9])
     cs = V.cstick(r[:, E.CTRL0 + 10], r[:, E.CTRL0 + 11])
     return bits, st, cs
+
+
+def q_act_target(row: torch.Tensor, V: Vocab, slot: int = 1) -> torch.Tensor:
+    """Objetivo de q-act (02 §3.3): clase de vocabulario train (+ OTHER) de la acción del jugador en la ranura
+    `slot` de filas [B, 2, NC] ya en perspectiva (ranura 1 = rival). Acciones fuera de train -> OTHER."""
+    return V.act(row[:, slot, E.I_ACT]).clamp(max=V.n_act - 1)
 
 
 # ---------------------------------------------------------------- recompensa y retornos (V̂)

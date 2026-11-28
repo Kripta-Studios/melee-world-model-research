@@ -95,6 +95,14 @@ def build_parser():
     ap.add_argument("--act-emb", type=int, default=32)
     ap.add_argument("--cont-head", choices=["twohot", "huber"], default="twohot")
     ap.add_argument("--n-bins", type=int, default=41)
+    # q_route (02 §3.2–§3.3): con los valores por defecto no se crea nada y q es exactamente configs/q.json
+    ap.add_argument("--q-seq-h", type=int, default=0, help="q-seq: longitud L de la cadena del rival (0 = sin q-seq)")
+    ap.add_argument("--q-act-h", default="", help="q-act: horizontes de la acción del rival, p. ej. 7,13,19")
+    ap.add_argument("--q-seq-w", type=float, default=1.0, help="λ_seq (02 §3.3; se sella, no se barre)")
+    ap.add_argument("--q-act-w", type=float, default=1.0, help="λ_act (02 §3.3; se sella, no se barre)")
+    ap.add_argument("--q-seq-du", type=int, default=128, help="anchura de la GRU de q-seq")
+    ap.add_argument("--val-subset", choices=["all", "A"], default="all",
+                    help="A = la pérdida de selección de checkpoint usa solo V_a (bucket val < 0,6515; 02 §6.0)")
     # W0-S / directo
     ap.add_argument("--w-change", type=float, default=3.0)
     ap.add_argument("--rollout-steps", type=int, default=8, help="W0-S: pasos de despliegue en la pérdida (DESIGN: 8)")
@@ -131,7 +139,8 @@ def build_parser():
                     help="pérdida en val cada fracción de pasos; se guarda el checkpoint con menor pérdida en val")
     ap.add_argument("--val-batches", type=int, default=16)
     ap.add_argument("--eval-variants", default="oracle_u,persist_u,shuffled_u,unk_opp,present_persist,present_q")
-    ap.add_argument("--q-run", default=None, help="run de q para present_q (W0-S)")
+    ap.add_argument("--q-run", default=None,
+                    help="run de q para present_q (W0-S, bucle cerrado) o present_qseq/present_qhold (directo)")
     ap.add_argument("--K", type=int, default=8)
     ap.add_argument("--anchor-stride", type=int, default=4,
                     help="paso entre anclas de evaluación (preregistro: 4; registrado)")
@@ -163,7 +172,34 @@ def parse_args(argv=None):
     a.eval_regimes = [r for r in str(a.eval_regimes).split(",") if r]
     if not a.hid:
         a.hid = 512 if a.arm in ("w0s", "w0s_direct") else 256
+    a.q_act_h = parse_hs(a.q_act_h)
+    if (a.q_seq_h or a.q_act_h) and a.arm != "q":
+        ap.error("--q-seq-h/--q-act-h solo valen para --arm q")
     return a
+
+
+def parse_hs(x) -> list[int]:
+    """'7,13,19' | [7, 13, 19] | '' | None -> lista de enteros."""
+    if x is None or x == "":
+        return []
+    if isinstance(x, str):
+        return [int(t) for t in x.split(",") if t.strip()]
+    return [int(t) for t in x]
+
+
+def selection_anchors(blk_va, anchors, subset: str):
+    """Anclas de la pérdida de selección de checkpoint. 'all' = comportamiento sellado (todo val); 'A' = solo V_a
+    (02 §6.0, prueba T12): ninguna fila de V_b entra en la selección."""
+    if subset == "all":
+        return anchors
+    if subset != "A":
+        raise ValueError(subset)
+    keep_a = {g["sha1"] for g in blk_va.games if E.val_half(g["sha1"]) == "A"}
+    return DT.anchors_in_games(blk_va, anchors, keep_a)
+
+
+def q_route_active(args) -> bool:
+    return args.arm == "q" and bool(getattr(args, "q_seq_h", 0) or parse_hs(getattr(args, "q_act_h", None)))
 
 
 # ---------------------------------------------------------------- utilidades de sistema
@@ -241,7 +277,10 @@ def build_model(args, V: DT.Vocab, mu, sd, dsd, dsd_h):
         m = MD.W0SDirect(enc, V.n_act, dsd_h, args.offsets, hist=args.hist, hid=args.hid, cont_head=args.cont_head,
                          n_bins=args.n_bins)
     elif args.arm == "q":
-        m = MD.QModel(enc, V.n_st, V.n_cs, horizons=E.H_Q, hist=args.hist, hid=args.hid)
+        # getattr: los config.json de runs anteriores a q_route no tienen estas claves (= q.json)
+        m = MD.QModel(enc, V.n_st, V.n_cs, horizons=E.H_Q, hist=args.hist, hid=args.hid,
+                      seq_h=getattr(args, "q_seq_h", 0) or 0, act_h=parse_hs(getattr(args, "q_act_h", None)),
+                      n_act=V.n_act, seq_du=getattr(args, "q_seq_du", 128) or 128)
     elif args.arm == "bc":
         m = MD.BCModel(enc, V.n_st, V.n_cs, hist=args.hist, hid=args.hid)
     elif args.arm == "vhat":
@@ -275,7 +314,7 @@ class Stepper:
         elif a.arm == "w0s_direct":
             self.after = max(a.offsets)
         elif a.arm == "q":
-            self.after = max(E.H_Q)
+            self.after = max(E.H_Q + [getattr(a, "q_seq_h", 0) or 0] + parse_hs(getattr(a, "q_act_h", None)))
         elif a.arm == "bc":
             self.after = 1
         elif a.arm == "vhat":
@@ -351,11 +390,14 @@ class Stepper:
             loss, logs = m.heads.loss(parts, prev, tgt, ev, m.dsd_h[None, :, None, :], self.V, a.w_change)
         elif a.arm in ("q", "bc"):
             win = DT.hide_rival_rows(rows[:, :H], hide)
-            outs = m(win, stage, hide)
+            route = m.forward_route(win, stage, hide) if getattr(m, "route", False) else None
+            outs = route["ctrl"] if route is not None else m(win, stage, hide)
             loss = 0.0
             for hi, h in enumerate(m.horizons):
                 bits, st, cs = DT.q_targets(rows[:, H - 1 + h], self.V, m.slot)
                 loss = loss + MD.CtrlHeads.loss(outs, hi, bits, st, cs)
+            if route is not None:
+                loss = loss + self.q_route_loss(m, route, rows, win, hide, logs)
         elif a.arm == "vhat":
             win = DT.hide_rival_rows(rows[:, :H], hide)
             G = self.returns[idx].to(a.device) * (1 - 2 * sp.float())
@@ -364,6 +406,27 @@ class Stepper:
             loss, logs = self.w1l(rows, stage, hide)
         logs["loss"] = loss.detach()
         return loss, logs
+
+    def q_route_loss(self, m, route, rows, win, hide, logs):
+        """λ_seq·(1/L)·Σ_k ℓ_ctrl^seq(k) + λ_act·Σ_h CE(q-act_h, a^riv_{f+h}) (02 §3.3). rows en perspectiva: la
+        fila H-1 es f; el objetivo de q-seq son las filas H..H+L-1 (f+1..f+L) de la ranura 1, en teacher forcing
+        con los mandos reales del rival; el de q-act, la acción de la ranura 1 en la fila H-1+h."""
+        a, H = self.a, self.a.hist
+        extra = 0.0
+        if m.seq_h:
+            u_true = rows[:, H:H + m.seq_h, 1, E.CTRL0:E.CTRL0 + E.N_CTRL]
+            u0, vis0 = m.rival_u0(win, hide)
+            l_seq = m.seq.nll(route["c"], u_true, u0, vis0, self.V).mean()
+            extra = extra + a.q_seq_w * l_seq
+            logs["l_seq"] = l_seq.detach()
+        if m.act_h:
+            l_act = 0.0
+            for j, h in enumerate(m.act_h):
+                y = DT.q_act_target(rows[:, H - 1 + h], self.V, 1)
+                l_act = l_act + Fn.cross_entropy(route["act"][:, j].float(), y)
+            extra = extra + a.q_act_w * l_act
+            logs["l_act"] = l_act.detach()
+        return extra
 
     def w1l(self, rows, stage, hide):
         a, m = self.a, self.m
@@ -478,6 +541,11 @@ def main(argv=None):
     if args.arm in ("w0s", "w0s_direct", "w1l") and not args.no_eval:   # desglose comprometido / de decisión
         cf = ("action", "action_frame", "airborne", "hitlag_left", "hitstun_left")
         commit = EV.CommitTable([{k_: arrs[k_][g["start"]:g["start"] + g["n"]] for k_ in cf} for g in tr], E.H_DYN)
+    elif q_route_active(args) and args.q_act_h and not args.no_eval:
+        # q_route: tabla mecánica POR PUERTO como RELIABILITY (02 §5), ajustada solo en train, con conteos para p_T
+        cf = ("action", "action_frame", "airborne", "hitlag_left", "hitstun_left")
+        commit = EV.CommitTable([{k_: arrs[k_][g["start"]:g["start"] + g["n"]] for k_ in cf} for g in tr],
+                                args.q_act_h, per_port=True, actions=voc["actions"])
     del arrs
     V = DT.Vocab(voc, device=args.device)
     t_load = time.perf_counter() - t0
@@ -497,6 +565,7 @@ def main(argv=None):
     step = Stepper(args, model, blk_tr, V, returns)
     val_step = Stepper(args, model, blk_va, V, DT.returns_tensor(blk_va) if args.arm == "vhat" else None)
     val_step.gen.manual_seed(999)
+    val_step.anchors = selection_anchors(blk_va, val_step.anchors, args.val_subset)
     vrng = np.random.default_rng(999)
     val_idx = [vrng.choice(val_step.anchors, args.batch) for _ in range(args.val_batches)] if len(val_step.anchors) else []
     if args.arm == "w1l" and args.sadl:
@@ -544,6 +613,16 @@ def main(argv=None):
                                    "contadores como Δ continuos (sin cabeza de modo)", "sin ensamble de 5",
                                    "W1-L sin cabezas r/V/eventos (solo decodificador de campos sobre sg(z))"],
                   lewm_commit=MD.LW.LEWM_COMMIT)
+    if q_route_active(args):
+        config["q_route"] = dict(
+            spec="ruta_sota/02_MODELO_DEL_RIVAL_Q.md §3.2-§3.3; pilot/e1/Q_ROUTE.md",
+            q_seq_h=args.q_seq_h, q_act_h=args.q_act_h, q_seq_w=args.q_seq_w, q_act_w=args.q_act_w,
+            q_seq_du=args.q_seq_du, val_subset=args.val_subset,
+            n_params_seq=MD.n_params(model.seq) if model.seq_h else 0,
+            n_params_act=MD.n_params(model.act_head) if model.act_h else 0,
+            deviations=["q-ctrl comparte tronco con q-seq/q-act: no es el q-ctrl de configs/q.json",
+                        "q-seq: gatillos analógicos a 0 en la entrada de los pasos k >= 2",
+                        "pérdida de selección = pérdida total (q-ctrl + λ_seq·q-seq + λ_act·q-act)"])
     E.dump_json(os.path.join(run, "config.json"), config)
     print(f"{args.arm}: {n_par} parámetros ({config['n_params_trainable']} entrenables); train {len(tr)} partidas "
           f"({len(blk_tr)} frames), val {len(va)}; {total} pasos; carga {t_load:.1f}s", flush=True)
@@ -661,6 +740,9 @@ def main(argv=None):
         q_model, q_regime = None, None
         if args.arm == "w0s" and args.q_run and "present_q" in args.eval_variants:
             q_model, q_regime = load_q(args.q_run, voc, args.device)
+        if args.arm == "w0s_direct" and args.q_run and set(args.eval_variants) & set(EV.DIRECT_Q_VARIANTS):
+            q_model, q_regime = load_q(args.q_run, voc, args.device)
+        route_records, ctrl_records = [], []
         ev_all = {}
         for reg in args.eval_regimes:
           ev_args = argparse.Namespace(**vars(args))
@@ -673,7 +755,16 @@ def main(argv=None):
             if args.arm == "w0s":
                 ev = EV.eval_w0s(model, blk_va, V, rec, args, name=nm, q_model=q_model, q_hide=q_hide)
             elif args.arm == "w0s_direct":
-                ev = EV.eval_direct(model, blk_va, V, rec, args, name=nm)
+                ev = EV.eval_direct(model, blk_va, V, rec, args, name=nm, q_model=q_model, q_hide=q_hide)
+            elif args.arm in ("q", "bc") and getattr(model, "route", False):
+                ev = EV.eval_ctrl(model, blk_va, V, rec, args, name=nm, collect=ctrl_records)
+                if model.act_h:
+                    ev["q_act"] = EV.eval_q_action(model, blk_va, V, rec, args, name=nm, table=commit,
+                                                   collect=route_records)
+                if model.seq_h:
+                    ev["q_chain"] = EV.eval_q_chain(model, blk_va, V, rec, args, name=nm, table=commit)
+                ev["eval_seconds_ctrl"] = ev["eval_seconds"]
+                ev["eval_seconds"] += sum(ev[k]["eval_seconds"] for k in ("q_act", "q_chain") if k in ev)
             elif args.arm in ("q", "bc"):
                 ev = EV.eval_ctrl(model, blk_va, V, rec, args, name=nm)
             elif args.arm == "vhat":
@@ -686,6 +777,10 @@ def main(argv=None):
         ev = dict(by_regime=ev_all, eval_seconds=sum(e.get("eval_seconds", 0) for e in ev_all.values()),
                   eval_forward_samples=sum(e.get("eval_forward_samples", 0) for e in ev_all.values()))
         rec.write(run)
+        if route_records:      # por ancla, para M4/M5 (q_riskcov): mismas anclas para q-act y la tabla
+            EV.save_records(os.path.join(run, "q_act_anchors.npz"), route_records)
+        if ctrl_records:
+            EV.save_records(os.path.join(run, "q_ctrl_anchors.npz"), ctrl_records)
         if args.device.startswith("cuda"):
             ev["eval_vram_peak_alloc_mb"] = torch.cuda.max_memory_allocated() / 2**20
         if ev.get("eval_seconds"):

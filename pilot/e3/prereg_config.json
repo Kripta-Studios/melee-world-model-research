@@ -1,0 +1,124 @@
+{
+  "_doc": "Umbrales y diseño del preregistro de juego (BORRADOR, ruta_sota/05_PREREGISTRO_E3_BORRADOR.md). Cada valor cita su sección. analysis.py los lee de aquí y no tiene constantes propias. Este fichero NO es el sello: el sello (T-06/T-16) debe congelar una copia con su sha256. Ningún valor se ha fijado ni cambiado a la vista de resultados (no hay partidas).",
+  "status": "BORRADOR_PENDIENTE_DE_APROBACION",
+  "source": "ruta_sota/05_PREREGISTRO_E3_BORRADOR.md (rol R5, segunda pasada, 2026-11-22)",
+  "metrics": {
+    "primary": "stock_margin",
+    "coprimary": "score",
+    "macro_strata": ["b_spec", "stage"],
+    "win_definition": "score == 1 (el empate a 0,5 cuenta como no victoria en los Fisher)",
+    "_src": "05 §9 (margen macropromediado por rival × escenario; score 1/0,5/0)"
+  },
+  "bootstrap": {
+    "replicas": 10000,
+    "seed": 20261122,
+    "unit": "pair_id",
+    "resampling_strata": ["b_spec", "stage"],
+    "scheme": "rao_wu_m_minus_1",
+    "ci_level": 0.95,
+    "_src": "05 §10 y EXPERIMENT_PLAN §7 (10.000 réplicas, bloques pair_id, estratificado; EST-P solo bloques; EST-R semillas y luego bloques). La semilla y el esquema de Rao-Wu son decisiones de implementación de T-07, no del preregistro"
+  },
+  "operational": {
+    "max_fail_rate_per_arm": 0.02,
+    "_src": "05 §9 y §11 (void, error y desincronía <= 2 % por brazo o el brazo es inválido)"
+  },
+  "A0": {
+    "phase": "A0",
+    "arms": ["a", "a_own"],
+    "delays": [0, 1, 2, 4, 6, 12, 18],
+    "rivals": ["phillip:fox_d18_ditto_v4", "phillip:plat", "faynt:10M-Expert"],
+    "n_per_cell": 48,
+    "criterion_200": {
+      "arm": "a_own",
+      "delay_D": 4,
+      "rival": "phillip:plat",
+      "n_games": 48,
+      "min_wins": 24,
+      "n_per_cell_if_met": 200,
+      "n_per_cell_otherwise": 48,
+      "applies_to": ["A1", "E3_cribado"],
+      "_src": "05 §3.1 (a′ a D = 4 gana >= 24/48 contra plat -> A1 y cribado de E3 a 200 por celda)"
+    },
+    "S1": {
+      "treatment": {"arm": "a", "delay_D": 0},
+      "control_arm": "a_own",
+      "delays": [4, 6, 12, 18],
+      "alpha_one_sided": 0.10,
+      "rivals": ["phillip:fox_d18_ditto_v4", "phillip:plat", "faynt:10M-Expert"],
+      "_src": "05 §3.1 (S-1: si d − a′ no es positivo, p >= 0,10, en ninguna D >= 4, A1 y E3 no se juegan). d = Faynt sin demora = brazo a a D = 0 (en A0 los dos brazos coinciden a D = 0)"
+    },
+    "harness_gates": [
+      {"name": "arena_yoshi_D0", "select": {"phase": "sanity", "delay_D": 0, "a_char": "YOSHI", "b_spec": "phillip:fox_d18_vs_yoshi_v3"}, "n_games": 48, "wins_range": [4, 21]},
+      {"name": "arena_yoshi_D1", "select": {"phase": "sanity", "delay_D": 1, "a_char": "YOSHI", "b_spec": "phillip:fox_d18_vs_yoshi_v3"}, "n_games": 48, "wins_range": [0, 5]},
+      {"name": "arena_yoshi_D10", "select": {"phase": "sanity", "delay_D": 10, "a_char": "YOSHI", "b_spec": "phillip:fox_d18_vs_yoshi_v3"}, "n_games": 48, "wins_range": [0, 5]}
+    ],
+    "_src_gates": "05 §3.1 puertas (i): rangos compatibles por Fisher bilateral p >= 0,05 con 11/48 -> [4, 21] y 0/48 -> [0, 5] (anexos/R5_power_e3.stdout.txt). La puerta (ii) de trazas no está en la fila por partida"
+  },
+  "A1": {
+    "phase": "A1",
+    "control_arm": "a_own",
+    "treatment_arms": ["b_exact_persist", "b_exact_imit"],
+    "delays": [4, 6, 12],
+    "family_rivals": ["phillip:plat", "phillip:fox_d18_ditto_v4"],
+    "descriptive_rivals": ["faynt:10M-Expert"],
+    "holm_alpha": 0.05,
+    "sided": "one_sided_greater",
+    "victory_test": "fisher_one_sided_greater",
+    "kill_requires_n_per_cell": 200,
+    "harness_gate": {
+      "arm": "e_real",
+      "reference": {"phase": "A0", "arm": "a", "delay_D": 0},
+      "ci_must_contain_zero": true,
+      "max_ereal_mismatch_frames": 0,
+      "min_command_concordance": 0.99,
+      "_src": "05 §3.2 (IC95 de la diferencia de margen contiene 0 y concordancia de mandos >= 99 %); 04 §8 (ereal_mismatch_frames debe ser 0)"
+    },
+    "_src": "05 §3.2 (Holm al 0,05 sobre m = 6 contrastes unilaterales de margen, macro sobre los dos Phillip, bootstrap por bloques pair_id; Fisher unilateral coprimaria con la misma Holm; pasa si al menos un rechazo; muerte solo con 200 por celda, si no, inconcluso)"
+  },
+  "E3_cribado": {
+    "phase": "E3_cribado",
+    "b_star": null,
+    "_b_star_doc": "Se fija en el sello E3-0 (05 §4): b_direct_q si R2 entrega muestreador secuencial; si no, b_direct_U. Con null el análisis del cribado se niega a correr",
+    "control_arm": "a_own",
+    "delays": [2, 4, 6, 12, 18],
+    "rivals": ["phillip:plat", "phillip:gm"],
+    "always_confirm": [12],
+    "select_from": [4, 6, 18],
+    "max_selected": 1,
+    "alpha_select_one_sided": 0.10,
+    "S2": {"arm": "b_oracle_L", "control_arm": "a_own", "delays": [4, 6, 12, 18], "alpha_one_sided": 0.10},
+    "_src": "05 §7 (D = 12 siempre; de {4, 6, 18} como mucho una, la de menor p si p < 0,10 y Δ̂ > 0; S-2)"
+  },
+  "E3_confirmacion": {
+    "phase": "E3_confirmacion",
+    "rivals": ["phillip:plat", "phillip:gm"],
+    "holm_alpha": 0.05,
+    "_sided_doc": "two_sided_positive_only: p bilateral y solo cuenta una mejora (Δ̂ > 0; si no, p = 1). two_sided: p bilateral en cualquier sentido. Es la regla del Monte Carlo de R5 (anexos/R5_power_e3.py L259-265) con la que se calculó la FWER de 0,041",
+    "hypotheses": {
+      "HP-1a": {"treatment": "b_star", "control": "a_own", "estimand": "EST-P", "sided": "two_sided_positive_only"},
+      "HP-1": {"treatment": "b_star", "control": "a", "estimand": "EST-P", "sided": "two_sided"},
+      "HP-2": {"treatment": "c", "control": "b_star", "estimand": "EST-R", "unit": "ckpt_id", "t_df": 8, "sided": "two_sided"}
+    },
+    "HP-18": {"treatment": "b_star", "control": "a_own", "delay_D": 18, "rival": "phillip:fox_d18_ditto_v4", "sided": "two_sided_positive_only"},
+    "verdict": {
+      "margin_min_effect": 0.5,
+      "win_min_effect": 0.10,
+      "equivalence_margin": 0.5,
+      "equivalence_win": 0.10,
+      "tost_alpha_per_side": 0.025,
+      "hp2_kill_win": 0.10,
+      "hp2_not_worse_win": 0.10,
+      "_src": "05 §11 (mejora: Holm en margen con Δ̂m >= 0,5 [PROP] e Δ̂w >= 10 pp con IC95 > 0 [DEC]; sin efecto: IC95 ⊂ (−0,5, 0,5) y ⊂ (−10, 10) pp, TOST 0,025 por cola; HP-2 mata la línea si c − b* >= 10 pp con Holm; b no peor que c si IC95 de c − b* < 10 pp)"
+    },
+    "reestimation": {
+      "n_min": 1200,
+      "n_max": 2400,
+      "round_to": 120,
+      "alpha_two_sided": 0.05,
+      "holm_m": 6,
+      "power": 0.80,
+      "delta": 0.5,
+      "_src": "05 §8 (n = max(1.200, 120·⌈n*/120⌉), tope 2.400; n* = 2 (z_{1−0,05/12} + z_{0,8})² σ̂² (1 + ρ̂_b) / 0,5²)"
+    }
+  }
+}

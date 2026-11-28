@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "bytes": 883,
+      "mode": "0644",
+      "path": "evidence/E1/reduced_predictability/snapshot_evaluator_20261128/files.json",
+      "sha256": "7ce94eb8e65084278b878d553d1e315bdbaaee16a8d7ac39d9806df20eb7c485"
+    },
+    {
+      "bytes": 562,
+      "mode": "0644",
+      "path": "pilot/e0/a6io.py",
+      "sha256": "3e4cbf17b75065f1da4eef4b3a671816b6113ed95f80492a91382185ba032a0f"
+    },
+    {
+      "bytes": 5226,
+      "mode": "0644",
+      "path": "pilot/e0/models/common.py",
+      "sha256": "60fb5aafc53e2e0a63bd7e6e26b3c1480f06ee3f04c74d7864198583bfdbea63"
+    },
+    {
+      "bytes": 15466,
+      "mode": "0644",
+      "path": "pilot/e0/models/floors.py",
+      "sha256": "cb555f34dcff784012561eaf84382be3c762a02bf9046aceded660a25083d8fb"
+    },
+    {
+      "bytes": 6894,
+      "mode": "0644",
+      "path": "pilot/e0/models/metrics.py",
+      "sha256": "faffa5ee45749df5411be2743a3995ef134e5ed370deb65cab0292576c70dda3"
+    },
+    {
+      "bytes": 8591,
+      "mode": "0644",
+      "path": "pilot/e0/predictability.py",
+      "sha256": "6034c0ad74e9743ddbcce6181b1505f60cf70d32f7e8a475461289da4249c073"
+    },
+    {
+      "bytes": 4127,
+      "mode": "0644",
+      "path": "pilot/e0/splits.py",
+      "sha256": "f3094b7126cfcd076b95af0e220a4ee40965c3525adfc473b205bc983ee91724"
+    },
+    {
+      "bytes": 464,
+      "mode": "0644",
+      "path": "pilot/e1/configs/head_frozen_prereg16.json",
+      "sha256": "094c5f28551cf241a00aeb36eea2b8255251273631de10ef9aed03b438a79d9d"
+    },
+    {
+      "bytes": 447,
+      "mode": "0644",
+      "path": "pilot/e1/configs/head_frozen_reduced.json",
+      "sha256": "b9e31d3fe75570d3da4a2e5cb759aa110a0fca9c2218cc8b98b0829d321a1b4b"
+    },
+    {
+      "bytes": 479,
+      "mode": "0644",
+      "path": "pilot/e1/configs/q_prereg16.json",
+      "sha256": "027a5b2e1d4c0313ca41e4ab3e6a8699113b3fe768d0f56060657d4b2e6aeee9"
+    },
+    {
+      "bytes": 494,
+      "mode": "0644",
+      "path": "pilot/e1/configs/w0s_ar_prereg16.json",
+      "sha256": "2570affcf3641816e7c03e5e0729068a454345517adfbe4113e45395e3bb52ae"
+    },
+    {
+      "bytes": 520,
+      "mode": "0644",
+      "path": "pilot/e1/configs/w1l_prereg16.json",
+      "sha256": "63c5d5241cbcd739e244d3b85a2afe726ba5e16e3e7a47f026b7160bc3086f99"
+    },
+    {
+      "bytes": 14977,
+      "mode": "0644",
+      "path": "pilot/e1/data.py",
+      "sha256": "ec42aa61b9a7341995fc9e41190c559344dcec2561ab7b9ef218492c9f4fe04f"
+    },
+    {
+      "bytes": 13634,
+      "mode": "0644",
+      "path": "pilot/e1/e1common.py",
+      "sha256": "d678238aa81ca9f10f2f45f4f479dac237e3b5747feb765f9d3208aeb645960e"
+    },
+    {
+      "bytes": 60301,
+      "mode": "0644",
+      "path": "pilot/e1/evaluate.py",
+      "sha256": "c1c09cd69a18c57be0857ecd183d25ff08b2902ffd2a72c4710058078e3a83f0"
+    },
+    {
+      "bytes": 15504,
+      "mode": "0644",
+      "path": "pilot/e1/execution_seal.py",
+      "sha256": "fe5a1a1c9c549614d69ff6923d98e61a29b7ff9943d9ca7e8c18ffd505540a67"
+    },
+    {
+      "bytes": 10579,
+      "mode": "0644",
+      "path": "pilot/e1/lewm_module.py",
+      "sha256": "818d095c283b7fcef36765a046ab0cd7235a6dc228424f7f4550c5f06da68748"
+    },
+    {
+      "bytes": 35955,
+      "mode": "0644",
+      "path": "pilot/e1/models.py",
+      "sha256": "53c72c69f85a95703d1c7491f4a75aa46c4b836cc5510fa1b0813557fd31bd90"
+    },
+    {
+      "bytes": 17123,
+      "mode": "0644",
+      "path": "pilot/e1/predictability_e1.py",
+      "sha256": "5b9160dcd0b02972933ea5830f5eee24f2b9967faf0a5d7cd97cdfd3306e6dc6"
+    },
+    {
+      "bytes": 8087,
+      "mode": "0644",
+      "path": "pilot/e1/probes.py",
+      "sha256": "58bb50efd3c12ac1ee13686003abd54f677044263f4c0d66ba0cfb87be53efc7"
+    },
+    {
+      "bytes": 27595,
+      "mode": "0644",
+      "path": "pilot/e1/reduced_campaign_runner.py",
+      "sha256": "1c491f0621f77478f766ac7e57632bf4a0739df525297ccbb5f23e9ee0d4f95d"
+    },
+    {
+      "bytes": 45755,
+      "mode": "0644",
+      "path": "pilot/e1/train.py",
+      "sha256": "967baa74cfff8cd7ed064339bc310d147d1c31ff772afc6f4fafb95573abc2b2"
+    },
+    {
+      "bytes": 3380,
+      "mode": "0644",
+      "path": "pilot/portable.py",
+      "sha256": "9908d3ff279320926e6d42d3e8c77ef2bd4b0d1709bbd5894e9ddc92c453d5bd"
+    }
+  ],
+  "format": "tar-posix-lf-v1",
+  "schema": "E1-campaign-snapshot-v1"
+}

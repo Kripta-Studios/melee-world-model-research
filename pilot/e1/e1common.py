@@ -87,6 +87,19 @@ def expected_split(sha1: str) -> str:
     return SP.assign(SP.bucket(sha1), *SPLIT_THRESH)
 
 
+# Mitades de val de la fase 1 (02 §6.0; 06 §4.2): V_a = bucket ∈ [0,606; 0,6515) y V_b = [0,6515; 0,697). El corte
+# es el del diagnóstico de residuo del preregistro (`preregistration.json` L358); no se eligió mirando datos.
+VAL_HALF_CUT = 0.6515
+
+
+def val_half(sha1: str) -> str:
+    """'A' (V_a) o 'B' (V_b) para una partida de val. Lanza TestSplitAccess si la partida no es de val."""
+    split = expected_split(sha1)
+    if split != "val":
+        raise TestSplitAccess(f"{sha1} no es de val (split {split}); V_a/V_b solo existen dentro de val")
+    return "A" if SP.bucket(sha1) < VAL_HALF_CUT else "B"
+
+
 def read_split_rows(files=None) -> dict:
     """sha1 -> fila de splits.jsonl (E0 y, si existe, E1). La primera aparición gana; se exige coherencia."""
     out = {}

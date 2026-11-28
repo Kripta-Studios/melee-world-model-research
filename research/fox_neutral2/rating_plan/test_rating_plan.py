@@ -1,0 +1,82 @@
+import json
+import math
+from pathlib import Path
+
+import analyze_plan as plan
+import fit_manifest as manifest
+import pytest
+
+
+def test_public_graph_reconstruction_is_exact_after_rounding():
+    snapshot=plan.load_public_snapshot()
+    games,players=plan.graph_from_standings(snapshot)
+    ratings=plan.elo_ratings(games,players)
+    published={x["id"]:x["elo"] for x in snapshot["standings"]["board"]["players"]}
+    assert len(games)==4082 and len(players)==70
+    assert all(round(ratings[p])==published[p] for p in players)
+
+
+def test_manifest_eligibility_ceiling_and_local_fit():
+    row={"id":"x","opponent":"faynt","score":1.0,"stage":"BATTLEFIELD",
+         "candidate_port":1,"wall_seconds":1500,"game_end":"GAME",
+         "winner_verified":True,"technical_failure":False}
+    assert manifest.eligible(row)==[]
+    row["wall_seconds"]=1500.01
+    assert manifest.eligible(row)==["wall_seconds_gt_1500"]
+    row["wall_seconds"]=float("nan")
+    assert manifest.eligible(row)==["wall_seconds_not_finite"]
+    row["wall_seconds"]=float("inf")
+    assert manifest.eligible(row)==["wall_seconds_not_finite"]
+    nested=dict(row); nested.pop("wall_seconds"); nested["attempt"]={"wall_seconds":1499.0}
+    nested.pop("winner_verified"); nested["winner_verified_from_replay_placement"]=True
+    assert manifest.eligible(nested)==[]
+    snapshot=plan.load_public_snapshot()
+    games,players=plan.graph_from_standings(snapshot)
+    result=manifest.fit_overlay(games,players,[(plan.NEW,"faynt",1.0)]*9,boot=3)
+    assert result["games_added"]==9
+    assert result["neutral2_rank"]==1
+    assert result["delta_elo"]>0
+
+
+def test_technical_failure_needs_no_score_but_is_excluded():
+    row={"id":"failed","opponent":"faynt","stage":"BATTLEFIELD","candidate_port":1,
+         "wall_seconds":12,"game_end":None,"winner_verified":False,"technical_failure":True}
+    got=manifest.normalized(row,"new")
+    assert got["score"] is None and not got["eligible"]
+    assert "technical_failure" in got["exclusion_reasons"]
+    assert manifest.default_opponent_for_schema("fox_neutral2_faynt32_dolphin_manifest.v1")=="faynt"
+    assert manifest.default_opponent_for_schema("fox_neutral2_phillip_gm4_rating_manifest.v1")=="phillip:gm"
+
+
+def test_unique_ids_and_exact_balanced_cells_are_mandatory():
+    rows=[]
+    for opponent,n in (("faynt",8),("phillip:gm",1)):
+        for stage in ("BATTLEFIELD","FINAL_DESTINATION"):
+            for port in (1,2):
+                for i in range(n):
+                    rows.append({"id":f"{opponent}-{stage}-{port}-{i}","opponent":opponent,
+                                 "stage":stage,"candidate_port":port})
+    manifest.require_unique_ids(rows,"new")
+    counts,cells=manifest.validate_new_design(rows)
+    assert counts=={"faynt":32,"phillip:gm":4}
+    duplicate=[dict(x) for x in rows]; duplicate[-1]["id"]=duplicate[0]["id"]
+    with pytest.raises(ValueError,match="unique"):
+        manifest.require_unique_ids(duplicate,"new")
+    unbalanced=[dict(x) for x in rows]; unbalanced[0]["candidate_port"]=2
+    with pytest.raises(ValueError,match="not exactly balanced"):
+        manifest.validate_new_design(unbalanced)
+
+
+def test_frozen_hashes_and_base_are_hard_failures(tmp_path):
+    here=Path(__file__).parent
+    snapshot_path=plan.PUBLIC_SNAPSHOT_PATH; prior_path=here.parent/"dolphin4"/"manifest.json"
+    prereg=json.loads((here/"evaluation_prereg.json").read_text())
+    manifest.verify_frozen_inputs(here,prereg,snapshot_path,prior_path)
+    bad=json.loads(json.dumps(prereg)); bad["public_graph"]["snapshot_sha256"]="0"*64
+    with pytest.raises(ValueError,match="snapshot hash"):
+        manifest.verify_frozen_inputs(here,bad,snapshot_path,prior_path)
+    snapshot=plan.load_public_snapshot(); games,players=plan.graph_from_standings(snapshot)
+    manifest.verify_base_exact(snapshot,games,players)
+    snapshot["standings"]["board"]["players"][0]["elo"]+=1
+    with pytest.raises(ValueError,match="70/70"):
+        manifest.verify_base_exact(snapshot,games,players)

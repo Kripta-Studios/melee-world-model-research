@@ -1,0 +1,281 @@
+{
+  "schema": "coverage-precision-audit-v1",
+  "status": "secondary_validation_only_diagnostic",
+  "scope": {
+    "games": 333,
+    "horizons": [
+      4,
+      7,
+      13
+    ],
+    "thresholds": [
+      0.95,
+      0.99
+    ],
+    "contains_test": false,
+    "source_ci_bootstrap": {
+      "reps": 10000,
+      "seed": 20261121,
+      "unit": "game"
+    },
+    "retention_bootstrap": {
+      "unit": "game",
+      "reps": 10000,
+      "seed": 20261124
+    }
+  },
+  "operating_points": [
+    {
+      "horizon": 4,
+      "threshold": 0.95,
+      "coverage": 0.24757233115522254,
+      "coverage_ci95": [
+        0.24498169721858315,
+        0.25023810781169603
+      ],
+      "accuracy": 0.984460426088915,
+      "accuracy_ci95": [
+        0.9840251062218979,
+        0.9848799954703924
+      ],
+      "selected": 1602811,
+      "errors": 24907,
+      "correct_per_million_eligible": 243725.16261689633,
+      "errors_per_million_eligible": 3847.168538326183,
+      "coverage_retained_vs_h4": 1.0,
+      "coverage_retained_vs_h4_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "horizon": 4,
+      "threshold": 0.99,
+      "coverage": 0.11888642025346488,
+      "coverage_ci95": [
+        0.11686535305229083,
+        0.1210257283455953
+      ],
+      "accuracy": 0.9981732763056007,
+      "accuracy_ci95": [
+        0.9979987170091656,
+        0.9983452772827778
+      ],
+      "selected": 769684,
+      "errors": 1406,
+      "correct_per_million_eligible": 118669.24761264556,
+      "errors_per_million_eligible": 217.17264081931236,
+      "coverage_retained_vs_h4": 1.0,
+      "coverage_retained_vs_h4_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "horizon": 7,
+      "threshold": 0.95,
+      "coverage": 0.1585566941497013,
+      "coverage_ci95": [
+        0.1563149452012876,
+        0.16091242688426696
+      ],
+      "accuracy": 0.9851977739167042,
+      "accuracy_ci95": [
+        0.984618352435269,
+        0.9857643423915369
+      ],
+      "selected": 1026197,
+      "errors": 15190,
+      "correct_per_million_eligible": 156209.70211587744,
+      "errors_per_million_eligible": 2346.992033823879,
+      "coverage_retained_vs_h4": 0.6404459392123656,
+      "coverage_retained_vs_h4_ci95": [
+        0.6372804269486876,
+        0.6436111566773376
+      ]
+    },
+    {
+      "horizon": 7,
+      "threshold": 0.99,
+      "coverage": 0.08629251586112359,
+      "coverage_ci95": [
+        0.08456158603347286,
+        0.08809902981547325
+      ],
+      "accuracy": 0.9986893347299438,
+      "accuracy_ci95": [
+        0.9984836940116836,
+        0.9988806231682196
+      ],
+      "selected": 558495,
+      "errors": 732,
+      "correct_per_million_eligible": 86179.41525751865,
+      "errors_per_million_eligible": 113.10060360494268,
+      "coverage_retained_vs_h4": 0.7258399712696256,
+      "coverage_retained_vs_h4_ci95": [
+        0.7227920579755269,
+        0.7290453177896195
+      ]
+    },
+    {
+      "horizon": 13,
+      "threshold": 0.95,
+      "coverage": 0.08463961232618206,
+      "coverage_ci95": [
+        0.08308029298275152,
+        0.0862623635225075
+      ],
+      "accuracy": 0.9866985472884727,
+      "accuracy_ci95": [
+        0.985962722057429,
+        0.9874384857414261
+      ],
+      "selected": 547459,
+      "errors": 7282,
+      "correct_per_million_eligible": 83513.78252530334,
+      "errors_per_million_eligible": 1125.82980087871,
+      "coverage_retained_vs_h4": 0.3418783186765521,
+      "coverage_retained_vs_h4_ci95": [
+        0.3385086760994507,
+        0.3453030755063413
+      ]
+    },
+    {
+      "horizon": 13,
+      "threshold": 0.99,
+      "coverage": 0.05380900595814733,
+      "coverage_ci95": [
+        0.05258259433947354,
+        0.05508000375357047
+      ],
+      "accuracy": 0.9989570254250193,
+      "accuracy_ci95": [
+        0.9987374057689339,
+        0.9991560187636032
+      ],
+      "selected": 348043,
+      "errors": 363,
+      "correct_per_million_eligible": 53752.884533028,
+      "errors_per_million_eligible": 56.12142511933146,
+      "coverage_retained_vs_h4": 0.4526085136000139,
+      "coverage_retained_vs_h4_ci95": [
+        0.4491665739183372,
+        0.45618430278712235
+      ]
+    }
+  ],
+  "phase_at_threshold_0.95": [
+    {
+      "horizon": 4,
+      "phase": "grounded",
+      "coverage": 0.269064336967486,
+      "accuracy": 0.9830593625166851,
+      "risk": 0.01694063748331487,
+      "selected": 818092,
+      "errors": 13859
+    },
+    {
+      "horizon": 4,
+      "phase": "airborne",
+      "coverage": 0.20223522119779963,
+      "accuracy": 0.9859962871413229,
+      "risk": 0.014003712858677075,
+      "selected": 490727,
+      "errors": 6872
+    },
+    {
+      "horizon": 4,
+      "phase": "hitstun",
+      "coverage": 0.2703989616471729,
+      "accuracy": 0.987239835331551,
+      "risk": 0.012760164668448981,
+      "selected": 182913,
+      "errors": 2334
+    },
+    {
+      "horizon": 4,
+      "phase": "hitlag",
+      "coverage": 0.3359586006236522,
+      "accuracy": 0.9834172075729886,
+      "risk": 0.01658279242701144,
+      "selected": 111079,
+      "errors": 1842
+    },
+    {
+      "horizon": 7,
+      "phase": "grounded",
+      "coverage": 0.1730084558285347,
+      "accuracy": 0.9825566471647421,
+      "risk": 0.017443352835257886,
+      "selected": 525931,
+      "errors": 9174
+    },
+    {
+      "horizon": 7,
+      "phase": "airborne",
+      "coverage": 0.12253845922318368,
+      "accuracy": 0.9910598923283984,
+      "risk": 0.008940107671601583,
+      "selected": 297200,
+      "errors": 2657
+    },
+    {
+      "horizon": 7,
+      "phase": "hitstun",
+      "coverage": 0.16652938088301625,
+      "accuracy": 0.9864485649332196,
+      "risk": 0.01355143506678036,
+      "selected": 112608,
+      "errors": 1526
+    },
+    {
+      "horizon": 7,
+      "phase": "hitlag",
+      "coverage": 0.2735903554696597,
+      "accuracy": 0.9797364522761944,
+      "risk": 0.020263547723805564,
+      "selected": 90458,
+      "errors": 1833
+    },
+    {
+      "horizon": 13,
+      "phase": "grounded",
+      "coverage": 0.08535502204027637,
+      "accuracy": 0.9843507227043679,
+      "risk": 0.015649277295632147,
+      "selected": 259373,
+      "errors": 4059
+    },
+    {
+      "horizon": 13,
+      "phase": "airborne",
+      "coverage": 0.07253719221093084,
+      "accuracy": 0.9950729387132746,
+      "risk": 0.004927061286725376,
+      "selected": 175764,
+      "errors": 866
+    },
+    {
+      "horizon": 13,
+      "phase": "hitstun",
+      "coverage": 0.05924046811010977,
+      "accuracy": 0.980837455653825,
+      "risk": 0.019162544346175037,
+      "selected": 40026,
+      "errors": 767
+    },
+    {
+      "horizon": 13,
+      "phase": "hitlag",
+      "coverage": 0.2186666344042441,
+      "accuracy": 0.9780070819962376,
+      "risk": 0.02199291800376235,
+      "selected": 72296,
+      "errors": 1590
+    }
+  ],
+  "inputs": {
+    "reliability_sha256": "0505bfc63d09a019bf6c0c48d88c29cb311c6eed7a5f809b5929ff7cf4f6dcd0",
+    "per_game_sha256": "6157adc2ae27ce507272680d487e1fb5ca7d0989935072ebba0a6d8909772e0a"
+  }
+}

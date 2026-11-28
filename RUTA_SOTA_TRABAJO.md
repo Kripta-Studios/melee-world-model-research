@@ -1,5 +1,7 @@
 # Cómo continuar el trabajo hacia el estado del arte
 
+**Actualización del 28 de noviembre.** La granja local ya dispone de ISO, simulador y pesos. Las referencias de [Fox](research/fox_gm/README.md) y [Yoshi](research/yoshi_delay/README.md) están reproducidas. Para el estado actual de las pruebas y los bloqueos, véanse [README](README.md) y [PENDIENTE](PENDIENTE.md). El plan que sigue conserva las decisiones y estimaciones del día 22.
+
 **Continuación de [TRABAJO_REALIZADO.md](TRABAJO_REALIZADO.md), a 22 de noviembre de 2026.** El siguiente paso útil es jugar partidas, y lo bloquea una sola cosa: la ISO. Mientras llega, queda trabajo local sin coste que deja listo el modelo del rival y el arnés de juego. La campaña de 125 ejecuciones se sustituye por un conjunto mucho menor, porque casi todo su coste procedía de un brazo que ya sabemos que no cabe en tiempo real. La justificación de cada elección está en [RUTA_SOTA_HALLAZGOS.md](RUTA_SOTA_HALLAZGOS.md).
 
 Las cifras marcadas **EST** son extrapolaciones lineales de mediciones registradas y no se han ejecutado. Los costes marcados **HIP** proceden de [DECISION.md](decision/DECISION.md) y tampoco se han medido.
@@ -20,7 +22,7 @@ Las decisiones 3 y 4 modifican documentos sellados. La regla del proyecto se man
 ## Fase 0. Cerrar lo abierto, en local y sin coste
 
 1. **Sellar un snapshot con las correcciones de dispositivo del evaluador.** El snapshot sellado no puede validar W0 ni W1 con los datos en CPU. [Corrección](evidence/E1/EVALUATION_DEVICE_FIX.md)
-2. **Sonda de colapso sobre los dos checkpoints de W1-L ya pagados.** Varianza entre muestras, rango efectivo y coseno medio de los embeddings. Decide si W1-L sigue como ablación o se retira. No requiere entrenar. [Propuesta original](research/sota_2611/SYNTHESIS.md)
+2. ✅ **Sonda de colapso sobre los dos checkpoints de W1-L ya pagados.** Cerrada en CPU sobre 4.096 anclas comunes de val: ambos pesos quedan en clase OK (`f_H = 0,8699` y `0,8863`), por lo que W1-L sigue como ablación. [Método, resultados y artefactos](research/w1_representation/README.md) · [Propuesta original](research/sota_2611/SYNTHESIS.md)
 3. **Repetir la campaña del envoltorio de plazo con la máquina descargada.** En modo hilo excede el plazo entre 5 y 7 ms en el percentil 99, y el modo proceso está corregido pero sin campaña comparativa. Sin esto no se puede afirmar nada en tiempo real estricto. Completar también los 15 registros que faltan del banco de latencia. [Estado](PENDIENTE.md)
 4. **Evaluador focal y reanudable.** Un ejecutable solo de evaluación, direccionado por checkpoint, que calcule únicamente las métricas del contrato nuevo y muestree 256 anclas fijas por partida en vez de las 805.808 de la validación completa. La unidad estadística sigue siendo la partida.
 5. **Repetir la búsqueda de competidores.** Comprobar si Mateo ha publicado E33 o HAL sus brazos con 16 frames de demora. Si existen, entran como rivales.

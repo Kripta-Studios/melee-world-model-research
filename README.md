@@ -3,9 +3,19 @@
 Investigación: ¿aporta valor medible un modelo del mundo aprendido (JEPA / LeJEPA / LeWorldModel) a un agente de
 Super Smash Bros. Melee frente a imitación, RL sin dinámica explícita y búsqueda con el simulador existente?
 
-Estado (2026-11-22): E0 está reproducida y E1 llegó a calibración completa train/val en GPU local y RTX 4090.
-La campaña confirmatoria está **parada**: la proyección prudente es 77,535 h, por encima del stop de 75 h. Nada se
-ha ejecutado todavía en el juego porque no se ha aportado una ISO; el test independiente permanece reservado.
+**Objetivo vigente, 29 de noviembre de 2026.** Medimos el puesto local de Kripta-Studios contra los participantes de Melee Bench. Reproducimos el ajuste Bradley–Terry del tablero público, añadimos las partidas de Dolphin que cumplen el protocolo y publicamos el resultado aquí. La referencia pública contiene 4.082 partidas y 70 participantes. Faynt-10M-Arena encabeza esa tabla con 370 victorias en 370 partidas. [Protocolo del cálculo local](research/fox_neutral2/rating_plan/evaluation_prereg.json) · [Clasificación pública](https://melee.m19182.dev/bench) · [Reglas de Melee Bench](https://github.com/mateo19182/melee-llm/blob/b905644c2770c343d8b46801e06836c497eca3cd/docs/bench.md)
+
+**Candidato actual, neutral2.** En una confirmación local contra Faynt-10M-Arena obtuvo 141 victorias, 50 derrotas y un empate en 192 partidas. Las 96 semillas se jugaron desde ambos asientos. La puntuación fue 73,70 %, con cota inferior unilateral del 95 % de 68,36 % y margen medio de +0,80 stocks. De las 92 partidas que acabaron por tiempo, ganó 65 y empató una. El mando propuesto cambia en neutral cuando el modelo asigna mucha más probabilidad a su alternativa preferida. En Dolphin ganó 3 de 4 frente al mismo rival. Ganó ambas partidas de Battlefield por KO y repartió las dos de Final Destination por tiempo. Una partida por combinación de escenario y puerto deja abierta la magnitud de la ventaja. El rating oficial sigue pendiente. [Bloque en Dolphin](research/fox_neutral2/dolphin4/) · [Confirmación](research/fox_neutral2/confirm192/summary.json) · [Implementación y réplica](research/fox_neutral2/README.md) · [Paridad del adaptador](research/fox_neutral2/DOLPHIN_ADAPTER.md)
+
+**Candidatos anteriores.** La variante de Faynt que corrige el stick cuando Fox se aleja del escenario (`risk1`) ganó 28/48 y 27/48 en exploración. En 192 partidas nuevas, con orden de políticas alternado, ganó **78/192 (40,6 %)** y perdió 0,47 stocks por partida de media. En Dolphin ganó 1/4. El selector aprendido de recuperación quedó 24–24 en simulación. Ninguna candidatura acreditó superioridad ni obtuvo rating oficial. [Confirmación de 192 partidas](research/fox_bench/mac_risk1_confirm192/score.json) · [Prueba en Dolphin](research/fox_bench/DOLPHIN.md) · [Selector aprendido](research/fox_recovery/README.md)
+
+El Mac mini M6 ya funciona como segunda granja de evaluación. Con el backend CPU completó la primera cohorte de 48 partidas a 1.534 frames/s agregados. Los logits de CPU y MPS se contrastaron con CUDA sobre las mismas entradas. [Backend Mac](research/mac_fox_farm/FAYNT_BACKEND.md) · [Medición de 48 partidas](research/fox_bench/mac_risk1/README.md)
+
+**Resultados locales anteriores.** Fox reprodujo 64/64 victorias contra gm. En Yoshi a un frame de demora, devolver a Faynt su último mando elevó las victorias de 0/48 a 4/48 y el margen medio en 1,71 stocks. Los dos checkpoints W1-L superaron la sonda de colapso sobre 4.096 anclas comunes de validación. [Fox contra gm](research/fox_gm/README.md) · [Yoshi bajo demora](research/yoshi_delay/README.md) · [Sonda W1-L](research/w1_representation/README.md)
+
+En el piloto de Yoshi, adelantar la posición del rival mediante el predictor lineal redujo el error de coordenadas. Su efecto sobre el margen fue +0,021 y −0,063 stocks en los dos bloques de 48 partidas. En otro ensayo offline, incluso usar la posición futura real del rival cambió el mando muestreado de Faynt en solo 53 de 9.181 anclas Fox–Fox. [Piloto de Yoshi](research/yoshi_present/RESULT.md) · [Sensibilidad de Faynt](research/faynt_xy_sensitivity/SUMMARY.md)
+
+La campaña E1 de 125 ejecuciones quedó detenida con una proyección prudente de 77,535 h bajo el contrato de entonces. La nueva línea de juego persigue el tablero oficial; la evidencia anterior conserva su protocolo y su alcance. [Auditoría de cobertura](research/coverage_precision_audit/REPORT.md)
 
 **Para continuar el trabajo: lee [`HECHO.md`](HECHO.md) y después [`PENDIENTE.md`](PENDIENTE.md).**
 

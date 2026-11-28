@@ -1,0 +1,856 @@
+{
+  "baseline_top": [
+    {
+      "elo": 3403,
+      "games": 370,
+      "id": "faynt",
+      "record": [
+        370,
+        0,
+        0
+      ]
+    },
+    {
+      "elo": 2549,
+      "games": 524,
+      "id": "phillip:gm",
+      "record": [
+        154,
+        370,
+        0
+      ]
+    },
+    {
+      "elo": 2452,
+      "games": 32,
+      "id": "reyn:stock_protection",
+      "record": [
+        21,
+        11,
+        0
+      ]
+    },
+    {
+      "elo": 2403,
+      "games": 78,
+      "id": "coach_jev",
+      "record": [
+        48,
+        30,
+        0
+      ]
+    },
+    {
+      "elo": 2324,
+      "games": 168,
+      "id": "coach:claude-haiku-4-5-20251001",
+      "record": [
+        108,
+        60,
+        0
+      ]
+    },
+    {
+      "elo": 2305,
+      "games": 175,
+      "id": "coach:gpt-6-luna",
+      "record": [
+        106,
+        69,
+        0
+      ]
+    },
+    {
+      "elo": 2303,
+      "games": 155,
+      "id": "coach:claude-sonnet-5-5",
+      "record": [
+        94,
+        61,
+        0
+      ]
+    },
+    {
+      "elo": 2300,
+      "games": 198,
+      "id": "hal:MASTER",
+      "record": [
+        114,
+        84,
+        0
+      ]
+    }
+  ],
+  "definitions": {
+    "above_baseline": "hypothetical neutral2 MAP Elo > frozen public 3403",
+    "rank_1_after_refit": "hypothetical neutral2 MAP Elo > every incumbent after refitting the whole graph"
+  },
+  "direct_faynt_frontier_selected": [
+    {
+      "games": 9,
+      "losses": 0,
+      "neutral2_elo": 3414.1667352294344,
+      "refit_faynt_elo": 3252.7402275776703,
+      "win_rate": 1.0,
+      "wins": 9
+    },
+    {
+      "games": 10,
+      "losses": 0,
+      "neutral2_elo": 3435.0700199813537,
+      "refit_faynt_elo": 3251.3234599660827,
+      "win_rate": 1.0,
+      "wins": 10
+    },
+    {
+      "games": 11,
+      "losses": 0,
+      "neutral2_elo": 3453.484784564431,
+      "refit_faynt_elo": 3250.079781060049,
+      "win_rate": 1.0,
+      "wins": 11
+    },
+    {
+      "games": 12,
+      "losses": 1,
+      "neutral2_elo": 3405.0701683478856,
+      "refit_faynt_elo": 3253.3584481556627,
+      "win_rate": 0.9166666666666666,
+      "wins": 11
+    },
+    {
+      "games": 16,
+      "losses": 2,
+      "neutral2_elo": 3413.304595421344,
+      "refit_faynt_elo": 3252.7987764374902,
+      "win_rate": 0.875,
+      "wins": 14
+    },
+    {
+      "games": 24,
+      "losses": 4,
+      "neutral2_elo": 3422.0963837406316,
+      "refit_faynt_elo": 3252.202145978685,
+      "win_rate": 0.8333333333333334,
+      "wins": 20
+    },
+    {
+      "games": 32,
+      "losses": 6,
+      "neutral2_elo": 3426.727564508572,
+      "refit_faynt_elo": 3251.888245913514,
+      "win_rate": 0.8125,
+      "wins": 26
+    },
+    {
+      "games": 48,
+      "losses": 11,
+      "neutral2_elo": 3414.820300883591,
+      "refit_faynt_elo": 3252.6958493276934,
+      "win_rate": 0.7708333333333334,
+      "wins": 37
+    },
+    {
+      "games": 64,
+      "losses": 16,
+      "neutral2_elo": 3408.9029222535282,
+      "refit_faynt_elo": 3253.0978419385265,
+      "win_rate": 0.75,
+      "wins": 48
+    },
+    {
+      "games": 96,
+      "losses": 26,
+      "neutral2_elo": 3403.0066005453914,
+      "refit_faynt_elo": 3253.498834787146,
+      "win_rate": 0.7291666666666666,
+      "wins": 70
+    },
+    {
+      "games": 128,
+      "losses": 35,
+      "neutral2_elo": 3406.0981913090004,
+      "refit_faynt_elo": 3253.288530392151,
+      "win_rate": 0.7265625,
+      "wins": 93
+    },
+    {
+      "games": 160,
+      "losses": 45,
+      "neutral2_elo": 3403.109161826029,
+      "refit_faynt_elo": 3253.4918561914565,
+      "win_rate": 0.71875,
+      "wins": 115
+    }
+  ],
+  "diversified_expected_true_3500": [
+    {
+      "above_baseline_3403": false,
+      "assumed_true_elo": 3500,
+      "games": 64,
+      "neutral2_elo": 3214.570194152099,
+      "per_opponent": 8,
+      "rank_1_after_refit": false,
+      "refit_best_other_elo": 3285.7615191731743,
+      "refit_faynt_elo": 3285.7615191731743,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach:claude-sonnet-5-5": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 3,
+          "wins": 5
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": false,
+      "assumed_true_elo": 3500,
+      "games": 128,
+      "neutral2_elo": 3293.7786842144706,
+      "per_opponent": 16,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3285.1045711999973,
+      "refit_faynt_elo": 3285.1045711999973,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 16
+        },
+        "coach:claude-sonnet-5-5": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 16
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 16
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 16
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 6,
+          "wins": 10
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 16
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 16
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 16
+        }
+      }
+    },
+    {
+      "above_baseline_3403": false,
+      "assumed_true_elo": 3500,
+      "games": 192,
+      "neutral2_elo": 3326.382696928505,
+      "per_opponent": 24,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3288.8125544228155,
+      "refit_faynt_elo": 3288.8125544228155,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 24
+        },
+        "coach:claude-sonnet-5-5": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 24
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 24
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 24
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 9,
+          "wins": 15
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 24
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 24
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 24
+        }
+      }
+    },
+    {
+      "above_baseline_3403": false,
+      "assumed_true_elo": 3500,
+      "games": 256,
+      "neutral2_elo": 3345.9817129105704,
+      "per_opponent": 32,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3293.454179159011,
+      "refit_faynt_elo": 3293.454179159011,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 32
+        },
+        "coach:claude-sonnet-5-5": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 32
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 32
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 32
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 12,
+          "wins": 20
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 32
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 32
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 32
+        }
+      }
+    },
+    {
+      "above_baseline_3403": false,
+      "assumed_true_elo": 3500,
+      "games": 384,
+      "neutral2_elo": 3381.1648964655624,
+      "per_opponent": 48,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3299.4856688905784,
+      "refit_faynt_elo": 3299.4856688905784,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 48
+        },
+        "coach:claude-sonnet-5-5": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 48
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 48
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 48
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 17,
+          "wins": 31
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 48
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 48
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 48
+        }
+      }
+    }
+  ],
+  "eight_game_sweeps_over_top_k": [
+    {
+      "above_baseline_3403": false,
+      "games": 8,
+      "neutral2_elo": 3390.007700891558,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3254.384379462605,
+      "refit_faynt_elo": 3254.384379462605,
+      "schedule": {
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": false,
+      "games": 16,
+      "neutral2_elo": 3395.501057052956,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3255.6844151103796,
+      "refit_faynt_elo": 3255.6844151103796,
+      "schedule": {
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": false,
+      "games": 24,
+      "neutral2_elo": 3398.879138349594,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3256.6004472525437,
+      "refit_faynt_elo": 3256.6004472525437,
+      "schedule": {
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": false,
+      "games": 32,
+      "neutral2_elo": 3401.4277078328387,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3257.3107666879114,
+      "refit_faynt_elo": 3257.3107666879114,
+      "schedule": {
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": true,
+      "games": 40,
+      "neutral2_elo": 3403.1078848702464,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3257.8084407958063,
+      "refit_faynt_elo": 3257.8084407958063,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": true,
+      "games": 48,
+      "neutral2_elo": 3404.5880793103233,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3258.246038755765,
+      "refit_faynt_elo": 3258.246038755765,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": true,
+      "games": 56,
+      "neutral2_elo": 3406.0360258381224,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3258.6746019372504,
+      "refit_faynt_elo": 3258.6746019372504,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach:claude-sonnet-5-5": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    {
+      "above_baseline_3403": true,
+      "games": 64,
+      "neutral2_elo": 3407.371335382443,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3259.051878288734,
+      "refit_faynt_elo": 3259.051878288734,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach:claude-sonnet-5-5": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach:gpt-6-luna": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    }
+  ],
+  "official_method": "Bradley-Terry MAP, one fit (Gaussian prior sd 2.0 per log-strength), draws = half wins; 95% CI = 2.5/97.5 percentiles of 300 bootstrap resamples of games",
+  "pins": {
+    "api_url": "https://melee.m19182.dev/api/bench",
+    "canonical_payload_sha256": "20c398287fc07eade6140d6ce3833d6caa8e8fd30124a989ea321c2aa10f9fcc",
+    "distributed_snapshot_path": "research/landscape_2611/leaderboard_snapshot.json",
+    "distributed_snapshot_sha256": "0b25d0f60ae6c7bbf914310cc7d6872acfc4710fe9208c06c7dc31d917ef8344",
+    "official_bench_ratings_sha256": "784a64b3ba15354727d0fca3fc4f74b61840d53acb10075f5140551ccef05d0a",
+    "official_bench_ratings_url": "https://raw.githubusercontent.com/mateo19182/melee-llm/b905644c2770c343d8b46801e06836c497eca3cd/melee_llm/bench/ratings.py",
+    "official_ratings_sha256": "1a1da0b6981c5c72ac9ed5e04f880d8760e0bbf835926e0e824fde84955061fb",
+    "official_ratings_url": "https://raw.githubusercontent.com/mateo19182/melee-llm/b905644c2770c343d8b46801e06836c497eca3cd/melee_llm/ratings.py",
+    "official_repo_main_revision": "b905644c2770c343d8b46801e06836c497eca3cd",
+    "original_api_raw_sha256": "7ef47a46f83b35bd4a639265b31556fb064a06b4e34adae413e1f4332af44242",
+    "standings_generated_unix": 1794914445.3
+  },
+  "prospective_48": {
+    "expected_if_true_3403": {
+      "above_baseline_3403": false,
+      "games": 48,
+      "neutral2_elo": 3146.6476054590266,
+      "rank_1_after_refit": false,
+      "refit_best_other_elo": 3294.9684557875826,
+      "refit_faynt_elo": 3294.9684557875826,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 4,
+          "wins": 4
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    "expected_if_true_3500": {
+      "above_baseline_3403": false,
+      "games": 48,
+      "neutral2_elo": 3207.256158415295,
+      "rank_1_after_refit": false,
+      "refit_best_other_elo": 3283.213921428627,
+      "refit_faynt_elo": 3283.213921428627,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 3,
+          "wins": 5
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    },
+    "perfect_sweep": {
+      "above_baseline_3403": true,
+      "games": 48,
+      "neutral2_elo": 3404.4823645900124,
+      "rank_1_after_refit": true,
+      "refit_best_other_elo": 3258.1975544498937,
+      "refit_faynt_elo": 3258.1975544498937,
+      "schedule": {
+        "coach:claude-haiku-4-5-20251001": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "coach_jev": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "faynt": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "hal:MASTER": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "phillip:gm": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        },
+        "reyn:stock_protection": {
+          "draws": 0,
+          "losses": 0,
+          "wins": 8
+        }
+      }
+    }
+  },
+  "reconstruction": {
+    "max_abs_elo_error_before_rounding": 0.49300094148611606,
+    "mean_abs_elo_error_before_rounding": 0.23404175147922257,
+    "players": 70,
+    "published_faynt_elo": 3403,
+    "rated_games": 4082,
+    "reconstructed_faynt_elo": 3402.5473612911574,
+    "rounded_classification_exact": true
+  },
+  "scope": "READ-ONLY HYPOTHETICAL PLANNING; no games submitted and no leaderboard mutation"
+}

@@ -1,0 +1,221 @@
+{
+  "status": "schema_viable_closed_loop_unvalidated",
+  "scope": "CPU, learned weights, one validation replay, no test",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu128",
+    "threads": 4,
+    "cuda_visible_devices": "",
+    "torch_cuda_available": false
+  },
+  "direct": {
+    "checkpoint": "/mnt/d/melee-data/e1_runs_smoke/direct_s0_20261121-150944/ckpt.pt",
+    "sha256": "f49ebf6cc19a881fc5c90eb94e9d7b6c4cea84f140a12db04a43f9bd93064675",
+    "step": 300,
+    "val_loss_at_save": 8.455441355705261,
+    "params": 2846256,
+    "offsets": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      12,
+      13,
+      16,
+      18,
+      19,
+      32
+    ],
+    "training_regime": "mix",
+    "diagnostic_eval_regime": "I_full",
+    "configured_eval_variants": [
+      "oracle_u",
+      "persist_u",
+      "shuffled_u",
+      "unk_opp",
+      "present_persist",
+      "present_q"
+    ],
+    "samples": 256,
+    "batch_forward_ms": 89.88570099995741,
+    "per_sample_ms": 0.3511160195310836,
+    "max_sequence_input_scalars_per_sample": 960,
+    "max_opponent_future_scalars_per_sample": 480,
+    "metrics": {
+      "1": {
+        "action_accuracy": 0.376953125,
+        "continuous_mae_raw": 0.36198726296424866,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "4": {
+        "action_accuracy": 0.4296875,
+        "continuous_mae_raw": 1.174965262413025,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "6": {
+        "action_accuracy": 0.45703125,
+        "continuous_mae_raw": 1.646885871887207,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "7": {
+        "action_accuracy": 0.458984375,
+        "continuous_mae_raw": 1.8198127746582031,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "8": {
+        "action_accuracy": 0.4921875,
+        "continuous_mae_raw": 2.031553030014038,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "12": {
+        "action_accuracy": 0.466796875,
+        "continuous_mae_raw": 2.6936159133911133,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "13": {
+        "action_accuracy": 0.48046875,
+        "continuous_mae_raw": 2.839963674545288,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "16": {
+        "action_accuracy": 0.455078125,
+        "continuous_mae_raw": 3.1974964141845703,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "18": {
+        "action_accuracy": 0.462890625,
+        "continuous_mae_raw": 3.361970901489258,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "19": {
+        "action_accuracy": 0.44921875,
+        "continuous_mae_raw": 3.473256826400757,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      },
+      "32": {
+        "action_accuracy": 0.384765625,
+        "continuous_mae_raw": 4.938181400299072,
+        "action_other_rate": 0.0,
+        "all_finite": true
+      }
+    },
+    "remove_future_opponent_counterfactual": {
+      "1": {
+        "action_class_changed_fraction": 0.193359375,
+        "continuous_prediction_abs_change_raw": 0.02571149170398712,
+        "unk_opponent_action_accuracy": 0.361328125
+      },
+      "4": {
+        "action_class_changed_fraction": 0.298828125,
+        "continuous_prediction_abs_change_raw": 0.18277530372142792,
+        "unk_opponent_action_accuracy": 0.40234375
+      },
+      "6": {
+        "action_class_changed_fraction": 0.3046875,
+        "continuous_prediction_abs_change_raw": 0.28863587975502014,
+        "unk_opponent_action_accuracy": 0.39453125
+      },
+      "7": {
+        "action_class_changed_fraction": 0.3125,
+        "continuous_prediction_abs_change_raw": 0.3397480249404907,
+        "unk_opponent_action_accuracy": 0.41015625
+      },
+      "8": {
+        "action_class_changed_fraction": 0.30859375,
+        "continuous_prediction_abs_change_raw": 0.3832953870296478,
+        "unk_opponent_action_accuracy": 0.4296875
+      },
+      "12": {
+        "action_class_changed_fraction": 0.353515625,
+        "continuous_prediction_abs_change_raw": 0.5741633176803589,
+        "unk_opponent_action_accuracy": 0.416015625
+      },
+      "13": {
+        "action_class_changed_fraction": 0.349609375,
+        "continuous_prediction_abs_change_raw": 0.6162954568862915,
+        "unk_opponent_action_accuracy": 0.427734375
+      },
+      "16": {
+        "action_class_changed_fraction": 0.3515625,
+        "continuous_prediction_abs_change_raw": 0.7033214569091797,
+        "unk_opponent_action_accuracy": 0.361328125
+      },
+      "18": {
+        "action_class_changed_fraction": 0.35546875,
+        "continuous_prediction_abs_change_raw": 0.7445815205574036,
+        "unk_opponent_action_accuracy": 0.3828125
+      },
+      "19": {
+        "action_class_changed_fraction": 0.37109375,
+        "continuous_prediction_abs_change_raw": 0.7632469534873962,
+        "unk_opponent_action_accuracy": 0.365234375
+      },
+      "32": {
+        "action_class_changed_fraction": 0.369140625,
+        "continuous_prediction_abs_change_raw": 0.9835125803947449,
+        "unk_opponent_action_accuracy": 0.314453125
+      }
+    }
+  },
+  "validation_replay": {
+    "sha1": "00e4223851539c47b8022b05c7780328a7860e83",
+    "split": "val",
+    "stage_external": 28,
+    "frames": 8817,
+    "anchors_used": 256,
+    "selected_future_frames_with_items_fraction": 0.1015625
+  },
+  "game_bridge": {
+    "constructed": 256,
+    "exact_runtime_type": "<class 'slippi_ai.types.Game'>",
+    "leaf_count": 148,
+    "all_leaf_values_finite": true,
+    "action_other_fallbacks": 0,
+    "player_actions": 512,
+    "items_policy": "EMPTY (predictor has no item head; diagnostic deliberately does not invent them)"
+  },
+  "faynt_cpu": {
+    "path": "/home/alvaro/projects/ai/weights/faynt/Faynt-10M-Arena",
+    "model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "params": 10163629,
+    "load_seconds": 0.1841860719999886,
+    "one_cold_step_ms": 11.411806999944929,
+    "output_packed": [
+      0.0,
+      0.5000000596046448,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "output_all_finite": true
+  },
+  "causal_limits": [
+    "claims are limited to the inspected W0SDirect checkpoint with heads [1, 4, 6, 7, 8, 12, 13, 16, 18, 19, 32]",
+    "replacing future opponent controls is technically executable at an available head, but is a distribution shift",
+    "present_q was requested=True and q_run=None; no learned-q result is established here",
+    "future own controls are also replay controls here; a live route must instead feed the actual queued controls",
+    "the predictor has no item/projectile head; I0/I1 is an external persistence policy",
+    "characters, stage, Randall/FoD context and item slots are supplied by the adapter, not predicted",
+    "one cold Faynt step proves schema consumability, not match strength or closed-loop stability"
+  ]
+}

@@ -1,0 +1,9 @@
+[faynt_backend_override] Faynt eager backend = cpu
+faynt:10M-Arena,neutral2=1/FOX vs faynt:10M-Arena/FOX on FINAL_DESTINATION: 1.0 (3-0 stocks, 12106 frames)
+faynt:10M-Arena,neutral2=1/FOX vs faynt:10M-Arena/FOX on BATTLEFIELD: 1.0 (3-0 stocks, 14573 frames)
+faynt:10M-Arena,neutral2=1/FOX vs faynt:10M-Arena/FOX on BATTLEFIELD: 1.0 (2-0 stocks, 23649 frames)
+faynt:10M-Arena,neutral2=1/FOX vs faynt:10M-Arena/FOX on FINAL_DESTINATION: 0.0 (1-1 stocks, 28923 frames)
+faynt:10M-Arena,neutral2=1/FOX: 3 of 4 against faynt:10M-Arena/FOX (+2.00 stocks a game); 79,251 frames in 3.0 min (436 a second; models took 0 s to load)
+real 183.71
+user 177.35
+sys 14.73

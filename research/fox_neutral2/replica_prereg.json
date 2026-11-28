@@ -1,0 +1,43 @@
+{
+  "schema": "fox_neutral2_independent_replica48_prereg.v1",
+  "frozen_at": "2026-11-28T22:04:09+01:00",
+  "scope": "independent replica; do not pool with smoke or exploratory N16",
+  "policy": {
+    "candidate": "faynt:10M-Arena,neutral2=1/FOX",
+    "control": "faynt:10M-Arena/FOX",
+    "weights": "Faynt-10M-Arena frozen local weights",
+    "temperature": 1.0,
+    "neutral2_margin_nats": 2.0,
+    "eligibility": "p0.on_ground and p0.percent < 100 and abs(p0.x) < 45 and p0.y >= -5 and p1.y >= -5",
+    "tuning_after_exploratory_n16": false
+  },
+  "design": {
+    "unique_seeds": "16100-16123",
+    "arm_candidate_raw_a": "all 24 seeds",
+    "arm_candidate_raw_b": "the same 24 seeds",
+    "total_games": 48,
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "per_arm_balance": "6 games in every candidate stage x candidate port cell",
+    "execution": "two independent CPU eager workers in parallel",
+    "workers_per_arm": 1,
+    "lanes_per_arm": 24,
+    "threads_per_arm": 6,
+    "device": "cpu",
+    "laptop_gpu": false,
+    "paid_cloud": false
+  },
+  "estimands": {
+    "primary_descriptive": "candidate score over the replica's 48 games",
+    "consistency_criterion": "score >= 28/48 AND score >= 0.5 in each raw order AND overall stock margin > 0",
+    "termination": "timeouts remain in primary; report timeout and death subsets separately",
+    "secondary": ["wins/losses/draws", "stock margin", "stage-port cells", "selector activation"],
+    "promotion": "not authorized by this bounded replica"
+  },
+  "code_sha256": {
+    "private_backend": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6",
+    "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "runner": "b718eb228f8d5757e3a796972f654705cf13a97985bd271bf9c10dc3a648202e",
+    "analysis": "90d27a49c1c502da39e9ccb9e1e9e3f3ef7154aebe7ad3aa01378bed3147d77e"
+  }
+}
+

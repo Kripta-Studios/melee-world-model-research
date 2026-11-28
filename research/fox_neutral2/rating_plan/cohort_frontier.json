@@ -1,0 +1,111 @@
+{
+  "scope": "HYPOTHETICAL PRE-RESULT PLANNING",
+  "criterion": "minimum new Faynt wins for point-estimate rank 1 at each Phillip-GM outcome",
+  "rows": [
+    {
+      "new_faynt_record": [
+        22,
+        10,
+        0
+      ],
+      "new_phillip_gm_record": [
+        0,
+        4,
+        0
+      ],
+      "eligible_prior_faynt_record": [
+        2,
+        1,
+        0
+      ],
+      "neutral2_elo": 3173.0004922255803,
+      "refit_faynt_elo": 3165.370436314187,
+      "rank_1_after_refit": true,
+      "above_old_3403": false
+    },
+    {
+      "new_faynt_record": [
+        21,
+        11,
+        0
+      ],
+      "new_phillip_gm_record": [
+        1,
+        3,
+        0
+      ],
+      "eligible_prior_faynt_record": [
+        2,
+        1,
+        0
+      ],
+      "neutral2_elo": 3192.5147239171133,
+      "refit_faynt_elo": 3185.624535828725,
+      "rank_1_after_refit": true,
+      "above_old_3403": false
+    },
+    {
+      "new_faynt_record": [
+        20,
+        12,
+        0
+      ],
+      "new_phillip_gm_record": [
+        2,
+        2,
+        0
+      ],
+      "eligible_prior_faynt_record": [
+        2,
+        1,
+        0
+      ],
+      "neutral2_elo": 3214.4706113530146,
+      "refit_faynt_elo": 3208.3877988414765,
+      "rank_1_after_refit": true,
+      "above_old_3403": false
+    },
+    {
+      "new_faynt_record": [
+        19,
+        13,
+        0
+      ],
+      "new_phillip_gm_record": [
+        3,
+        1,
+        0
+      ],
+      "eligible_prior_faynt_record": [
+        2,
+        1,
+        0
+      ],
+      "neutral2_elo": 3239.5475020694466,
+      "refit_faynt_elo": 3234.358165249813,
+      "rank_1_after_refit": true,
+      "above_old_3403": false
+    },
+    {
+      "new_faynt_record": [
+        18,
+        14,
+        0
+      ],
+      "new_phillip_gm_record": [
+        4,
+        0,
+        0
+      ],
+      "eligible_prior_faynt_record": [
+        2,
+        1,
+        0
+      ],
+      "neutral2_elo": 3268.741513498563,
+      "refit_faynt_elo": 3264.558992994408,
+      "rank_1_after_refit": true,
+      "above_old_3403": false
+    }
+  ]
+}

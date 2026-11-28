@@ -1,0 +1,17 @@
+[faynt_backend_override] Faynt eager backend = cpu
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on BATTLEFIELD: 0.0 (0-1 stocks, 15351 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on BATTLEFIELD: 0.0 (0-1 stocks, 15479 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on FINAL_DESTINATION: 1.0 (1-0 stocks, 15682 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on BATTLEFIELD: 0.0 (0-2 stocks, 17383 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on FINAL_DESTINATION: 0.0 (0-3 stocks, 20403 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on FINAL_DESTINATION: 1.0 (3-0 stocks, 21023 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on FINAL_DESTINATION: 1.0 (2-0 stocks, 21771 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on BATTLEFIELD: 0.0 (0-1 stocks, 22290 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on BATTLEFIELD: 0.0 (0-1 stocks, 23452 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on FINAL_DESTINATION: 0.0 (0-2 stocks, 24282 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on FINAL_DESTINATION: 1.0 (2-0 stocks, 24873 frames)
+faynt:10M-Arena,temperature=1.0/FOX vs faynt:10M-Arena,temperature=1.00/FOX on BATTLEFIELD: 1.0 (2-1 stocks, 28923 frames)
+faynt:10M-Arena,temperature=1.0/FOX: 5 of 12 against faynt:10M-Arena,temperature=1.00/FOX (-0.17 stocks a game); 250,912 frames in 4.3 min (963 a second; models took 0 s to load)
+real 262.95
+user 288.48
+sys 28.76

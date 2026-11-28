@@ -1,0 +1,48 @@
+{
+  "schema": "fox_neutral2_dolphin4_prereg.v1",
+  "frozen_before_play": "2026-11-28",
+  "purpose": "bounded local Dolphin functional/transfer block; not official rating",
+  "candidate": "faynt:10M-Arena,neutral2=1,device=cpu,threads=1/FOX",
+  "comparator": "faynt:10M-Arena,device=cpu,threads=1/FOX",
+  "policy": {
+    "stocks": 4,
+    "timer_minutes": 8,
+    "ucf": true,
+    "mode": "fast",
+    "games_per_cell": 1,
+    "temperature": 1.0
+  },
+  "cells": [
+    {"id": "bf_p1", "stage": "BATTLEFIELD", "candidate_port": 1, "seed": 20261201, "slippi_port": 52020},
+    {"id": "bf_p2", "stage": "BATTLEFIELD", "candidate_port": 2, "seed": 20261202, "slippi_port": 52021},
+    {"id": "fd_p1", "stage": "FINAL_DESTINATION", "candidate_port": 1, "seed": 20261203, "slippi_port": 52022},
+    {"id": "fd_p2", "stage": "FINAL_DESTINATION", "candidate_port": 2, "seed": 20261204, "slippi_port": 52023}
+  ],
+  "resources": {
+    "schedule": "sequential",
+    "logical_cpus_total": [28, 29, 30, 31],
+    "taskset": "28-31",
+    "nice": 15,
+    "threads_per_bot": 1,
+    "gpu": false,
+    "isolated_replay_directory_per_cell": true,
+    "isolated_slippi_port_per_cell": true,
+    "temporary_dolphin_home": "libmelee tmp_home_directory per play call"
+  },
+  "frozen_hashes": {
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "install_faynt_dolphin_neutral2.py": "3c38ceb4d2d22987ecc193d50a709a0543d1a491d3e097d7bac7eb59c2f1600b",
+    "faynt_neutral2_override.py": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "run_game.py": "5a7e9f879e2b978dda63c23c921240d24efff01b871f306ce7129256bb0a83ae",
+    "installed_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "technical_parity.json": "08da2a292267c896e2753d6c5bb91bb575ba089bcc9ddc8baa5fbe9549524f49"
+  },
+  "gates": [
+    "real-weight wrapper parity must pass before play",
+    "each cell must produce exactly one complete replay with Game End",
+    "candidate telemetry must exist and have at least one frame",
+    "all owned processes and listeners must be absent after closeout"
+  ],
+  "interpretation": "descriptive four-cell local evidence only; no promotion or official classification"
+}

@@ -1,0 +1,430 @@
+{
+  "aggregate": {
+    "candidate_losses": 1,
+    "candidate_stocks": 7,
+    "candidate_wins": 3,
+    "opponent_stocks": 4,
+    "selector_frames": 90398,
+    "selector_selected": 936,
+    "stock_margin_per_game": 0.75,
+    "timeouts": 2
+  },
+  "effective_hashes": {
+    "installer": "3c38ceb4d2d22987ecc193d50a709a0543d1a491d3e097d7bac7eb59c2f1600b",
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "run_game.py": "5a7e9f879e2b978dda63c23c921240d24efff01b871f306ce7129256bb0a83ae",
+    "runtime_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+    "runtime_bots_init.py": "53c84d440a75a6a5be5d83fa8e73bc2c554929b92e3ee93e97c336fda8ad87c5",
+    "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "technical_parity.json": "08da2a292267c896e2753d6c5bb91bb575ba089bcc9ddc8baa5fbe9549524f49",
+    "validate_block.py": "b84ac4bdaf8418595538d9fcfa3c3487ea4846fb5d3bb5a7f0c91c8147808e80"
+  },
+  "games": [
+    {
+      "artifacts": {
+        "candidate_metrics.json": "b100d140ff94b23a1f7c66c05b97881c52ec36399a35297a2486a3622326cd3d",
+        "replay": {
+          "bytes": 4626366,
+          "path": "/home/alvaro/melee-data/neutral2_dolphin4/games/bf_p1/replays/2026-11-Mainline/Game_20261128T225532.slp",
+          "sha256": "884b0881b2dcb90d6933a5376f66e168fc420e915ce394a782522fd51f1aaf28"
+        },
+        "result.json": "45e8d9f7675ebc01ed21cfb9f22bc5d608d3fd398df31b1f79da78b5ad7a539c",
+        "run.log": "2a282cb3f7b1b6beb98de0dd1a87f419676a964f9557aca1f344b5859c218eb9"
+      },
+      "candidate_port": 1,
+      "candidate_stocks": 2,
+      "candidate_won": true,
+      "cell": "bf_p1",
+      "final_postframe_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "game_end": "GAME",
+      "game_random_seed_replay": 614134544,
+      "last_frame": 13768,
+      "opponent_stocks": 0,
+      "policy_seed_faynt": 20261201,
+      "rows": 13892,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "stage_id": 31,
+        "stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "selector": {
+        "frames": 13892,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 2.7289199841689395,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 155,
+          "greedy_low_confidence": 187,
+          "ineligible_context": 6614,
+          "same_proposal": 6936
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 187
+      },
+      "slippi_port": 52020,
+      "stage": "BATTLEFIELD",
+      "timeout": false,
+      "wall_seconds": 1756.4410362243652,
+      "winner_verified_from_unique_stocks": true
+    },
+    {
+      "artifacts": {
+        "candidate_metrics.json": "7d96f8b92e59960443215a5eb2bc41b37c1afd5c4249f332ac3c32c4f1ef4998",
+        "replay": {
+          "bytes": 6177472,
+          "path": "/home/alvaro/melee-data/neutral2_dolphin4/games/bf_p2/replays/2026-11-Mainline/Game_20261128T232821.slp",
+          "sha256": "f0e8bb2b57cd04c3935d27e94084e16bf7191706ada71d0a4f011f9170cccf0b"
+        },
+        "result.json": "234ed8eb219fa83e4aeb8b7c89f4f0cde22a1df7b94c5ff7e4a75739fb6b7d92",
+        "run.log": "5edb14a31900c606cfb3765f118c415029fbbb72cee1e5f1dda7e812c6db75c1"
+      },
+      "candidate_port": 2,
+      "candidate_stocks": 2,
+      "candidate_won": true,
+      "cell": "bf_p2",
+      "final_postframe_stocks": {
+        "1": 0,
+        "2": 2
+      },
+      "game_end": "GAME",
+      "game_random_seed_replay": 131983184,
+      "last_frame": 18534,
+      "opponent_stocks": 0,
+      "policy_seed_faynt": 20261202,
+      "rows": 18658,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "stage_id": 31,
+        "stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "selector": {
+        "frames": 18658,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 2.8203870848324364,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 155,
+          "greedy_low_confidence": 280,
+          "ineligible_context": 8274,
+          "same_proposal": 9949
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 280
+      },
+      "slippi_port": 52021,
+      "stage": "BATTLEFIELD",
+      "timeout": false,
+      "wall_seconds": 354.1651134490967,
+      "winner_verified_from_unique_stocks": true
+    },
+    {
+      "artifacts": {
+        "candidate_metrics.json": "985082c5802ad4c9cdb89ea519ccfdcf777ec38b41f77f9b8050ae3304c0d357",
+        "replay": {
+          "bytes": 9522208,
+          "path": "/home/alvaro/melee-data/neutral2_dolphin4/games/fd_p1/replays/2026-11-Mainline/Game_20261128T233450.slp",
+          "sha256": "e5f3f79423ae600cf9698a2c6e3659f5d826d6f4792f8c73c80763b6f463e60c"
+        },
+        "result.json": "908b1a9c08e5397a186b9426f817a81e6711d30a3e410b8f017cf75a488f08f2",
+        "run.log": "1abf9a0c1d81f47ba958e849af8ebf75470abdc57e072ea7ba1a96b26ab24f7e"
+      },
+      "candidate_port": 1,
+      "candidate_stocks": 1,
+      "candidate_won": false,
+      "cell": "fd_p1",
+      "final_postframe_stocks": {
+        "1": 1,
+        "2": 3
+      },
+      "game_end": "TIME",
+      "game_random_seed_replay": 274807856,
+      "last_frame": 28800,
+      "opponent_stocks": 3,
+      "policy_seed_faynt": 20261203,
+      "rows": 28924,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "stage_id": 32,
+        "stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "selector": {
+        "frames": 28924,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 4.976427397069201,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 48,
+          "greedy_low_confidence": 321,
+          "ineligible_context": 3732,
+          "same_proposal": 24823
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 321
+      },
+      "slippi_port": 52022,
+      "stage": "FINAL_DESTINATION",
+      "timeout": true,
+      "wall_seconds": 483.89761877059937,
+      "winner_verified_from_unique_stocks": true
+    },
+    {
+      "artifacts": {
+        "candidate_metrics.json": "94c545e6dc63e36165647ea4d5b5b13202a06b95d699d6bed8f2edb2df9f0c2c",
+        "replay": {
+          "bytes": 9536248,
+          "path": "/home/alvaro/melee-data/neutral2_dolphin4/games/fd_p2/replays/2026-11-Mainline/Game_20261128T234404.slp",
+          "sha256": "beb9bf55a571dab73cddf99e316b07d0d944fb6e0fb27466dcae2bd346ecdc89"
+        },
+        "result.json": "f713cffe29a935ee7ec9f618d2856c757b4cb7ff98fb3c19b9243c60d4da17cf",
+        "run.log": "a4fcdb2b9778eae4d7003ed8ec9d676be856be8303378061eac1bd4ad08b486d"
+      },
+      "candidate_port": 2,
+      "candidate_stocks": 2,
+      "candidate_won": true,
+      "cell": "fd_p2",
+      "final_postframe_stocks": {
+        "1": 1,
+        "2": 2
+      },
+      "game_end": "TIME",
+      "game_random_seed_replay": 651830544,
+      "last_frame": 28800,
+      "opponent_stocks": 1,
+      "policy_seed_faynt": 20261204,
+      "rows": 28924,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "stage_id": 32,
+        "stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "selector": {
+        "frames": 28924,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 3.8642187821490293,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 99,
+          "greedy_low_confidence": 148,
+          "ineligible_context": 12408,
+          "same_proposal": 16269
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 148
+      },
+      "slippi_port": 52023,
+      "stage": "FINAL_DESTINATION",
+      "timeout": true,
+      "wall_seconds": 485.83530259132385,
+      "winner_verified_from_unique_stocks": true
+    }
+  ],
+  "schema": "fox_neutral2_dolphin4_manifest.v1",
+  "scope": "local bounded Dolphin evidence; not official rating",
+  "technical_parity": {
+    "abstention_selector_summary": {
+      "frames": 5,
+      "mean_logp_advantage_on_eligible_disagreement": null,
+      "reasons": {
+        "ineligible_context": 5
+      },
+      "selected": 0
+    },
+    "applied_events_sha256": "1e1e7e63a7011b9e3c7d0e05f69ae25f81c487ebfdd04a6911f465b20154488b",
+    "device": "cpu",
+    "events_per_frame": [
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "exact_applied_input_parity": true,
+    "exact_generator_state_parity": true,
+    "frames": 5,
+    "positive_intervention": {
+      "applied_events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "applied_packed": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attempts": 9,
+      "changed_from_temperature_1_sample": true,
+      "exact_farm_selector_output": true,
+      "exact_selected_controller_application": true,
+      "greedy_logp": -0.1423846334218979,
+      "greedy_packed": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logp_advantage": 5.541289702057838,
+      "reason": "greedy_low_confidence",
+      "sampled_logp": -5.683674335479736,
+      "sampled_packed": [
+        0.35624998807907104,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 8
+    },
+    "schema": "faynt_dolphin_neutral2_real_weight_parity.v2",
+    "seed": 20261128,
+    "sha256": {
+      "adapted_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+      "config.json": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+      "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+      "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+      "upstream_bot_faynt.py": "c1fb0826a7d63bcad0e2c9aca7d56efc69ad9abe2146b16a6fdc4827f61ac348"
+    },
+    "states": [
+      "airborne",
+      "outside_center",
+      "high_percent",
+      "self_below_floor",
+      "rival_below_floor"
+    ],
+    "temperature": 1.0,
+    "torch": "2.11.0+cu128"
+  }
+}

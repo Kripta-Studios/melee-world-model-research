@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-28",
+  "host": {
+    "name": "Mac mini",
+    "arch": "arm64",
+    "soc": "Apple M6",
+    "memory_gb": 24,
+    "torch": "2.15.0"
+  },
+  "pinned_inputs": {
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute_revision": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "slippi_ai_revision": "5ada33e90c6c87fe83a1fb2d1a8105a96fd7b05b",
+    "faynt_10m_arena_model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2"
+  },
+  "fixed_teacher_forced_parity": {
+    "fixture": "batch=4, sequence=8, fixed non-neutral game inputs and fixed next-controller labels",
+    "cpu_mps": {
+      "buttons_logits_max_abs": 0.0001220703125,
+      "buttons_logits_mean_abs": 0.00002030279028986115,
+      "stick_logits_max_abs": 0.000041961669921875,
+      "stick_logits_mean_abs": 0.000006310115622909507,
+      "packs_max_abs": 2.9802322387695312e-08,
+      "all_arrays_allclose_rtol_atol_1e-3": true
+    },
+    "cpu_wsl_cuda": {
+      "buttons_logits_max_abs": 0.000152587890625,
+      "buttons_logits_mean_abs": 0.00002099729135807138,
+      "stick_logits_max_abs": 0.00003910064697265625,
+      "stick_logits_mean_abs": 0.00000505096750202938,
+      "packs_max_abs": 5.960464477539063e-08,
+      "all_arrays_allclose_rtol_atol_1e-3": true
+    },
+    "single_forward_seconds": {
+      "mac_cpu_6_threads": 0.009026416002598125,
+      "mac_mps": 0.6628441249995376,
+      "wsl_cuda_contended": 2.464833383000041
+    },
+    "rng_cross_device_compared": false
+  },
+  "completed_games": {
+    "mac_cpu_1_lane": {
+      "games": 1,
+      "frames": 14381,
+      "model_load_seconds": 1,
+      "wall_seconds_external": 38.03,
+      "measured_play_frames_per_second": 398,
+      "seed": 26011,
+      "timeout": false
+    },
+    "mac_cpu_4_lanes": {
+      "games": 4,
+      "frames": 57175,
+      "model_load_seconds": 1,
+      "wall_seconds_external": 55.19,
+      "measured_play_frames_per_second": 1083,
+      "seeds": [26011, 26012, 26013, 26014],
+      "timeouts": 0
+    },
+    "wsl_cuda_1_lane_contended": {
+      "games": 1,
+      "frames": 11373,
+      "model_load_seconds": 22,
+      "wall_seconds_external": 387.18,
+      "measured_play_frames_per_second": 32,
+      "seed": 26011,
+      "timeout": false,
+      "observed_other_gpu_processes": true
+    }
+  },
+  "conclusion": {
+    "recommended_mac_backend": "cpu with 6 intra-op threads",
+    "mps_status": "functional for fixed forward parity but not recommended: short fixed forward was about 73x slower than CPU",
+    "mac_cpu_vs_observed_wsl_cuda_1lane_fps_ratio": 12.4375,
+    "equivalence_scope": "Numerical parity on fixed teacher-forced logits and packs plus successful complete CPU games; no equality claim for sampled trajectories or RNG across devices."
+  }
+}

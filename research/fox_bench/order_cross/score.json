@@ -1,0 +1,105 @@
+{
+  "arms": {
+    "risk_a": {
+      "mean_raw_a_stock_margin": 0.16666666666666666,
+      "raw_a_score": 0.5833333333333334,
+      "timeouts": 1
+    },
+    "risk_b": {
+      "mean_raw_a_stock_margin": 0.8333333333333334,
+      "raw_a_score": 0.6666666666666666,
+      "timeouts": 0
+    },
+    "vanilla": {
+      "mean_raw_a_stock_margin": -0.16666666666666666,
+      "raw_a_score": 0.4166666666666667,
+      "timeouts": 1
+    }
+  },
+  "design": {
+    "conditions": [
+      "risk_a",
+      "risk_b",
+      "vanilla"
+    ],
+    "games": 36,
+    "paired_unit": "same seed, stage, raw slot and port",
+    "seeds": "15200-15211"
+  },
+  "interpretation_guard": "Raw A/B reversal changes candidate seat and port. Causal intervention contrasts therefore use risk_a vs vanilla raw A and risk_b vs vanilla raw B at identical seed/stage/port; the crossed candidate score is descriptive only.",
+  "paired": {
+    "crossed_risk_candidate_score": {
+      "mean": 0.4583333333333333,
+      "n": 24
+    },
+    "risk_a_minus_same_slot_vanilla": {
+      "mean": 0.16666666666666666,
+      "n": 12,
+      "values_by_seed": {
+        "15200": 1.0,
+        "15201": 0.0,
+        "15202": 0.0,
+        "15203": 0.0,
+        "15204": 0.0,
+        "15205": 0.0,
+        "15206": 1.0,
+        "15207": -1.0,
+        "15208": 0.0,
+        "15209": 1.0,
+        "15210": 1.0,
+        "15211": -1.0
+      }
+    },
+    "risk_b_minus_same_slot_vanilla": {
+      "mean": -0.25,
+      "n": 12,
+      "values_by_seed": {
+        "15200": -1.0,
+        "15201": 1.0,
+        "15202": 0.0,
+        "15203": 0.0,
+        "15204": 0.0,
+        "15205": -1.0,
+        "15206": -1.0,
+        "15207": 0.0,
+        "15208": -1.0,
+        "15209": 0.0,
+        "15210": -1.0,
+        "15211": 1.0
+      }
+    },
+    "vanilla_raw_a_order_control": {
+      "mean_score_minus_half": -0.08333333333333333,
+      "n": 12
+    }
+  },
+  "schema": "fox_risk1_order_cross_pilot.v1",
+  "validation": {
+    "cell_counts": {
+      "risk_a": {
+        "BATTLEFIELD|1": 3,
+        "BATTLEFIELD|2": 3,
+        "FINAL_DESTINATION|1": 3,
+        "FINAL_DESTINATION|2": 3
+      },
+      "risk_b": {
+        "BATTLEFIELD|1": 3,
+        "BATTLEFIELD|2": 3,
+        "FINAL_DESTINATION|1": 3,
+        "FINAL_DESTINATION|2": 3
+      },
+      "vanilla": {
+        "BATTLEFIELD|1": 3,
+        "BATTLEFIELD|2": 3,
+        "FINAL_DESTINATION|1": 3,
+        "FINAL_DESTINATION|2": 3
+      }
+    },
+    "raw_sha256": {
+      "risk_a": "6d9b7a8be4c514abccfdd8c318f0bf19fff9ade8ee62b066d8ef6e6840282d95",
+      "risk_b": "bdc9eef10379d98369a7da2542241424f82325873ceea8f796e86bbcfd54c3c2",
+      "vanilla": "3f36a55786a4bc2ca413d4ebefb3354da0c04abf1bc5e73b212cd25c224f32d3"
+    },
+    "valid": true
+  }
+}

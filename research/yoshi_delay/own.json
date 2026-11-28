@@ -1,0 +1,20 @@
+{
+  "1": {
+    "sha256": "92aa071d67d534fcbb5701dcbe66ab99f80f125d08cdd35f64af7776a437070b",
+    "games": 48,
+    "scores": {
+      "0.0": 44,
+      "1.0": 4
+    },
+    "mean_stock_margin": -1.9375,
+    "reference_delay_without_own": 1,
+    "paired_stock_delta": 1.7083333333333333,
+    "worse_equal_better": [
+      0,
+      7,
+      41
+    ],
+    "timeouts": 0,
+    "frames": 361975
+  }
+}

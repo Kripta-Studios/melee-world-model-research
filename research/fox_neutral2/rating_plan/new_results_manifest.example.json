@@ -1,0 +1,16 @@
+{
+  "schema": "fox_neutral2_dolphin_rating_results.v1",
+  "games": [
+    {
+      "id": "example_only",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "candidate_port": 1,
+      "wall_seconds": 500.0,
+      "game_end": "GAME",
+      "winner_verified": true,
+      "technical_failure": false
+    }
+  ]
+}

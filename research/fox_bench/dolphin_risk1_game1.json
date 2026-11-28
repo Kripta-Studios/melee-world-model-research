@@ -1,0 +1,67 @@
+{
+  "schema": "dolphin_risk1_game.v1",
+  "date": "2026-11-28",
+  "purpose": "local_integration_smoke_not_strength_evaluation",
+  "engine": {
+    "name": "Slippi Mainline ExiAI",
+    "version": "4.0.0-mainline-beta.14-ExiAI",
+    "sha256": "3e8c26a76286d4d101b6ac252812c5c8cf9b681fdd5ce578bc4b65ccbbdd9bf0"
+  },
+  "source": {
+    "melee_llm_commit": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "faynt_commit": "d20961761814caf01f5db19c945d00ab757730ea",
+    "selector_sha256": "84569baf67af66e8928296d8f9c6ed09f8472e5ade5db6f3aa6992d87e8d0b75",
+    "launch_adapter_sha256": {
+      "melee_llm/bots/__init__.py": "e231c1111769fd4ac1dfebeb1ce559b850c8090f0fbe5bef8885e9bb5fc6db94",
+      "melee_llm/bots/bot_faynt.py": "755daff13df2a2bc11eb1eb76a1338655088eb4fbb121ed8513586d374357fe3"
+    },
+    "installed_reproducible_adapter_sha256": {
+      "melee_llm/bots/__init__.py": "2c1252e58ce6621c2eab41d8f0fc2d2bc92d4f65d38c14218b2bb7f0b21b017d",
+      "melee_llm/bots/bot_faynt.py": "53721d1194448fbee502536b1eed0fe1204a91633620bcf0370a291eca30cea0"
+    }
+  },
+  "match": {
+    "stage": "BATTLEFIELD",
+    "character_p1": "FOX",
+    "character_p2": "FOX",
+    "seed_p1": 20261128,
+    "seed_p2": 20261128,
+    "p1": "faynt:10M-Arena,tactical=risk1,device=cpu,threads=8",
+    "p2": "faynt:10M-Arena,device=cpu,threads=8",
+    "start_utc": "2026-11-28T14:04:50Z",
+    "end_utc": "2026-11-28T14:29:01.957061Z",
+    "wall_seconds_approx": 1451.957,
+    "slippi_first_frame": -123,
+    "slippi_last_frame": 20572,
+    "frame_rows": 20696,
+    "end_method": "GAME",
+    "winner": "P2",
+    "final": {
+      "p1_stocks": 0,
+      "p1_percent": 79.89999389648438,
+      "p2_stocks": 1,
+      "p2_percent": 40.75
+    }
+  },
+  "selector_metrics": {
+    "frames": 20696,
+    "reasons": {
+      "offstage_inward": 13,
+      "unchanged": 20683
+    },
+    "sha256": "1dc908aaaab40f231cae14d27312a1852c79a0f7d8c9e77efe13ba6fafb4ff63"
+  },
+  "replay": {
+    "filename": "Game_20261128T150450.slp",
+    "bytes": 6822465,
+    "sha256": "4da42aebc144b200cc20fc3fb721e7a689c12208a9974a4a4c5f266724c2859e",
+    "slippi_version": "3.19.0",
+    "played_on": "mainline dolphin"
+  },
+  "limits": [
+    "single_game",
+    "no_port_swap",
+    "no_strength_claim",
+    "no_campaign_authorization"
+  ]
+}

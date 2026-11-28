@@ -3,7 +3,19 @@
 Para un agente que acaba de hacer `git pull`. Lee antes [`HECHO.md`](HECHO.md).
 El plan completo y sus puertas están en `deliverables/EXPERIMENT_PLAN.md` (§8) y `decision/DECISION.md` (§3).
 
+## Siguiente validación de neutral2
+
+Neutral2 superó el criterio fijado para 192 partidas de simulación. En el primer bloque local de Dolphin ganó 3–1 frente a Faynt con los pesos congelados. Ganó desde ambos puertos en Battlefield y desde P2 en Final Destination. Las dos partidas en Final Destination agotaron el reloj de ocho minutos. Para estimar su fuerza en Dolphin queda ampliar la muestra con nuevas semillas de política. También queda pendiente la clasificación oficial. [Bloque en Dolphin](research/fox_neutral2/dolphin4/) · [Confirmación](research/fox_neutral2/confirm192/summary.json) · [Adaptador](research/fox_neutral2/DOLPHIN_ADAPTER.md)
+
+El diagnóstico pendiente sobre risk1 ya se ejecutó con 12 semillas idénticas en tres condiciones. El candidato obtuvo 11/24 en los cruces y el control vanilla ganó 5/12 como primer jugador declarado. [Resultados por semilla](research/fox_bench/order_cross/README.md)
+
+## Decisión de juego del 28 de noviembre
+
+La confirmación de `risk1` quedó en 78 victorias y 114 derrotas contra Faynt Arena. Los lotes con el candidato declarado primero dieron 49/96 y los que lo declararon segundo, 29/96. Cada lote usó semillas distintas y equilibró los puertos físicos. En la prueba posterior con las mismas semillas y un control Faynt contra sí mismo, el efecto cambió de signo al invertir el orden. El selector de recuperación aprendido terminó 24–24. El primer puesto oficial sigue abierto. [Confirmación local](research/fox_bench/mac_risk1_confirm192/score.json) · [Resultado en Dolphin](research/fox_bench/DOLPHIN.md) · [Selector aprendido](research/fox_recovery/README.md)
+
 ## Estado a 2026-11-22 (GPU local y RTX 4090)
+
+Actualización del 28 de noviembre. Existe un [snapshot de código del evaluador](evidence/E1/reduced_predictability/snapshot_evaluator_20261128/manifest.json) que incluye las correcciones de dispositivo y sus dependencias. El runner importa correctamente desde el tar extraído en un directorio temporal. La admisión de la campaña y la apertura del test siguen sujetas a sus respectivos sellos. La granja WSL2 ya dispone de ISO y pesos para los pilotos locales. La evolución del comparador a D=12 se recoge en la [actualización upstream](research/landscape_2611/actualizacion_2026-11-28.md).
 
 El test A6 original de E1 está retirado. Durante un inventario se deserializó `meta_json` de sus 1.128 partidas para contar puertos físicos. La reserva independiente, elegida según el plan del commit `fe9ce2f`, quedó sellada con 822 partidas tras agotar los seis archivos previstos. Aplica el régimen reducido (mínimo 600). La evaluación final requiere congelar primero el plan de ejecuciones y los checkpoints. [Sello](evidence/E1/independent_test_seal.json) · [Registro del acceso administrativo](evidence/E1/administrative_access.jsonl) · [Procedimiento de apertura](pilot/e1/README.md)
 

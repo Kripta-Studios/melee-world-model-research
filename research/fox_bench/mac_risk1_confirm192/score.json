@@ -1,0 +1,89 @@
+{
+  "batches": [
+    {
+      "batch_id": 1,
+      "candidate_was_raw_a": true,
+      "draws": 0,
+      "first_seed": 15000,
+      "games": 48,
+      "losses": 25,
+      "score": 0.4791666666666667,
+      "stock_margin": 0,
+      "timeouts": 5,
+      "wins": 23
+    },
+    {
+      "batch_id": 2,
+      "candidate_was_raw_a": false,
+      "draws": 0,
+      "first_seed": 15048,
+      "games": 48,
+      "losses": 35,
+      "score": 0.2708333333333333,
+      "stock_margin": -1.0416666666666667,
+      "timeouts": 1,
+      "wins": 13
+    },
+    {
+      "batch_id": 3,
+      "candidate_was_raw_a": true,
+      "draws": 0,
+      "first_seed": 15096,
+      "games": 48,
+      "losses": 22,
+      "score": 0.5416666666666666,
+      "stock_margin": -0.08333333333333333,
+      "timeouts": 1,
+      "wins": 26
+    },
+    {
+      "batch_id": 4,
+      "candidate_was_raw_a": false,
+      "draws": 0,
+      "first_seed": 15144,
+      "games": 48,
+      "losses": 32,
+      "score": 0.3333333333333333,
+      "stock_margin": -0.75,
+      "timeouts": 0,
+      "wins": 16
+    }
+  ],
+  "candidate": "faynt:10M-Arena,tactical=risk1/FOX",
+  "control": "faynt:10M-Arena/FOX",
+  "exploratory_cohorts_included": false,
+  "heterogeneity": {
+    "batch_score_max": 0.5416666666666666,
+    "batch_score_min": 0.2708333333333333,
+    "batch_score_sd": 0.12557737027795227,
+    "df": 3,
+    "i_squared": 0.6813360091743119,
+    "method": "Cochran Q on four batch scores (descriptive)",
+    "q": 9.41430499325236
+  },
+  "overall": {
+    "draws": 0,
+    "games": 192,
+    "losses": 114,
+    "score": 0.40625,
+    "stock_margin": -0.46875,
+    "timeouts": 7,
+    "wins": 78
+  },
+  "primary": {
+    "lower_95_one_sided": 0.3475117970265016,
+    "method": "game-level Student-t lower bound, one-sided 95%, df=191",
+    "n": 192,
+    "passes": false,
+    "score": 0.40625,
+    "standard_error": 0.035537086114773055,
+    "threshold": 0.5
+  },
+  "raw_sha256": {
+    "batch_1": "d9a4d4753672ea6888142249bf024866df24881a0babdf40ff4836a3a07b130a",
+    "batch_2": "0303594ee0dac8fd6f5b2a614883a7208b793577a6d195f522cd687223f80264",
+    "batch_3": "b0de8cad08c935a7228b90c68308e0af598e7ed01fcce02d10205b6b30e5c242",
+    "batch_4": "1fabfe88c5b397bd28928a5639bba1678459ffc7be0156b0b13188a20348bf15"
+  },
+  "schema": "fox_risk1_mac_confirm192_score.v1"
+}

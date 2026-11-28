@@ -1,0 +1,25 @@
+{
+  "checkpoint_sha256": "f49ebf6cc19a881fc5c90eb94e9d7b6c4cea84f140a12db04a43f9bd93064675",
+  "comparison": {
+    "batch": 64,
+    "dtype": "float32",
+    "max_abs": 0.0
+  },
+  "data": {
+    "contains_test": false,
+    "samples": 64,
+    "split": "val"
+  },
+  "historical_gate": {
+    "batch_reference": 64,
+    "max_abs": 3.814697265625e-06,
+    "source": "w0_parity_result.json",
+    "status": "STOP",
+    "stream_batch": 1,
+    "threshold": 1e-06
+  },
+  "interpretation": "cross-batch delta alone is not evidence of leakage or instability",
+  "schema": "yoshi_present_w0_technical_parity.v1",
+  "scope": "supplemental same-batch/same-dtype CPU check; historical 1e-6 gate unchanged",
+  "status": "PASS"
+}

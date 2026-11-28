@@ -1,0 +1,54 @@
+{
+  "0": {
+    "sha256": "adabf4b91904f1a1b57333101ac94faf898aa9b92d901a83a4ba03ef0a1edd45",
+    "games": 48,
+    "scores": {
+      "0.0": 37,
+      "1.0": 11
+    },
+    "mean_stock_margin": -1.3125,
+    "reference_delay_without_own": 0,
+    "paired_stock_delta": 0,
+    "worse_equal_better": [
+      0,
+      48,
+      0
+    ],
+    "timeouts": 0,
+    "frames": 393355
+  },
+  "1": {
+    "sha256": "825c8201d91dbd7efd336a4afc022a239428fc6c119184ff70274fa85e6e05c8",
+    "games": 48,
+    "scores": {
+      "0.0": 48
+    },
+    "mean_stock_margin": -3.6458333333333335,
+    "reference_delay_without_own": 0,
+    "paired_stock_delta": -2.3333333333333335,
+    "worse_equal_better": [
+      44,
+      4,
+      0
+    ],
+    "timeouts": 0,
+    "frames": 300122
+  },
+  "10": {
+    "sha256": "be9ae3d1bccc08ee38e930d32bcc14368b383b3f08960bcc078fd43810acdded",
+    "games": 48,
+    "scores": {
+      "0.0": 48
+    },
+    "mean_stock_margin": -3.9583333333333335,
+    "reference_delay_without_own": 0,
+    "paired_stock_delta": -2.6458333333333335,
+    "worse_equal_better": [
+      48,
+      0,
+      0
+    ],
+    "timeouts": 0,
+    "frames": 209454
+  }
+}

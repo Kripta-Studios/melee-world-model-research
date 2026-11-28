@@ -1,0 +1,91 @@
+{
+  "admission_evidence": {
+    "alternative_defined": false,
+    "causal_model": true,
+    "latency_budget_ms": 4.0,
+    "latency_p99_ms": 353.8934612900003,
+    "reliability_defined": false,
+    "value_calibrated": false,
+    "value_checkpoint": null
+  },
+  "checkpoint": {
+    "checkpoint": "/mnt/d/melee-data/e1_runs_smoke/direct_s0_20261121-150944/ckpt.pt",
+    "checkpoint_sha256": "f49ebf6cc19a881fc5c90eb94e9d7b6c4cea84f140a12db04a43f9bd93064675",
+    "checkpoint_step": 300,
+    "history_frames": 16,
+    "horizon": 1,
+    "later_control_steps": "zero; unreachable from causal h=1 GRU output",
+    "offsets": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      12,
+      13,
+      16,
+      18,
+      19,
+      32
+    ],
+    "opponent_control": "persist u_opp(F)",
+    "own_control": "already-decided queue u_self(F+1)",
+    "policy_mask": [
+      "p1.x",
+      "p1.y"
+    ],
+    "variant": "present_persist"
+  },
+  "data": {
+    "contains_test": false,
+    "games": 1,
+    "samples": 64,
+    "split": "val"
+  },
+  "gate": {
+    "failed": [
+      "alternative_defined",
+      "learned_value",
+      "value_calibrated",
+      "reliability_defined",
+      "latency_budget"
+    ],
+    "rules": {
+      "alternative_defined": false,
+      "causal_model": true,
+      "latency_budget": false,
+      "learned_value": false,
+      "reliability_defined": false,
+      "value_calibrated": false
+    },
+    "status": "STOP"
+  },
+  "inventory": {
+    "faynt_hook": "modify proposal before queue/press; tactical option must be explicit",
+    "final_alternative": "greedy Faynt decode from the same hidden state (not yet wired)",
+    "local_vhat_checkpoints": 0
+  },
+  "latency_cpu_batch1_ms": {
+    "p50": 188.660239,
+    "p95": 318.9998254,
+    "p99": 353.8934612900003,
+    "reps": 100,
+    "threads": 2
+  },
+  "schema": "fox_w0_tactical_admission.v1",
+  "scope": "offline CPU val-only feasibility; no simulator, no game, no independent test",
+  "stress_probe": {
+    "alternative": "neutral raw controller; not the final learned Faynt alternative",
+    "diagnostic_proxy": "1000*stocks - percent - 2*hitstun_left - 0.5*offstage_excess",
+    "mean_predicted_self_xy_change_between_own_controls": 0.10913783311843872,
+    "opponent_hypotheses": [
+      "persist u_opp(F)",
+      "neutral"
+    ],
+    "p95_predicted_self_xy_change_between_own_controls": 0.2882303297519684,
+    "proposal": "observed own u(F+1), used only as a causal stand-in for a policy proposal",
+    "proxy_is_learned_value": false,
+    "rank_sign_disagreement_fraction": 0.0625,
+    "robust_nonzero_margin_fraction": 0.6875
+  }
+}

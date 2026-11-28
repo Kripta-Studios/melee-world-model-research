@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/train/../local_overrides/run_faynt_tactical.py", line 9, in <module>
+    install()
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/local_overrides/faynt_tactical_override.py", line 95, in install
+    from farm import faynt
+ModuleNotFoundError: No module named 'farm'
+real 0.40
+user 0.34
+sys 0.04

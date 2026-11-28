@@ -1,0 +1,78 @@
+{
+  "checks": {
+    "causal_tail_invariant": true,
+    "causal_tail_max_abs": 0.0,
+    "checkpoint_identity": true,
+    "faynt_output_max_abs": 0.0,
+    "head_h1": true,
+    "no_test": true,
+    "stream_reference_max_abs": 3.814697265625e-06,
+    "xy_mask_violations": 0
+  },
+  "data": {
+    "contains_test": false,
+    "games": 1,
+    "samples": 64,
+    "split": "val",
+    "stage_external": 28
+  },
+  "elapsed_seconds": 107.97403032099999,
+  "environment": {
+    "cuda_visible_devices": "",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "threads": 2,
+    "torch": "2.11.0+cu128",
+    "torch_cuda_available": false
+  },
+  "gate": {
+    "failed": [
+      "stream_reference_parity"
+    ],
+    "rules": {
+      "causal_tail_invariant": true,
+      "checkpoint_identity": true,
+      "head_h1": true,
+      "no_test": true,
+      "real_faynt_output_parity": true,
+      "stream_reference_parity": false,
+      "xy_only_mask": true
+    },
+    "status": "STOP"
+  },
+  "offline_xy": {
+    "persistence_rmse_coordinate": 1.4000182151794434,
+    "w0_minus_persistence_rmse": -0.20871984958648682,
+    "w0_rmse_coordinate": 1.1912983655929565
+  },
+  "schema": "yoshi_present_w0_parity.v1",
+  "scope": "offline CPU, guarded validation only, no simulator/game, no independent test",
+  "variant_locked_before_run": {
+    "checkpoint": "/mnt/d/melee-data/e1_runs_smoke/direct_s0_20261121-150944/ckpt.pt",
+    "checkpoint_sha256": "f49ebf6cc19a881fc5c90eb94e9d7b6c4cea84f140a12db04a43f9bd93064675",
+    "checkpoint_step": 300,
+    "history_frames": 16,
+    "horizon": 1,
+    "later_control_steps": "zero; unreachable from causal h=1 GRU output",
+    "offsets": [
+      1,
+      4,
+      6,
+      7,
+      8,
+      12,
+      13,
+      16,
+      18,
+      19,
+      32
+    ],
+    "opponent_control": "persist u_opp(F)",
+    "own_control": "already-decided queue u_self(F+1)",
+    "policy_mask": [
+      "p1.x",
+      "p1.y"
+    ],
+    "variant": "present_persist"
+  }
+}

@@ -1,7 +1,11 @@
 # HECHO — estado del trabajo a 2026-11-22
 
+**Actualización del 28 de noviembre.** La granja WSL2 ya ejecuta las partidas. Fox ganó 64/64 contra gm sin demora adicional. A D=1, dar a Yoshi su último mando decidido mejoró su margen medio en 1,71 stocks en las primeras 48 semillas. En validación de Fox, el predictor lineal de desplazamiento obtuvo RMSE 2,809 frente a 2,831 al repetir el desplazamiento previo, incluidos los cambios de stock. La medición offline y las victorias corresponden a experimentos distintos. [Fox contra gm](research/fox_gm/README.md) · [Control de Yoshi](research/yoshi_delay/README.md) · [Validación del desplazamiento](research/fox_displacement/README.md)
+
 Documento de traspaso. Dice qué existe, dónde está y cuánto se puede confiar en ello.
 Lo que falta está en [`PENDIENTE.md`](PENDIENTE.md).
+
+El predictor lineal de Fox redujo el error de posición durante las partidas. El cambio de margen frente al control con cola propia fue +0,021 stocks en el primer bloque de 48 y −0,063 en el segundo. Ambos intervalos incluyen cero. El evaluador focal ya integra las cabezas de acción y cadena de mandos del rival. [Partidas y resultados](research/yoshi_present/RESULT.md) · [Evaluador](pilot/e1/FOCAL_EVAL.md)
 
 El historial público usa rutas relativas para reproducir el sello de las 822 partidas desde otro clon. Los sellos de ejecución conservan los identificadores de los commits locales usados en cada calibración. Los archivos `campaign_snapshot.tar` y sus manifiestos conservan el código exacto de esas ejecuciones. Los commits públicos que tienen un identificador distinto indican el original en `Original-local-commit`.
 

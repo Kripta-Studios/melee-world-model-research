@@ -1,0 +1,50 @@
+{
+  "command": [
+    "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/.venv/bin/python",
+    "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/local_overrides/run_faynt_recovery.py",
+    "faynt:10M-Arena,tactical=recovery/FOX",
+    "faynt:10M-Arena/FOX",
+    "--games",
+    "48",
+    "--lanes",
+    "48",
+    "--workers",
+    "1",
+    "--seed",
+    "13000",
+    "--stages",
+    "BATTLEFIELD,FINAL_DESTINATION",
+    "--out",
+    "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/evidence/mac_recovery_s13000_n48",
+    "--no-graph"
+  ],
+  "files": {
+    "ops/wsl/faynt_recovery_override.py": "fca1cb4b07822d6288846c322801ab46d1d1b26d08fdd818900580fe640fca70",
+    "ops/wsl/run_faynt_recovery.py": "b389c1cd49966f18cff44a503a1a09117fca7e44c12c84abb41cdbf854d10df4",
+    "research/fox_bench/score.py": "0852f183b50d412f7b709c3025adfb8563c0d79b88f7d29b20520d3391b25f2a",
+    "research/fox_recovery/model.py": "21df933706135bbe309963730b369480036cebc8590ad55bfc7f64b14c56c5c5",
+    "research/fox_recovery/preflight.py": "e3640ff964887cb021f4098a1769a0023abd6e960e42ef14deb7cb8ac29be0a4",
+    "research/fox_recovery/selector.py": "de77ad3d2554849834a9d18804ca1b25b4144ac5c0a63deadb1158505a4ffc0d",
+    "research/fox_recovery/weights_v2.npz": "eea16592aa58945a928c1ca800f2dd891c6807828d9d44c0cb90db58c76c403f"
+  },
+  "protocol": {
+    "candidate": "faynt:10M-Arena,tactical=recovery/FOX",
+    "games": 48,
+    "lanes": 48,
+    "opponent": "faynt:10M-Arena/FOX",
+    "seed": 13000,
+    "stages": "BATTLEFIELD,FINAL_DESTINATION",
+    "workers": 1
+  },
+  "route_lock": {
+    "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/recovery_preflight_repo/ops/route_lock.json",
+    "sha256": "8873859fd29284c4e8ca56a1c4606bbd6699bb46da206582d0116fa5c7c3191a"
+  },
+  "schema": "fox_recovery_head_to_head_preflight.v1",
+  "weights": {
+    "identity": "frisson-labs/Faynt-10M-Arena",
+    "model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "revision": "96929127f522c3fe3fc4721bb6fd6f0236e06888",
+    "route_lock_match": true
+  }
+}

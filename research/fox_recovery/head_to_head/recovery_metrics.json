@@ -1,0 +1,15 @@
+{
+  "abstained": 806408,
+  "abstention_per_frame": 0.9720771675032427,
+  "considered": 132003,
+  "frames": 829572,
+  "intervened": 1516,
+  "intervention_per_considered": 0.01148458747149686,
+  "intervention_per_frame": 0.0018274483709671975,
+  "mode": "recovery",
+  "other_proposal_policy": "abstain",
+  "policy_mask": [
+    "main_stick.x"
+  ],
+  "schema": "faynt_recovery_metrics.v1"
+}

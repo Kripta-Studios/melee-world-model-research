@@ -1,0 +1,32 @@
+{
+  "schema": "fox_risk1_mac_confirm192_runtime_attestation.v1",
+  "checked_at_utc": "2026-11-28T14:54:16Z",
+  "timing": "Captured while confirmation wave 1 was running; this is a runtime audit, not a retrospective preflight.",
+  "host": "Macmini-de-Alvaro.local",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "mps_available": true,
+  "runner_backend": "cpu",
+  "runner_threads": 6,
+  "files": {
+    "backend": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc",
+    "selector": "84569baf67af66e8928296d8f9c6ed09f8472e5ade5db6f3aa6992d87e8d0b75",
+    "runner": "7aee0c39c2cc999bb8c7559920c4a5ad216aba406865e98c84e05d5cc8bae5d2",
+    "run_script": "644602939825e0c0dbcb724c323e8d48436126c6c54c1aae254e6015cbbf5411",
+    "analysis": "169b3561ceaaa1bcdfb078d5b8627d45176d465919d33cbe83d358c6d15dca94",
+    "prereg": "3c0cdfccbf08aeb954b2dfeafe02312f5441a6b4a283ab9f313f4548e295e8cb",
+    "model": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "pth": "edfb3747f1437c7a6d8d606011d825ddca10f47191f443caccb4ae8e0cf9db52"
+  },
+  "revisions": {
+    "melee_llm": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "slippi_ai": "5ada33e90c6c87fe83a1fb2d1a8105a96fd7b05b"
+  },
+  "working_trees": {
+    "melee_llm": "Only untracked local_overrides/; tracked upstream tree clean.",
+    "melee_brute": "clean",
+    "slippi_ai": "clean"
+  },
+  "pin_check": "All source, model and revision hashes equal the preregistered values."
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "fox_risk1_mac_confirm192_prereg.v1",
+  "frozen_at": "2026-11-28T15:45:00+01:00",
+  "supersedes_prelaunch_prereg_sha256": "5162d22354c406b24c257a531d51e433fd9a391522e2de0b8bcbca6cd41da83b",
+  "purpose": "One local confirmation after two exploratory cohorts; exploratory games are excluded.",
+  "policies": {
+    "candidate": "faynt:10M-Arena,tactical=risk1/FOX",
+    "control": "faynt:10M-Arena/FOX",
+    "only_difference": "risk1 edits the candidate packed pad after Faynt proposal and before the normal queue"
+  },
+  "design": {
+    "games": 192,
+    "batches": 4,
+    "games_per_batch": 48,
+    "lanes": 48,
+    "workers": 1,
+    "execution_waves": [[1, 2], [3, 4]],
+    "parallel_capacity_basis": "one B48 process observed at about 1.15 GiB RSS and 190% CPU; two use far less than 24 GiB and 12 cores",
+    "backend": "Mac native CPU eager",
+    "threads": 6,
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "ucf": true,
+    "temperature": 1.0,
+    "delay": 0,
+    "own": false,
+    "per_batch_balance": "12 games in each candidate stage x port cell",
+    "rng_control": "both brains receive the same seed and own generator stream; candidate A/B order alternates by batch; ports alternate within each batch",
+    "schedule": [
+      {"batch": 1, "seeds": "15000-15047", "candidate_is_raw_a": true},
+      {"batch": 2, "seeds": "15048-15095", "candidate_is_raw_a": false},
+      {"batch": 3, "seeds": "15096-15143", "candidate_is_raw_a": true},
+      {"batch": 4, "seeds": "15144-15191", "candidate_is_raw_a": false}
+    ]
+  },
+  "normalization": {
+    "raw_preserved_per_batch": true,
+    "canonical_policy": "candidate becomes a in normalized_results.jsonl",
+    "when_candidate_is_raw_b": "swap a/b names, characters and stocks; score=1-raw_score; candidate_port=3-raw_a_port",
+    "validation": "exact seeds, specs, UCF/sim and 12 observations per candidate stage x port cell in every batch"
+  },
+  "primary": {
+    "estimand": "mean candidate game score in {0, 0.5, 1}",
+    "criterion": "lower_95_one_sided > 0.5",
+    "bound": "game-level Student-t lower confidence bound, df=191, t_0.95=1.652870547230389",
+    "decision": "passes iff the strict inequality holds"
+  },
+  "heterogeneity": {
+    "reports": ["all four batch scores/margins/timeouts", "batch score range and SD", "descriptive Cochran Q and I-squared over batch scores"]
+  },
+  "execution_policy": {
+    "run_all_four_without_interim_selection": true,
+    "selective_retries": false,
+    "technical_failure": "preserve failed evidence and rerun only the whole affected frozen batch with identical seed/spec/order",
+    "pool_exploratory_cohorts": false,
+    "further_rounds_after_completion": false
+  },
+  "pinned": {
+    "model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute_revision": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "slippi_ai_revision": "5ada33e90c6c87fe83a1fb2d1a8105a96fd7b05b",
+    "selector_sha256": "84569baf67af66e8928296d8f9c6ed09f8472e5ade5db6f3aa6992d87e8d0b75",
+    "backend_sha256": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc",
+    "runner_sha256": "7aee0c39c2cc999bb8c7559920c4a5ad216aba406865e98c84e05d5cc8bae5d2",
+    "run_script_sha256": "644602939825e0c0dbcb724c323e8d48436126c6c54c1aae254e6015cbbf5411",
+    "analysis_sha256": "169b3561ceaaa1bcdfb078d5b8627d45176d465919d33cbe83d358c6d15dca94",
+    "analysis_test_sha256": "0e3d59cc6e240f3a24479e791585023af67f5d53f5fd3a9b1c03797c212dc128"
+  }
+}

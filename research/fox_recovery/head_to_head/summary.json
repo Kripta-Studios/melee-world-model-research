@@ -1,0 +1,72 @@
+{
+  "interpretation": "paired exploratory head-to-head; observational offline model does not identify causal effects",
+  "outcome": {
+    "by_stage_port": {
+      "BATTLEFIELD/P1": {
+        "draws": 0,
+        "games": 12,
+        "losses": 5,
+        "score": 0.5833333333333334,
+        "stock_margin": 0.5833333333333334,
+        "timeouts": 1,
+        "wins": 7
+      },
+      "BATTLEFIELD/P2": {
+        "draws": 0,
+        "games": 12,
+        "losses": 7,
+        "score": 0.4166666666666667,
+        "stock_margin": -0.4166666666666667,
+        "timeouts": 0,
+        "wins": 5
+      },
+      "FINAL_DESTINATION/P1": {
+        "draws": 0,
+        "games": 12,
+        "losses": 6,
+        "score": 0.5,
+        "stock_margin": 0.16666666666666666,
+        "timeouts": 0,
+        "wins": 6
+      },
+      "FINAL_DESTINATION/P2": {
+        "draws": 0,
+        "games": 12,
+        "losses": 6,
+        "score": 0.5,
+        "stock_margin": 0.3333333333333333,
+        "timeouts": 1,
+        "wins": 6
+      }
+    },
+    "candidate": "faynt:10M-Arena,tactical=recovery/FOX",
+    "first_seed": 13000,
+    "input_sha256": "78acc013612ea6bc1795a313674bd791d88ef5e6e4278f95b0f108359ea08bec",
+    "opponent": "faynt:10M-Arena/FOX",
+    "overall": {
+      "draws": 0,
+      "games": 48,
+      "losses": 24,
+      "score": 0.5,
+      "stock_margin": 0.16666666666666666,
+      "timeouts": 2,
+      "wins": 24
+    }
+  },
+  "schema": "fox_recovery_head_to_head_result.v1",
+  "selector": {
+    "abstained": 806408,
+    "abstention_per_frame": 0.9720771675032427,
+    "considered": 132003,
+    "frames": 829572,
+    "intervened": 1516,
+    "intervention_per_considered": 0.01148458747149686,
+    "intervention_per_frame": 0.0018274483709671975,
+    "mode": "recovery",
+    "other_proposal_policy": "abstain",
+    "policy_mask": [
+      "main_stick.x"
+    ],
+    "schema": "faynt_recovery_metrics.v1"
+  }
+}

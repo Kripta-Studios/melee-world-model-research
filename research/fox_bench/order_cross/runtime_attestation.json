@@ -1,0 +1,21 @@
+{
+  "schema": "fox_risk1_order_cross_runtime.v1",
+  "host": "Macmini-de-Alvaro.local",
+  "valid_run_started_at": "2026-11-28T21:47:27+01:00",
+  "valid_run_finished_at": "2026-11-28T21:59:42+01:00",
+  "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+  "melee_brute_revision": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+  "backend_sha256_before_and_during_and_after": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc",
+  "runner_sha256": "7aee0c39c2cc999bb8c7559920c4a5ad216aba406865e98c84e05d5cc8bae5d2",
+  "selector_sha256": "84569baf67af66e8928296d8f9c6ed09f8472e5ade5db6f3aa6992d87e8d0b75",
+  "remote_run_script_sha256": "d9a127c3a806eb1b2d9c9f0947d8fee3b20b98872ab0123950f7d2a3ba240872",
+  "backend_checks": ["before valid launch", "during risk_a", "during risk_b", "during vanilla", "after completion"],
+  "invalid_attempt": {
+    "excluded": true,
+    "remote_preserved_at": "evidence/order_cross_s15200_n12_invalid_backend_mutation_214556",
+    "reason": "shared backend changed at 21:45:56 while risk_b launched; run stopped before vanilla and all arms repeated",
+    "mutation_window": "2026-11-28T21:45:56+01:00..2026-11-28T21:46:47+01:00",
+    "risk_a_log_window": "2026-11-28T21:41:58+01:00..2026-11-28T21:45:43+01:00",
+    "risk_b_log_window": "2026-11-28T21:45:43+01:00..2026-11-28T21:45:44+01:00"
+  }
+}

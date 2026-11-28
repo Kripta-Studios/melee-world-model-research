@@ -1,0 +1,29 @@
+{
+  "schema": "fox_neutral2_confirm192_runtime_attestation.v1",
+  "host": "private Mac mini arm64",
+  "backend": "native CPU eager",
+  "process_design_observed": "two simultaneous one-worker/48-lane processes per wave; waves [1,2] then [3,4]",
+  "environment": {
+    "PYTHONPATH": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/neutral2_confirm_runtime:.",
+    "FARM_FAYNT_DEVICE": "cpu",
+    "FARM_FAYNT_THREADS": "6",
+    "FARM_FAYNT_WEIGHTS": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/vendor/Faynt-Tournament/weights",
+    "MELEE_SIM": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute",
+    "MSL_DATA_DIR": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/msl-data/raw"
+  },
+  "effective_postrun_sha256": {
+    "private_backend": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6",
+    "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "runner": "b718eb228f8d5757e3a796972f654705cf13a97985bd271bf9c10dc3a648202e",
+    "shared_backend_not_used": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc",
+    "checkpoint": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "checkpoint_config": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+    "native_core": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94"
+  },
+  "revisions": {
+    "melee_llm": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute": "090e54b048b7d51e82f9f6b551046c2ca8b130c7"
+  },
+  "native_core_format": "Mach-O 64-bit dynamically linked shared library arm64",
+  "pin_audit_note": "The preregistration inherited a malformed 60-hex checkpoint_config string from replica_runtime_attestation.json. The effective 64-hex hash measured after the run is recorded above and independently matches the preexisting ops/route_lock.json pin at line 67. All executable/model/core pins match exactly. This is a documentation transcription defect, not a runtime mutation; the frozen preregistration was not altered."
+}

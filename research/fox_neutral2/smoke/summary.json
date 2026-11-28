@@ -1,0 +1,154 @@
+{
+  "by_stage_port": {
+    "BATTLEFIELD/P1": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "score": 1.0,
+      "stock_margin": 3,
+      "timeouts": 0,
+      "wins": 1
+    },
+    "BATTLEFIELD/P2": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "score": 1.0,
+      "stock_margin": 2,
+      "timeouts": 0,
+      "wins": 1
+    },
+    "FINAL_DESTINATION/P1": {
+      "draws": 0,
+      "games": 1,
+      "losses": 1,
+      "score": 0.0,
+      "stock_margin": 0,
+      "timeouts": 1,
+      "wins": 0
+    },
+    "FINAL_DESTINATION/P2": {
+      "draws": 0,
+      "games": 1,
+      "losses": 0,
+      "score": 1.0,
+      "stock_margin": 3,
+      "timeouts": 0,
+      "wins": 1
+    }
+  },
+  "candidate": "faynt:10M-Arena,neutral2=1/FOX",
+  "control": "faynt:10M-Arena/FOX",
+  "design": {
+    "raw_order": {
+      "candidate_a": 4
+    },
+    "stage_port_counts": {
+      "BATTLEFIELD/P1": 1,
+      "BATTLEFIELD/P2": 1,
+      "FINAL_DESTINATION/P1": 1,
+      "FINAL_DESTINATION/P2": 1
+    }
+  },
+  "exploratory": true,
+  "first_seed": 15996,
+  "input_sha256": [
+    "4155c22ce8c825231f14865d310b5e74d090b29c46b309cf28dd49528048f459"
+  ],
+  "normalized": [
+    {
+      "a": "faynt:10M-Arena,neutral2=1/FOX",
+      "a_char": "FOX",
+      "a_port": 2,
+      "b": "faynt:10M-Arena/FOX",
+      "b_char": "FOX",
+      "block": 1,
+      "candidate_was_raw_a": true,
+      "frames": 12106,
+      "raw_a_port": 2,
+      "raw_score": 1.0,
+      "score": 1.0,
+      "seed": 15999,
+      "sim": true,
+      "stage": "FINAL_DESTINATION",
+      "stocks_a": 3,
+      "stocks_b": 0,
+      "time": 1795899043.4508271,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "faynt:10M-Arena,neutral2=1/FOX",
+      "a_char": "FOX",
+      "a_port": 1,
+      "b": "faynt:10M-Arena/FOX",
+      "b_char": "FOX",
+      "block": 1,
+      "candidate_was_raw_a": true,
+      "frames": 14573,
+      "raw_a_port": 1,
+      "raw_score": 1.0,
+      "score": 1.0,
+      "seed": 15996,
+      "sim": true,
+      "stage": "BATTLEFIELD",
+      "stocks_a": 3,
+      "stocks_b": 0,
+      "time": 1795899060.2910788,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "faynt:10M-Arena,neutral2=1/FOX",
+      "a_char": "FOX",
+      "a_port": 2,
+      "b": "faynt:10M-Arena/FOX",
+      "b_char": "FOX",
+      "block": 1,
+      "candidate_was_raw_a": true,
+      "frames": 23649,
+      "raw_a_port": 2,
+      "raw_score": 1.0,
+      "score": 1.0,
+      "seed": 15997,
+      "sim": true,
+      "stage": "BATTLEFIELD",
+      "stocks_a": 2,
+      "stocks_b": 0,
+      "time": 1795899120.5246851,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "faynt:10M-Arena,neutral2=1/FOX",
+      "a_char": "FOX",
+      "a_port": 1,
+      "b": "faynt:10M-Arena/FOX",
+      "b_char": "FOX",
+      "block": 1,
+      "candidate_was_raw_a": true,
+      "frames": 28923,
+      "raw_a_port": 1,
+      "raw_score": 0.0,
+      "score": 0.0,
+      "seed": 15998,
+      "sim": true,
+      "stage": "FINAL_DESTINATION",
+      "stocks_a": 1,
+      "stocks_b": 1,
+      "time": 1795899154.328684,
+      "timeout": true,
+      "ucf": true
+    }
+  ],
+  "overall": {
+    "draws": 0,
+    "games": 4,
+    "losses": 1,
+    "score": 0.75,
+    "stock_margin": 2,
+    "timeouts": 1,
+    "wins": 3
+  },
+  "schema": "fox_neutral2_exploratory_score.v1"
+}

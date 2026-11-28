@@ -1,0 +1,54 @@
+{
+  "command": [
+    "/home/alvaro/projects/ai/melee-llm/vendor/Faynt-Tournament/.venv/bin/python",
+    "/mnt/c/Users/\u00c1lvaro Schwiedop/Desktop/KriptaStudios/melee-world-model-research/ops/wsl/run_faynt_tactical.py",
+    "faynt:10M-Arena,tactical=risk1/FOX",
+    "faynt:10M-Arena/FOX",
+    "--games",
+    "48",
+    "--lanes",
+    "48",
+    "--workers",
+    "1",
+    "--seed",
+    "12000",
+    "--stages",
+    "BATTLEFIELD,FINAL_DESTINATION",
+    "--out",
+    "/home/alvaro/melee-data/fox_bench/risk1_s12000_n48"
+  ],
+  "files": {
+    "ops/wsl/faynt_tactical_override.py": "84569baf67af66e8928296d8f9c6ed09f8472e5ade5db6f3aa6992d87e8d0b75",
+    "ops/wsl/run_faynt_tactical.py": "7aee0c39c2cc999bb8c7559920c4a5ad216aba406865e98c84e05d5cc8bae5d2",
+    "research/fox_bench/preflight.py": "4d841463153b6c2018caebc05ea7a51569c332e2d5145c093caf01327902db93",
+    "research/fox_bench/score.py": "0852f183b50d412f7b709c3025adfb8563c0d79b88f7d29b20520d3391b25f2a"
+  },
+  "protocol": {
+    "candidate": "faynt:10M-Arena,tactical=risk1/FOX",
+    "first_seed": 12000,
+    "games": 48,
+    "lanes": 48,
+    "opponent": "faynt:10M-Arena/FOX",
+    "stages": [
+      "BATTLEFIELD",
+      "FINAL_DESTINATION"
+    ],
+    "temperature": 1.0,
+    "ucf": true,
+    "workers": 1
+  },
+  "route_lock": {
+    "path": "/mnt/c/Users/\u00c1lvaro Schwiedop/Desktop/KriptaStudios/melee-world-model-research/ops/route_lock.json",
+    "sha256": "8873859fd29284c4e8ca56a1c4606bbd6699bb46da206582d0116fa5c7c3191a"
+  },
+  "schema": "fox_risk1_preflight.v1",
+  "weights": {
+    "identity": "frisson-labs/Faynt-10M-Arena",
+    "model_file": "/home/alvaro/projects/ai/weights/faynt/Faynt-10M-Arena/model.safetensors",
+    "model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "path": "/home/alvaro/projects/ai/weights/faynt/Faynt-10M-Arena",
+    "revision": "96929127f522c3fe3fc4721bb6fd6f0236e06888",
+    "route_lock_match": true,
+    "route_lock_model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2"
+  }
+}

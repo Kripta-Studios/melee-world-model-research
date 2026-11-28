@@ -1,0 +1,37 @@
+{
+  "schema": "fox_neutral2_replica_runtime_attestation.v1",
+  "observed_while_running": "2026-11-28T22:05:32+01:00",
+  "started": "2026-11-28T22:04:48+01:00",
+  "processes": [
+    {
+      "arm": "candidate_a",
+      "args": ["faynt:10M-Arena,neutral2=1/FOX", "faynt:10M-Arena/FOX", "--games", "24", "--lanes", "24", "--workers", "1", "--seed", "16100", "--stages", "BATTLEFIELD,FINAL_DESTINATION", "--no-graph"]
+    },
+    {
+      "arm": "candidate_b",
+      "args": ["faynt:10M-Arena/FOX", "faynt:10M-Arena,neutral2=1/FOX", "--games", "24", "--lanes", "24", "--workers", "1", "--seed", "16100", "--stages", "BATTLEFIELD,FINAL_DESTINATION", "--no-graph"]
+    }
+  ],
+  "environment_observed_in_live_pid": {
+    "FARM_FAYNT_DEVICE": "cpu",
+    "FARM_FAYNT_THREADS": "6",
+    "FARM_FAYNT_WEIGHTS": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/vendor/Faynt-Tournament/weights",
+    "MELEE_SIM": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute",
+    "MSL_DATA_DIR": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/msl-data/raw",
+    "PYTHONPATH": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/neutral2_runtime:."
+  },
+  "effective_files": {
+    "private_backend": {"sha256": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6", "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/neutral2_runtime/faynt_backend_override.py"},
+    "selector": {"sha256": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89", "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/neutral2_runtime/faynt_neutral2_override.py"},
+    "runner": {"sha256": "b718eb228f8d5757e3a796972f654705cf13a97985bd271bf9c10dc3a648202e", "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/neutral2_runtime/run_faynt_neutral2.py"},
+    "checkpoint": {"sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2", "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/vendor/Faynt-Tournament/weights/Faynt-10M-Arena/model.safetensors"},
+    "checkpoint_config": {"sha256": "e8b97d0ceaf0d6a6f0b1532ece2fa4d720166407a5662a963867e2b69e81", "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/vendor/Faynt-Tournament/weights/Faynt-10M-Arena/config.json"},
+    "native_core": {"sha256": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94", "format": "Mach-O 64-bit arm64", "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute/build/melee_core/python-release/libmelee_core.so"},
+    "shared_backend_not_used": {"sha256": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc", "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/local_overrides/faynt_backend_override.py"}
+  },
+  "revisions": {
+    "melee_llm": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute": "090e54b048b7d51e82f9f6b551046c2ca8b130c7"
+  }
+}
+

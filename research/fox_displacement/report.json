@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "cache": "D:\\melee-data\\cache\\e1_v1_trval",
+    "cache_index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "character": "FOX",
+    "contains_test": false,
+    "evaluation_split": "val only",
+    "features": [
+      "dx_f",
+      "dy_f",
+      "dx_fm1",
+      "dy_fm1",
+      "facing",
+      "airborne",
+      "joy_x",
+      "joy_y"
+    ],
+    "horizon_frames": 1,
+    "input_time": "post-frame f, information through f only",
+    "model": "fox_displacement_ridge_action_bias_v1",
+    "stride_per_game": 8,
+    "target": "position[f+1]-position[f]",
+    "train_examples": 5369887,
+    "training_split": "train only",
+    "units": "Melee world-coordinate units per frame"
+  },
+  "metric_filter": {
+    "conditional": true,
+    "rules": "stocks constant f-2..f+1; |history displacements|<=20; |target[f+1]-position[f]|<=20",
+    "unfiltered_diagnostic": "research/fox_displacement/causal_unfiltered_val.json",
+    "uses_future_label": true
+  },
+  "train_metrics": {
+    "last_displacement_rmse": 0.8359897312262079,
+    "mae": 0.270987918432997,
+    "rmse": 0.7578100478474895,
+    "scalar_coordinates": 10739774,
+    "zero_rmse": 1.287539871107945
+  },
+  "val_metrics": {
+    "last_displacement_rmse": 0.8343863105318177,
+    "mae": 0.27059069827874754,
+    "rmse": 0.7558494308365904,
+    "scalar_coordinates": 1616554,
+    "zero_rmse": 1.2892663244061746
+  },
+  "weights": "research\\fox_displacement\\fox_dxdy_1f.npz",
+  "weights_sha256": "9ef01961d26030402de2ab28f6946bedae3867b872573d36ff55fb2bfb6e8f5b"
+}

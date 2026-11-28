@@ -1,0 +1,36 @@
+{
+  "causal_reset": "reset si |position[f]-position[f-1]| en alg\u00fan eje >20; decisi\u00f3n usa s\u00f3lo <=f",
+  "contains_test": false,
+  "diagnostic": "frozen causal deployment-equivalent validation; no future-label filter",
+  "full_cadence_all_future_targets": {
+    "last_displacement_rmse": 2.8313815809308274,
+    "model_mae": 0.30926026667423984,
+    "model_rmse": 2.809424946647748,
+    "scalar_coordinates": 12952220,
+    "zero_rmse": 2.9958302981876925
+  },
+  "prior_conditional_filter": {
+    "anchors_before_filter": 809642,
+    "anchors_excluded_union": 1365,
+    "anchors_included": 808277,
+    "excluded_fraction": 0.0016859303247608202,
+    "note": "El informe principal condicionaba en stocks constantes f-2..f+1 y |desplazamientos historia/target|<=20; usa informaci\u00f3n futura y no mide despliegue integral.",
+    "reason_counts_overlap": {
+      "future_abs_target_gt20": 236,
+      "future_stock_change": 250,
+      "history_abs_displacement_gt20": 433,
+      "history_stock_change": 446
+    }
+  },
+  "split": "val only",
+  "stride8_anchors_all_future_targets": {
+    "last_displacement_rmse": 2.9385908031655186,
+    "model_mae": 0.3116885096155959,
+    "model_rmse": 2.917356356496436,
+    "scalar_coordinates": 1619284,
+    "zero_rmse": 3.098369113953326
+  },
+  "units": "Melee world-coordinate units per frame",
+  "weights": "research\\fox_displacement\\fox_dxdy_1f.npz",
+  "weights_sha256": "9ef01961d26030402de2ab28f6946bedae3867b872573d36ff55fb2bfb6e8f5b"
+}

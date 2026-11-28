@@ -1,0 +1,11 @@
+{
+  "schema": "fox_neutral2_public_graph_certificate.v1",
+  "source_url": "https://melee.m19182.dev/api/bench",
+  "original_api_raw_sha256": "7ef47a46f83b35bd4a639265b31556fb064a06b4e34adae413e1f4332af44242",
+  "semantic_equivalence_checked": true,
+  "distributed_snapshot_path": "research/landscape_2611/leaderboard_snapshot.json",
+  "distributed_snapshot_sha256": "0b25d0f60ae6c7bbf914310cc7d6872acfc4710fe9208c06c7dc31d917ef8344",
+  "canonical_payload_sha256": "20c398287fc07eade6140d6ce3833d6caa8e8fd30124a989ea321c2aa10f9fcc",
+  "facts": {"rated_games": 4082, "players": 70, "leader": "faynt", "leader_elo": 3403, "leader_record": "370-0-0"},
+  "note": "The fetched current API payload was semantically identical to the already distributed snapshot payload. The duplicate raw cache is not distributed."
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "fox_neutral2_exploratory_prereg.v1",
+  "frozen_at": "2026-11-28T21:43:09+01:00",
+  "status": "exploratory_only",
+  "hypothesis": "In grounded central neutral, replace a low-confidence T=1 Faynt sample with the same-hidden-state greedy proposal when its joint autoregressive log-probability advantage is at least 2.0 nats.",
+  "policy": {
+    "candidate": "faynt:10M-Arena,neutral2=1/FOX",
+    "control": "faynt:10M-Arena/FOX",
+    "eligibility": "p0.on_ground and p0.percent < 100 and abs(p0.x) < 45 and p0.y >= -5 and p1.y >= -5",
+    "proposal_a": "frozen Faynt temperature-1 sample",
+    "proposal_b": "greedy autoregressive controller-head decode from the same hidden state",
+    "estimator": "proposal_b_joint_logp - proposal_a_joint_logp",
+    "threshold_nats": 2.0,
+    "cache_advances_per_frame": 1,
+    "future_state_access": false
+  },
+  "runtime": {
+    "host": "private Mac mini arm64",
+    "device": "cpu",
+    "threads": 6,
+    "graph": false,
+    "workers": 1,
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "sim": true,
+    "ucf": true,
+    "laptop_gpu": false,
+    "paid_cloud": false
+  },
+  "smoke": {"games": 4, "seeds": "15996-15999", "candidate_is_raw_a": true},
+  "cohort": {
+    "games": 16,
+    "seeds": "16000-16015",
+    "blocks": [
+      {"seeds": "16000-16007", "candidate_is_raw_a": true},
+      {"seeds": "16008-16015", "candidate_is_raw_a": false}
+    ],
+    "balance": "4 games per candidate stage x candidate port cell; 8 games per raw A/B order"
+  },
+  "analysis": {
+    "primary_descriptive": "candidate game score in {0,0.5,1}",
+    "secondary": ["stock margin", "timeouts", "stage-port cells", "selector activation"],
+    "promotion_rule": "none; bounded exploratory cohort cannot promote the policy"
+  },
+  "code": {
+    "repo_head": "f6a546193e3d349436c8c2955559dacc48171e2b",
+    "ops/mac/faynt_backend_override.py": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6",
+    "ops/mac/faynt_neutral2_override.py": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "ops/mac/run_faynt_neutral2.py": "b718eb228f8d5757e3a796972f654705cf13a97985bd271bf9c10dc3a648202e"
+  }
+}
+

@@ -1,0 +1,70 @@
+{
+  "schema": "fox_neutral2_confirm192_prereg.v1",
+  "frozen_at": "2026-11-28T23:10:00+01:00",
+  "purpose": "Single final top-1 confirmation after the independent replica48; no further rounds.",
+  "scope": "Confirmation only; excludes smoke, exploratory N16, and replica48 from all estimates.",
+  "cost_eur": 0,
+  "policy": {
+    "candidate": "faynt:10M-Arena,neutral2=1/FOX",
+    "control": "faynt:10M-Arena/FOX",
+    "temperature": 1.0,
+    "neutral2_margin_nats": 2.0,
+    "implementation_frozen": true,
+    "post_replica_tuning": false
+  },
+  "design": {
+    "host": "private Mac mini arm64; native CPU eager only",
+    "unique_seeds": "16200-16295",
+    "games": 192,
+    "pairing_cluster": "seed; every seed is played once in each raw orientation",
+    "batches": 4,
+    "games_per_batch": 48,
+    "execution_waves": [[1, 2], [3, 4]],
+    "simultaneous_processes_per_wave": 2,
+    "lanes_per_process": 48,
+    "workers_per_process": 1,
+    "threads_per_process": 6,
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "per_batch_balance": "12 games in every candidate Battlefield/Final Destination x P1/P2 cell",
+    "schedule": [
+      {"batch": 1, "seeds": "16200-16247", "candidate_is_raw_a": true},
+      {"batch": 2, "seeds": "16200-16247", "candidate_is_raw_a": false},
+      {"batch": 3, "seeds": "16248-16295", "candidate_is_raw_a": true},
+      {"batch": 4, "seeds": "16248-16295", "candidate_is_raw_a": false}
+    ],
+    "forbidden": ["laptop", "RunPod", "paid cloud", "interim selection", "selective retry", "tuning"]
+  },
+  "primary": {
+    "unit": "seed cluster",
+    "per_seed_score": "mean of the candidate-normalized scores from the two raw orientations",
+    "estimand": "mean of the 96 per-seed scores",
+    "bound": "Student-t one-sided 95% lower bound over 96 seed-cluster means: mean - t_0.95,df95 * sample_sd/sqrt(96), t=1.661052",
+    "criterion": "PASS iff lower_95_one_sided > 0.5 (strict)",
+    "top1_decision": "PASS promotes neutral2 as the selected top-1 variant; FAIL does not",
+    "timeouts": "remain in the primary estimand with the simulator's recorded score"
+  },
+  "secondary_prespecified": {
+    "stock": "candidate-normalized mean stock margin overall, by orientation, stage/port, and termination",
+    "time_vs_ko": "score and stock margin for timeout versus stock-ended games",
+    "timeout_winners": "candidate/control/draw counts among timeout games",
+    "heterogeneity": "scores for all four raw batches, two seed blocks, both raw orientations, four stage/port cells; ranges and sample SDs; orientation paired difference across seeds",
+    "both_seats": "candidate raw A and raw B are reported separately and must each have 96 games",
+    "telemetry": "selector metrics preserved by batch"
+  },
+  "execution_policy": {
+    "run_all_four_without_interim_analysis": true,
+    "technical_failure": "preserve failure and rerun only the whole affected frozen batch identically",
+    "further_rounds_after_completion": false
+  },
+  "pinned": {
+    "private_backend_sha256": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6",
+    "selector_sha256": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "runner_sha256": "b718eb228f8d5757e3a796972f654705cf13a97985bd271bf9c10dc3a648202e",
+    "shared_backend_sha256_not_used": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc",
+    "checkpoint_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "checkpoint_config_sha256": "e8b97d0ceaf0d6a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+    "native_core_sha256": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94",
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute_revision": "090e54b048b7d51e82f9f6b551046c2ca8b130c7"
+  }
+}

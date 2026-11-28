@@ -1,0 +1,147 @@
+{
+  "abstention_selector_summary": {
+    "frames": 5,
+    "mean_logp_advantage_on_eligible_disagreement": null,
+    "reasons": {
+      "ineligible_context": 5
+    },
+    "selected": 0
+  },
+  "applied_events_sha256": "1e1e7e63a7011b9e3c7d0e05f69ae25f81c487ebfdd04a6911f465b20154488b",
+  "device": "cpu",
+  "events_per_frame": [
+    11,
+    11,
+    11,
+    11,
+    11
+  ],
+  "exact_applied_input_parity": true,
+  "exact_generator_state_parity": true,
+  "frames": 5,
+  "positive_intervention": {
+    "applied_events": [
+      [
+        "tilt",
+        "BUTTON_MAIN",
+        0.5,
+        0.5
+      ],
+      [
+        "tilt",
+        "BUTTON_C",
+        0.5,
+        0.5
+      ],
+      [
+        "shoulder",
+        "BUTTON_L",
+        0.0
+      ],
+      [
+        "release",
+        "BUTTON_A"
+      ],
+      [
+        "release",
+        "BUTTON_B"
+      ],
+      [
+        "release",
+        "BUTTON_X"
+      ],
+      [
+        "release",
+        "BUTTON_Y"
+      ],
+      [
+        "release",
+        "BUTTON_Z"
+      ],
+      [
+        "release",
+        "BUTTON_L"
+      ],
+      [
+        "release",
+        "BUTTON_R"
+      ],
+      [
+        "release",
+        "BUTTON_D_UP"
+      ]
+    ],
+    "applied_packed": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "attempts": 9,
+    "changed_from_temperature_1_sample": true,
+    "exact_farm_selector_output": true,
+    "exact_selected_controller_application": true,
+    "greedy_logp": -0.1423846334218979,
+    "greedy_packed": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "logp_advantage": 5.541289702057838,
+    "reason": "greedy_low_confidence",
+    "sampled_logp": -5.683674335479736,
+    "sampled_packed": [
+      0.35624998807907104,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seed": 8
+  },
+  "schema": "faynt_dolphin_neutral2_real_weight_parity.v2",
+  "seed": 20261128,
+  "sha256": {
+    "adapted_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+    "config.json": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "upstream_bot_faynt.py": "c1fb0826a7d63bcad0e2c9aca7d56efc69ad9abe2146b16a6fdc4827f61ac348"
+  },
+  "states": [
+    "airborne",
+    "outside_center",
+    "high_percent",
+    "self_below_floor",
+    "rival_below_floor"
+  ],
+  "temperature": 1.0,
+  "torch": "2.11.0+cu128"
+}

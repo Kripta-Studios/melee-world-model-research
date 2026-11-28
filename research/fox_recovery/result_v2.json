@@ -1,0 +1,196 @@
+{
+  "design": {
+    "abstain_margin": 0.05,
+    "actions": {
+      "0": "stay |joy_x|<=16",
+      "1": "inward center-relative>=24"
+    },
+    "features": [
+      "abs_x",
+      "y",
+      "inward_vx",
+      "vy",
+      "jumps",
+      "percent",
+      "action_id",
+      "joy_y"
+    ],
+    "horizon_frames": 60,
+    "min_support_per_action_cell": 30,
+    "temporal_contract": "state/features <=F; action=u(F+1); label loss in (F,F+60]"
+  },
+  "elapsed_seconds": 0.068050875,
+  "environment": {
+    "numpy": "2.0.2",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "gate": {
+    "failed": [],
+    "rules": {
+      "brier_beats_guard_majority_games": true,
+      "eligible_ge_0_05": true,
+      "intervention_le_0_25": true,
+      "macro_game_auc_ge_0_60": true
+    },
+    "status": "PASS"
+  },
+  "limitations": [
+    "conditional observational risk is not a causal action effect",
+    "selection is allowed only in train-supported cells; otherwise proposal passthrough"
+  ],
+  "schema": "fox_recovery_observational_v1",
+  "scope": "train fit; val by game; no test; non-causal",
+  "train": {
+    "examples": 80621,
+    "games": 20,
+    "outcome_prevalence": 0.062117810496024606,
+    "support_cells": 55
+  },
+  "val": {
+    "aggregate": {
+      "auc": 0.867375415966525,
+      "brier": 0.038908938281404265,
+      "logloss": 0.1497974819360275,
+      "n": 31808,
+      "prevalence": 0.0505533199195171
+    },
+    "aggregate_is_frame_weighted_descriptive_only": true,
+    "brier_game_wins": 5,
+    "eligible_fraction": 0.2787034708249497,
+    "games": 6,
+    "macro_by_game": {
+      "auc": 0.8669800695391654,
+      "brier": 0.04081420309169448,
+      "logloss": 0.15667416300426545
+    },
+    "manual_guard": {
+      "auc": 0.6910211360416461,
+      "brier": 0.04607957396261132,
+      "logloss": 0.18572966233116017,
+      "n": 31808,
+      "prevalence": 0.0505533199195171
+    },
+    "manual_macro_by_game": {
+      "auc": 0.6756398676546289,
+      "brier": 0.04905530313592204,
+      "logloss": 0.19415101738249452
+    },
+    "mean_intervention_fraction": 0.08080799689593933,
+    "per_game": [
+      {
+        "eligible_fraction": 0.29429250891795483,
+        "game": "00e4223851",
+        "intervention_fraction": 0.06341656757827982,
+        "manual_guard": {
+          "auc": 0.8078237110079554,
+          "brier": 0.05115804204863835,
+          "logloss": 0.19304750691669412,
+          "n": 5046,
+          "prevalence": 0.05905667855727309
+        },
+        "model": {
+          "auc": 0.9016700072937811,
+          "brier": 0.04162094429308101,
+          "logloss": 0.15344019925552357,
+          "n": 5046,
+          "prevalence": 0.05905667855727309
+        }
+      },
+      {
+        "eligible_fraction": 0.29276952872821177,
+        "game": "09c2f315bd",
+        "intervention_fraction": 0.07972885732730794,
+        "manual_guard": {
+          "auc": 0.7305958550157051,
+          "brier": 0.0823131795195105,
+          "logloss": 0.2887621279168259,
+          "n": 3098,
+          "prevalence": 0.09586830213040672
+        },
+        "model": {
+          "auc": 0.8029984481251886,
+          "brier": 0.06498536776005374,
+          "logloss": 0.24413641256906957,
+          "n": 3098,
+          "prevalence": 0.09586830213040672
+        }
+      },
+      {
+        "eligible_fraction": 0.2376271770994999,
+        "game": "09cb62539c",
+        "intervention_fraction": 0.07242628039317124,
+        "manual_guard": {
+          "auc": 0.6576074787281684,
+          "brier": 0.03749943475457626,
+          "logloss": 0.16123741660801114,
+          "n": 5799,
+          "prevalence": 0.03983445421624418
+        },
+        "model": {
+          "auc": 0.9288295516743793,
+          "brier": 0.02822457594647648,
+          "logloss": 0.11548607232431056,
+          "n": 5799,
+          "prevalence": 0.03983445421624418
+        }
+      },
+      {
+        "eligible_fraction": 0.28523371104815864,
+        "game": "17ee56c4b7",
+        "intervention_fraction": 0.11738668555240793,
+        "manual_guard": {
+          "auc": 0.5521306101865859,
+          "brier": 0.05970257131567292,
+          "logloss": 0.2372050775217109,
+          "n": 5648,
+          "prevalence": 0.06373937677053824
+        },
+        "model": {
+          "auc": 0.9104161413682972,
+          "brier": 0.04481010605118646,
+          "logloss": 0.16097645744878594,
+          "n": 5648,
+          "prevalence": 0.06373937677053824
+        }
+      },
+      {
+        "eligible_fraction": 0.3150709219858156,
+        "game": "1fd447f4c0",
+        "intervention_fraction": 0.06294326241134751,
+        "manual_guard": {
+          "auc": 0.5767865779972716,
+          "brier": 0.022190523832285723,
+          "logloss": 0.11518990957060564,
+          "n": 5640,
+          "prevalence": 0.021453900709219858
+        },
+        "model": {
+          "auc": 0.8483630553504872,
+          "brier": 0.0209194288065052,
+          "logloss": 0.10059199298497924,
+          "n": 5640,
+          "prevalence": 0.021453900709219858
+        }
+      },
+      {
+        "eligible_fraction": 0.25954082408392887,
+        "game": "35d4352e03",
+        "intervention_fraction": 0.08894632811312149,
+        "manual_guard": {
+          "auc": 0.7288949729920872,
+          "brier": 0.04146806734484846,
+          "logloss": 0.16946406576111928,
+          "n": 6577,
+          "prevalence": 0.04576554660179413
+        },
+        "model": {
+          "auc": 0.8096032134228586,
+          "brier": 0.04432479569286395,
+          "logloss": 0.16541384344292384,
+          "n": 6577,
+          "prevalence": 0.04576554660179413
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "batch": 8,
+  "comparison": {
+    "anchors": 9600,
+    "elapsed_seconds": 0.8177592079955502,
+    "last_displacement_rmse": 3.7294797948264544,
+    "model_rmse": 3.7281671690215656,
+    "simulated_frames": 9600,
+    "trace_sha256": "3b1ed95d1b15f85fdf9d3ed8b5ffbbe1755d7f8f9bad35cdd3e8e280b72fe24a",
+    "zero_rmse": 3.775518703655662
+  },
+  "core_sha256": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94",
+  "device": "cpu",
+  "repeat_elapsed_seconds": 0.8198439589978079,
+  "reproduced_exactly": true,
+  "schema": "mac-fox-causal-comparison-v1",
+  "seed_first": 10000,
+  "steps": 1200,
+  "weights_sha256": "9ef01961d26030402de2ab28f6946bedae3867b872573d36ff55fb2bfb6e8f5b"
+}

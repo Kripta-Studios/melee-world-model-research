@@ -1,0 +1,24 @@
+{
+  "controller_application_frame_at_delay_1": "F+2",
+  "evaluated": 386941,
+  "horizon_frames": 1,
+  "mae_x": 0.2547510218626216,
+  "mae_y": 0.4093014756512649,
+  "mean_euclidean": 0.578251298428727,
+  "mode": "learned",
+  "model_path": "/mnt/c/Users/\u00c1lvaro Schwiedop/Desktop/KriptaStudios/melee-world-model-research/research/fox_displacement/fox_dxdy_1f.npz",
+  "model_sha256": "9ef01961d26030402de2ab28f6946bedae3867b872573d36ff55fb2bfb6e8f5b",
+  "persistence_mae_x": 0.7739732749988613,
+  "persistence_mae_y": 0.8194900385528604,
+  "persistence_mean_euclidean": 1.3653523477063425,
+  "persistence_rmse_coordinate": 3.0332595843276144,
+  "policy_decision_after_observation": "F",
+  "policy_mask": [
+    "p1.x",
+    "p1.y"
+  ],
+  "rmse_coordinate": 2.8555667799960838,
+  "schema": "faynt_present_metrics.v1",
+  "source_observation": "rival p1.x/y observed on frame F",
+  "target": "rival p1.x/y observed on frame F+1"
+}

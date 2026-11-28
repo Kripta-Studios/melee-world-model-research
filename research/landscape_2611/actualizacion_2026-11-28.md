@@ -1,0 +1,14 @@
+# Melee bajo demora, 28 de noviembre de 2026
+
+La clasificación pública conserva las 4.082 partidas de la instantánea del 17 de noviembre. Faynt figura con 370 victorias en 370 partidas y Elo puntual 3403. Por su récord perfecto el tablero comunica una cota inferior de 3326 y marca el ajuste como pendiente de convergencia. La tabla mezcla regímenes de reloj y admite bots que actúan cada frame. Para medir el valor de predecir el presente se necesita un contraste con idéntica demora de ejecución. [Clasificación](https://melee.m19182.dev/api/bench) · [Reglas](https://melee.m19182.dev/api/docs/bench)
+
+| Ensayo upstream | Resultado comunicado por sus autores | Implicación para la comparación local |
+|---|---|---|
+| [E33](https://github.com/mateo19182/melee-llm/blob/b905644c2770c343d8b46801e06836c497eca3cd/docs/experiments/E33-delay-rl.md) | Adaptar por RL una política nacida sin demora costó unas 15 h por frame adicional desde 7. A D=10 ganó 3/48 contra Phillip Yoshi. | El origen del checkpoint influye en el coste de adaptación. |
+| [E35](https://github.com/mateo19182/melee-llm/blob/b905644c2770c343d8b46801e06836c497eca3cd/docs/experiments/E35-own-pretrain.md) | Con preentrenamiento mixto a 0 y 12 frames, Fox ganó 19/24 a Faynt Base en Dolphin. A 12 frames el resultado contra Phillip Yoshi fue 0/64 en granja. | Registrar rival, demora y motor por separado. |
+| [E36](https://github.com/mateo19182/melee-llm/blob/b905644c2770c343d8b46801e06836c497eca3cd/docs/experiments/E36-own-yoshi.md) | Tras especializar en Yoshi, ganó 40–41/64 al agente de E33 a 12 frames y 0/64 a Phillip Yoshi. | Incluir BC entrenada con demora y cola propia para una afirmación competitiva a D=12. |
+| [E37](https://github.com/mateo19182/melee-llm/blob/b905644c2770c343d8b46801e06836c497eca3cd/docs/experiments/E37-own-rl-12.md) | PPO a D=12 desde E36 con crítico que observa el presente. El primer entrenamiento reinició con menor tasa de aprendizaje. | Al consultar la revisión citada, seguía pendiente el resultado competitivo. |
+
+El acelerador de búsqueda exacta de melee-sim-light ya implementa restauración parcial del simulador. Su autor midió 16 µs en una prueba con 37 páginas modificadas. La granja local fija otra revisión mediante melee-brute, por lo que esa cifra requiere reproducción antes de presupuestar partidas. [Implementación y mediciones](https://github.com/kyhavlov/melee-sim-light/pull/102) · [Revisión de la granja local](../../ops/route_lock.json)
+
+La predicción directa del estado presente tiene precedentes en control continuo. En Melee, el contraste decisivo sigue siendo emparejar la misma política, cola, rival y demora con y sin predictor y medir margen y victorias. El piloto Yoshi a D=1 permite aislar la intervención sobre posición. Una afirmación sobre juego a D=12 requiere su propio experimento. [DFBT, ICML](https://proceedings.mlr.press/v267/wu25ag.html) · [Plan local](../yoshi_present/PLAN.md)

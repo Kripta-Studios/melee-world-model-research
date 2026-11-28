@@ -1,0 +1,23 @@
+{
+  "causal_inputs": [
+    "current_game.p0.{x,y,percent,on_ground}",
+    "current_game.p1.y",
+    "current_model_head_outputs"
+  ],
+  "frames": 592822,
+  "margin_nats": 2.0,
+  "mean_logp_advantage_on_eligible_disagreement": 3.653063250122098,
+  "mode": "neutral2",
+  "proposals": [
+    "faynt_temperature_1_sample",
+    "same_hidden_state_greedy_decode"
+  ],
+  "reasons": {
+    "confidence_margin_below_threshold": 3194,
+    "greedy_low_confidence": 6405,
+    "ineligible_context": 163675,
+    "same_proposal": 419548
+  },
+  "schema": "faynt_neutral2_metrics.v1",
+  "selected": 6405
+}

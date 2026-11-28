@@ -1,0 +1,70 @@
+{
+  "batches": [
+    {
+      "batch": 1,
+      "candidate_is_raw_a": true,
+      "cells": 4,
+      "draws": 0,
+      "first_seed": 15000,
+      "losses": 25,
+      "per_cell": 12,
+      "raw_sha256": "d9a4d4753672ea6888142249bf024866df24881a0babdf40ff4836a3a07b130a",
+      "score_sum": 23.0,
+      "selector_frames": 865551,
+      "timeouts": 5,
+      "wins": 23
+    },
+    {
+      "batch": 2,
+      "candidate_is_raw_a": false,
+      "cells": 4,
+      "draws": 0,
+      "first_seed": 15048,
+      "losses": 35,
+      "per_cell": 12,
+      "raw_sha256": "0303594ee0dac8fd6f5b2a614883a7208b793577a6d195f522cd687223f80264",
+      "score_sum": 13.0,
+      "selector_frames": 842468,
+      "timeouts": 1,
+      "wins": 13
+    },
+    {
+      "batch": 3,
+      "candidate_is_raw_a": true,
+      "cells": 4,
+      "draws": 0,
+      "first_seed": 15096,
+      "losses": 22,
+      "per_cell": 12,
+      "raw_sha256": "b0de8cad08c935a7228b90c68308e0af598e7ed01fcce02d10205b6b30e5c242",
+      "score_sum": 26.0,
+      "selector_frames": 799181,
+      "timeouts": 1,
+      "wins": 26
+    },
+    {
+      "batch": 4,
+      "candidate_is_raw_a": false,
+      "cells": 4,
+      "draws": 0,
+      "first_seed": 15144,
+      "losses": 32,
+      "per_cell": 12,
+      "raw_sha256": "1fabfe88c5b397bd28928a5639bba1678459ffc7be0156b0b13188a20348bf15",
+      "score_sum": 16.0,
+      "selector_frames": 798331,
+      "timeouts": 0,
+      "wins": 16
+    }
+  ],
+  "draws": 0,
+  "games": 192,
+  "losses": 114,
+  "runtime_pins_match_prereg": true,
+  "schema": "fox_risk1_mac_confirm192_strict_validation.v1",
+  "score_sum": 78.0,
+  "timeouts": 7,
+  "unique_seeds": 192,
+  "valid": true,
+  "wins": 78
+}

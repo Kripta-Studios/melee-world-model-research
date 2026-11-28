@@ -1,0 +1,366 @@
+{
+  "schema": "route_lock.v1 (ruta_sota/09 §5.1; RES-8)",
+  "written": "2026-11-24",
+  "written_by": "T-01/T-02/T-04, ruta_sota/anexos/T01_plataforma_wsl2.md",
+  "code": {
+    "melee_llm": {
+      "sha": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+      "tracked_changes": 0,
+      "untracked": [],
+      "remote": "https://github.com/mateo19182/melee-llm",
+      "path": "~/projects/ai/melee-llm",
+      "why": "HEAD de main el 2026-11-22 (git ls-remote) = ef8ff4ac, el fijado por RES-8; no ha avanzado"
+    },
+    "melee_brute": {
+      "sha": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+      "tracked_changes": 0,
+      "untracked": [
+        "data"
+      ],
+      "remote": "https://github.com/mateo19182/melee-brute",
+      "path": "~/projects/ai/melee-brute",
+      "role": "checkout MELEE_SIM (train/farm/common.py:24) y el mismo SHA que fija tool.uv.sources en melee-llm/pyproject.toml",
+      "libmelee_core_so_sha256": "60eb6f485076336ee08c81609ca98647545f2ef2f024bbbb0c0ac2c2021d094f",
+      "libmelee_core_so_path": "build/melee_core/python-release/libmelee_core.so (make python-release)"
+    },
+    "melee_brute_in_main_venv": "git+https://github.com/mateo19182/melee-brute@090e54b048b7d51e82f9f6b551046c2ca8b130c7 (uv.lock); la granja antepone MELEE_SIM en sys.path, así que usa el checkout anterior",
+    "slippi_ai": {
+      "sha": "5ada33e90c6c87fe83a1fb2d1a8105a96fd7b05b",
+      "tracked_changes": 0,
+      "untracked": [
+        "models"
+      ],
+      "remote": "https://github.com/vladfi1/slippi-ai",
+      "source": "docs/bots.md:45 (5ada33e)"
+    },
+    "faynt_tournament": {
+      "sha": "d20961761814caf01f5db19c945d00ab757730ea",
+      "tracked_changes": 0,
+      "untracked": [
+        "weights"
+      ],
+      "remote": "https://github.com/Na00s/Faynt-Tournament",
+      "source": "docs/bots.md:45 (d209617)",
+      "role": "solo aloja el venv de la granja y weights/; su código no se ejecuta"
+    },
+    "melee_sim_light": {
+      "sha": "no usado: la ruta usa melee-brute, que lo incluye (fork)",
+      "upstream_ref": "eea7b5fbcd0243baf4c1956d52f3e1d0f536edc4"
+    },
+    "local_override": {
+      "file": "ops/wsl/farm_batched_override.py",
+      "installed": "/home/alvaro/projects/ai/melee-llm/vendor/slippi-ai/.venv/lib/python3.12/site-packages/farm_batched_override.py",
+      "sha256": "2eedab721bfe1c792cc990d747ca0c459f28590e48d6e72b639c2727c66dd5ce",
+      "effect": "FARM_PHILLIP_BATCHED selecciona la ruta local de ONNX por lotes. Para gm se fijan 16 hilos con FARM_PHILLIP_THREADS y se desactiva la espera activa con FARM_PHILLIP_NO_SPINNING."
+    },
+    "own_repo": {
+      "base_sha": "f6a546193e3d349436c8c2955559dacc48171e2b",
+      "scope": "Base versionada del árbol de trabajo local. Los scripts experimentales tienen cambios locales."
+    }
+  },
+  "weights": {
+    "faynt": {
+      "frisson-labs/Faynt-10M-Arena": {
+        "revision": "96929127f522c3fe3fc4721bb6fd6f0236e06888",
+        "files": {
+          "config.json": {
+            "sha256": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+            "downloaded": true
+          },
+          "configuration_faynt.py": {
+            "sha256": "4c8c7132a216d08ab6ecead6a9bdca54c81207e6081186a1ff5cac8f25da6631",
+            "downloaded": true
+          },
+          "controller_codec.py": {
+            "sha256": "4a51a6eb2bd1da48a1a7c852194d914ab6e5072b7d353096f351e89b24252286",
+            "downloaded": true
+          },
+          "faynt_native.py": {
+            "sha256": "92038859a67f7db5853eb43b75c4cb0900cd0d8c0fb5a75b7b77641ad748e77d",
+            "downloaded": true
+          },
+          "modeling_faynt.py": {
+            "sha256": "c1bb3134c740c602a85a1200333763f0c920c9bf89a252dd494cb639e08ec297",
+            "downloaded": true
+          },
+          "tensor_batch.py": {
+            "sha256": "07c39e9e5d5152b9d8d73aa74edf77c690db53f45b6ec03c6d4e64c80f4814ed",
+            "downloaded": true
+          },
+          "model.safetensors": {
+            "sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+            "downloaded": true
+          },
+          "LICENSE": {
+            "sha256": "6a6444a7fdd7e848bd260863331db54f4e60f01bb33307766525c1a254891f39",
+            "downloaded": true
+          },
+          "README.md": {
+            "sha256": "5fa177561298fe0923118a232cc4ef703aee98f604bc96beb7140e88a75d4881",
+            "downloaded": true
+          },
+          "THIRD_PARTY_NOTICES.md": {
+            "sha256": "cf55af7b9b0dd368287029e81016002aedde23a0a10982c56215ccf7bd920820",
+            "downloaded": true
+          },
+          "provenance.json": {
+            "sha256": "780fa63d307b7506c884b18c14e6dc7a3737237b7051266cb4402e93f4387bdd",
+            "downloaded": true
+          },
+          "runtime_provenance.json": {
+            "sha256": "93980dee5acbbe42d7f6acbe2867ebf01a11752442d789e99a9abeacbc561bd0",
+            "downloaded": true
+          },
+          "requirements.txt": {
+            "sha256": "07502fca38c380cd3a27dabe69c01632c30c28f725229206a5fda61dbee13088",
+            "downloaded": true
+          },
+          "card-evaluation.json": {
+            "sha256": "f9883f5444e80b6bce06471a20717a627da3685166bcabcdbaa2af85c8232a02",
+            "downloaded": true
+          },
+          ".gitattributes": {
+            "sha256": "PENDIENTE: sin LFS, no descargado",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "card-architecture.png": {
+            "sha256": "acf34076b55a1d52b54117155df27feb19b92ab5b50f8a7ef297c37145f9ed8a",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "card-hero.png": {
+            "sha256": "PENDIENTE: sin LFS, no descargado",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "card-results.png": {
+            "sha256": "dc896f0e7dda3a698f61ffb88c3ede25a4a088642ab2693ea5ad77e92a7978a5",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "checkpoint.pt": {
+            "sha256": "c8a810c0d33b72ae448eec0e0b7d0538beacfaeb9a2e357eddd7be4fc0ce286b",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          }
+        }
+      },
+      "frisson-labs/Faynt-10M-Expert": {
+        "revision": "2314a8c675503f8325653b6dc407b8d4ef6d62c4",
+        "files": {
+          "config.json": {
+            "sha256": "90803e638eed0615487caead9c10c47547b6176f86d48b6faec2e2899c25d5ea",
+            "downloaded": true
+          },
+          "configuration_faynt.py": {
+            "sha256": "4c8c7132a216d08ab6ecead6a9bdca54c81207e6081186a1ff5cac8f25da6631",
+            "downloaded": true
+          },
+          "controller_codec.py": {
+            "sha256": "4a51a6eb2bd1da48a1a7c852194d914ab6e5072b7d353096f351e89b24252286",
+            "downloaded": true
+          },
+          "faynt_native.py": {
+            "sha256": "92038859a67f7db5853eb43b75c4cb0900cd0d8c0fb5a75b7b77641ad748e77d",
+            "downloaded": true
+          },
+          "modeling_faynt.py": {
+            "sha256": "c1bb3134c740c602a85a1200333763f0c920c9bf89a252dd494cb639e08ec297",
+            "downloaded": true
+          },
+          "tensor_batch.py": {
+            "sha256": "07c39e9e5d5152b9d8d73aa74edf77c690db53f45b6ec03c6d4e64c80f4814ed",
+            "downloaded": true
+          },
+          "model.safetensors": {
+            "sha256": "f56d7055cdcc9e2a4187f2ed9475d89fc51ec2c61ccbb7ae98f68ed9361d27b0",
+            "downloaded": true
+          },
+          "LICENSE": {
+            "sha256": "6a6444a7fdd7e848bd260863331db54f4e60f01bb33307766525c1a254891f39",
+            "downloaded": true
+          },
+          "README.md": {
+            "sha256": "d853f5cb241661d382359f1531a29dba9a170fd80e7f41d2a10246673fe51017",
+            "downloaded": true
+          },
+          "THIRD_PARTY_NOTICES.md": {
+            "sha256": "cf55af7b9b0dd368287029e81016002aedde23a0a10982c56215ccf7bd920820",
+            "downloaded": true
+          },
+          "provenance.json": {
+            "sha256": "b1a2deed7424ce1b8fa899271daa4f958e48a57fb1709c4081a6663471032a46",
+            "downloaded": true
+          },
+          "runtime_provenance.json": {
+            "sha256": "93980dee5acbbe42d7f6acbe2867ebf01a11752442d789e99a9abeacbc561bd0",
+            "downloaded": true
+          },
+          "requirements.txt": {
+            "sha256": "07502fca38c380cd3a27dabe69c01632c30c28f725229206a5fda61dbee13088",
+            "downloaded": true
+          },
+          "card-evaluation.json": {
+            "sha256": "562033bbd7531d3f7180fbbad59c8e711b4cc3e3874da66b40f651654d9b2cbe",
+            "downloaded": true
+          },
+          ".gitattributes": {
+            "sha256": "PENDIENTE: sin LFS, no descargado",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "card-architecture.png": {
+            "sha256": "acf34076b55a1d52b54117155df27feb19b92ab5b50f8a7ef297c37145f9ed8a",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "card-hero.png": {
+            "sha256": "PENDIENTE: sin LFS, no descargado",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "card-results.png": {
+            "sha256": "PENDIENTE: sin LFS, no descargado",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          },
+          "checkpoint.pt": {
+            "sha256": "63b5ff05ef30476c4f41590c478f4a7218f3b72a8b5ef24a0e336eeb2b7c287b",
+            "downloaded": false,
+            "note": "no descargado (no hace falta para cargar el modelo)"
+          }
+        }
+      }
+    },
+    "phillip": {
+      "repo": "vladfi/phillip-models",
+      "revision": "a5045c5347ec6788a0d6f0801cb8483b3e8d47ce",
+      "index_v1_sha256": "05a2091664e959f5f283b1ab0ae14a5b00d2526f75dea7c592d53240b4923fc8",
+      "models": {
+        "fox_d18_ditto_v4": {
+          "file": "fox_d18_ditto_v4.onnx",
+          "sha256": "1d5137beb9d21d1f3f63d1cb3b0aa4b6e4c8824db088dda2ac53ecf4aa5170a6",
+          "delay": 18,
+          "agent_type": "RL",
+          "index_v1_sha256_match": true
+        },
+        "fox_d18_imitation_v3": {
+          "file": "fox_d18_imitation_v3.onnx",
+          "sha256": "ce2ba072c88daa608b4a675979e866b95d9ddc7bda9240634b071d34277058f4",
+          "delay": 18,
+          "agent_type": "IMITATION",
+          "index_v1_sha256_match": true
+        },
+        "fox_d18_vs_yoshi_v3": {
+          "file": "fox_d18_vs_yoshi_v3.onnx",
+          "sha256": "1127eda1611c1f2751ee039b37fe6e8239697be47a4c13e2b80ba4d47de3a0f9",
+          "delay": 18,
+          "agent_type": "RL",
+          "index_v1_sha256_match": true
+        },
+        "gm": {
+          "file": "gm.onnx",
+          "sha256": "dd4112b3e1fe83aa56a7c74ae365e35d21401f87d7bc78a17ff1fcc105c57b66",
+          "delay": 21,
+          "agent_type": "RL",
+          "index_v1_sha256_match": true
+        },
+        "plat": {
+          "file": "plat.onnx",
+          "sha256": "2cfb08ad2dd370c936b85104ebd9d2624aaff235448914b195cde47a7560c83e",
+          "delay": 21,
+          "agent_type": "RL",
+          "index_v1_sha256_match": true
+        }
+      }
+    },
+    "mimic": "PENDIENTE: no descargado (fuera de la granja)",
+    "verification": "sha256 local = oid LFS de la API de HF en la revisión fijada; .py y json = sha1 de blob git (ops/wsl/10_verify_weights.py): 35/35 OK",
+    "remote_code_review": "modeling_faynt.py, configuration_faynt.py, faynt_native.py, controller_codec.py y tensor_batch.py solo importan torch, transformers y la biblioteca estándar; sin red, subprocess, eval/exec, pickle ni torch.load. Idénticos (sha256) en Arena y Expert"
+  },
+  "iso": {
+    "md5": "0e63d4223b01d9aba596259dc155a174",
+    "sha1": "d4e70c064cc714ba8400a849cf299dbd1aa326fc",
+    "md5_expected": "0e63d4223b01d9aba596259dc155a174",
+    "size": 1459978240,
+    "header": "GALE01 revisión 2 (comprobado por tools/data/extract.py:216)",
+    "published": false,
+    "location": "fuera del repositorio git (en .gitignore); nunca se copia ni se sube"
+  },
+  "sim_data": {
+    "extractor": "melee-brute `make extract` (tools/data/extract.py) en 090e54b",
+    "path": "~/melee-data/msl-data (raw/ dentro); MSL_DATA_DIR",
+    "manifest_sha256": "9e92062a149b6faec5e13e6c6a3077fe499f2fb0fcb424be74e57d38602e4f7b",
+    "manifest": "MSLRAW1 version: 1 profile: rl_1_0",
+    "disc_in_manifest": "{\"game_id\": \"GALE01\", \"revision\": 2, \"sha256\": \"0de05981a34156b9cedcef73c73d4244ac05cf6149ab3c9cfed917698819e464\", \"size\": 1459978240}",
+    "files": "299 bytes: 122561019",
+    "published": false
+  },
+  "environment": {
+    "os": "Ubuntu 24.04.4 LTS",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "wsl": "6.6.87.2-microsoft-standard-WSL2",
+    "nvidia": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 591.86, 12227 MiB",
+    "nvidia_smi_cuda": "CUDA Version: 13.1",
+    "python_system": "Python 3.12.3",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "make": "GNU Make 4.3",
+    "ld": "GNU ld (GNU Binutils for Ubuntu) 2.42",
+    "cmake": "cmake version 3.28.3",
+    "git": "git version 2.43.0",
+    "uv": "uv 0.12.21 (x86_64-unknown-linux-gnu)",
+    "nproc": "32",
+    "mem": "15 GiB"
+  },
+  "venvs": {
+    "faynt": {
+      "python": "3.12.3",
+      "torch": "2.11.0+cu128 cuda: 12.8 cudnn: 91900",
+      "cuda_available": "True NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "capability": "(12, 0) arch_list: ['sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']",
+      "transformers": "4.57.6 numpy: 2.5.5 melee: ?"
+    },
+    "phillip": "3.12.3 onnxruntime: 1.32.0 ['AzureExecutionProvider', 'CPUExecutionProvider']",
+    "main": "3.12.3",
+    "freeze": {
+      "Faynt-Tournament": {
+        "packages": 60,
+        "key": {
+          "melee": "0.47.6",
+          "numpy": "2.5.5",
+          "nvidia-cuda-runtime-cu12": "12.8.90",
+          "nvidia-cudnn-cu12": "9.19.0.56",
+          "pytest": "9.2.0",
+          "safetensors": "0.8.0",
+          "file:///home/alvaro/projects/ai/melee-llm/vendor/slippi-ai": "-e file:///home/alvaro/projects/ai/melee-llm/vendor/slippi-ai",
+          "torch": "2.11.0+cu128",
+          "transformers": "4.57.6"
+        },
+        "sha256_freeze": "e89564a8e40d11d6f9d827cc61e1b3068a357a537b46bc7bab9d3b6b55430995"
+      },
+      "melee-llm": {
+        "packages": 46,
+        "key": {
+          "melee": "0.47.6",
+          "melee-brute": "melee-brute @ git+https://github.com/mateo19182/melee-brute@090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+          "numpy": "2.5.4",
+          "pytest": "9.2.0"
+        },
+        "sha256_freeze": "eea1617284d165c4c85c983af6d115809a75f6b4d84e93f55418d68818f351a1"
+      },
+      "slippi-ai": {
+        "packages": 31,
+        "key": {
+          "melee": "0.47.6",
+          "numpy": "2.5.5",
+          "onnxruntime": "1.32.0",
+          "file:///home/alvaro/projects/ai/melee-llm/vendor/slippi-ai": "-e file:///home/alvaro/projects/ai/melee-llm/vendor/slippi-ai"
+        },
+        "sha256_freeze": "5cb3e1850f08619cff1f199a726fc697928f14790c1c3cac4defb0c63edaebe3"
+      }
+    }
+  },
+  "dolphin": "no usado (granja en simulador)",
+  "bench": "no consultado en T-01"
+}

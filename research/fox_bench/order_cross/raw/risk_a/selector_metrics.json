@@ -1,0 +1,21 @@
+{
+  "causal_inputs": [
+    "current_game.p0.x",
+    "current_game.p0.y",
+    "current_game.p0.percent",
+    "current_game.p0.on_ground",
+    "current_faynt_proposal.main_stick"
+  ],
+  "frames": 232379,
+  "mode": "risk1",
+  "policy_mask": [
+    "main_stick",
+    "c_stick"
+  ],
+  "reasons": {
+    "high_percent_edge": 15,
+    "offstage_inward": 90,
+    "unchanged": 232274
+  },
+  "schema": "faynt_tactical_metrics.v1"
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "w1-collapse-probe-v1",
+  "status": "measured",
+  "method": {
+    "device": "cpu",
+    "threads": 1,
+    "batch": 64,
+    "cache_access": "numpy mmap; only one batch of 16-frame windows materialized",
+    "anchors": "4096 common val anchors: first 64 eligible games by sha1, 64 fixed equispaced frames/game",
+    "endpoint": "last encoder endpoint at common anchor frame f",
+    "metrics": "pilot/e1/probes.py definitions; algebraic exact off-diagonal mean cosine"
+  },
+  "anchors": {
+    "count": 4096,
+    "games": 64,
+    "sha256_canonical": "86b062b8472671edff6292c6bcec7698d47908555e91e3a3790a918304947982",
+    "csv": "research/w1_representation/anchors.csv",
+    "csv_sha256": "f88e1506af285dfe5bff56b666b1b5c67394c2d8eef98125ac218f64320d2dd8"
+  },
+  "inputs": {
+    "base_index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "items_index_sha256": "890a5d0ef5fa75bb64e3964c254a826205b0fd75a271359c6b3d314f59ee889c",
+    "script_sha256": "c80f463965811eff218ec88b2209fc64d01997d95852d479c7f684b091b6342b"
+  },
+  "results": [
+    {
+      "run": "profile_4090_w1l_prereg_base_s0",
+      "architecture": "prereg_base",
+      "checkpoint_step": 1800,
+      "checkpoint_val_loss": 5.973923593759537,
+      "checkpoint_sha256": "07961d2971ba34b93c7cf6e42c86580f41e4572f8d3ae5d2a656dd3ee8b4fbd3",
+      "config_sha256": "e0c72b1fcdc28b0791ae4103460b0e7112f50d1b61694284fbbc2472c7762907",
+      "H": {
+        "n": 4096,
+        "d": 128,
+        "f_between": 0.8699020389326557,
+        "erank": 25.982852497307388,
+        "erank_frac": 0.20299103513521397,
+        "mean_cos": 0.12986349287131968,
+        "var_min": 0.3939637493462105,
+        "var_median": 0.7830045824129572,
+        "var_mean": 0.8588565196187985,
+        "frac_dead_dims": 0.0,
+        "mean_norm": 4.05476196415797,
+        "class": "OK"
+      },
+      "Z": {
+        "n": 4096,
+        "d": 128,
+        "f_between": 0.9980951480355832,
+        "erank": 53.37583766703347,
+        "erank_frac": 0.416998731773699,
+        "mean_cos": 0.0013270857839821995,
+        "var_min": 0.6772099334568658,
+        "var_median": 1.0281256446169857,
+        "var_mean": 1.0272208022646938,
+        "frac_dead_dims": 0.0,
+        "mean_norm": 0.5009351775494569,
+        "class": "OK"
+      },
+      "elapsed_seconds": 2.8128942999901483
+    },
+    {
+      "run": "profile_4090_w1l_prereg16_items_s0",
+      "architecture": "prereg16_items",
+      "checkpoint_step": 2000,
+      "checkpoint_val_loss": 5.6031292378902435,
+      "checkpoint_sha256": "5749ccd0b998592ef850b25f9963ac71ed7f8d3703ecff55d360e44d30ede879",
+      "config_sha256": "0a95488ce2c454b6ac3bf0306dfb03ae080093d1286263da92a7bb3ee4c87275",
+      "H": {
+        "n": 4096,
+        "d": 128,
+        "f_between": 0.8862845547858919,
+        "erank": 22.9921500780369,
+        "erank_frac": 0.17962617248466328,
+        "mean_cos": 0.11345987820649513,
+        "var_min": 0.3756604506547628,
+        "var_median": 0.8457655922659818,
+        "var_mean": 0.8736671855615135,
+        "frac_dead_dims": 0.0,
+        "mean_norm": 3.7879229324932817,
+        "class": "OK"
+      },
+      "Z": {
+        "n": 4096,
+        "d": 128,
+        "f_between": 0.997723376265387,
+        "erank": 54.01057255042493,
+        "erank_frac": 0.4219575980501948,
+        "mean_cos": 0.0015463990856232118,
+        "var_min": 0.6543818892950933,
+        "var_median": 1.0393674402442425,
+        "var_mean": 1.03259549545978,
+        "frac_dead_dims": 0.0,
+        "mean_norm": 0.5491748671899186,
+        "class": "OK"
+      },
+      "elapsed_seconds": 12.473114699998405
+    }
+  ],
+  "decision": {
+    "rule": "C if f_H < 0.05; D if f_H < 0.5; otherwise OK",
+    "w1l_as_ablation": true
+  },
+  "environment": {
+    "python": "3.14.2",
+    "platform": "Windows-10-10.0-19041",
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cu128"
+  },
+  "elapsed_seconds_total": 16.05683990000398
+}

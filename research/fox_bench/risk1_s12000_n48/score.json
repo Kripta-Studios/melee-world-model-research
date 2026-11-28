@@ -1,0 +1,21 @@
+{
+  "candidate": "faynt:10M-Arena,tactical=risk1/FOX",
+  "opponent": "faynt:10M-Arena/FOX",
+  "first_seed": 12000,
+  "input_sha256": "5d041dee9d12c4425f812c4e16a22ad58314612b5ea8d28f1b0fc885bc403a4d",
+  "overall": {
+    "games": 48,
+    "wins": 28,
+    "losses": 20,
+    "draws": 0,
+    "score": 0.5833333333333334,
+    "stock_margin": 0.4791666666666667,
+    "timeouts": 0
+  },
+  "by_stage_port": {
+    "BATTLEFIELD/P1": {"games": 12, "wins": 7, "losses": 5, "draws": 0, "score": 0.5833333333333334, "stock_margin": 0.6666666666666666, "timeouts": 0},
+    "BATTLEFIELD/P2": {"games": 12, "wins": 9, "losses": 3, "draws": 0, "score": 0.75, "stock_margin": 1, "timeouts": 0},
+    "FINAL_DESTINATION/P1": {"games": 12, "wins": 8, "losses": 4, "draws": 0, "score": 0.6666666666666666, "stock_margin": 0.5, "timeouts": 0},
+    "FINAL_DESTINATION/P2": {"games": 12, "wins": 4, "losses": 8, "draws": 0, "score": 0.3333333333333333, "stock_margin": -0.25, "timeouts": 0}
+  }
+}

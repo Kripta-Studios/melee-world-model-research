@@ -1,0 +1,48 @@
+{
+  "status": "primary_linear_complete_comparator_deferred",
+  "scope": "local WSL2, no external cost, train/val-trained predictor, test unopened",
+  "blocks": [
+    {
+      "seed_base": 10000,
+      "n": 48,
+      "control": {"wins": 4, "ties": 0, "timeouts": 0, "margin": -1.9375, "sha256": "92aa071d67d534fcbb5701dcbe66ab99f80f125d08cdd35f64af7776a437070b"},
+      "treatment": {"wins": 3, "ties": 0, "timeouts": 0, "margin": -1.9166666666666667, "sha256": "de59680c45d7c8f81e31d9d282a9bae833a16233245eb313ddf5af0f174a7436"},
+      "paired_delta_stocks": 0.020833333333333332,
+      "bootstrap_ci95": [-0.4166666666666667, 0.47222222222222215],
+      "worse_equal_better": [17, 12, 19],
+      "prediction_metrics": {"evaluated": 386941, "mean_euclidean": 0.578251298428727, "persistence_mean_euclidean": 1.3653523477063425, "rmse_coordinate": 2.8555667799960838, "persistence_rmse_coordinate": 3.0332595843276144}
+    },
+    {
+      "seed_base": 10100,
+      "n": 48,
+      "control": {"wins": 5, "ties": 0, "timeouts": 0, "margin": -1.9166666666666667, "sha256": "d006e3eb768c137414b47cb317d189fe3e2c76466482d22cc155b576572922b8"},
+      "treatment": {"wins": 5, "ties": 0, "timeouts": 0, "margin": -1.9791666666666667, "sha256": "3dce3ea647d79d7a501414f4e75523c54113fc7ac2799f063847e7e6fc426179"},
+      "paired_delta_stocks": -0.0625,
+      "bootstrap_ci95": [-0.5555555555555555, 0.4444444444444444],
+      "worse_equal_better": [17, 12, 19],
+      "prediction_metrics": {"evaluated": 379423, "mean_euclidean": 0.577664936780391, "persistence_mean_euclidean": 1.3627306012955354, "rmse_coordinate": 2.8364357333491412, "persistence_rmse_coordinate": 3.016063266803066}
+    }
+  ],
+  "provenance": {
+    "control_policy": "faynt:10M-Arena,delay=1,own=1/YOSHI",
+    "treatment_policy": "faynt:10M-Arena,delay=1,own=1,present=learned/YOSHI",
+    "opponent": "phillip:fox_d18_vs_yoshi_v3/FOX",
+    "expected_control_revision": "96929127f522c3fe3fc4721bb6fd6f0236e06888",
+    "expected_control_model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "control_runtime_attested": false,
+    "measured_treatment_model_sha256": "9ef01961d26030402de2ab28f6946bedae3867b872573d36ff55fb2bfb6e8f5b",
+    "policy_mask": ["p1.x", "p1.y"],
+    "horizon_frames": 1
+  },
+  "resource_measurement_seed_10000_treatment": {
+    "wall_seconds": 1670.92,
+    "mean_cpu_percent": 454,
+    "max_rss_kib": 2313424,
+    "swap": 0,
+    "resource_file_sha256": "124f2b84b12c69c7e1c06d43dc8976490280647a3877ec1e265366f625da9b43"
+  },
+  "deviations": [
+    "The 10100 block already existed and was analyzed before the 10000 treatment was run; both recorded the same frozen predictor SHA-256 and remain separate.",
+    "The constant-velocity descriptive comparator was deferred to release local hardware for the higher-priority Fox-vs-Fox pilot."
+  ]
+}

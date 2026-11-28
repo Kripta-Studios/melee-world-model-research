@@ -1,0 +1,24 @@
+{
+  "schema": "fox_risk1_mac_confirm192_orientation_audit.v1",
+  "status": "descriptive post-analysis diagnostic; not a second primary test",
+  "candidate_raw_a": {
+    "batches": [1, 3],
+    "games": 96,
+    "wins": 49,
+    "losses": 47,
+    "score": 0.5104166666666666
+  },
+  "candidate_raw_b": {
+    "batches": [2, 4],
+    "games": 96,
+    "wins": 29,
+    "losses": 67,
+    "score": 0.3020833333333333
+  },
+  "difference_a_minus_b": 0.2083333333333333,
+  "fisher_exact_two_sided": {
+    "odds_ratio": 2.408657373440939,
+    "p_value": 0.0050866062752346775
+  },
+  "interpretation_limit": "A/B orientation is confounded with independent contiguous seed blocks. The result establishes strong block/orientation heterogeneity, not its mechanism. Equal 96/96 orientation weighting remains part of the frozen primary estimand."
+}

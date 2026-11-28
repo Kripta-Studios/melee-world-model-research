@@ -1,0 +1,81 @@
+{
+  "argv": [
+    "../.venv/bin/python",
+    "../local_overrides/run_faynt_tactical.py",
+    "faynt:10M-Arena,tactical=risk1/FOX",
+    "faynt:10M-Arena/FOX",
+    "--games",
+    "48",
+    "--lanes",
+    "48",
+    "--workers",
+    "1",
+    "--seed",
+    "14000",
+    "--stages",
+    "BATTLEFIELD,FINAL_DESTINATION",
+    "--out",
+    "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/evidence/mac_risk1_s14000_n48",
+    "--no-graph"
+  ],
+  "environment": {
+    "FARM_FAYNT_DEVICE": "cpu",
+    "FARM_FAYNT_THREADS": "6",
+    "graph": false,
+    "host": "Macmini-de-Alvaro.local",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "ucf": true
+  },
+  "files": {
+    "backend": {
+      "path": "../local_overrides/faynt_backend_override.py",
+      "sha256": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc"
+    },
+    "preflight": {
+      "path": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-llm/train/../local_overrides/preflight.py",
+      "sha256": "6c60d6ae0defaaccaf0afee93c308a416c0db48bb9bf6455cf2b7223cec097dd"
+    },
+    "runner": {
+      "path": "../local_overrides/run_faynt_tactical.py",
+      "sha256": "7aee0c39c2cc999bb8c7559920c4a5ad216aba406865e98c84e05d5cc8bae5d2"
+    },
+    "score": {
+      "path": "../local_overrides/score.py",
+      "sha256": "0852f183b50d412f7b709c3025adfb8563c0d79b88f7d29b20520d3391b25f2a"
+    },
+    "selector": {
+      "path": "../local_overrides/faynt_tactical_override.py",
+      "sha256": "84569baf67af66e8928296d8f9c6ed09f8472e5ade5db6f3aa6992d87e8d0b75"
+    }
+  },
+  "parsed_argv": {
+    "candidate": "faynt:10M-Arena,tactical=risk1/FOX",
+    "games": 48,
+    "lanes": 48,
+    "no_graph": true,
+    "opponent": "faynt:10M-Arena/FOX",
+    "out": "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/evidence/mac_risk1_s14000_n48",
+    "seed": 14000,
+    "stages": "BATTLEFIELD,FINAL_DESTINATION",
+    "workers": 1
+  },
+  "protocol": {
+    "candidate": "faynt:10M-Arena,tactical=risk1/FOX",
+    "first_seed": 14000,
+    "games": 48,
+    "lanes": 48,
+    "opponent": "faynt:10M-Arena/FOX",
+    "stages": "BATTLEFIELD,FINAL_DESTINATION",
+    "workers": 1
+  },
+  "revisions": {
+    "melee_brute": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "melee_llm": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "slippi_ai": "5ada33e90c6c87fe83a1fb2d1a8105a96fd7b05b"
+  },
+  "schema": "fox_risk1_mac_preflight.v1",
+  "weights": {
+    "model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "path": "../vendor/Faynt-Tournament/weights/Faynt-10M-Arena"
+  }
+}

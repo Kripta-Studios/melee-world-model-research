@@ -1,0 +1,23 @@
+	Command being timed: "env PYTHONPATH=. /home/alvaro/projects/ai/melee-llm/vendor/Faynt-Tournament/.venv/bin/python /mnt/c/Users/Álvaro Schwiedop/Desktop/KriptaStudios/melee-world-model-research/ops/wsl/run_faynt_tactical.py faynt:10M-Arena,tactical=risk1/FOX faynt:10M-Arena/FOX --games 4 --lanes 4 --workers 1 --seed 11996 --stages BATTLEFIELD,FINAL_DESTINATION --out /home/alvaro/melee-data/fox_bench/risk1_smoke_s11996_n4"
+	User time (seconds): 822.39
+	System time (seconds): 155.92
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 16:20.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2320668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 18
+	Minor (reclaiming a frame) page faults: 518296
+	Voluntary context switches: 29372
+	Involuntary context switches: 1166
+	Swaps: 0
+	File system inputs: 4320
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

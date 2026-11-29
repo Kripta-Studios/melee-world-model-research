@@ -18,8 +18,11 @@ import analyze_plan as plan
 
 
 def game_score(g):
-    if g.get("score") in (0, 0.5, 1):
-        return float(g["score"])
+    score=g.get("score")
+    if isinstance(score,(int,float)) and not isinstance(score,bool) and math.isfinite(float(score)) and float(score) in (0,0.5,1):
+        return float(score)
+    if "score" in g:
+        raise ValueError(f"game {g.get('id', g.get('cell'))}: missing valid score")
     if isinstance(g.get("candidate_won"), bool):
         return float(g["candidate_won"])
     raise ValueError(f"game {g.get('id', g.get('cell'))}: missing valid score")
@@ -41,9 +44,11 @@ def eligible(g):
     return reasons
 
 
-def normalized(g, source, default_opponent=None):
+def normalized(g, source, default_opponent=None, require_explicit_score=False):
     opponent = g.get("opponent", default_opponent)
     reasons = eligible(g)
+    if require_explicit_score and not g.get("technical_failure",False) and "score" not in g:
+        raise ValueError(f"game {g.get('id',g.get('cell'))}: this manifest schema requires explicit score, including 0.5 for draws")
     score = None if g.get("technical_failure", False) and g.get("score") is None and g.get("candidate_won") is None else game_score(g)
     wall=g.get("wall_seconds",(g.get("attempt") or {}).get("wall_seconds"))
     return {"id": g.get("id", g.get("cell")), "source": source, "opponent": opponent,
@@ -113,22 +118,27 @@ def laplace_delta(games, players, a, b):
     return point, [point-half, point+half]
 
 
-def fit_overlay(base, players, additions, boot=300):
+def fit_overlay(base, players, additions, boot=300, boot_sensitivity=1000):
     games=base+additions; rating=plan.elo_ratings(games, players+[plan.NEW])
     incumbent=max((p for p in rating if p != plan.NEW), key=rating.get)
     point=rating[plan.NEW]-rating[incumbent]
     _, laplace=laplace_delta(games, players+[plan.NEW], plan.NEW, incumbent)
     rng=np.random.default_rng(0); triples=np.array(games, dtype=object); samples=[]
-    for _ in range(boot):
+    total_boot=max(boot,boot_sensitivity or 0)
+    for _ in range(total_boot):
         take=rng.integers(0,len(games),len(games)); sample=[tuple(x) for x in triples[take]]
         r=plan.elo_ratings(sample, players+[plan.NEW])
         samples.append(r[plan.NEW]-r[incumbent])
-    bootstrap=[float(x) for x in np.percentile(samples,[2.5,97.5])]
+    bootstrap=[float(x) for x in np.percentile(samples[:boot],[2.5,97.5])]
+    bootstrap_sensitivity=None if not boot_sensitivity else [float(x) for x in np.percentile(samples[:boot_sensitivity],[2.5,97.5])]
     ordered=sorted(rating.items(),key=lambda x:-x[1])
     return {"games_added":len(additions), "neutral2_elo":rating[plan.NEW],
             "neutral2_rank":next(i for i,x in enumerate(ordered,1) if x[0]==plan.NEW),
             "highest_incumbent":incumbent, "highest_incumbent_elo":rating[incumbent],
             "delta_elo":point, "delta_ci95_bootstrap":bootstrap, "delta_ci95_laplace":laplace,
+            "bootstrap_replicates":boot,
+            "delta_ci95_bootstrap_replicate_sensitivity":bootstrap_sensitivity,
+            "bootstrap_replicates_sensitivity":boot_sensitivity,
             "delta_ci95_conservative_envelope":[min(bootstrap[0],laplace[0]),max(bootstrap[1],laplace[1])],
             "point_rank_1":rating[plan.NEW]>rating[incumbent],
             "local_top5":[{"id":p.replace(plan.NEW,"neutral2"),"elo":v} for p,v in ordered[:5]]}
@@ -147,7 +157,8 @@ def main():
     new_rows=[]; new_hashes=[]
     for path in args.new_manifests:
         blob=json.loads(path.read_text()); default=default_opponent_for_schema(blob.get("schema"))
-        rows=[normalized(g,f"new:{path.name}",default) for g in blob["games"]]
+        explicit_score="faynt32" in (blob.get("schema") or "").lower()
+        rows=[normalized(g,f"new:{path.name}",default,require_explicit_score=explicit_score) for g in blob["games"]]
         require_unique_ids(rows,f"new:{path}")
         new_rows.extend(rows); new_hashes.append({"path":str(path),"sha256":plan.sha256(path),"schema":blob.get("schema")})
     require_unique_ids(prior_rows,"prior")
@@ -166,6 +177,7 @@ def main():
       "base_reconstruction":{"players":len(players),"games":len(base),"rounded_70_of_70_exact":all(round(base_rating[p])==next(x["elo"] for x in snapshot["standings"]["board"]["players"] if x["id"]==p) for p in players)},
       "new_design_audit":{"expected_32_faynt_4_phillip":counts=={"faynt":32,"phillip:gm":4},
                           "balanced_stage_port_exact":True,
+                          "draw_scoring":"explicit score=0.5; Faynt32 schema rejects implicit candidate_won=False",
                           "observed_cells":[{"opponent":k[0],"stage":k[1],"candidate_port":k[2],"games":v} for k,v in sorted(cells.items())]},
       "primary":fit_overlay(base,players,primary), "sensitivity_new_only":fit_overlay(base,players,sensitivity),
       "records":{"all":prior_rows+new_rows,

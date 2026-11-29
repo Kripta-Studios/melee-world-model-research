@@ -50,8 +50,11 @@ eligible prior Faynt games (2–1). Prior `bf_p1` is excluded because its wall
 time was 1,756.44 s, above the predeclared 1,500 s ceiling. The sensitivity
 uses new games only. Both report point Elo/rank and the Elo difference from the
 highest incumbent with 300-replicate game bootstrap and Laplace 95% intervals,
-plus a conservative envelope. Every loss and exclusion is retained in the
-report.
+plus a conservative envelope. A secondary Monte Carlo precision check repeats
+the bootstrap with 1,000 replicates without changing the preregistered
+300-replicate primary interval. Faynt32 requires an explicit numeric score for
+every completed game: 0, 0.5, or 1; an implicit false win flag can never turn a
+draw into a loss. Every loss and exclusion is retained in the report.
 
 After the new manifest exists:
 
@@ -67,3 +70,8 @@ games. Known pinned schemas infer their opponent; a generic manifest must carry
 `opponent` per game. See `new_results_manifest.example.json` for the per-game
 fields. `local_overlay.py` remains a lighter generic calculator for other
 real-result JSONL files. Neither tool has a publication code path.
+
+After fitting, `verify_final_result.py` independently reloads the pinned graph,
+both new manifests and the prior manifest, reapplies eligibility, and checks
+the primary game count, Elo, highest incumbent, delta and point rank against
+the saved report.

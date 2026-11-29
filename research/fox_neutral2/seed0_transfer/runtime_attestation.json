@@ -1,0 +1,37 @@
+{
+  "schema": "fox_neutral2_seed0_transfer_attestation.v1",
+  "host": "user Mac mini (private; CPU only)",
+  "started_at": "2026-11-29T01:11:03+01:00",
+  "finished_at": "2026-11-29T01:15:18+01:00",
+  "execution": {
+    "processes": "four fresh sequential Python processes",
+    "lanes": 1,
+    "workers": 1,
+    "faynt_threads": 2,
+    "residual_process_check": "none matching fox_neutral2_seed0_transfer or run_seed0_neutral2",
+    "raw_rows_per_cell": 1
+  },
+  "revisions": {
+    "melee_llm": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "evidence_repo_at_attestation": "6e25e2afc57243be86d9d6707a0e2e36eb8c4021"
+  },
+  "private_runtime_sha256": {
+    "faynt_backend_override.py": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6",
+    "faynt_neutral2_override.py": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "run_seed0_neutral2.py": "0f36bfd27221f38e3843a8318f486d1dd3aab762ba8ca080853ea5fe52d04ec2",
+    "run_mac.sh": "ba6ab9364d5cff0ebf344279d32b48b6b309fe6a14e3518479ec0ad9fc40efc7"
+  },
+  "shared_runtime": {
+    "modified_by_this_run": false,
+    "faynt_backend_override.py_sha256_after_run": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc"
+  },
+  "raw_results_sha256": {
+    "bf_p1": "e9d7a1852bfc3ca8c8d3fe0fa6d8476b626d702cd936780cf11aebc5032e2798",
+    "bf_p2": "56b7ff501b9abdfd111ec2c5058f95a8b5f44e8521971ccf7ca9d983da211372",
+    "fd_p1": "2c022331fcf52b93cfcb34ebd0198578878fb9873099b6c7e807d5545996a4a8",
+    "fd_p2": "f2267c9b8bd79948d5ff78b09100f77a0e4ed9534d6cee7f46b053e128703c57"
+  },
+  "summary_sha256_before_documentation": "e5582938cd8ac21451d092eea4bb683faf78953e9a836694819bc68a98d309f7",
+  "attestation_basis": "remote git rev-parse, shasum -a 256, wc -l, ps process check; local independent analyzer"
+}

@@ -32,10 +32,11 @@ def test_manifest_eligibility_ceiling_and_local_fit():
     assert manifest.eligible(nested)==[]
     snapshot=plan.load_public_snapshot()
     games,players=plan.graph_from_standings(snapshot)
-    result=manifest.fit_overlay(games,players,[(plan.NEW,"faynt",1.0)]*9,boot=3)
+    result=manifest.fit_overlay(games,players,[(plan.NEW,"faynt",1.0)]*9,boot=3,boot_sensitivity=5)
     assert result["games_added"]==9
     assert result["neutral2_rank"]==1
     assert result["delta_elo"]>0
+    assert result["bootstrap_replicates"]==3 and result["bootstrap_replicates_sensitivity"]==5
 
 
 def test_technical_failure_needs_no_score_but_is_excluded():
@@ -46,6 +47,20 @@ def test_technical_failure_needs_no_score_but_is_excluded():
     assert "technical_failure" in got["exclusion_reasons"]
     assert manifest.default_opponent_for_schema("fox_neutral2_faynt32_dolphin_manifest.v1")=="faynt"
     assert manifest.default_opponent_for_schema("fox_neutral2_phillip_gm4_rating_manifest.v1")=="phillip:gm"
+
+
+def test_faynt32_requires_explicit_draw_safe_score():
+    row={"id":"draw","candidate_won":False,"stage":"BATTLEFIELD","candidate_port":1,
+         "attempt":{"wall_seconds":1},"game_end":"TIME","winner_verified_from_replay_placement":True,
+         "technical_failure":False}
+    with pytest.raises(ValueError,match="explicit score"):
+        manifest.normalized(row,"new:faynt", "faynt", require_explicit_score=True)
+    row["score"]=0.5
+    got=manifest.normalized(row,"new:faynt", "faynt", require_explicit_score=True)
+    assert got["score"]==0.5 and got["eligible"]
+    row["score"]=float("nan")
+    with pytest.raises(ValueError,match="missing valid score"):
+        manifest.normalized(row,"new:faynt", "faynt", require_explicit_score=True)
 
 
 def test_unique_ids_and_exact_balanced_cells_are_mandatory():

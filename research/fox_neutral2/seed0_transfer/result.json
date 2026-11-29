@@ -1,0 +1,70 @@
+{
+  "aggregate": {
+    "candidate_frames": 75013,
+    "games": 4,
+    "score": 1.0,
+    "selected": 655,
+    "selection_rate": 0.008731819817898232,
+    "stock_margin": 3,
+    "timeouts": 0
+  },
+  "cells": {
+    "bf_p1": {
+      "candidate_frames": 18011,
+      "candidate_port": 1,
+      "game_seed": 16600,
+      "score": 1.0,
+      "selected": 157,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 4,
+      "timeout": false
+    },
+    "bf_p2": {
+      "candidate_frames": 25314,
+      "candidate_port": 2,
+      "game_seed": 16601,
+      "score": 1.0,
+      "selected": 275,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 1,
+      "timeout": false
+    },
+    "fd_p1": {
+      "candidate_frames": 17574,
+      "candidate_port": 1,
+      "game_seed": 16602,
+      "score": 1.0,
+      "selected": 113,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": 3,
+      "timeout": false
+    },
+    "fd_p2": {
+      "candidate_frames": 14114,
+      "candidate_port": 2,
+      "game_seed": 16603,
+      "score": 1.0,
+      "selected": 110,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": 4,
+      "timeout": false
+    }
+  },
+  "distinct_game_seeds": [
+    16600,
+    16601,
+    16602,
+    16603
+  ],
+  "policy_reset_each_game": true,
+  "policy_seed": 0,
+  "raw_sha256": {
+    "bf_p1": "e9d7a1852bfc3ca8c8d3fe0fa6d8476b626d702cd936780cf11aebc5032e2798",
+    "bf_p2": "56b7ff501b9abdfd111ec2c5058f95a8b5f44e8521971ccf7ca9d983da211372",
+    "fd_p1": "2c022331fcf52b93cfcb34ebd0198578878fb9873099b6c7e807d5545996a4a8",
+    "fd_p2": "f2267c9b8bd79948d5ff78b09100f77a0e4ed9534d6cee7f46b053e128703c57"
+  },
+  "schema": "fox_neutral2_seed0_transfer_result.v1",
+  "scope": "simulator-only transfer diagnostic; not Elo, promotion or result selection",
+  "valid": true
+}

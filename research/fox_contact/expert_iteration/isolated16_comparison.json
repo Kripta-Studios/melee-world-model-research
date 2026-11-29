@@ -1,0 +1,56 @@
+{
+  "seeds": 12,
+  "arms": {
+    "initial_policy": {
+      "outcomes": {
+        "won": 8,
+        "lost": 12,
+        "truncated": 4
+      },
+      "search_frames": 0
+    },
+    "final_policy": {
+      "outcomes": {
+        "lost": 11,
+        "truncated": 5,
+        "won": 8
+      },
+      "search_frames": 0
+    },
+    "uniform": {
+      "outcomes": {
+        "won": 10,
+        "lost": 8,
+        "truncated": 6
+      },
+      "search_frames": 483840
+    },
+    "guided": {
+      "outcomes": {
+        "lost": 12,
+        "won": 6,
+        "truncated": 6
+      },
+      "search_frames": 488320
+    }
+  },
+  "paired": [
+    {
+      "treatment": "guided",
+      "control": "uniform",
+      "mean_first_stock_margin_difference": -0.3333333333333333,
+      "improved_seeds": 1,
+      "tied_seeds": 5,
+      "worse_seeds": 6
+    },
+    {
+      "treatment": "final_policy",
+      "control": "initial_policy",
+      "mean_first_stock_margin_difference": 0.041666666666666664,
+      "improved_seeds": 5,
+      "tied_seeds": 3,
+      "worse_seeds": 4
+    }
+  ],
+  "receipt_sha256": "8a2c0fdf058568082019a5e00183ec169754b479d2f988204c4a5ad092fd3610"
+}

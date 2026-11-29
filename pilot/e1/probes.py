@@ -52,7 +52,10 @@ def collapse_probe(X: torch.Tensor, max_pairs: int = 4096) -> dict:
     energy = X.pow(2).sum(1).mean()
     f = (var.sum() / energy.clamp_min(1e-12)).item()
     cov = Xc.T @ Xc / max(N - 1, 1)
-    ev = torch.linalg.eigvalsh(cov.double()).clamp_min(0)
+    # eigvalsh is a diagnostic only.  MPS has no float64 kernels, so perform
+    # this covariance eigendecomposition on CPU without changing encoder
+    # forward/backward placement or gradients (the whole probe is no_grad).
+    ev = torch.linalg.eigvalsh(cov.detach().cpu().double()).clamp_min(0)
     p = ev / ev.sum().clamp_min(1e-30)
     erank = torch.exp(-(p * torch.log(p.clamp_min(1e-30))).sum()).item()
     Xn = torch.nn.functional.normalize(X[:max_pairs], dim=1)

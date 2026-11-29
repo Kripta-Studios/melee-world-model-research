@@ -1,0 +1,51 @@
+{
+  "schema": "E1-mac-w1l-finetune-launch-v1",
+  "fixed_utc": "2026-11-29T02:26:28.612367000Z",
+  "contains_test": false,
+  "protocol_sha256": "054f9e94846db6fd6b799d201b0d3c9f753eb985078941f9eac361e758cb4638",
+  "host": {
+    "hostname": "Macmini-de-Alvaro.local",
+    "hardware": "Apple M6, 24 GiB unified memory, 12 logical CPUs",
+    "os": "macOS 27.2.1 arm64",
+    "python": "3.13.18",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "psutil": "7.2.2",
+    "device": "mps",
+    "mps_smoke": "2/2 FP32 forward/backward steps completed; no metrics interpreted",
+    "cost_usd": 0
+  },
+  "inputs": {
+    "cache_index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "vocab_sha256": "ff273845cdd352be7ed9de93c6d3df6ae918095a5fae6e189dcdc3c0c39ddd4c",
+    "w1l_checkpoint_sha256": "07961d2971ba34b93c7cf6e42c86580f41e4572f8d3ae5d2a656dd3ee8b4fbd3"
+  },
+  "code_sha256": {
+    "pilot/e1/train.py": "82f571da342294c14e381452af2148c6788e773b0c91cd376b5106d223db6803",
+    "pilot/e1/models.py": "f5d28c738c33092836a9026c87ef42244c134610373e2ea4f24f27958e13038c",
+    "pilot/e1/data.py": "03c5c75fe80299cd064df49028d14d00ef67c2c79f4fc36b07fc82ade7d048e7",
+    "pilot/e1/evaluate.py": "2873c3877de620f46c44f2444da4dc7859891caa961a031e1dc567cd13912661",
+    "pilot/e1/e1common.py": "ed5c99d1a8264108ea10041f68d529ebde06d1dc79cd25654a8b7e2cf524ad66",
+    "pilot/e1/configs/bc_e2e.json": "2d1f097bc6c1f1d0704c79a90589cbfaa7c773b25133bc2a5458a963ac226ebb",
+    "pilot/e1/configs/head_frozen_reduced.json": "b9e31d3fe75570d3da4a2e5cb759aa110a0fca9c2218cc8b98b0829d321a1b4b"
+  },
+  "fixed": {
+    "arms": ["mac_bc_scratch", "mac_bc_w1l_full_ft", "mac_bc_w1l_frozen"],
+    "seed": 0,
+    "max_train_games": 128,
+    "max_val_games": 24,
+    "max_steps": 500,
+    "batch": 512,
+    "eval_batch": 512,
+    "threads": 4,
+    "workers": 1,
+    "nice": 10,
+    "precision": "fp32",
+    "attn": "math",
+    "tf32": false,
+    "anchor_stride": 4,
+    "eval_regimes": ["I_full", "I_human"],
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20261129
+  }
+}

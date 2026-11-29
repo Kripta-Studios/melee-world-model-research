@@ -43,7 +43,7 @@ def read_game(directory, label, tmp):
     elif receipt["schema"] == "arena_exchange_counter_v3_freeze.v1":
         arm = "arena_exchange_v3"
     elif receipt["schema"] == "fox_contact_macro_curriculum_dolphin_game.v1":
-        if receipt["arm"] not in ("learned", "learned_ledge", "control"):
+        if receipt["arm"] not in ("learned", "learned_ledge", "contested_ledge", "control"):
             raise ValueError(f"{label}: unknown macro curriculum arm")
         arm = "macro_curriculum_" + receipt["arm"]
         if (runner["agents"][str(port)] != "fox_contact:" + arm or

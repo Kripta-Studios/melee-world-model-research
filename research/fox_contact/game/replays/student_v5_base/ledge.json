@@ -1,0 +1,56 @@
+[
+  {
+    "game": "student__promotion_v5_base_bf_p1_seed20261151_retry1",
+    "sha256": "81d84fdc645155d95a132618a5d645e58b8f3485e8ce7183d0baedafdc9ec49b",
+    "replay_frames": 9928,
+    "ledge_frames": 63,
+    "holds": 7,
+    "outcomes": {
+      "landed": 7
+    },
+    "events": [
+      {
+        "start_frame": 902,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 1121,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      },
+      {
+        "start_frame": 1753,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      },
+      {
+        "start_frame": 3948,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 5116,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 5692,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      },
+      {
+        "start_frame": 7243,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      }
+    ]
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__control",
+    "sha256": "7d4c49402d4a26658486e17a178984ede2c11a0b35f37827deb5e0b1711104ab",
+    "won": true,
+    "rival_losses": [
+      {
+        "frame": 2103,
+        "rival_percent_before": 31.19,
+        "frames_since_damage": 874,
+        "window_frames": 180,
+        "own_ledge_frames": 0,
+        "rival_outside_frames": 180,
+        "own_ledge_same_side_rival_outside_frames": 0,
+        "frames_within_20_units": 0
+      },
+      {
+        "frame": 5004,
+        "rival_percent_before": 52.9,
+        "frames_since_damage": 1485,
+        "window_frames": 180,
+        "own_ledge_frames": 143,
+        "rival_outside_frames": 42,
+        "own_ledge_same_side_rival_outside_frames": 5,
+        "frames_within_20_units": 16
+      },
+      {
+        "frame": 7706,
+        "rival_percent_before": 25.46,
+        "frames_since_damage": 1669,
+        "window_frames": 180,
+        "own_ledge_frames": 99,
+        "rival_outside_frames": 47,
+        "own_ledge_same_side_rival_outside_frames": 0,
+        "frames_within_20_units": 59
+      },
+      {
+        "frame": 8048,
+        "rival_percent_before": 0.0,
+        "frames_since_damage": null,
+        "window_frames": 180,
+        "own_ledge_frames": 180,
+        "rival_outside_frames": 50,
+        "own_ledge_same_side_rival_outside_frames": 50,
+        "frames_within_20_units": 27
+      }
+    ]
+  },
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__learned",
+    "sha256": "9fa44f9966ded4a81eea212c3d6cf0c1b30c2088c10e97d888f14b3d19189bfb",
+    "won": false,
+    "rival_losses": [
+      {
+        "frame": 783,
+        "rival_percent_before": 14.46,
+        "frames_since_damage": 422,
+        "window_frames": 180,
+        "own_ledge_frames": 0,
+        "rival_outside_frames": 149,
+        "own_ledge_same_side_rival_outside_frames": 0,
+        "frames_within_20_units": 35
+      },
+      {
+        "frame": 4526,
+        "rival_percent_before": 41.48,
+        "frames_since_damage": 789,
+        "window_frames": 180,
+        "own_ledge_frames": 123,
+        "rival_outside_frames": 150,
+        "own_ledge_same_side_rival_outside_frames": 93,
+        "frames_within_20_units": 66
+      }
+    ]
+  },
+  {
+    "game": "duelist__promote01_v4_faynt_base_bf_p1",
+    "sha256": "b42302a226a1fed15dc0d5ea61dd8ee3bab868ac17b8e0b219e6c9de1757207f",
+    "won": false,
+    "rival_losses": [
+      {
+        "frame": 747,
+        "rival_percent_before": 25.93,
+        "frames_since_damage": 181,
+        "window_frames": 180,
+        "own_ledge_frames": 0,
+        "rival_outside_frames": 180,
+        "own_ledge_same_side_rival_outside_frames": 0,
+        "frames_within_20_units": 55
+      },
+      {
+        "frame": 1930,
+        "rival_percent_before": 51.3,
+        "frames_since_damage": 139,
+        "window_frames": 180,
+        "own_ledge_frames": 0,
+        "rival_outside_frames": 62,
+        "own_ledge_same_side_rival_outside_frames": 0,
+        "frames_within_20_units": 76
+      }
+    ]
+  },
+  {
+    "game": "duelist__reference01_v1_faynt_base_bf_p2",
+    "sha256": "8bb3699e36dca9187382f74381bebf8a8207f782cc0eaa59568f6d494fe695e5",
+    "won": false,
+    "rival_losses": [
+      {
+        "frame": 642,
+        "rival_percent_before": 12.0,
+        "frames_since_damage": 447,
+        "window_frames": 180,
+        "own_ledge_frames": 0,
+        "rival_outside_frames": 180,
+        "own_ledge_same_side_rival_outside_frames": 0,
+        "frames_within_20_units": 3
+      },
+      {
+        "frame": 4137,
+        "rival_percent_before": 55.57,
+        "frames_since_damage": 97,
+        "window_frames": 180,
+        "own_ledge_frames": 0,
+        "rival_outside_frames": 66,
+        "own_ledge_same_side_rival_outside_frames": 0,
+        "frames_within_20_units": 19
+      }
+    ]
+  },
+  {
+    "game": "student__promotion_base_bf_p1_seed20261149",
+    "sha256": "aafb760e18a37af3278097c85f45d4774a8ceeac6ed5542ae20ec0e164eec6f3",
+    "won": false,
+    "rival_losses": []
+  }
+]

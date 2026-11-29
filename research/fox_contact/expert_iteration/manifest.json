@@ -1,0 +1,61 @@
+{
+  "schema": "fox_contact_expert_iteration_manifest.v1",
+  "pilot_v1": {
+    "artifacts": {
+      "PROTOCOL.md": "824d0e9b6412e47ebd98cb2ae1e4d351fe15194f7256d91cb6e219b256522f9c",
+      "pilot.py": "52fd30cd4da34644735f1832cd50e3a6d080b27de7af5e2b19b2f2459345c4c6",
+      "result.json": "6fb6a76225806336a1cc632bda2cdb7c503784510ca71d087aa49d60b56daad3",
+      "snapshot_cycle1.pt": "78afcfd34221ee2ac98ad1a2ef90e1de619e6c51bc5ff981dd27d72873bdf56b",
+      "snapshot_cycle2.pt": "135b484f153568f170180824c0c17b62d8d130e59f8875bddb85e8693ac56bfb",
+      "snapshot_initial.pt": "926bb2bbde9ea4d1d6924df3471edd3319c4357b926ecb54348b5c6f0aecc188"
+    },
+    "runtime_sources": {
+      "meleebot_rl_env_py": "cb447b58a315e9039c9dbcfc3584e7fb3cba26c42526db64c633fba5f27eedbb",
+      "melee_sim_env_batch_py": "e6369d98b12350029720ee8bb77dcbc1319042ddb7ffaa582ad74ecc8c5ef02e",
+      "melee_sim_libmelee_core_so": "3a7292124e7537699759d65e1d055ce7a3814f73fcfba1638f4bd61122dde050"
+    },
+    "wall_seconds": {
+      "approximate": 50,
+      "exact_receipt_available": false
+    }
+  },
+  "isolated_v2": {
+    "pilot_source": {
+      "path": "pilot_isolated.py",
+      "sha256": "e89d3e7b664a62f0810a299aba9bd09d019d5cd11a63047e01c86d969ed09e41"
+    },
+    "artifacts": {
+      "isolated/result.json": "8a2c0fdf058568082019a5e00183ec169754b479d2f988204c4a5ad092fd3610",
+      "isolated/snapshot_initial.pt": "2bcbddE7e2e97f84324cf2ca4a43bfebc99a06aeab8a494c5603c2fd59ebdd8a",
+      "isolated/snapshot_cycle1.pt": "62cc84f1965b4bea8b71169b27e31a3d52903f26ff4f74bd972725df0838a55c",
+      "isolated/snapshot_cycle2.pt": "f1627dac1f9c268235b7c8960192fdce5fb58cfc2274dfdd9f1b47c9288b163c",
+      "isolated/snapshot_cycle3.pt": "e227db0a956b860f9d8f184faf65bb1661f3a1b01759a381f9df09521437521c"
+    },
+    "wall_seconds": 154.4202839169884,
+    "verdict": "NO-GO: learned prior 6W/12L versus uniform 10W/8L; direct policy 8W versus initial 8W"
+  },
+  "checkpoint_diagnostic": {
+    "result": "d698fd030401a602f32c2960acf48b7a3842419ab5db3f85f4afcbba15177487",
+    "source": "b4140b7f5743b56fed231695a0714d430fc67801a2e358e2f92d463120c2400c"
+  },
+  "v3": {
+    "sources": {
+      "pilot_v3.py": "bf35ebfdddc03a85c1ee8e9dc35e7de2d02a5969983d4970074ece18f4d12108",
+      "v3_ablation.py": "c8805883b8fd02c7250274f7a3bf8742538671ecad2b7d9fe79589cd37e7269f",
+      "v3_repertoire.py": "d9f422129719d1bbdbe12068f8e4530b91a946e791f110fac263f9f560a435a1"
+    },
+    "runtime_repertoire_sha256": "fc895f676dc571d7aed78500eee044216b61f80e476de5949b4c047ae113f08b",
+    "runtime_source_note": "Runtime copy differs from the repository source only by one trailing blank line.",
+    "native_trace": "6545150bbd9228540d839cd88b4864bbd88474785b26c3c3e5d50f0fc5ee74c8",
+    "artifacts": {
+      "v3/result.json": "93a0f60a6a84744f8f3ace7f683be2ddf2405825a3de8e56da2205950adf79b1",
+      "v3/snapshot_initial.pt": "faa1bb139336819e3dc42965524b6606d6c309e267df6d8d9e2bdd9a0f6e8eee",
+      "v3/snapshot_cycle1.pt": "683d05b82c033889c1b2f1e02f21f5ed21a49803fb305baf114a58f5069c35ae",
+      "v3/snapshot_cycle2.pt": "c3d6bd10bfe2328c898a04107d8a379e479d70b335d3693dc9fed80488894584",
+      "v3/ablation.json": "488d7b7d639244666bb7fc54987b28b78561dbf24ab39f05d7d71f7e8090712a"
+    },
+    "wall_seconds": 19.190494166017743,
+    "verdict": "NO-GO: weak target-quality hint and 1W/2L/3T direct policy on N=6"
+  }
+}
+

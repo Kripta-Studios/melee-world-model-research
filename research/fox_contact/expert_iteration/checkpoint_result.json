@@ -1,0 +1,30 @@
+{
+  "compared_fields": [
+    "pos_x",
+    "pos_y",
+    "percent",
+    "stocks",
+    "action_id",
+    "action_frame",
+    "speed_air_x_self",
+    "speed_ground_x_self",
+    "speed_y_self",
+    "speed_x_attack",
+    "speed_y_attack",
+    "facing",
+    "on_ground",
+    "jumps_left"
+  ],
+  "max_public_delta_after_search": 0.0,
+  "max_public_delta_next_step": 0.0,
+  "physical_root_exact_after_search": true,
+  "raw_cursor_after_search": 72,
+  "raw_cursor_before": 200,
+  "raw_pending_reset_after_search": [
+    false
+  ],
+  "ring_length": 256,
+  "same_initial_root": true,
+  "schema": "fox_contact_checkpoint_invariance.v1",
+  "wrapper_next_step_exact": true
+}

@@ -1,0 +1,3353 @@
+{
+  "budget": {
+    "chunk": 4,
+    "depth": 2,
+    "native_steps_per_candidate_search": 128,
+    "sims": 16
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "development": [
+        {
+          "expansions": 3408,
+          "mode": "guided",
+          "native_steps": 27264,
+          "percents": [
+            27.98999786376953,
+            59.54999542236328
+          ],
+          "seed": 94200,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9896877440028203
+        },
+        {
+          "expansions": 1520,
+          "mode": "guided",
+          "native_steps": 12160,
+          "percents": [
+            16.729999542236328,
+            3.0
+          ],
+          "seed": 94201,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9790700248898183
+        },
+        {
+          "expansions": 2720,
+          "mode": "guided",
+          "native_steps": 21760,
+          "percents": [
+            29.59000015258789,
+            25.5
+          ],
+          "seed": 94202,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9693733462720963
+        },
+        {
+          "expansions": 2160,
+          "mode": "guided",
+          "native_steps": 17280,
+          "percents": [
+            5.730000019073486,
+            21.760000228881836
+          ],
+          "seed": 94203,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9327836477031153
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            51.21999740600586,
+            22.0
+          ],
+          "seed": 94204,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.5258560456607044
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            22.639999389648438,
+            33.63999938964844
+          ],
+          "seed": 94205,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.21651806149302882
+        },
+        {
+          "expansions": 1504,
+          "mode": "guided",
+          "native_steps": 12032,
+          "percents": [
+            0.0,
+            3.0
+          ],
+          "seed": 94206,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9595340058084292
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            25.590002059936523,
+            26.0
+          ],
+          "seed": 94207,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.008199775019649327
+        }
+      ],
+      "development_seeds": [
+        94200,
+        94201,
+        94202,
+        94203,
+        94204,
+        94205,
+        94206,
+        94207
+      ],
+      "diagnostic_seeds": [
+        94300,
+        94301,
+        94302,
+        94303
+      ],
+      "evaluation": [
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.9595340058084292,
+          "decisions": 65,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            22.0,
+            19.0
+          ],
+          "seed": 94300,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.9274725672507034,
+          "decisions": 72,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            22.0,
+            4.0
+          ],
+          "seed": 94300,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9871101952607081,
+          "decisions": 125,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            11.0,
+            36.95000076293945
+          ],
+          "seed": 94300,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9313928497499602,
+          "decisions": 168,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            40.20000076293945,
+            23.639999389648438
+          ],
+          "seed": 94300,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.9640275800758169,
+          "decisions": 19,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            0.0,
+            0.0
+          ],
+          "seed": 94301,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.970451936613454,
+          "decisions": 64,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            10.0,
+            15.0
+          ],
+          "seed": 94301,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.08320717342050384,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            11.170000076293945,
+            7.0
+          ],
+          "seed": 94301,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.988846979740381,
+          "decisions": 175,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            7.0,
+            36.59000015258789
+          ],
+          "seed": 94301,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.9872376325376179,
+          "decisions": 215,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            48.880001068115234,
+            22.68000030517578
+          ],
+          "seed": 94302,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.4078254256442591,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            39.650001525878906,
+            18.0
+          ],
+          "seed": 94302,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.975121962056868,
+          "decisions": 195,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            11.639999389648438,
+            21.0
+          ],
+          "seed": 94302,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.8733433286173936,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            3.0,
+            70.3499984741211
+          ],
+          "seed": 94302,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.9888292199678056,
+          "decisions": 198,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            50.279998779296875,
+            20.729999542236328
+          ],
+          "seed": 94303,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.9526788436890776,
+          "decisions": 95,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            0.0,
+            7.0
+          ],
+          "seed": 94303,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9897735642662248,
+          "decisions": 202,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            20.729999542236328,
+            52.5
+          ],
+          "seed": 94303,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.5632632196912735,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            51.10000228881836,
+            19.220001220703125
+          ],
+          "seed": 94303,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        }
+      ],
+      "examples_per_second": 289.4789761675085,
+      "generation_seconds": 9.548189082997851,
+      "new_examples": 2764,
+      "replay_examples": 2764,
+      "snapshot_sha256": "62cc84f1965b4bea8b71169b27e31a3d52903f26ff4f74bd972725df0838a55c",
+      "train": {
+        "entropy": 1.7679526805877686,
+        "examples": 2764,
+        "kl_reference": 0.013382410630583763,
+        "policy_ce": 1.7649670839309692,
+        "value_mse": 0.4462169110774994
+      }
+    },
+    {
+      "cycle": 2,
+      "development": [
+        {
+          "expansions": 2848,
+          "mode": "guided",
+          "native_steps": 22784,
+          "percents": [
+            28.649999618530273,
+            21.369998931884766
+          ],
+          "seed": 94220,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9521586155169428
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            21.0,
+            60.959999084472656
+          ],
+          "seed": 94221,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.6635892782661709
+        },
+        {
+          "expansions": 1152,
+          "mode": "guided",
+          "native_steps": 9216,
+          "percents": [
+            0.0,
+            15.0
+          ],
+          "seed": 94222,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.935409070603099
+        },
+        {
+          "expansions": 3232,
+          "mode": "guided",
+          "native_steps": 25856,
+          "percents": [
+            44.15999984741211,
+            36.95000076293945
+          ],
+          "seed": 94223,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9729180085450185
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            38.099998474121094,
+            25.619998931884766
+          ],
+          "seed": 94224,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.24454261103650823
+        },
+        {
+          "expansions": 1456,
+          "mode": "guided",
+          "native_steps": 11648,
+          "percents": [
+            4.0,
+            15.0
+          ],
+          "seed": 94225,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9766831668903339
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            7.0,
+            23.279998779296875
+          ],
+          "seed": 94226,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.3145616359180564
+        },
+        {
+          "expansions": 2864,
+          "mode": "guided",
+          "native_steps": 22912,
+          "percents": [
+            19.099998474121094,
+            26.209999084472656
+          ],
+          "seed": 94227,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9728109408881203
+        }
+      ],
+      "development_seeds": [
+        94220,
+        94221,
+        94222,
+        94223,
+        94224,
+        94225,
+        94226,
+        94227
+      ],
+      "diagnostic_seeds": [
+        94310,
+        94311,
+        94312,
+        94313
+      ],
+      "evaluation": [
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.541587999262176,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            35.0,
+            65.31999969482422
+          ],
+          "seed": 94310,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.791262797506002,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            62.7400016784668,
+            9.0
+          ],
+          "seed": 94310,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.9795936340201472,
+          "decisions": 169,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            17.369998931884766,
+            3.0
+          ],
+          "seed": 94310,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9640275800758169,
+          "decisions": 83,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            0.0,
+            0.0
+          ],
+          "seed": 94310,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.13398936387134822,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            29.639999389648438,
+            36.37999725341797
+          ],
+          "seed": 94311,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.9833808079210715,
+          "decisions": 79,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            7.0,
+            26.549999237060547
+          ],
+          "seed": 94311,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.8326146064300055,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            9.0,
+            68.83000183105469
+          ],
+          "seed": 94311,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9434997209985754,
+          "decisions": 79,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            11.549999237060547,
+            0.0
+          ],
+          "seed": 94311,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.9640275800758169,
+          "decisions": 82,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            15.0,
+            15.0
+          ],
+          "seed": 94312,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.9789953322326811,
+          "decisions": 172,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            34.37999725341797,
+            20.739999771118164
+          ],
+          "seed": 94312,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.08280992050126793,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            35.79999923706055,
+            31.649999618530273
+          ],
+          "seed": 94312,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.9732261633370023,
+          "decisions": 142,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            14.499999046325684,
+            7.0
+          ],
+          "seed": 94312,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.9640275800758169,
+          "decisions": 91,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            3.0,
+            3.0
+          ],
+          "seed": 94313,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.1615715516706233,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            41.650001525878906,
+            49.79999923706055
+          ],
+          "seed": 94313,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9692645888694489,
+          "decisions": 88,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            15.0,
+            19.0
+          ],
+          "seed": 94313,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9165792333810701,
+          "decisions": 132,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            48.400001525878906,
+            26.760000228881836
+          ],
+          "seed": 94313,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        }
+      ],
+      "examples_per_second": 287.1202692491094,
+      "generation_seconds": 9.731113750021905,
+      "new_examples": 2794,
+      "replay_examples": 5558,
+      "snapshot_sha256": "f1627dac1f9c268235b7c8960192fdce5fb58cfc2274dfdd9f1b47c9288b163c",
+      "train": {
+        "entropy": 1.7327096462249756,
+        "examples": 5558,
+        "kl_reference": 0.0036188927479088306,
+        "policy_ce": 1.7271515130996704,
+        "value_mse": 0.37608128786087036
+      }
+    },
+    {
+      "cycle": 3,
+      "development": [
+        {
+          "expansions": 1152,
+          "mode": "guided",
+          "native_steps": 9216,
+          "percents": [
+            14.0,
+            14.680000305175781
+          ],
+          "seed": 94240,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9630540243732826
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            36.81999969482422,
+            22.56999969482422
+          ],
+          "seed": 94241,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.27752635029768385
+        },
+        {
+          "expansions": 2016,
+          "mode": "guided",
+          "native_steps": 16128,
+          "percents": [
+            23.220001220703125,
+            15.219999313354492
+          ],
+          "seed": 94242,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9507951395328467
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            38.55999755859375,
+            39.79999923706055
+          ],
+          "seed": 94243,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.024794950468546607
+        },
+        {
+          "expansions": 2256,
+          "mode": "guided",
+          "native_steps": 18048,
+          "percents": [
+            7.0,
+            0.0
+          ],
+          "seed": 94244,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9526788436890776
+        },
+        {
+          "expansions": 2512,
+          "mode": "guided",
+          "native_steps": 20096,
+          "percents": [
+            24.729999542236328,
+            23.220001220703125
+          ],
+          "seed": 94245,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9661002593750493
+        },
+        {
+          "expansions": 3408,
+          "mode": "guided",
+          "native_steps": 27264,
+          "percents": [
+            34.37999725341797,
+            31.729999542236328
+          ],
+          "seed": 94246,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9600853585583998
+        },
+        {
+          "expansions": 3600,
+          "mode": "guided",
+          "native_steps": 28800,
+          "percents": [
+            36.38999938964844,
+            52.95000076293945
+          ],
+          "seed": 94247,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.31959864248572234
+        }
+      ],
+      "development_seeds": [
+        94240,
+        94241,
+        94242,
+        94243,
+        94244,
+        94245,
+        94246,
+        94247
+      ],
+      "diagnostic_seeds": [
+        94320,
+        94321,
+        94322,
+        94323
+      ],
+      "evaluation": [
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.39152512367366676,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            41.40999984741211,
+            20.729999542236328
+          ],
+          "seed": 94320,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.98578680543126,
+          "decisions": 201,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            57.27999496459961,
+            33.790000915527344
+          ],
+          "seed": 94320,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.9884221174862589,
+          "decisions": 119,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            36.87000274658203,
+            8.220000267028809
+          ],
+          "seed": 94320,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9243917689728782,
+          "decisions": 192,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            38.279998779296875,
+            19.200000762939453
+          ],
+          "seed": 94320,
+          "stage": 31,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.019197584615128247,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            26.549999237060547,
+            25.590002059936523
+          ],
+          "seed": 94321,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.42861602427106,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            33.40999984741211,
+            10.5
+          ],
+          "seed": 94321,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.9729820518677749,
+          "decisions": 143,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            18.0,
+            10.729999542236328
+          ],
+          "seed": 94321,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.9728323885813589,
+          "decisions": 201,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            35.529998779296875,
+            42.65999984741211
+          ],
+          "seed": 94321,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.14536295539391833,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            32.650001525878906,
+            39.970001220703125
+          ],
+          "seed": 94322,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.3866030792743096,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            19.0,
+            39.38999938964844
+          ],
+          "seed": 94322,
+          "stage": 31,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.9603971023265727,
+          "decisions": 208,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            31.649999618530273,
+            34.099998474121094
+          ],
+          "seed": 94322,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.967752285546911,
+          "decisions": 99,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            19.0,
+            16.219999313354492
+          ],
+          "seed": 94322,
+          "stage": 31,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": 0.9915860878013867,
+          "decisions": 213,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            25.0,
+            61.67000198364258
+          ],
+          "seed": 94323,
+          "stage": 32,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 0,
+          "candidate_value": -0.9202719048107801,
+          "decisions": 175,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            9.0,
+            29.459999084472656
+          ],
+          "seed": 94323,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": -0.6569336511867506,
+          "decisions": 225,
+          "expansions": 0,
+          "mode": "initial_policy",
+          "native_steps": 0,
+          "percents": [
+            4.0,
+            43.37000274658203
+          ],
+          "seed": 94323,
+          "stage": 32,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game"
+        },
+        {
+          "candidate_side": 1,
+          "candidate_value": 0.9747656786413227,
+          "decisions": 149,
+          "expansions": 0,
+          "mode": "final_policy",
+          "native_steps": 0,
+          "percents": [
+            24.0,
+            15.0
+          ],
+          "seed": 94323,
+          "stage": 32,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock"
+        }
+      ],
+      "examples_per_second": 290.024024851231,
+      "generation_seconds": 9.54403691701009,
+      "new_examples": 2768,
+      "replay_examples": 8326,
+      "snapshot_sha256": "e227db0a956b860f9d8f184faf65bb1661f3a1b01759a381f9df09521437521c",
+      "train": {
+        "entropy": 1.702340006828308,
+        "examples": 8326,
+        "kl_reference": 0.0017146682366728783,
+        "policy_ce": 1.693508505821228,
+        "value_mse": 0.4394712746143341
+      }
+    }
+  ],
+  "final_evaluation": [
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9246242189827882,
+      "decisions": 104,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        19.0,
+        0.0
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9798425771176608,
+      "decisions": 165,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        29.68000030517578,
+        15.0
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9934201817677822,
+      "decisions": 209,
+      "expansions": 3344,
+      "mode": "uniform",
+      "native_steps": 26752,
+      "percents": [
+        15.0,
+        57.84000015258789
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9593113785865811,
+      "decisions": 202,
+      "expansions": 3232,
+      "mode": "guided",
+      "native_steps": 25856,
+      "percents": [
+        26.68000030517578,
+        29.820003509521484
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9562374581277391,
+      "decisions": 161,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        14.0,
+        9.0
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9526788436890776,
+      "decisions": 102,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        15.0,
+        8.0
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9608909391221765,
+      "decisions": 189,
+      "expansions": 3024,
+      "mode": "uniform",
+      "native_steps": 24192,
+      "percents": [
+        29.729999542236328,
+        27.600000381469727
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.8999962847372927,
+      "decisions": 152,
+      "expansions": 2432,
+      "mode": "guided",
+      "native_steps": 19456,
+      "percents": [
+        39.3900032043457,
+        13.0
+      ],
+      "seed": 94400,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9614997536180817,
+      "decisions": 188,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        4.0,
+        5.730000019073486
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.3649632401144795,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        31.0,
+        50.12999725341797
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9664714921219498,
+      "decisions": 202,
+      "expansions": 3232,
+      "mode": "uniform",
+      "native_steps": 25856,
+      "percents": [
+        20.389999389648438,
+        22.18000030517578
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9238076104649326,
+      "decisions": 188,
+      "expansions": 3008,
+      "mode": "guided",
+      "native_steps": 24064,
+      "percents": [
+        15.0,
+        34.279998779296875
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9640275800758169,
+      "decisions": 142,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        20.729999542236328,
+        20.729999542236328
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.15903842071794816,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        17.619998931884766,
+        25.639999389648438
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.3994547828321677,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "uniform",
+      "native_steps": 28800,
+      "percents": [
+        35.04999923706055,
+        56.20000076293945
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9680303033155948,
+      "decisions": 45,
+      "expansions": 720,
+      "mode": "guided",
+      "native_steps": 5760,
+      "percents": [
+        3.0,
+        0.0
+      ],
+      "seed": 94401,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9595340058084292,
+      "decisions": 59,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        3.0,
+        0.0
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9579173059590634,
+      "decisions": 134,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        8.0,
+        12.0
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9729820518677749,
+      "decisions": 191,
+      "expansions": 3056,
+      "mode": "uniform",
+      "native_steps": 24448,
+      "percents": [
+        20.729999542236328,
+        28.0
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9707070274124869,
+      "decisions": 144,
+      "expansions": 2304,
+      "mode": "guided",
+      "native_steps": 18432,
+      "percents": [
+        3.0,
+        8.220000267028809
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9557727687605915,
+      "decisions": 214,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        30.0,
+        24.729999542236328
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9640275800758169,
+      "decisions": 79,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9726926818052982,
+      "decisions": 144,
+      "expansions": 2304,
+      "mode": "uniform",
+      "native_steps": 18432,
+      "percents": [
+        7.0,
+        0.0
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.970475221762036,
+      "decisions": 200,
+      "expansions": 3200,
+      "mode": "guided",
+      "native_steps": 25600,
+      "percents": [
+        38.94000244140625,
+        33.91999816894531
+      ],
+      "seed": 94402,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9544921130743921,
+      "decisions": 99,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        25.0,
+        19.0
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.7104045028533521,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        63.400001525878906,
+        19.0
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9640275800758169,
+      "decisions": 97,
+      "expansions": 1552,
+      "mode": "uniform",
+      "native_steps": 12416,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.10817503154198269,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "guided",
+      "native_steps": 28800,
+      "percents": [
+        37.279998779296875,
+        31.850000381469727
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9557727687605915,
+      "decisions": 99,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        12.729999542236328,
+        18.0
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9864268609240866,
+      "decisions": 85,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        7.0,
+        31.649999618530273
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9760952278134112,
+      "decisions": 82,
+      "expansions": 1312,
+      "mode": "uniform",
+      "native_steps": 10496,
+      "percents": [
+        17.369998931884766,
+        7.0
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9322882156212895,
+      "decisions": 178,
+      "expansions": 2848,
+      "mode": "guided",
+      "native_steps": 22784,
+      "percents": [
+        38.220001220703125,
+        22.0
+      ],
+      "seed": 94403,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.966140229830079,
+      "decisions": 154,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        23.220001220703125,
+        21.68000030517578
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9640275800758169,
+      "decisions": 73,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9595340058084292,
+      "decisions": 178,
+      "expansions": 2848,
+      "mode": "uniform",
+      "native_steps": 22784,
+      "percents": [
+        0.0,
+        3.0
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9798465669093317,
+      "decisions": 183,
+      "expansions": 2928,
+      "mode": "guided",
+      "native_steps": 23424,
+      "percents": [
+        25.184999465942383,
+        10.5
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.6658219668937041,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        19.219999313354492,
+        59.380001068115234
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.3510142268534431,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        38.650001525878906,
+        20.31999969482422
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9495120652844602,
+      "decisions": 177,
+      "expansions": 2832,
+      "mode": "uniform",
+      "native_steps": 22656,
+      "percents": [
+        23.65999984741211,
+        15.0
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9490970140721977,
+      "decisions": 131,
+      "expansions": 2096,
+      "mode": "guided",
+      "native_steps": 16768,
+      "percents": [
+        36.87000274658203,
+        28.0
+      ],
+      "seed": 94404,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9884221161689456,
+      "decisions": 65,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        28.649999618530273,
+        0.0
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9595340058084292,
+      "decisions": 81,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        18.0,
+        15.0
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.39237148718182574,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "uniform",
+      "native_steps": 28800,
+      "percents": [
+        13.369998931884766,
+        34.099998474121094
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9899949756170735,
+      "decisions": 114,
+      "expansions": 1824,
+      "mode": "guided",
+      "native_steps": 14592,
+      "percents": [
+        42.31999969482422,
+        10.0
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9595340058084292,
+      "decisions": 103,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        22.0,
+        25.0
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9256331582528285,
+      "decisions": 112,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        43.650001525878906,
+        25.0
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.032588477588221136,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "uniform",
+      "native_steps": 28800,
+      "percents": [
+        35.220001220703125,
+        33.59000015258789
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9847277566421221,
+      "decisions": 149,
+      "expansions": 2384,
+      "mode": "guided",
+      "native_steps": 19072,
+      "percents": [
+        15.0,
+        36.68000030517578
+      ],
+      "seed": 94405,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9640275800758169,
+      "decisions": 109,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9526788436890776,
+      "decisions": 142,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        7.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9640275800758169,
+      "decisions": 181,
+      "expansions": 2896,
+      "mode": "uniform",
+      "native_steps": 23168,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9544921130743921,
+      "decisions": 82,
+      "expansions": 1312,
+      "mode": "guided",
+      "native_steps": 10496,
+      "percents": [
+        9.0,
+        15.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9640275800758169,
+      "decisions": 141,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9174383459028055,
+      "decisions": 169,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        25.369998931884766,
+        4.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9488384233759847,
+      "decisions": 179,
+      "expansions": 2864,
+      "mode": "uniform",
+      "native_steps": 22912,
+      "percents": [
+        9.0,
+        0.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9640275800758169,
+      "decisions": 60,
+      "expansions": 960,
+      "mode": "guided",
+      "native_steps": 7680,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94406,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9680303033155948,
+      "decisions": 48,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        6.0,
+        9.0
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9689604868431823,
+      "decisions": 180,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        40.650001525878906,
+        44.400001525878906
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.14751578853773925,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "uniform",
+      "native_steps": 28800,
+      "percents": [
+        25.889999389648438,
+        18.459999084472656
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9466400723225149,
+      "decisions": 175,
+      "expansions": 2800,
+      "mode": "guided",
+      "native_steps": 22400,
+      "percents": [
+        27.0,
+        37.07999801635742
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9782251560944928,
+      "decisions": 71,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        12.729999542236328
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9595340058084292,
+      "decisions": 58,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        3.0,
+        6.0
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.984020913202799,
+      "decisions": 153,
+      "expansions": 2448,
+      "mode": "uniform",
+      "native_steps": 19584,
+      "percents": [
+        16.599998474121094,
+        37.13999938964844
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.03658366459619235,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "guided",
+      "native_steps": 28800,
+      "percents": [
+        25.68000030517578,
+        23.850000381469727
+      ],
+      "seed": 94407,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.5562593013812009,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        7.0,
+        38.369998931884766
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9620695171170153,
+      "decisions": 182,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        31.649999618530273,
+        33.0
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9640275800758169,
+      "decisions": 124,
+      "expansions": 1984,
+      "mode": "uniform",
+      "native_steps": 15872,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.2550436287525664,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "guided",
+      "native_steps": 28800,
+      "percents": [
+        25.639999389648438,
+        12.600000381469727
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.935409070603099,
+      "decisions": 70,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        15.0,
+        0.0
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9640275800758169,
+      "decisions": 59,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9680303033155948,
+      "decisions": 59,
+      "expansions": 944,
+      "mode": "uniform",
+      "native_steps": 7552,
+      "percents": [
+        3.0,
+        0.0
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9526788436890776,
+      "decisions": 96,
+      "expansions": 1536,
+      "mode": "guided",
+      "native_steps": 12288,
+      "percents": [
+        15.0,
+        22.0
+      ],
+      "seed": 94408,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.6287825219741888,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        51.43000030517578,
+        14.460000038146973
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9805638087220205,
+      "decisions": 73,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        15.59999942779541,
+        0.0
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.3599252485527453,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "uniform",
+      "native_steps": 28800,
+      "percents": [
+        14.130000114440918,
+        32.970001220703125
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.2951515211611841,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "guided",
+      "native_steps": 28800,
+      "percents": [
+        44.650001525878906,
+        29.439998626708984
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9595340058084292,
+      "decisions": 35,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        0.0,
+        3.0
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.39135576492255175,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        27.719999313354492,
+        48.38999938964844
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9595340058084292,
+      "decisions": 35,
+      "expansions": 560,
+      "mode": "uniform",
+      "native_steps": 4480,
+      "percents": [
+        0.0,
+        3.0
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.8685633044993611,
+      "decisions": 199,
+      "expansions": 3184,
+      "mode": "guided",
+      "native_steps": 25472,
+      "percents": [
+        27.249998092651367,
+        60.8900032043457
+      ],
+      "seed": 94409,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.935409070603099,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        19.0,
+        34.0
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9796339932464206,
+      "decisions": 122,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        38.380001068115234,
+        52.80000305175781
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.9640275800758169,
+      "decisions": 48,
+      "expansions": 768,
+      "mode": "uniform",
+      "native_steps": 6144,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9099098029967815,
+      "decisions": 96,
+      "expansions": 1536,
+      "mode": "guided",
+      "native_steps": 12288,
+      "percents": [
+        12.0,
+        35.650001525878906
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.3765212028219613,
+      "decisions": 225,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        40.79999923706055,
+        21.0
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9466816026136918,
+      "decisions": 170,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        21.59000015258789,
+        31.649999618530273
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9640275800758169,
+      "decisions": 48,
+      "expansions": 768,
+      "mode": "uniform",
+      "native_steps": 6144,
+      "percents": [
+        0.0,
+        0.0
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9823271990787846,
+      "decisions": 71,
+      "expansions": 1136,
+      "mode": "guided",
+      "native_steps": 9088,
+      "percents": [
+        18.0,
+        0.0
+      ],
+      "seed": 94410,
+      "stage": 31,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.9311273347104825,
+      "decisions": 198,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        25.5,
+        42.160003662109375
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": -0.951272818623475,
+      "decisions": 191,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        37.650001525878906,
+        45.39999771118164
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.37943545022709313,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "uniform",
+      "native_steps": 28800,
+      "percents": [
+        16.760000228881836,
+        36.72999954223633
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 0,
+      "candidate_value": 0.47692785264929355,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "guided",
+      "native_steps": 28800,
+      "percents": [
+        10.5,
+        36.45000076293945
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9640275800758169,
+      "decisions": 110,
+      "expansions": 0,
+      "mode": "initial_policy",
+      "native_steps": 0,
+      "percents": [
+        15.0,
+        15.0
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": -0.9813557714387449,
+      "decisions": 125,
+      "expansions": 0,
+      "mode": "final_policy",
+      "native_steps": 0,
+      "percents": [
+        15.0,
+        31.649999618530273
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.9646579522825166,
+      "decisions": 134,
+      "expansions": 2144,
+      "mode": "uniform",
+      "native_steps": 17152,
+      "percents": [
+        24.729999542236328,
+        24.279998779296875
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock"
+    },
+    {
+      "candidate_side": 1,
+      "candidate_value": 0.2503630423832421,
+      "decisions": 225,
+      "expansions": 3600,
+      "mode": "guided",
+      "native_steps": 28800,
+      "percents": [
+        49.87000274658203,
+        37.07999801635742
+      ],
+      "seed": 94411,
+      "stage": 32,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game"
+    }
+  ],
+  "limits": [
+    "first-stock or 900-frame truncated episodes, not full-game AlphaZero",
+    "root-only PUCT with a common learned depth-1 rollout",
+    "uniform changes only the candidate root prior",
+    "no human or rival actions used as targets"
+  ],
+  "macros": [
+    "neutral",
+    "approach",
+    "jab",
+    "smash",
+    "laser",
+    "shield",
+    "retreat"
+  ],
+  "method": "depth-2 candidate-only root PUCT; frozen policy opponent",
+  "opponent": "frozen initial own network; policy-only in every arm",
+  "runtime": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "torch": "2.15.0",
+    "wall_seconds": 154.4202839169884
+  },
+  "schema": "fox_contact_expert_iteration_isolated.v1",
+  "seeds": {
+    "development_by_cycle": [
+      [
+        94200,
+        94201,
+        94202,
+        94203,
+        94204,
+        94205,
+        94206,
+        94207
+      ],
+      [
+        94220,
+        94221,
+        94222,
+        94223,
+        94224,
+        94225,
+        94226,
+        94227
+      ],
+      [
+        94240,
+        94241,
+        94242,
+        94243,
+        94244,
+        94245,
+        94246,
+        94247
+      ]
+    ],
+    "diagnostic_by_cycle": [
+      [
+        94300,
+        94301,
+        94302,
+        94303
+      ],
+      [
+        94310,
+        94311,
+        94312,
+        94313
+      ],
+      [
+        94320,
+        94321,
+        94322,
+        94323
+      ]
+    ],
+    "untouched_final": [
+      94400,
+      94401,
+      94402,
+      94403,
+      94404,
+      94405,
+      94406,
+      94407,
+      94408,
+      94409,
+      94410,
+      94411
+    ]
+  },
+  "snapshot_initial_sha256": "2bcbdde7e2e97f84324cf2ca4a43bfebc99a06aeab8a494c5603c2fd59ebdd8a"
+}

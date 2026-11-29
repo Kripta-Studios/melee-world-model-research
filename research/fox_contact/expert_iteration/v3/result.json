@@ -1,0 +1,706 @@
+{
+  "budget": {
+    "decision_frames": 12,
+    "depth": 2,
+    "native_steps_per_search": 192,
+    "sims": 8
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "development": [
+        {
+          "expansions": 248,
+          "native_steps": 5952,
+          "seed": 96100,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9444796475696279
+        },
+        {
+          "expansions": 480,
+          "native_steps": 11520,
+          "seed": 96101,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 176,
+          "native_steps": 4224,
+          "seed": 96102,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9526788436890776
+        },
+        {
+          "expansions": 480,
+          "native_steps": 11520,
+          "seed": 96103,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.7405065300287288
+        }
+      ],
+      "new_examples": 173,
+      "replay_examples": 173,
+      "snapshot_sha256": "683d05b82c033889c1b2f1e02f21f5ed21a49803fb305baf114a58f5069c35ae",
+      "target_quality": [
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              1,
+              2,
+              1,
+              1,
+              0,
+              0,
+              1,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 96200,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              2,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 3,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": -0.05,
+            "visits": [
+              1,
+              1,
+              0,
+              2,
+              0,
+              1,
+              1,
+              2
+            ]
+          },
+          "guided_minus_uniform": -0.05,
+          "seed": 96201,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              2,
+              1,
+              1,
+              1,
+              0,
+              1,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 7,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 96202,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 2,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              1,
+              1,
+              2,
+              1,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              1,
+              5,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 96203,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              4,
+              2,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "train": {
+        "entropy": 1.927739143371582,
+        "examples": 173,
+        "kl_reference": 0.12335117161273956,
+        "policy_ce": 1.9172083139419556,
+        "value_mse": 0.21915984153747559
+      }
+    },
+    {
+      "cycle": 2,
+      "development": [
+        {
+          "expansions": 480,
+          "native_steps": 11520,
+          "seed": 96120,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.21651806149302882
+        },
+        {
+          "expansions": 480,
+          "native_steps": 11520,
+          "seed": 96121,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.01999733375993093
+        },
+        {
+          "expansions": 288,
+          "native_steps": 6912,
+          "seed": 96122,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.970451936613454
+        },
+        {
+          "expansions": 480,
+          "native_steps": 11520,
+          "seed": 96123,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.5873429749097671
+        }
+      ],
+      "new_examples": 216,
+      "replay_examples": 389,
+      "snapshot_sha256": "c3d6bd10bfe2328c898a04107d8a379e479d70b335d3693dc9fed80488894584",
+      "target_quality": [
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 96210,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              3,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              1,
+              3,
+              0,
+              1,
+              0,
+              0,
+              1,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.08,
+          "seed": 96211,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 3,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": -0.08,
+            "visits": [
+              1,
+              1,
+              1,
+              2,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 96212,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              3,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": 0.0,
+            "visits": [
+              1,
+              3,
+              0,
+              0,
+              0,
+              0,
+              1,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.14,
+          "seed": 96213,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 3,
+            "backed_native_steps": 312,
+            "expansions": 8,
+            "native_steps": 192,
+            "value": -0.14,
+            "visits": [
+              1,
+              1,
+              1,
+              2,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ],
+      "train": {
+        "entropy": 1.8520959615707397,
+        "examples": 389,
+        "kl_reference": 0.030689643695950508,
+        "policy_ce": 1.8414260149002075,
+        "value_mse": 0.16596055030822754
+      }
+    }
+  ],
+  "feature_names": [
+    "me_x",
+    "me_y",
+    "opp_x",
+    "opp_y",
+    "dx",
+    "dy",
+    "me_vx",
+    "me_vy",
+    "opp_vx",
+    "opp_vy",
+    "me_facing_toward",
+    "opp_facing_toward",
+    "me_ground",
+    "opp_ground",
+    "me_offstage",
+    "opp_offstage",
+    "me_jumps",
+    "opp_jumps",
+    "me_action_id",
+    "opp_action_id",
+    "me_action_frame",
+    "stage_edge"
+  ],
+  "final_direct": [
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 96300,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.477700012168498
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 96300,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9766831668903339
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 96301,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.03997868031116357
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 96301,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.07625169226005467
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 96302,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.0
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 96302,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9246242189827882
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 96303,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.13909244787845804
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 96303,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.30588562158009436
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 96304,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9562374581277391
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 96304,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9562374581277391
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 96305,
+      "side": 1,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": -0.9491961408659388
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 96305,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.10995367953928488
+    }
+  ],
+  "initial_sha256": "faa1bb139336819e3dc42965524b6606d6c309e267df6d8d9e2bdd9a0f6e8eee",
+  "limits": [
+    "target quality is a common-root 120-frame backed return, not a game outcome",
+    "first-stock or 720-frame training/direct episodes",
+    "no teacher weights or actions"
+  ],
+  "macros": [
+    "NOOP",
+    "JUMP_PULSE",
+    "DRIFT_INWARD",
+    "UP_B",
+    "LEDGE_EXIT",
+    "SHINE",
+    "BAIR",
+    "FINISHER"
+  ],
+  "masked_macros": [
+    "LEDGE_EXIT"
+  ],
+  "method": "candidate-only depth-2 root PUCT; 10% uniform prior floor; public action/phase ABI",
+  "runtime": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "torch": "2.15.0",
+    "wall_seconds": 19.190494166017743
+  },
+  "schema": "fox_contact_expert_iteration_v3_pilot.v1",
+  "seeds": {
+    "development_by_cycle": [
+      [
+        96100,
+        96101,
+        96102,
+        96103
+      ],
+      [
+        96120,
+        96121,
+        96122,
+        96123
+      ]
+    ],
+    "final_direct": [
+      96300,
+      96301,
+      96302,
+      96303,
+      96304,
+      96305
+    ],
+    "quality_by_cycle": [
+      [
+        96200,
+        96201,
+        96202,
+        96203
+      ],
+      [
+        96210,
+        96211,
+        96212,
+        96213
+      ]
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "schema": "fox_contact_low_opening_support_audit.v1",
+  "scope": {
+    "target": "first own opening while opponent percent < 70",
+    "excluded": "offline_conversion high-percent gate and seeds 906000-907007",
+    "evidence_level": "manifest terminal outcomes only; no opening-level labels"
+  },
+  "archive_integrity": {
+    "games_checked": 64,
+    "errors": []
+  },
+  "summary": {
+    "games": 64,
+    "wins": 12,
+    "losses": 52,
+    "exact_matched_cells": 1
+  },
+  "by_opponent": [
+    {
+      "opponent": "cpu9",
+      "n": 44,
+      "wins": 11
+    },
+    {
+      "opponent": "faynt:10M-Arena",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "opponent": "faynt:10M-Base",
+      "n": 7,
+      "wins": 1
+    },
+    {
+      "opponent": "faynt_arena",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "opponent": "faynt_base",
+      "n": 10,
+      "wins": 0
+    }
+  ],
+  "by_stage": [
+    {
+      "stage": "BATTLEFIELD",
+      "n": 44,
+      "wins": 8
+    },
+    {
+      "stage": "FINAL_DESTINATION",
+      "n": 20,
+      "wins": 4
+    }
+  ],
+  "by_port": [
+    {
+      "port": 1,
+      "n": 32,
+      "wins": 7
+    },
+    {
+      "port": 2,
+      "n": 32,
+      "wins": 5
+    }
+  ],
+  "by_arm": [
+    {
+      "arm": "winner_student",
+      "n": 12,
+      "wins": 1
+    },
+    {
+      "arm": "duelist",
+      "n": 7,
+      "wins": 2
+    },
+    {
+      "arm": "duelist_v4",
+      "n": 7,
+      "wins": 5
+    },
+    {
+      "arm": "human_conditional",
+      "n": 4,
+      "wins": 0
+    },
+    {
+      "arm": "human_control",
+      "n": 4,
+      "wins": 1
+    },
+    {
+      "arm": "macro_curriculum_learned_ledge",
+      "n": 4,
+      "wins": 0
+    },
+    {
+      "arm": "duelist_v1",
+      "n": 3,
+      "wins": 0
+    },
+    {
+      "arm": "predicate_student",
+      "n": 3,
+      "wins": 2
+    },
+    {
+      "arm": "arena_exchange_v3",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "arm": "duelist_v4_off",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "arm": "duelist_v6",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "arm": "tactical",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "arm": "duelist_v2",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "duelist_v5",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "human",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "macro_curriculum_contested_ledge",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "macro_curriculum_control",
+      "n": 1,
+      "wins": 1
+    },
+    {
+      "arm": "macro_curriculum_learned",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "selector",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "selector_v4",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "selector_v4_prior",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "selector_v5",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "selector_v5_prior",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "arm": "student",
+      "n": 1,
+      "wins": 0
+    }
+  ],
+  "exact_cells_with_both_outcomes": [
+    {
+      "arm": "duelist",
+      "opponent": "cpu9",
+      "stage": "BATTLEFIELD",
+      "port": 2,
+      "wins": 1,
+      "losses": 1
+    }
+  ],
+  "decision": "INSUFFICIENT_FOR_DISTILLATION",
+  "reason": "Terminal outcomes do not identify whether the first low-percent opening converted, and wins are strongly concentrated by opponent and arm. A paired collector must log the selected own macro and opening/stock boundary before fitting a sequence policy."
+}

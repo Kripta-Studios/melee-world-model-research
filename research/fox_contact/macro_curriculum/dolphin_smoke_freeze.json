@@ -1,0 +1,21 @@
+{
+  "schema": "fox_contact_macro_curriculum_dolphin_smoke_freeze.v1",
+  "scope": "paired Base-only Dolphin A/B; Arena forbidden",
+  "candidate": "MacroCurriculumAgent",
+  "opponent": "faynt:10M-Base",
+  "stage": "BATTLEFIELD",
+  "candidate_port": 1,
+  "candidate_seed": 895500,
+  "opponent_seed": 895501,
+  "execution_order": ["learned", "control"],
+  "slippi_ports": {"learned": 52639, "control": 52640},
+  "cores": [20, 21, 22, 23],
+  "artifacts": {
+    "adapter": {"path": "research/fox_contact/macro_curriculum/arena_adapter.py", "sha256": "ee6ec93c56066384dae4a6a9e6fc090015e1842da61cad1e6458b74468c105d7"},
+    "model": {"path": "research/fox_contact/macro_curriculum/champion.npz", "sha256": "345060f1e095e746e4756f17e6874e9b514c56f285e6abb5eded38d7345ca956"},
+    "result": {"path": "research/fox_contact/macro_curriculum/result.json", "sha256": "1b738ba76b022a0af72ce7f8c092d2ea320139f117d24d13d07437d6951d8998"},
+    "verifier": {"path": "research/fox_contact/macro_curriculum/verify.py", "sha256": "96b3d936b86c16f64b4542ce363cffee403754e6f7f569a36c4c39c034482a3e"},
+    "frozen_duelist": {"path": "research/fox_contact/duelist/policy.py", "sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9"}
+  },
+  "launch_gate": "AUTHORIZED by arena after <=3 active sessions and free cores"
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "fox_contact_macro_curriculum_manifest.v1",
+  "frozen_duelist": {
+    "path": "research/fox_contact/duelist/policy.py",
+    "sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9"
+  },
+  "files": {
+    "arena_adapter.py": {
+      "sha256": "ee6ec93c56066384dae4a6a9e6fc090015e1842da61cad1e6458b74468c105d7",
+      "bytes": 1006
+    },
+    "champion_round1.npz": {
+      "sha256": "904480c67fd5ca4dcc0dd4179d5f204440ac2393569127f5152f52c039777467",
+      "bytes": 1474
+    },
+    "champion.npz": {
+      "sha256": "345060f1e095e746e4756f17e6874e9b514c56f285e6abb5eded38d7345ca956",
+      "bytes": 1474
+    },
+    "continue_arena.py": {
+      "sha256": "7d45dc5ae78e7ef058d5c481e3adae3f9ed7dca4010ce96c1b6d0eb1585ddba6",
+      "bytes": 2744
+    },
+    "policy.py": {
+      "sha256": "acd703d10e3a6e68004ddf7df94a0115b75a8479818ec494ff03dc8643da6b86",
+      "bytes": 2751
+    },
+    "README.md": {
+      "sha256": "e812ecf416505d4ace49866cd3d4cca46abca48150969f7907bc3a6dd4c4567e",
+      "bytes": 2298
+    },
+    "result_round1.json": {
+      "sha256": "6c768c35a91874569016312ce069a13ed1520e9ac6209cc7d5e15746ab2387a5",
+      "bytes": 113006
+    },
+    "result.json": {
+      "sha256": "1b738ba76b022a0af72ce7f8c092d2ea320139f117d24d13d07437d6951d8998",
+      "bytes": 159658
+    },
+    "test_policy.py": {
+      "sha256": "7b87e9dae5c73d396a027c03a18226f605d34ad4e4c637f65b1e5dffc58d8b86",
+      "bytes": 398
+    },
+    "train.py": {
+      "sha256": "40dc99d3e25a0db0836963c810cda98a5d102254ee8412a872c7bb137cba3172",
+      "bytes": 8853
+    },
+    "verify.py": {
+      "sha256": "96b3d936b86c16f64b4542ce363cffee403754e6f7f569a36c4c39c034482a3e",
+      "bytes": 2129
+    }
+  },
+  "gates": {
+    "faynt_base": "PASS",
+    "faynt_arena": "FAIL",
+    "dolphin_scope": "Base-only development comparison; see dolphin_smoke_freeze.json"
+  }
+}

@@ -1,0 +1,4462 @@
+{
+  "config": {
+    "dev_roots": 4,
+    "dev_seeds": {
+      "10M-Arena": [
+        882000,
+        882001,
+        882002,
+        882003
+      ],
+      "10M-Base": [
+        881000,
+        881001,
+        881002,
+        881003
+      ]
+    },
+    "generations": 3,
+    "holdout_roots": 8,
+    "holdout_seeds": {
+      "10M-Arena": [
+        892000,
+        892001,
+        892002,
+        892003,
+        892004,
+        892005,
+        892006,
+        892007
+      ],
+      "10M-Base": [
+        891000,
+        891001,
+        891002,
+        891003,
+        891004,
+        891005,
+        891006,
+        891007
+      ]
+    },
+    "population": 8,
+    "seed": 880100,
+    "selection": "lexicographic wins, stocks taken, damage dealt - .25 damage taken"
+  },
+  "holdouts": {
+    "10M-Arena": {
+      "games": [
+        {
+          "candidate": 0,
+          "frames": 3017,
+          "port": 1,
+          "root": 6,
+          "score": 0.0,
+          "seed": 892006,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 3863,
+          "port": 2,
+          "root": 5,
+          "score": 0.0,
+          "seed": 892005,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 4246,
+          "port": 2,
+          "root": 1,
+          "score": 0.0,
+          "seed": 892001,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 4333,
+          "port": 1,
+          "root": 4,
+          "score": 0.0,
+          "seed": 892004,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 4342,
+          "port": 2,
+          "root": 5,
+          "score": 0.0,
+          "seed": 892005,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 4536,
+          "port": 2,
+          "root": 1,
+          "score": 0.0,
+          "seed": 892001,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 4566,
+          "port": 2,
+          "root": 7,
+          "score": 0.0,
+          "seed": 892007,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 4795,
+          "port": 1,
+          "root": 6,
+          "score": 0.0,
+          "seed": 892006,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 4811,
+          "port": 1,
+          "root": 2,
+          "score": 0.0,
+          "seed": 892002,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 4837,
+          "port": 1,
+          "root": 4,
+          "score": 0.0,
+          "seed": 892004,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 4919,
+          "port": 1,
+          "root": 0,
+          "score": 0.0,
+          "seed": 892000,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 5018,
+          "port": 2,
+          "root": 3,
+          "score": 0.0,
+          "seed": 892003,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 5162,
+          "port": 2,
+          "root": 3,
+          "score": 0.0,
+          "seed": 892003,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 5797,
+          "port": 1,
+          "root": 0,
+          "score": 0.0,
+          "seed": 892000,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 6323,
+          "port": 2,
+          "root": 7,
+          "score": 0.0,
+          "seed": 892007,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 7384,
+          "port": 1,
+          "root": 2,
+          "score": 0.0,
+          "seed": 892002,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        }
+      ],
+      "opponent": "10M-Arena",
+      "roots": [
+        {
+          "port": 1,
+          "seed": 892000,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 892001,
+          "stage": "FINAL_DESTINATION"
+        },
+        {
+          "port": 1,
+          "seed": 892002,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 892003,
+          "stage": "FINAL_DESTINATION"
+        },
+        {
+          "port": 1,
+          "seed": 892004,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 892005,
+          "stage": "FINAL_DESTINATION"
+        },
+        {
+          "port": 1,
+          "seed": 892006,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 892007,
+          "stage": "FINAL_DESTINATION"
+        }
+      ],
+      "simulated_frames": 77949,
+      "summary": [
+        {
+          "damage_dealt": 177.6100034713745,
+          "damage_taken": 2720.6500816345215,
+          "draws": 0,
+          "games": 8,
+          "losses": 8,
+          "selection_key": [
+            0,
+            1.0,
+            -502.55251693725586
+          ],
+          "stocks_lost": 32.0,
+          "stocks_taken": 1.0,
+          "timeouts": 0,
+          "wins": 0
+        },
+        {
+          "damage_dealt": 218.20999908447266,
+          "damage_taken": 2920.470016479492,
+          "draws": 0,
+          "games": 8,
+          "losses": 8,
+          "selection_key": [
+            0,
+            0.0,
+            -511.9075050354004
+          ],
+          "stocks_lost": 32.0,
+          "stocks_taken": 0.0,
+          "timeouts": 0,
+          "wins": 0
+        }
+      ]
+    },
+    "10M-Base": {
+      "games": [
+        {
+          "candidate": 0,
+          "frames": 5897,
+          "port": 1,
+          "root": 6,
+          "score": 0.0,
+          "seed": 891006,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -1,
+          "stocks_candidate": 0,
+          "stocks_opponent": 1,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 6905,
+          "port": 2,
+          "root": 7,
+          "score": 1.0,
+          "seed": 891007,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": 2,
+          "stocks_candidate": 2,
+          "stocks_opponent": 0,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 7347,
+          "port": 1,
+          "root": 2,
+          "score": 0.0,
+          "seed": 891002,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 7479,
+          "port": 1,
+          "root": 4,
+          "score": 0.0,
+          "seed": 891004,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 7561,
+          "port": 1,
+          "root": 4,
+          "score": 0.0,
+          "seed": 891004,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 7685,
+          "port": 1,
+          "root": 6,
+          "score": 0.0,
+          "seed": 891006,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 7876,
+          "port": 2,
+          "root": 1,
+          "score": 0.0,
+          "seed": 891001,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 7984,
+          "port": 1,
+          "root": 0,
+          "score": 0.0,
+          "seed": 891000,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -1,
+          "stocks_candidate": 0,
+          "stocks_opponent": 1,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 9378,
+          "port": 1,
+          "root": 2,
+          "score": 0.0,
+          "seed": 891002,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 10017,
+          "port": 2,
+          "root": 5,
+          "score": 0.0,
+          "seed": 891005,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 10461,
+          "port": 2,
+          "root": 7,
+          "score": 0.0,
+          "seed": 891007,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 11285,
+          "port": 1,
+          "root": 0,
+          "score": 0.0,
+          "seed": 891000,
+          "stage": "BATTLEFIELD",
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 11535,
+          "port": 2,
+          "root": 3,
+          "score": 0.0,
+          "seed": 891003,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 11697,
+          "port": 2,
+          "root": 5,
+          "score": 0.0,
+          "seed": 891005,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        {
+          "candidate": 0,
+          "frames": 12302,
+          "port": 2,
+          "root": 1,
+          "score": 0.0,
+          "seed": 891001,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        {
+          "candidate": 1,
+          "frames": 15171,
+          "port": 2,
+          "root": 3,
+          "score": 0.0,
+          "seed": 891003,
+          "stage": "FINAL_DESTINATION",
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        }
+      ],
+      "opponent": "10M-Base",
+      "roots": [
+        {
+          "port": 1,
+          "seed": 891000,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 891001,
+          "stage": "FINAL_DESTINATION"
+        },
+        {
+          "port": 1,
+          "seed": 891002,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 891003,
+          "stage": "FINAL_DESTINATION"
+        },
+        {
+          "port": 1,
+          "seed": 891004,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 891005,
+          "stage": "FINAL_DESTINATION"
+        },
+        {
+          "port": 1,
+          "seed": 891006,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "port": 2,
+          "seed": 891007,
+          "stage": "FINAL_DESTINATION"
+        }
+      ],
+      "simulated_frames": 150580,
+      "summary": [
+        {
+          "damage_dealt": 1112.159996509552,
+          "damage_taken": 2925.9317474365234,
+          "draws": 0,
+          "games": 8,
+          "losses": 7,
+          "selection_key": [
+            1,
+            16.0,
+            380.67705965042114
+          ],
+          "stocks_lost": 30.0,
+          "stocks_taken": 16.0,
+          "timeouts": 0,
+          "wins": 1
+        },
+        {
+          "damage_dealt": 1180.0899724960327,
+          "damage_taken": 2771.034893989563,
+          "draws": 0,
+          "games": 8,
+          "losses": 8,
+          "selection_key": [
+            0,
+            12.0,
+            487.33124899864197
+          ],
+          "stocks_lost": 32.0,
+          "stocks_taken": 12.0,
+          "timeouts": 0,
+          "wins": 0
+        }
+      ]
+    }
+  },
+  "incumbent_weights": [
+    [
+      2.7981328572410353,
+      0.3369435278969261,
+      0.32903606350840464,
+      -0.3037594584351355,
+      -0.15066889946730613,
+      0.0729709360058086,
+      0.16197477373532068,
+      -0.43239987665883706,
+      -0.2094801176879007,
+      -0.17799737204060373
+    ],
+    [
+      1.2297525614972067,
+      -0.343247495063616,
+      -0.635314959406079,
+      -0.27086450857092087,
+      -0.40838968790354835,
+      -0.1720463674715956,
+      -0.9121552292624117,
+      0.09903885958128777,
+      -0.07761402741743026,
+      0.20067309997368704
+    ],
+    [
+      -0.8038808735123047,
+      -0.0765604118203331,
+      0.3053528320809382,
+      0.41041902360317317,
+      0.5130086979735821,
+      0.15471257789481385,
+      0.06146522799960496,
+      0.6621099604525518,
+      0.0905933586530099,
+      -0.7076522345554075
+    ],
+    [
+      -0.11165189645387114,
+      -0.05625930576669027,
+      6.379458657154553,
+      -0.2027980915294362,
+      -0.16236295445904586,
+      12.319349783061973,
+      -0.3081468911681603,
+      0.07106063255672025,
+      0.7759102435777387,
+      -0.416071815771553
+    ],
+    [
+      -0.21962781448070162,
+      0.19028377261068602,
+      -0.3355150286537386,
+      -0.9309057816867494,
+      0.21464601294492977,
+      0.4454595086756418,
+      11.78388458814486,
+      -0.36083777911620313,
+      0.2205806938746129,
+      0.2387137339294858
+    ],
+    [
+      -0.145063777420541,
+      0.21433843441271444,
+      0.10841595158026099,
+      -0.3651005579613977,
+      0.0010237947790238458,
+      0.17459358966533522,
+      -0.14356741096904937,
+      0.32823447248562954,
+      0.03121818876311568,
+      -0.007924606859349021
+    ],
+    [
+      0.15959853942232424,
+      -0.6871226793610222,
+      -0.11307298362051417,
+      0.6000541935569074,
+      0.025477622409918896,
+      -0.024531297227227668,
+      0.04216469234173729,
+      0.3744935136444277,
+      -0.2255675323580053,
+      -0.5840752892697757
+    ],
+    [
+      -1.0297714401940123,
+      0.38017156656706347,
+      -0.27104460448973705,
+      -0.5990373805097804,
+      0.2609572154941326,
+      0.5393758927189277,
+      0.6634899301187352,
+      -0.19317904829184435,
+      -0.023989862591419865,
+      0.45407240828297857
+    ]
+  ],
+  "schema": "fox_contact_macro_curriculum.v1",
+  "trace": [
+    {
+      "accepted": true,
+      "best": 2,
+      "evaluation": {
+        "games": [
+          {
+            "candidate": 2,
+            "frames": 4597,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 5020,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 5395,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 5750,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 5909,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 6026,
+            "port": 1,
+            "root": 2,
+            "score": 1.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": 1,
+            "stocks_candidate": 1,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 6871,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 7716,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 8067,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 8125,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 8315,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 8695,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 8795,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 9285,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 9368,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 9399,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 9687,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 10431,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 10510,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 11409,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 11753,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 12542,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 13109,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 13208,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 13392,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 13459,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 13612,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 14635,
+            "port": 2,
+            "root": 3,
+            "score": 1.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": 2,
+            "stocks_candidate": 2,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 14897,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 16067,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 16699,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 17315,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          }
+        ],
+        "opponent": "10M-Base",
+        "roots": [
+          {
+            "port": 1,
+            "seed": 881000,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION"
+          },
+          {
+            "port": 1,
+            "seed": 881002,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION"
+          }
+        ],
+        "simulated_frames": 330058,
+        "summary": [
+          {
+            "damage_dealt": 729.8599948883057,
+            "damage_taken": 1534.8534145355225,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              7.0,
+              346.14664125442505
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 7.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 615.0300006866455,
+            "damage_taken": 1409.6199884414673,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              5.0,
+              262.6250035762787
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 5.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 693.6600008010864,
+            "damage_taken": 1310.7349853515625,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              11.0,
+              365.9762544631958
+            ],
+            "stocks_lost": 14.0,
+            "stocks_taken": 11.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 644.6200184822083,
+            "damage_taken": 1374.9250297546387,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              6.0,
+              300.8887610435486
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 6.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 612.4700078964233,
+            "damage_taken": 1490.1699600219727,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              9.0,
+              239.92751789093018
+            ],
+            "stocks_lost": 15.0,
+            "stocks_taken": 9.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 517.8299989700317,
+            "damage_taken": 1229.9206767082214,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              5.0,
+              210.34982979297638
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 5.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 682.6100006103516,
+            "damage_taken": 1410.5499897003174,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              8.0,
+              329.9725031852722
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 8.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 128.67999267578125,
+            "damage_taken": 1921.1892929077148,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              6.0,
+              -351.61733055114746
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 6.0,
+            "timeouts": 0,
+            "wins": 0
+          }
+        ]
+      },
+      "generation": 0,
+      "keys": [
+        [
+          0,
+          7.0,
+          346.14664125442505
+        ],
+        [
+          0,
+          5.0,
+          262.6250035762787
+        ],
+        [
+          1,
+          11.0,
+          365.9762544631958
+        ],
+        [
+          0,
+          6.0,
+          300.8887610435486
+        ],
+        [
+          1,
+          9.0,
+          239.92751789093018
+        ],
+        [
+          0,
+          5.0,
+          210.34982979297638
+        ],
+        [
+          0,
+          8.0,
+          329.9725031852722
+        ],
+        [
+          0,
+          6.0,
+          -351.61733055114746
+        ]
+      ],
+      "phase": "10M-Base"
+    },
+    {
+      "accepted": true,
+      "best": 6,
+      "evaluation": {
+        "games": [
+          {
+            "candidate": 7,
+            "frames": 4833,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 5299,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 5425,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 5822,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 6659,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 6844,
+            "port": 1,
+            "root": 2,
+            "score": 1.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": 2,
+            "stocks_candidate": 2,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 7141,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 7867,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 8145,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 8316,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 8576,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 8628,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 8664,
+            "port": 1,
+            "root": 0,
+            "score": 1.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": 2,
+            "stocks_candidate": 2,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 8886,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 8962,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 9191,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 9524,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 10417,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 10616,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 10916,
+            "port": 1,
+            "root": 2,
+            "score": 1.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": 2,
+            "stocks_candidate": 2,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 11560,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 11597,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 11921,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 12057,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 12074,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 12165,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 12634,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 13500,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 14006,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 14628,
+            "port": 2,
+            "root": 3,
+            "score": 1.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": 1,
+            "stocks_candidate": 1,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 15632,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 19138,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          }
+        ],
+        "opponent": "10M-Base",
+        "roots": [
+          {
+            "port": 1,
+            "seed": 881000,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION"
+          },
+          {
+            "port": 1,
+            "seed": 881002,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION"
+          }
+        ],
+        "simulated_frames": 321643,
+        "summary": [
+          {
+            "damage_dealt": 706.3099975585938,
+            "damage_taken": 1620.2399997711182,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              8.0,
+              301.2499976158142
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 8.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 702.6199913024902,
+            "damage_taken": 1761.910011291504,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              7.0,
+              262.14248847961426
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 7.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 549.0300006866455,
+            "damage_taken": 1567.210105895996,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              8.0,
+              157.22747421264648
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 8.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 537.9500136375427,
+            "damage_taken": 1695.0399980545044,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              9.0,
+              114.19001412391663
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 9.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 500.0699825286865,
+            "damage_taken": 1274.8302688598633,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              9.0,
+              181.3624153137207
+            ],
+            "stocks_lost": 14.0,
+            "stocks_taken": 9.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 653.149998664856,
+            "damage_taken": 1513.3558082580566,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              9.0,
+              274.8110466003418
+            ],
+            "stocks_lost": 14.0,
+            "stocks_taken": 9.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 513.3899998664856,
+            "damage_taken": 1345.8514575958252,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              10.0,
+              176.9271354675293
+            ],
+            "stocks_lost": 14.0,
+            "stocks_taken": 10.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 573.5699925422668,
+            "damage_taken": 1248.0900106430054,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              8.0,
+              261.5474898815155
+            ],
+            "stocks_lost": 15.0,
+            "stocks_taken": 8.0,
+            "timeouts": 0,
+            "wins": 1
+          }
+        ]
+      },
+      "generation": 1,
+      "keys": [
+        [
+          0,
+          8.0,
+          301.2499976158142
+        ],
+        [
+          0,
+          7.0,
+          262.14248847961426
+        ],
+        [
+          0,
+          8.0,
+          157.22747421264648
+        ],
+        [
+          0,
+          9.0,
+          114.19001412391663
+        ],
+        [
+          1,
+          9.0,
+          181.3624153137207
+        ],
+        [
+          1,
+          9.0,
+          274.8110466003418
+        ],
+        [
+          1,
+          10.0,
+          176.9271354675293
+        ],
+        [
+          1,
+          8.0,
+          261.5474898815155
+        ]
+      ],
+      "phase": "10M-Base"
+    },
+    {
+      "accepted": true,
+      "best": 2,
+      "evaluation": {
+        "games": [
+          {
+            "candidate": 0,
+            "frames": 4554,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 5401,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 5706,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 5908,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 6727,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 7146,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 7324,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 7654,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 7894,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 8182,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 8528,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 8824,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 8998,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 9170,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 9176,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 10095,
+            "port": 1,
+            "root": 2,
+            "score": 1.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": 2,
+            "stocks_candidate": 2,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 10131,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 10231,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 11334,
+            "port": 2,
+            "root": 3,
+            "score": 1.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": 1,
+            "stocks_candidate": 1,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 11364,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 11528,
+            "port": 2,
+            "root": 3,
+            "score": 1.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": 2,
+            "stocks_candidate": 2,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 11546,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 12010,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 12452,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 881000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 13519,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 13539,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 13843,
+            "port": 2,
+            "root": 3,
+            "score": 1.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": 1,
+            "stocks_candidate": 1,
+            "stocks_opponent": 0,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 14125,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 14493,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 16064,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 881002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -2,
+            "stocks_candidate": 0,
+            "stocks_opponent": 2,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 16794,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -1,
+            "stocks_candidate": 0,
+            "stocks_opponent": 1,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 17076,
+            "port": 2,
+            "root": 3,
+            "score": 1.0,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": 1,
+            "stocks_candidate": 1,
+            "stocks_opponent": 0,
+            "timeout": false
+          }
+        ],
+        "opponent": "10M-Base",
+        "roots": [
+          {
+            "port": 1,
+            "seed": 881000,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 881001,
+            "stage": "FINAL_DESTINATION"
+          },
+          {
+            "port": 1,
+            "seed": 881002,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 881003,
+            "stage": "FINAL_DESTINATION"
+          }
+        ],
+        "simulated_frames": 331336,
+        "summary": [
+          {
+            "damage_dealt": 573.2300062179565,
+            "damage_taken": 1299.7700080871582,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              10.0,
+              248.287504196167
+            ],
+            "stocks_lost": 15.0,
+            "stocks_taken": 10.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 634.0399990081787,
+            "damage_taken": 1566.5340976715088,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              8.0,
+              242.4064745903015
+            ],
+            "stocks_lost": 15.0,
+            "stocks_taken": 8.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 679.2399778366089,
+            "damage_taken": 1338.0355939865112,
+            "draws": 0,
+            "games": 4,
+            "losses": 2,
+            "selection_key": [
+              2,
+              10.0,
+              344.7310793399811
+            ],
+            "stocks_lost": 12.0,
+            "stocks_taken": 10.0,
+            "timeouts": 0,
+            "wins": 2
+          },
+          {
+            "damage_dealt": 705.2999801635742,
+            "damage_taken": 1365.8863124847412,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              6.0,
+              363.8284020423889
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 6.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 647.7299861907959,
+            "damage_taken": 1782.7153997421265,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              8.0,
+              202.05113625526428
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 8.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 597.5499954223633,
+            "damage_taken": 1254.0099983215332,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              5.0,
+              284.04749584198
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 5.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 271.55999755859375,
+            "damage_taken": 1372.1850008964539,
+            "draws": 0,
+            "games": 4,
+            "losses": 3,
+            "selection_key": [
+              1,
+              7.0,
+              -71.48625266551971
+            ],
+            "stocks_lost": 15.0,
+            "stocks_taken": 7.0,
+            "timeouts": 0,
+            "wins": 1
+          },
+          {
+            "damage_dealt": 757.1900100708008,
+            "damage_taken": 1391.1724705696106,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              9.0,
+              409.39689242839813
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 9.0,
+            "timeouts": 0,
+            "wins": 0
+          }
+        ]
+      },
+      "generation": 2,
+      "keys": [
+        [
+          1,
+          10.0,
+          248.287504196167
+        ],
+        [
+          1,
+          8.0,
+          242.4064745903015
+        ],
+        [
+          2,
+          10.0,
+          344.7310793399811
+        ],
+        [
+          0,
+          6.0,
+          363.8284020423889
+        ],
+        [
+          0,
+          8.0,
+          202.05113625526428
+        ],
+        [
+          0,
+          5.0,
+          284.04749584198
+        ],
+        [
+          1,
+          7.0,
+          -71.48625266551971
+        ],
+        [
+          0,
+          9.0,
+          409.39689242839813
+        ]
+      ],
+      "phase": "10M-Base"
+    },
+    {
+      "accepted": false,
+      "best": 0,
+      "evaluation": {
+        "games": [
+          {
+            "candidate": 2,
+            "frames": 2428,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 2578,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 2853,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 3034,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 3167,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 3185,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 3522,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 3532,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 3683,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 3707,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 3820,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 4073,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 4077,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 4314,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 4323,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 4335,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 4365,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 4464,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 4562,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 4619,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 4772,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 4939,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 4990,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 5011,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 5036,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 5292,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 5371,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 5515,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 5721,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 5723,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 5992,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 8113,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          }
+        ],
+        "opponent": "10M-Arena",
+        "roots": [
+          {
+            "port": 1,
+            "seed": 882000,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION"
+          },
+          {
+            "port": 1,
+            "seed": 882002,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION"
+          }
+        ],
+        "simulated_frames": 141116,
+        "summary": [
+          {
+            "damage_dealt": 121.94000339508057,
+            "damage_taken": 1281.479989528656,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              1.0,
+              -198.42999398708344
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 1.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 145.27999877929688,
+            "damage_taken": 1448.3499927520752,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -216.80749940872192
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 96.26000022888184,
+            "damage_taken": 1338.1500234603882,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -238.2775056362152
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 34.37999725341797,
+            "damage_taken": 1312.1742210388184,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -293.6635580062866
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 87.3499984741211,
+            "damage_taken": 1476.360008239746,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -281.74000358581543
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 35.64999771118164,
+            "damage_taken": 1425.639967918396,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -320.75999426841736
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 104.18999576568604,
+            "damage_taken": 1275.2400217056274,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -214.62000966072083
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 108.62999725341797,
+            "damage_taken": 1371.725564956665,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -234.3013939857483
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          }
+        ]
+      },
+      "generation": 0,
+      "keys": [
+        [
+          0,
+          1.0,
+          -198.42999398708344
+        ],
+        [
+          0,
+          0.0,
+          -216.80749940872192
+        ],
+        [
+          0,
+          0.0,
+          -238.2775056362152
+        ],
+        [
+          0,
+          0.0,
+          -293.6635580062866
+        ],
+        [
+          0,
+          0.0,
+          -281.74000358581543
+        ],
+        [
+          0,
+          0.0,
+          -320.75999426841736
+        ],
+        [
+          0,
+          0.0,
+          -214.62000966072083
+        ],
+        [
+          0,
+          0.0,
+          -234.3013939857483
+        ]
+      ],
+      "phase": "10M-Arena"
+    },
+    {
+      "accepted": true,
+      "best": 2,
+      "evaluation": {
+        "games": [
+          {
+            "candidate": 7,
+            "frames": 2994,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 3059,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 3136,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 3139,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 3223,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 3299,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 3354,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 3377,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 3392,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 3459,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 3487,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 3536,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 3632,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 3648,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 3736,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 3758,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 3792,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 3832,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 3835,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 4025,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 4055,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 4142,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 4285,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 4555,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 4609,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 5135,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 5668,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 5685,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 5972,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 6067,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 6251,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 8919,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          }
+        ],
+        "opponent": "10M-Arena",
+        "roots": [
+          {
+            "port": 1,
+            "seed": 882000,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION"
+          },
+          {
+            "port": 1,
+            "seed": 882002,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION"
+          }
+        ],
+        "simulated_frames": 135056,
+        "summary": [
+          {
+            "damage_dealt": 147.25999355316162,
+            "damage_taken": 1384.0599784851074,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              1.0,
+              -198.75500106811523
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 1.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 47.84999752044678,
+            "damage_taken": 1068.6559963226318,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              1.0,
+              -219.31400156021118
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 1.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 101.34999561309814,
+            "damage_taken": 1129.5100135803223,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              1.0,
+              -181.02750778198242
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 1.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 72.57999801635742,
+            "damage_taken": 1415.7900199890137,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -281.367506980896
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 87.6299991607666,
+            "damage_taken": 1332.6499938964844,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -245.5324993133545
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 67.45999908447266,
+            "damage_taken": 1429.0099964141846,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              1.0,
+              -289.7925000190735
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 1.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 56.99999809265137,
+            "damage_taken": 1257.3970470428467,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -257.3492636680603
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 65.95999813079834,
+            "damage_taken": 1273.250012397766,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -252.3525049686432
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          }
+        ]
+      },
+      "generation": 1,
+      "keys": [
+        [
+          0,
+          1.0,
+          -198.75500106811523
+        ],
+        [
+          0,
+          1.0,
+          -219.31400156021118
+        ],
+        [
+          0,
+          1.0,
+          -181.02750778198242
+        ],
+        [
+          0,
+          0.0,
+          -281.367506980896
+        ],
+        [
+          0,
+          0.0,
+          -245.5324993133545
+        ],
+        [
+          0,
+          1.0,
+          -289.7925000190735
+        ],
+        [
+          0,
+          0.0,
+          -257.3492636680603
+        ],
+        [
+          0,
+          0.0,
+          -252.3525049686432
+        ]
+      ],
+      "phase": "10M-Arena"
+    },
+    {
+      "accepted": true,
+      "best": 2,
+      "evaluation": {
+        "games": [
+          {
+            "candidate": 2,
+            "frames": 3153,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 3233,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 3437,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 3460,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 3463,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 3475,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 3623,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 3796,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 3802,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 3824,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 3880,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 3898,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -3,
+            "stocks_candidate": 0,
+            "stocks_opponent": 3,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 3930,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 4047,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 1,
+            "frames": 4056,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 4138,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 4237,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 4258,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 4281,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 4584,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 4898,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 5082,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 0,
+            "frames": 5273,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 5292,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 5668,
+            "port": 1,
+            "root": 0,
+            "score": 0.0,
+            "seed": 882000,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 2,
+            "frames": 5670,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 3,
+            "frames": 5860,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 6,
+            "frames": 5917,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 7130,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 5,
+            "frames": 7132,
+            "port": 2,
+            "root": 3,
+            "score": 0.0,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 4,
+            "frames": 7236,
+            "port": 1,
+            "root": 2,
+            "score": 0.0,
+            "seed": 882002,
+            "stage": "BATTLEFIELD",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          },
+          {
+            "candidate": 7,
+            "frames": 13118,
+            "port": 2,
+            "root": 1,
+            "score": 0.0,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION",
+            "stock_margin": -4,
+            "stocks_candidate": 0,
+            "stocks_opponent": 4,
+            "timeout": false
+          }
+        ],
+        "opponent": "10M-Arena",
+        "roots": [
+          {
+            "port": 1,
+            "seed": 882000,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 882001,
+            "stage": "FINAL_DESTINATION"
+          },
+          {
+            "port": 1,
+            "seed": 882002,
+            "stage": "BATTLEFIELD"
+          },
+          {
+            "port": 2,
+            "seed": 882003,
+            "stage": "FINAL_DESTINATION"
+          }
+        ],
+        "simulated_frames": 154851,
+        "summary": [
+          {
+            "damage_dealt": 168.58000373840332,
+            "damage_taken": 1469.870029449463,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -198.8875036239624
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 110.11999702453613,
+            "damage_taken": 1208.1507587432861,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -191.9176926612854
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 74.91000032424927,
+            "damage_taken": 1324.460132598877,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              1.0,
+              -256.20503282546997
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 1.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 75.84999656677246,
+            "damage_taken": 1371.5623207092285,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -267.04058361053467
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 18.0,
+            "damage_taken": 1275.7999744415283,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              1.0,
+              -300.9499936103821
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 1.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 83.66999816894531,
+            "damage_taken": 1347.2284440994263,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -253.13711285591125
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 156.4400177001953,
+            "damage_taken": 1408.1699771881104,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -195.60247659683228
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          },
+          {
+            "damage_dealt": 67.89999771118164,
+            "damage_taken": 1519.819995880127,
+            "draws": 0,
+            "games": 4,
+            "losses": 4,
+            "selection_key": [
+              0,
+              0.0,
+              -312.0550012588501
+            ],
+            "stocks_lost": 16.0,
+            "stocks_taken": 0.0,
+            "timeouts": 0,
+            "wins": 0
+          }
+        ]
+      },
+      "generation": 2,
+      "keys": [
+        [
+          0,
+          0.0,
+          -198.8875036239624
+        ],
+        [
+          0,
+          0.0,
+          -191.9176926612854
+        ],
+        [
+          0,
+          1.0,
+          -256.20503282546997
+        ],
+        [
+          0,
+          0.0,
+          -267.04058361053467
+        ],
+        [
+          0,
+          1.0,
+          -300.9499936103821
+        ],
+        [
+          0,
+          0.0,
+          -253.13711285591125
+        ],
+        [
+          0,
+          0.0,
+          -195.60247659683228
+        ],
+        [
+          0,
+          0.0,
+          -312.0550012588501
+        ]
+      ],
+      "phase": "10M-Arena"
+    }
+  ],
+  "wall_seconds": 779.2951459884644
+}

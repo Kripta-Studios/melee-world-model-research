@@ -1,0 +1,363 @@
+[
+  {
+    "game": "duelist__reference02_v1_faynt_arena_bf_p1",
+    "won": false,
+    "openings": 0,
+    "followed_by_another_hit": 0,
+    "missed_normals": 3,
+    "punished_misses": 2,
+    "one_stock_each": null,
+    "deaths": [
+      {
+        "stock_before": 4,
+        "last_active_pct": 29.799999237060547,
+        "stock_lost_frame": 363,
+        "last_300_frames_state_changes": [
+          {
+            "frame": 63,
+            "action": 88,
+            "x": -79.2,
+            "y": 5.6,
+            "jumps": 1
+          },
+          {
+            "frame": 78,
+            "action": 38,
+            "x": -96.66,
+            "y": -33.68,
+            "jumps": 1
+          },
+          {
+            "frame": 81,
+            "action": 27,
+            "x": -97.86,
+            "y": -34.76,
+            "jumps": 0
+          },
+          {
+            "frame": 91,
+            "action": 354,
+            "x": -93.57,
+            "y": -6.83,
+            "jumps": 0
+          },
+          {
+            "frame": 133,
+            "action": 85,
+            "x": -80.08,
+            "y": -11.32,
+            "jumps": 0
+          },
+          {
+            "frame": 163,
+            "action": 29,
+            "x": -86.95,
+            "y": -39.43,
+            "jumps": 0
+          },
+          {
+            "frame": 165,
+            "action": 354,
+            "x": -86.81,
+            "y": -41.75,
+            "jumps": 0
+          },
+          {
+            "frame": 207,
+            "action": 356,
+            "x": -85.06,
+            "y": -43.46,
+            "jumps": 0
+          },
+          {
+            "frame": 213,
+            "action": 88,
+            "x": -76.85,
+            "y": -22.52,
+            "jumps": 0
+          },
+          {
+            "frame": 251,
+            "action": 38,
+            "x": -128.2,
+            "y": -88.85,
+            "jumps": 0
+          },
+          {
+            "frame": 253,
+            "action": 354,
+            "x": -129.63,
+            "y": -91.42,
+            "jumps": 0
+          },
+          {
+            "frame": 295,
+            "action": 356,
+            "x": -132.12,
+            "y": -93.28,
+            "jumps": 0
+          },
+          {
+            "frame": 325,
+            "action": 358,
+            "x": -86.03,
+            "y": -29.36,
+            "jumps": 0
+          },
+          {
+            "frame": 345,
+            "action": 35,
+            "x": -75.46,
+            "y": -58.57,
+            "jumps": 0
+          }
+        ]
+      },
+      {
+        "stock_before": 3,
+        "last_active_pct": 74.18999481201172,
+        "stock_lost_frame": 1259,
+        "last_300_frames_state_changes": [
+          {
+            "frame": 959,
+            "action": 90,
+            "x": -28.97,
+            "y": 30.22,
+            "jumps": 1
+          },
+          {
+            "frame": 1041,
+            "action": 88,
+            "x": -23.98,
+            "y": 53.57,
+            "jumps": 1
+          },
+          {
+            "frame": 1087,
+            "action": 38,
+            "x": -56.32,
+            "y": 28.02,
+            "jumps": 1
+          },
+          {
+            "frame": 1089,
+            "action": 199,
+            "x": -57.08,
+            "y": 27.2,
+            "jumps": 2
+          },
+          {
+            "frame": 1092,
+            "action": 29,
+            "x": -57.71,
+            "y": 27.2,
+            "jumps": 1
+          },
+          {
+            "frame": 1099,
+            "action": 86,
+            "x": -57.61,
+            "y": 20.76,
+            "jumps": 1
+          },
+          {
+            "frame": 1114,
+            "action": 88,
+            "x": -60.88,
+            "y": 32.89,
+            "jumps": 1
+          },
+          {
+            "frame": 1152,
+            "action": 38,
+            "x": -103.79,
+            "y": 12.28,
+            "jumps": 1
+          },
+          {
+            "frame": 1154,
+            "action": 354,
+            "x": -105.32,
+            "y": 11.38,
+            "jumps": 1
+          },
+          {
+            "frame": 1196,
+            "action": 356,
+            "x": -110.9,
+            "y": 14.44,
+            "jumps": 0
+          },
+          {
+            "frame": 1226,
+            "action": 358,
+            "x": -48.74,
+            "y": -25.41,
+            "jumps": 0
+          },
+          {
+            "frame": 1246,
+            "action": 35,
+            "x": -30.84,
+            "y": -74.35,
+            "jumps": 0
+          }
+        ]
+      },
+      {
+        "stock_before": 2,
+        "last_active_pct": 68.1500015258789,
+        "stock_lost_frame": 1906,
+        "last_300_frames_state_changes": [
+          {
+            "frame": 1606,
+            "action": 90,
+            "x": 25.35,
+            "y": 35.6,
+            "jumps": 1
+          },
+          {
+            "frame": 1748,
+            "action": 88,
+            "x": 70.9,
+            "y": 62.21,
+            "jumps": 1
+          },
+          {
+            "frame": 1757,
+            "action": 89,
+            "x": 80.51,
+            "y": 66.56,
+            "jumps": 1
+          },
+          {
+            "frame": 1795,
+            "action": 38,
+            "x": 134.66,
+            "y": -10.18,
+            "jumps": 1
+          },
+          {
+            "frame": 1797,
+            "action": 354,
+            "x": 136.16,
+            "y": -12.98,
+            "jumps": 1
+          },
+          {
+            "frame": 1839,
+            "action": 356,
+            "x": 137.13,
+            "y": -18.65,
+            "jumps": 0
+          },
+          {
+            "frame": 1869,
+            "action": 358,
+            "x": 58.15,
+            "y": -18.88,
+            "jumps": 0
+          },
+          {
+            "frame": 1889,
+            "action": 35,
+            "x": 36.75,
+            "y": -61.79,
+            "jumps": 0
+          }
+        ]
+      },
+      {
+        "stock_before": 1,
+        "last_active_pct": 49.17000198364258,
+        "stock_lost_frame": 2613,
+        "last_300_frames_state_changes": [
+          {
+            "frame": 2313,
+            "action": 354,
+            "x": -132.61,
+            "y": -68.94,
+            "jumps": 0
+          },
+          {
+            "frame": 2343,
+            "action": 356,
+            "x": -130.12,
+            "y": -71.8,
+            "jumps": 0
+          },
+          {
+            "frame": 2368,
+            "action": 86,
+            "x": -81.57,
+            "y": -18.76,
+            "jumps": 0
+          },
+          {
+            "frame": 2406,
+            "action": 29,
+            "x": -101.05,
+            "y": -45.97,
+            "jumps": 0
+          },
+          {
+            "frame": 2408,
+            "action": 354,
+            "x": -101.62,
+            "y": -47.57,
+            "jumps": 0
+          },
+          {
+            "frame": 2450,
+            "action": 356,
+            "x": -101.06,
+            "y": -46.82,
+            "jumps": 0
+          },
+          {
+            "frame": 2461,
+            "action": 88,
+            "x": -77.11,
+            "y": -16.03,
+            "jumps": 0
+          },
+          {
+            "frame": 2499,
+            "action": 38,
+            "x": -128.46,
+            "y": -82.37,
+            "jumps": 0
+          },
+          {
+            "frame": 2501,
+            "action": 354,
+            "x": -129.89,
+            "y": -84.94,
+            "jumps": 0
+          },
+          {
+            "frame": 2543,
+            "action": 356,
+            "x": -132.26,
+            "y": -86.88,
+            "jumps": 0
+          },
+          {
+            "frame": 2573,
+            "action": 358,
+            "x": -83.78,
+            "y": -24.75,
+            "jumps": 0
+          },
+          {
+            "frame": 2593,
+            "action": 35,
+            "x": -72.42,
+            "y": -54.41,
+            "jumps": 0
+          }
+        ]
+      }
+    ]
+  }
+]

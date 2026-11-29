@@ -1,0 +1,59 @@
+[
+  {
+    "game": "duelist__reference02_v1_faynt_arena_bf_p1",
+    "sha256": "7152eecae9c125223e17f84804480fad45d398f4f7214bc393f0a004d2ad21b3",
+    "stage": "BATTLEFIELD",
+    "candidate_port": 1,
+    "attempts": [
+      {
+        "start_frame": 58,
+        "end_frame": 363,
+        "outcome": "stock_loss",
+        "percent_at_departure": 9.55,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -108.97
+      },
+      {
+        "start_frame": 1126,
+        "end_frame": 1259,
+        "outcome": "stock_loss",
+        "percent_at_departure": 74.19,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -110.75
+      },
+      {
+        "start_frame": 1747,
+        "end_frame": 1906,
+        "outcome": "stock_loss",
+        "percent_at_departure": 59.2,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -109.39
+      },
+      {
+        "start_frame": 2237,
+        "end_frame": 2613,
+        "outcome": "stock_loss",
+        "percent_at_departure": 20.92,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -110.41
+      }
+    ],
+    "unfinished_at_end": false
+  }
+]

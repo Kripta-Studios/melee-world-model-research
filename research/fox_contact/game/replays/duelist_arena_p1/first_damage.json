@@ -1,0 +1,55 @@
+[
+  {
+    "game": "duelist__reference02_v1_faynt_arena_bf_p1",
+    "first_damage_received_by_stock": {
+      "4": {
+        "frame": 31,
+        "distance": 7.86,
+        "attack": "down_special",
+        "rival_action_at_hit": 360,
+        "own_action_before": 180,
+        "rival_action_before": 39,
+        "own_position_before": [
+          -42.2,
+          27.2
+        ]
+      },
+      "3": {
+        "frame": 619,
+        "distance": 13.4,
+        "attack": "down_special",
+        "rival_action_at_hit": 365,
+        "own_action_before": 71,
+        "rival_action_before": 24,
+        "own_position_before": [
+          24.54,
+          0.0
+        ]
+      },
+      "2": {
+        "frame": 1512,
+        "distance": 15.01,
+        "attack": "down_special",
+        "rival_action_at_hit": 365,
+        "own_action_before": 341,
+        "rival_action_before": 29,
+        "own_position_before": [
+          66.96,
+          0.0
+        ]
+      },
+      "1": {
+        "frame": 2169,
+        "distance": 12.54,
+        "attack": "down_special",
+        "rival_action_at_hit": 360,
+        "own_action_before": 244,
+        "rival_action_before": 39,
+        "own_position_before": [
+          -21.84,
+          1.15
+        ]
+      }
+    }
+  }
+]

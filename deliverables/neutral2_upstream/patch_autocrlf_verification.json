@@ -1,0 +1,12 @@
+{
+  "checkout_sha256": "ad01fc57f1683bb2b9f5b4ccf0c1a7ce3bd78b67999a108d4eef5acccfc6c487",
+  "core.autocrlf": true,
+  "exact_bytes_preserved": true,
+  "git_check_attr": [
+    "deliverables/neutral2_upstream/0001-feat-add-neutral2-bench-entrant.patch: text: unset",
+    "deliverables/neutral2_upstream/0001-feat-add-neutral2-bench-entrant.patch: eol: unset"
+  ],
+  "patch": "0001-feat-add-neutral2-bench-entrant.patch",
+  "schema": "neutral2_patch_autocrlf_portability.v1",
+  "source_sha256": "ad01fc57f1683bb2b9f5b4ccf0c1a7ce3bd78b67999a108d4eef5acccfc6c487"
+}

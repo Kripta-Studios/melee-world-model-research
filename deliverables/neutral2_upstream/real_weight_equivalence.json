@@ -1,0 +1,707 @@
+{
+  "abstentions": [
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "c4a0cef9facf6aed92c2df07975d27e8c618c989d8e147b842e84280cfdbd166",
+      "label": "airborne",
+      "reason": "ineligible_context",
+      "rng_sha256": "11df4ea1db83f1717f05fc5445a37f79468f0fcca7b1244d29d0c36aca857546"
+    },
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "8548387ab9d7fbb700fb8cea1e3e61248245f4db56d20fea7fe2db0d17e2424d",
+      "label": "outside_center",
+      "reason": "ineligible_context",
+      "rng_sha256": "fddcacccf0a59b49cf6bd6bf0b88797e74628e4dcbfa78b615be9d74b8adee75"
+    },
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "be27e0c7e8ff26a60199b52ab69813187c5ca2e85160404f33937d6a61815d76",
+      "label": "high_percent",
+      "reason": "ineligible_context",
+      "rng_sha256": "7c5365903b4fde3aba03b970dd6be4c8dcd8655d3f37b30a1f1cb374c3b4d26b"
+    },
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "e5c697676b6a1b5425a95c18538612ff596ea58b4cc2de93764b122f3f003244",
+      "label": "self_below_floor",
+      "reason": "ineligible_context",
+      "rng_sha256": "a1de709d50ead730d817ddb6cae7a74940995313b91c9dafda44a00267fe76bc"
+    },
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "4473730ef99329f9aca6ceba8cf25d9ba572d9c6adaef2fce0a3760e84e823cf",
+      "label": "rival_below_floor",
+      "reason": "ineligible_context",
+      "rng_sha256": "2de49d793597fb1975f1a9149905481d6803a2c2034b787130e0f8ac4a4358cc"
+    }
+  ],
+  "claims": {
+    "exact_kv_cache_parity_each_frame": true,
+    "exact_physical_action_parity": true,
+    "exact_rng_state_parity_each_frame": true,
+    "legacy_adapter_reconstructed_with_hash_gate": true,
+    "no_dolphin_game_launched": true,
+    "same_action_trajectory": true
+  },
+  "continuation_after_positive": [
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "be74838b14567f9e7b52bfd9b31f75587e48430239ddcf283334b2c399a8bfef",
+      "label": "eligible_continuation",
+      "reason": "same_proposal",
+      "rng_sha256": "b1c26388c1f1b872916715239458fda47b6951a6e50480f79fe50b26f29015c4"
+    },
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "0e558bc4b14fc78cb6e1f9c9bd0382085578e35ef56774d11d8a1787af148319",
+      "label": "airborne_continuation",
+      "reason": "ineligible_context",
+      "rng_sha256": "79f84331d9a92065d581a1d3954e898b4576b7eb789ff0fad2ac8eec43cdf163"
+    },
+    {
+      "events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+      "kv_cache_sha256": "420c3ccc5fda9e455453c907edfe27efd3a054d88d2595d01ee404aac46a7b11",
+      "label": "eligible_return",
+      "reason": "same_proposal",
+      "rng_sha256": "44163bc7ca6fa2604e5039f998605b1dceb5276545c27dc7897adb62c97dcc04"
+    }
+  ],
+  "device": "cpu",
+  "eligible_abstention": {
+    "events": [
+      [
+        "tilt",
+        "BUTTON_MAIN",
+        0.5,
+        0.5
+      ],
+      [
+        "tilt",
+        "BUTTON_C",
+        0.5,
+        0.5
+      ],
+      [
+        "shoulder",
+        "BUTTON_L",
+        0.0
+      ],
+      [
+        "release",
+        "BUTTON_A"
+      ],
+      [
+        "release",
+        "BUTTON_B"
+      ],
+      [
+        "release",
+        "BUTTON_X"
+      ],
+      [
+        "release",
+        "BUTTON_Y"
+      ],
+      [
+        "release",
+        "BUTTON_Z"
+      ],
+      [
+        "release",
+        "BUTTON_L"
+      ],
+      [
+        "release",
+        "BUTTON_R"
+      ],
+      [
+        "release",
+        "BUTTON_D_UP"
+      ]
+    ],
+    "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+    "greedy": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "greedy_logp": -0.1423846334218979,
+    "kv_cache_sha256": "7dea7065a1d2ab6cf64b1accd31d6e3ea758eb1e0d880d1dacfec2baa3387c5c",
+    "label": "eligible_seed_0",
+    "reason": "same_proposal",
+    "rng_sha256": "99deaab68bd39a16b378e145d08653112145b0a6af4e9e188a13dc0a4d39f0b5",
+    "sampled": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sampled_logp": -0.1423846334218979,
+    "seed": 0,
+    "selected": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "evaluated_wrapper_source_commit": "4e71803d504143a958bedc922755379f6b6986dc",
+  "positive_intervention": {
+    "events": [
+      [
+        "tilt",
+        "BUTTON_MAIN",
+        0.5,
+        0.5
+      ],
+      [
+        "tilt",
+        "BUTTON_C",
+        0.5,
+        0.5
+      ],
+      [
+        "shoulder",
+        "BUTTON_L",
+        0.0
+      ],
+      [
+        "release",
+        "BUTTON_A"
+      ],
+      [
+        "release",
+        "BUTTON_B"
+      ],
+      [
+        "release",
+        "BUTTON_X"
+      ],
+      [
+        "release",
+        "BUTTON_Y"
+      ],
+      [
+        "release",
+        "BUTTON_Z"
+      ],
+      [
+        "release",
+        "BUTTON_L"
+      ],
+      [
+        "release",
+        "BUTTON_R"
+      ],
+      [
+        "release",
+        "BUTTON_D_UP"
+      ]
+    ],
+    "events_sha256": "e99b57117cf62ef10518086e10b2c11dfff18e8edb6fd39ecd1a2588649d0cc2",
+    "greedy": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "greedy_logp": -0.1423846334218979,
+    "kv_cache_sha256": "7dea7065a1d2ab6cf64b1accd31d6e3ea758eb1e0d880d1dacfec2baa3387c5c",
+    "label": "eligible_seed_8",
+    "reason": "greedy_low_confidence",
+    "rng_sha256": "56d1ffb78537477f62fb98313a642b28542b17541313fc61fcfd5bb26b97206e",
+    "sampled": [
+      0.35624998807907104,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sampled_logp": -5.683674335479736,
+    "seed": 8,
+    "selected": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "public_base_commit": "b905644c2770c343d8b46801e06836c497eca3cd",
+  "schema": "neutral2_delivered_vs_evaluated_real_weight_equivalence.v1",
+  "sha256": {
+    "config.json": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+    "delivery_patch": "ad01fc57f1683bb2b9f5b4ccf0c1a7ce3bd78b67999a108d4eef5acccfc6c487",
+    "frozen_installer": "3c38ceb4d2d22987ecc193d50a709a0543d1a491d3e097d7bac7eb59c2f1600b",
+    "frozen_selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "legacy_installed_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "public_bot_faynt.py": "f14a9c185bc4bf4b7539e089f49f076218bfb47c97c71c9b62ca2627d856e12b",
+    "public_bot_neutral2.py": "d205d147eb13cccfbbc9e66c1f7e4287bf5fd101ed2fc5e431180ef6e23cee00"
+  },
+  "threads": 1,
+  "torch": "2.11.0+cu128",
+  "weights": "Faynt-10M-Arena"
+}

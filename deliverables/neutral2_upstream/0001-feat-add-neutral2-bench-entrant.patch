@@ -1,0 +1,308 @@
+From ff70a7bdf100b91292940acfc3b6be409919bb5f Mon Sep 17 00:00:00 2001
+From: Kripta-Studios <Kripta-Studios@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 00:24:02 +0100
+Subject: [PATCH] feat: add neutral2 bench entrant
+
+---
+ docs/neutral2.md                  | 41 +++++++++++++++++++++++++++
+ melee_llm/bench/entrants.py       |  3 ++
+ melee_llm/bots/__init__.py        |  9 +++++-
+ melee_llm/bots/bot_faynt.py       | 15 +++++++++-
+ melee_llm/bots/bot_neutral2.py    | 39 +++++++++++++++++++++++++
+ melee_llm/bots/neutral2_policy.py | 33 ++++++++++++++++++++++
+ melee_llm/players.py              |  5 ++--
+ tests/test_neutral2.py            | 47 +++++++++++++++++++++++++++++++
+ 8 files changed, 188 insertions(+), 4 deletions(-)
+ create mode 100644 docs/neutral2.md
+ create mode 100644 melee_llm/bots/bot_neutral2.py
+ create mode 100644 melee_llm/bots/neutral2_policy.py
+ create mode 100644 tests/test_neutral2.py
+
+diff --git a/docs/neutral2.md b/docs/neutral2.md
+new file mode 100644
+index 0000000..0d5286f
+--- /dev/null
++++ b/docs/neutral2.md
+@@ -0,0 +1,41 @@
++# Neutral2 entrant
++
++`neutral2` is a CPU, every-frame Fox entrant derived from the existing
++`Faynt 10M-Arena` wrapper. It is registered directly in Melee Bench; it needs no
++external installer, private `PYTHONPATH`, metrics path, or research checkout.
++
++For each frame, Faynt's normal temperature-1 proposal is generated first. From
++the same hidden state, neutral2 also decodes the greedy controller proposal. It
++uses the greedy proposal only when Fox is grounded, below 100%, within
++`abs(x) < 45`, both players have `y >= -5`, the proposals differ, and the greedy
++proposal's joint autoregressive log probability is at least 2.0 nats higher.
++The model step, random generator and KV cache still advance exactly once.
++
++## Operator checks
++
++From a checkout containing the change:
++
++```sh
++uv run pytest tests/test_neutral2.py tests/test_bench.py
++uv run python -m melee_llm.bench entrants
++uv run -m melee_llm.match --iso ~/melee.iso --p1 neutral2 --char1 FOX \
++  --p2 faynt --char2 FOX --mode fast
++```
++
++The bench registry uses the spec `neutral2`, which inherits Faynt's
++`10M-Arena` default and its seed behavior. With no seed in the spec, the child
++uses seed `0`; an explicit config seed is forwarded unchanged. Scheduling,
++stage/port balance, timeout scoring and replay storage are therefore the normal
++Melee Bench paths.
++
++## Provenance and licensing
++
++The gate was selected in `Kripta-Studios/melee-world-model-research`; the
++delivery contains only the policy code and upstream integration needed by the
++operator. It does not contain research telemetry, local paths, model weights,
++or a copy of Faynt source code.
++
++The existing `Faynt-Tournament` code and `frisson-labs/Faynt-*` weights remain
++under their upstream MIT terms, as documented in `docs/bots.md`. This change
++reuses the operator's existing pinned dependency and weight installation; it
++does not replace, relicense or redistribute either one.
+diff --git a/melee_llm/bench/entrants.py b/melee_llm/bench/entrants.py
+index 0f060fb..163d756 100644
+--- a/melee_llm/bench/entrants.py
++++ b/melee_llm/bench/entrants.py
+@@ -98,6 +98,9 @@ def registry() -> list[Entrant]:
+         Entrant("faynt", "Faynt 10M", "learned", "both", "faynt",
+                 "Faynt 10M-Arena: transformer policy RL-tuned on Fox (runs on the CPU).",
+                 aliases=["agent:melee_llm.bots:Faynt", "faynt:10M-Arena"]),
++        Entrant("neutral2", "Neutral2", "learned", "both", "neutral2",
++                "Faynt 10M-Arena with a confidence-gated greedy proposal in grounded central neutral "
++                "(runs on the CPU)."),
+         Entrant("reyn", "Reyn", "learned", "both", "reyn",
+                 "Reyn-26C: language-steerable 33M policy, here with no command. The body every coach steers.", gpu=True),
+     ]
+diff --git a/melee_llm/bots/__init__.py b/melee_llm/bots/__init__.py
+index 726724f..3f1c44d 100644
+--- a/melee_llm/bots/__init__.py
++++ b/melee_llm/bots/__init__.py
+@@ -71,6 +71,12 @@ class Faynt(BotAgent):
+                 **self.config}
+ 
+ 
++class Neutral2(Faynt):
++    """Faynt 10M-Arena with the frozen neutral2 confidence gate."""
++
++    bot = "neutral2"
++
++
+ class ReynBot(BotAgent):
+     """frisson-labs Reyn-26C, language-steerable, 26 characters. arg: initial command phrase (default: none).
+ 
+@@ -105,4 +111,5 @@ class MeleeBot(BotAgent):
+         return {"checkpoint": str(DATA / "train/runs" / (self.arg or "bc-6m-v1") / "last.pt"), **self.config}
+ 
+ 
+-BOTS = {"hal": HAL, "phillip": Phillip, "mimic": MIMIC, "faynt": Faynt, "reyn": ReynBot, "meleebot": MeleeBot}
++BOTS = {"hal": HAL, "phillip": Phillip, "mimic": MIMIC, "faynt": Faynt, "neutral2": Neutral2,
++        "reyn": ReynBot, "meleebot": MeleeBot}
+diff --git a/melee_llm/bots/bot_faynt.py b/melee_llm/bots/bot_faynt.py
+index f7e2652..f9b4413 100644
+--- a/melee_llm/bots/bot_faynt.py
++++ b/melee_llm/bots/bot_faynt.py
+@@ -22,6 +22,11 @@ import torch
+ from slippi_db.parse_libmelee import Parser
+ from transformers import AutoModel
+ 
++try:  # package import in tests; sibling import in the isolated bot process
++    from .neutral2_policy import sampled_controller
++except ImportError:
++    from neutral2_policy import sampled_controller
++
+ WEIGHTS = Path("weights")
+ BUTTONS = ("A", "B", "X", "Y", "Z", "L", "R", "D_UP")
+ CORE = ("percent", "facing", "x", "y", "action", "invulnerable", "character", "jumps_left", "shield_strength",
+@@ -114,6 +119,14 @@ class Bot:
+                                    for f in ("exists", "type", "state", "x", "y")}))
+         return state, state.p0.controller
+ 
++    def select_controller(self, game, output, current):
++        """Return the packed controller proposal applied for this frame.
++
++        Variants may override this hook.  The standard Faynt bot intentionally
++        returns the model's sampled proposal unchanged.
++        """
++        return sampled_controller(output)
++
+     @torch.inference_mode()
+     def act(self, gs, controller, open_loop: bool) -> None:
+         reset = self.parser is None or gs.frame == -123
+@@ -131,7 +144,7 @@ class Bot:
+                               reset_mask=torch.tensor([reset], device=self.device), player_name=name,
+                               temperature=self.steer["temperature"], generator=self.generator)
+         self.cache = out.cache
+-        c = out.controller.as_packed_tensor().reshape(-1).tolist()  # main x/y, c x/y, shoulder, A B X Y Z L R D_UP
++        c = self.select_controller(game, out, current).tolist()  # main x/y, c x/y, shoulder, A B X Y Z L R D_UP
+         self.last = controller_of(c)
+         B = melee.enums.Button
+         controller.tilt_analog(B.BUTTON_MAIN, c[0], c[1])
+diff --git a/melee_llm/bots/bot_neutral2.py b/melee_llm/bots/bot_neutral2.py
+new file mode 100644
+index 0000000..331fb63
+--- /dev/null
++++ b/melee_llm/bots/bot_neutral2.py
+@@ -0,0 +1,39 @@
++"""Faynt neutral2: confidence-gated greedy proposals in central neutral.
++
++Runs inside the existing Faynt-Tournament environment and reuses its weights.
++The backbone and KV cache advance once per frame, exactly as for Faynt.
++"""
++from __future__ import annotations
++
++import torch
++
++try:  # package import in tests; sibling import in the isolated bot process
++    from .bot_faynt import Bot as FayntBot
++    from .neutral2_policy import MARGIN_NATS, select
++except ImportError:
++    from bot_faynt import Bot as FayntBot
++    from neutral2_policy import MARGIN_NATS, select
++
++
++def _joint_logp(output) -> float:
++    terms = []
++    for name in ("buttons", "main_stick"):
++        logits = output.logits[name].float()
++        labels = getattr(output.labels, name).long()
++        terms.append(torch.log_softmax(logits, -1).gather(-1, labels[:, None])[:, 0])
++    return float((terms[0] + terms[1])[0])
++
++
++class Bot(FayntBot):
++    """The registered neutral2 policy; configuration is inherited from Faynt."""
++
++    def info(self) -> dict:
++        return {**super().info(), "policy": "neutral2", "margin_nats": MARGIN_NATS}
++
++    def select_controller(self, game, output, current):
++        sampled = output.controller.as_packed_tensor().reshape(-1)
++        greedy = self.model.policy.controller_head(output.hidden_states, current)
++        greedy_packed = greedy.controller_state.as_packed_tensor().reshape(-1)
++        selected, _ = select(game, sampled.tolist(), greedy_packed.tolist(),
++                             _joint_logp(output), _joint_logp(greedy))
++        return torch.as_tensor(selected, dtype=sampled.dtype, device=sampled.device)
+diff --git a/melee_llm/bots/neutral2_policy.py b/melee_llm/bots/neutral2_policy.py
+new file mode 100644
+index 0000000..b7e0b66
+--- /dev/null
++++ b/melee_llm/bots/neutral2_policy.py
+@@ -0,0 +1,33 @@
++"""Pure policy gate shared by the neutral2 bot and its offline tests."""
++from __future__ import annotations
++
++import math
++
++MARGIN_NATS = 2.0
++
++
++def sampled_controller(output):
++    """The standard Faynt proposal, kept as a named baseline hook."""
++    return output.controller.as_packed_tensor().reshape(-1)
++
++
++def eligible(game) -> bool:
++    """Whether this frame is ordinary grounded central neutral."""
++    player = game.p0
++    return (bool(player.on_ground) and float(player.percent) < 100.0
++            and abs(float(player.x)) < 45.0 and float(player.y) >= -5.0
++            and float(game.p1.y) >= -5.0)
++
++
++def select(game, sampled, greedy, sampled_logp: float, greedy_logp: float,
++           margin_nats: float = MARGIN_NATS):
++    """Return one of the two packed proposals and a diagnostic reason."""
++    if not eligible(game):
++        return sampled, "ineligible_context"
++    if sampled == greedy:
++        return sampled, "same_proposal"
++    if not all(math.isfinite(float(x)) for x in (sampled_logp, greedy_logp)):
++        return sampled, "nonfinite_confidence"
++    if float(greedy_logp) - float(sampled_logp) < margin_nats:
++        return sampled, "confidence_margin_below_threshold"
++    return greedy, "greedy_low_confidence"
+diff --git a/melee_llm/players.py b/melee_llm/players.py
+index 35c9967..55e092a 100644
+--- a/melee_llm/players.py
++++ b/melee_llm/players.py
+@@ -4,7 +4,7 @@
+   shine | idle                  libmelee's multishine demo | stands still
+   llm_paused:<model>[,k=v...]   LLM player, the game waits for it          docs/llm-player.md
+   llm_live:<model>[,k=v...]     LLM player thinking off-thread
+-  hal[:identity] phillip[:model] mimic[:checkpoint] faynt[:variant] reyn[:command]   docs/bots.md
++  hal[:identity] phillip[:model] mimic[:checkpoint] faynt[:variant] neutral2[:variant] reyn[:command]   docs/bots.md
+   meleebot[:run]                our own behaviour-cloned Yoshi (train/, data/train/runs/<run>)
+   coach:<model|random>[,body=reyn|hal,interval=60]   LLM steering a learned bot      docs/coach.md
+   jev_live | jev_paused | coach_jev [:<model>][,k=v...]   TypeSafe Jev               docs/jev.md
+@@ -26,7 +26,8 @@ KINDS = {
+     "shine": "melee_llm.agents.base:Multishine", "idle": "melee_llm.agents.base:Idle",
+     "llm_paused": "melee_llm.agents.llm_paused:PausedLLM", "llm_live": "melee_llm.agents.llm_live:LiveLLM",
+     "hal": "melee_llm.bots:HAL", "phillip": "melee_llm.bots:Phillip", "mimic": "melee_llm.bots:MIMIC",
+-    "faynt": "melee_llm.bots:Faynt", "reyn": "melee_llm.bots:ReynBot", "meleebot": "melee_llm.bots:MeleeBot",
++    "faynt": "melee_llm.bots:Faynt", "neutral2": "melee_llm.bots:Neutral2",
++    "reyn": "melee_llm.bots:ReynBot", "meleebot": "melee_llm.bots:MeleeBot",
+     "coach": "melee_llm.agents.coach:CoachedBot", "coach_jev": "melee_llm.agents.jev_coach:JevCoach",
+     "jev_live": "melee_llm.agents.jev_player:JevLive", "jev_paused": "melee_llm.agents.jev_player:JevPaused",
+ }
+diff --git a/tests/test_neutral2.py b/tests/test_neutral2.py
+new file mode 100644
+index 0000000..369eaa0
+--- /dev/null
++++ b/tests/test_neutral2.py
+@@ -0,0 +1,47 @@
++from pathlib import Path
++from types import SimpleNamespace
++
++from melee_llm import players
++from melee_llm.bench import entrants
++from melee_llm.bots import Faynt, Neutral2
++from melee_llm.bots.neutral2_policy import sampled_controller, select
++
++
++def game(*, x=0, y=0, percent=40, on_ground=True, rival_y=0):
++    return SimpleNamespace(
++        p0=SimpleNamespace(x=x, y=y, percent=percent, on_ground=on_ground),
++        p1=SimpleNamespace(y=rival_y),
++    )
++
++
++def test_faynt_baseline_hook_returns_the_unmodified_sample():
++    packed = SimpleNamespace(reshape=lambda *shape: "temperature-1-sample")
++    output = SimpleNamespace(controller=SimpleNamespace(as_packed_tensor=lambda: packed))
++    assert sampled_controller(output) == "temperature-1-sample"
++    source = (Path(__file__).parents[1] / "melee_llm/bots/bot_faynt.py").read_text()
++    assert "return sampled_controller(output)" in source
++
++
++def test_neutral2_gate_changes_only_eligible_low_confidence_disagreements():
++    sampled, greedy = [0.2, 0.5], [0.8, 0.5]
++    assert select(game(), sampled, greedy, -5.0, -2.5) == (greedy, "greedy_low_confidence")
++    assert select(game(x=50), sampled, greedy, -5.0, -2.5) == (sampled, "ineligible_context")
++    assert select(game(), sampled, greedy, -3.0, -1.1) == (
++        sampled, "confidence_margin_below_threshold")
++
++
++def test_official_spec_and_registry_resolve_without_private_paths():
++    agent = players.make("neutral2", "FOX")
++    assert isinstance(agent, Neutral2)
++    assert issubclass(Neutral2, Faynt)
++    assert agent.name == "neutral2"
++    assert agent.init_config() == {"model": "10M-Arena"}
++    entrant = entrants.by_id()["neutral2"]
++    assert entrant.spec == "neutral2" and entrant.track == "both" and entrant.active
++
++
++def test_seed_zero_semantics_are_inherited_from_official_faynt():
++    assert Neutral2().init_config() == Faynt().init_config() == {"model": "10M-Arena"}
++    assert Neutral2(seed=7).init_config()["seed"] == 7
++    source = (Path(__file__).parents[1] / "melee_llm/bots/bot_faynt.py").read_text()
++    assert 'manual_seed(cfg.get("seed") or 0)' in source
+-- 
+2.52.0.windows.1
+

@@ -1,0 +1,80 @@
+{
+  "schema": "neutral2_upstream_delivery_verification.v1",
+  "verified_at": "2026-11-29T00:25:00+01:00",
+  "upstream": {
+    "repository": "https://github.com/mateo19182/melee-llm.git",
+    "base_commit": "b905644c2770c343d8b46801e06836c497eca3cd",
+    "access": "public_anonymous_clone"
+  },
+  "delivery": {
+    "patch": "0001-feat-add-neutral2-bench-entrant.patch",
+    "sha256": "ad01fc57f1683bb2b9f5b4ccf0c1a7ce3bd78b67999a108d4eef5acccfc6c487",
+    "source_commit": "ff70a7bdf100b91292940acfc3b6be409919bb5f",
+    "branch": "candidate/neutral2",
+    "author": "Kripta-Studios <Kripta-Studios@users.noreply.github.com>"
+  },
+  "equivalence": {
+    "verdict": "exact_match_on_probed_real_weight_trajectory",
+    "device": "cpu",
+    "threads": 1,
+    "logical_cpu": 20,
+    "ineligible_abstentions": 5,
+    "eligible_abstentions": 1,
+    "positive_interventions": 1,
+    "continuation_frames": 3,
+    "positive_seed": 8,
+    "exact_physical_action_parity": true,
+    "exact_rng_state_parity_each_frame": true,
+    "exact_kv_cache_parity_each_frame": true,
+    "evidence": "real_weight_equivalence.json",
+    "evidence_sha256": "581352354b65e8e7899a9215fc7e904d0ccff44a4c530ffc886d99bfa81a40d0",
+    "script_sha256": "99526fb3fbf4ef412040e08dde43e035182a9279ba4a2726497e32b118e6e39c"
+  },
+  "patch_portability": {
+    "core.autocrlf": true,
+    "exact_bytes_preserved": true,
+    "checkout_sha256": "ad01fc57f1683bb2b9f5b4ccf0c1a7ce3bd78b67999a108d4eef5acccfc6c487",
+    "evidence": "patch_autocrlf_verification.json",
+    "evidence_sha256": "c7755cddb26b798cc2f51b14df0ca567aea1b647a9ffe9d278be15d5ddbd13eb",
+    "script_sha256": "57b50ede610d951c9f9d21e26180095aa6121145d393c1a8ca00c83fbf937271"
+  },
+  "clean_checkout": {
+    "starting_head": "b905644c2770c343d8b46801e06836c497eca3cd",
+    "patch_check_exit": 0,
+    "patch_apply_exit": 0,
+    "diff_check_exit": 0
+  },
+  "checks": [
+    {
+      "command": "uv run pytest tests/test_neutral2.py tests/test_bench.py -q",
+      "platform": "Ubuntu 24.04 on WSL2",
+      "exit": 0,
+      "result": "11 passed in 4.39s"
+    },
+    {
+      "command": "python -m ruff check <changed Python files>",
+      "platform": "Windows",
+      "exit": 0,
+      "result": "All checks passed!"
+    },
+    {
+      "command": "python -m compileall -q melee_llm tests/test_neutral2.py",
+      "platform": "Windows",
+      "exit": 0,
+      "result": "no output"
+    },
+    {
+      "command": "uv run python -m melee_llm.bench entrants | grep -F neutral2",
+      "platform": "Ubuntu 24.04 on WSL2",
+      "exit": 0,
+      "result": "neutral2 learned both none active neutral2"
+    }
+  ],
+  "excluded": {
+    "remote_writes": true,
+    "fork_or_pull_request": true,
+    "weights": true,
+    "private_paths": true,
+    "research_telemetry": true
+  }
+}

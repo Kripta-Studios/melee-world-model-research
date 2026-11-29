@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 113400,
+    "stage": 31,
+    "side": 0,
+    "root": {
+      "pos_x": -38.79999923706055,
+      "pos_y": 29.300100326538086,
+      "action_id": 25,
+      "action_frame": 0,
+      "jumps_left": 1,
+      "stocks": 4,
+      "on_ground": false,
+      "facing": true
+    },
+    "actions": {
+      "neutral": 65,
+      "forward": 66,
+      "backward": 67
+    }
+  },
+  {
+    "seed": 113401,
+    "stage": 31,
+    "side": 1,
+    "root": {
+      "pos_x": 38.79999923706055,
+      "pos_y": 29.300100326538086,
+      "action_id": 25,
+      "action_frame": 0,
+      "jumps_left": 1,
+      "stocks": 4,
+      "on_ground": false,
+      "facing": false
+    },
+    "actions": {
+      "neutral": 65,
+      "forward": 66,
+      "backward": 67
+    }
+  },
+  {
+    "seed": 113402,
+    "stage": 32,
+    "side": 0,
+    "root": {
+      "pos_x": -60.0,
+      "pos_y": 2.100099802017212,
+      "action_id": 25,
+      "action_frame": 0,
+      "jumps_left": 1,
+      "stocks": 4,
+      "on_ground": false,
+      "facing": true
+    },
+    "actions": {
+      "neutral": 65,
+      "forward": 66,
+      "backward": 67
+    }
+  },
+  {
+    "seed": 113403,
+    "stage": 32,
+    "side": 1,
+    "root": {
+      "pos_x": 60.0,
+      "pos_y": 2.100099802017212,
+      "action_id": 25,
+      "action_frame": 0,
+      "jumps_left": 1,
+      "stocks": 4,
+      "on_ground": false,
+      "facing": false
+    },
+    "actions": {
+      "neutral": 65,
+      "forward": 66,
+      "backward": 67
+    }
+  }
+]

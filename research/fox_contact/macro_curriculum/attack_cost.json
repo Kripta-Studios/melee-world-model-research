@@ -1,0 +1,92 @@
+[
+  {
+    "id": "macro_curriculum_base_ab_895500_retry1__learned_ledge",
+    "sha256": "a9d09f81be29381497910d58e081a023498fb028e3d5103fa30a104c55b60f4e",
+    "attacks": [
+      {
+        "starting_action": 63,
+        "sequences": 5,
+        "missed": 1,
+        "damage_received_within_60f_after_miss": 1
+      },
+      {
+        "starting_action": 66,
+        "sequences": 16,
+        "missed": 14,
+        "damage_received_within_60f_after_miss": 9
+      },
+      {
+        "starting_action": 67,
+        "sequences": 1,
+        "missed": 1,
+        "damage_received_within_60f_after_miss": 1
+      },
+      {
+        "starting_action": 68,
+        "sequences": 7,
+        "missed": 5,
+        "damage_received_within_60f_after_miss": 0
+      }
+    ]
+  },
+  {
+    "id": "macro_curriculum_ledge_replica_20261129__bf_p2_s895505",
+    "sha256": "551d15ed7ba36e2bd1e640f613a20d0b51d1b71e8d375a2656af64541bc8ad6b",
+    "attacks": [
+      {
+        "starting_action": 63,
+        "sequences": 18,
+        "missed": 8,
+        "damage_received_within_60f_after_miss": 6
+      },
+      {
+        "starting_action": 66,
+        "sequences": 18,
+        "missed": 14,
+        "damage_received_within_60f_after_miss": 9
+      },
+      {
+        "starting_action": 67,
+        "sequences": 6,
+        "missed": 2,
+        "damage_received_within_60f_after_miss": 0
+      },
+      {
+        "starting_action": 68,
+        "sequences": 9,
+        "missed": 8,
+        "damage_received_within_60f_after_miss": 2
+      }
+    ]
+  },
+  {
+    "id": "macro_curriculum_ledge_replica_20261129__fd_p1_s895507",
+    "sha256": "c62c67f9ad20d00bd30c854c5e799bfc4bcb8f698771ad7d954951901d0e8771",
+    "attacks": [
+      {
+        "starting_action": 63,
+        "sequences": 16,
+        "missed": 10,
+        "damage_received_within_60f_after_miss": 10
+      },
+      {
+        "starting_action": 66,
+        "sequences": 6,
+        "missed": 6,
+        "damage_received_within_60f_after_miss": 2
+      },
+      {
+        "starting_action": 67,
+        "sequences": 4,
+        "missed": 3,
+        "damage_received_within_60f_after_miss": 2
+      },
+      {
+        "starting_action": 68,
+        "sequences": 6,
+        "missed": 5,
+        "damage_received_within_60f_after_miss": 4
+      }
+    ]
+  }
+]

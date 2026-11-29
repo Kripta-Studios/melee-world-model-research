@@ -1,0 +1,11 @@
+{
+  "schema": "fox_contact_learned_ledge_refinement_manifest.v1",
+  "decision": "NO_GO_KEEP_PARENT",
+  "parent": {"path": "champion.npz", "sha256": "345060f1e095e746e4756f17e6874e9b514c56f285e6abb5eded38d7345ca956"},
+  "code_sha256": "fec3c3b9ed976e05f6103727b4aebafa3af267f3d89296a3bcb3bf673da16135",
+  "rounds": {
+    "spacing": {"result_sha256": "57b8b03b205682864ed4594b79c7730c94ef69fc4530f420d532667e7954a7c0", "policy_sha256": "10d003c22fcc0c5ec941dbba41d5cc767ef7112f964395aa3bfce4f54762783e", "seeds": [900000, 901011], "games": 154, "wall_seconds": 697.9987170696259},
+    "nair_abstain": {"result_sha256": "027c0bba6d919675716c9c4c9cdf29a17733d9929738f55b530c05854cf8b8b3", "policy_sha256": "86af603adee3c5fc3daedd70276ad49fa2c380a030dc29d46b9dc9b352c02a80", "seeds": [902000, 903011], "games": 80, "wall_seconds": 463.55454993247986},
+    "postmiss": {"result_sha256": "06d97ce1a27230b52f2bd71a398020a6b07ecde1ce9eaf74fee91386e16698b6", "policy_sha256": "29861515688cf51c1d388f64c2956d60303d497540eb9f21b0dcf3757ae901d5", "seeds": [904000, 905011], "games": 80, "wall_seconds": 401.85479402542114}
+  }
+}

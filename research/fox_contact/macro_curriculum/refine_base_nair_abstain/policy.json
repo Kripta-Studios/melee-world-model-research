@@ -1,0 +1,12 @@
+{
+  "parent_sha256": "345060f1e095e746e4756f17e6874e9b514c56f285e6abb5eded38d7345ca956",
+  "schema": "fox_contact_learned_ledge_residual.v1",
+  "spec": {
+    "frames": 8,
+    "gap": 32,
+    "mode": "nair_shield",
+    "percent": 70,
+    "split": 20,
+    "stocks": 2
+  }
+}

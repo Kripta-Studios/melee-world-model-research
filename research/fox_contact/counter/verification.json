@@ -1,0 +1,26 @@
+{
+  "code_sha256": {
+    "arena_policy.py": "2c8a6e22c47f7b2f68bd06ad567252885e40bab50a5ab6a121b6497b2a1f1fcf",
+    "evaluate_full.py": "635954ba92899addfcc6be7326043a2bc6f19fb94a457cfeb5719d7afc901233",
+    "experiment.py": "98435ef569276eb7a4918cd127c0008b9b4a2997eb7617a39de5eea38c0f36c1",
+    "policy.json": "2bd03986f7d59414348170e5a9ec409e666dc95db95cf3ba941f0207fb4d20ac"
+  },
+  "identity": {
+    "faynt_rival_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "own_checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88"
+  },
+  "long_eval": {
+    "candidate_contact_games": 5,
+    "candidate_games": 8,
+    "candidate_mean_stock_margin": -2.0,
+    "candidate_wins": 0,
+    "control_contact_games": 1,
+    "control_games": 8,
+    "control_mean_stock_margin": -3.375,
+    "control_wins": 0
+  },
+  "promotion": "NO-GO",
+  "reason": "0/8 wins and 0 opponent stocks taken",
+  "schema": "fox_contact_counter_verification.v1",
+  "status": "PASS"
+}

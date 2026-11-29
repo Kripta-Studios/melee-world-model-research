@@ -12,6 +12,8 @@
       "opening_frame": -8,
       "damage_dealt": 0.0,
       "damage_received": 364.2299995422363,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 2,
       "control_changes": 2
     },
@@ -24,6 +26,8 @@
       "opening_frame": -11,
       "damage_dealt": 0.0,
       "damage_received": 221.81998825073242,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 9,
       "control_changes": 8
     },
@@ -36,6 +40,8 @@
       "opening_frame": -4,
       "damage_dealt": 0.0,
       "damage_received": 212.76999187469482,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 4,
       "control_changes": 14
     },
@@ -48,6 +54,8 @@
       "opening_frame": -8,
       "damage_dealt": 0.0,
       "damage_received": 336.37999725341797,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 4,
       "control_changes": 5
     },
@@ -60,6 +68,8 @@
       "opening_frame": 128,
       "damage_dealt": 0.0,
       "damage_received": 284.87001037597656,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 6,
       "control_changes": 21
     },
@@ -72,6 +82,8 @@
       "opening_frame": 0,
       "damage_dealt": 0.0,
       "damage_received": 343.13999938964844,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 6,
       "control_changes": 5
     },
@@ -84,6 +96,8 @@
       "opening_frame": 7,
       "damage_dealt": 5.0,
       "damage_received": 277.5500030517578,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 5,
       "control_changes": 12
     },
@@ -96,6 +110,8 @@
       "opening_frame": 6,
       "damage_dealt": 0.0,
       "damage_received": 87.2400131225586,
+      "own_stock_losses_without_recorded_damage": 3,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 5,
       "control_changes": 4
     },
@@ -108,6 +124,8 @@
       "opening_frame": -14,
       "damage_dealt": 0.0,
       "damage_received": 266.8799934387207,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 5,
       "control_changes": 30
     },
@@ -120,6 +138,8 @@
       "opening_frame": 130,
       "damage_dealt": 0.0,
       "damage_received": 247.88999557495117,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
       "recorded_controls": 4,
       "control_changes": 5
     }

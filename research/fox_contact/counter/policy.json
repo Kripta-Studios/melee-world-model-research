@@ -1,0 +1,20 @@
+{
+  "schema": "fox_contact_counter_policy.v1",
+  "identity": {
+    "candidate": "OWN Fox step25300 plus CEM tactical selector",
+    "candidate_checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+    "rival_only": "Faynt-10M-Arena",
+    "rival_model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "rival_revision": "96929127f522c3fe3fc4721bb6fd6f0236e06888"
+  },
+  "params": {
+    "edge_x": 45.292054046811735,
+    "recover_y": -3.607026496419444,
+    "near": 13.25,
+    "far": 26.087126682580223,
+    "attack_bias": -0.03377147979547463,
+    "jump_bias": 0.5507044646274536,
+    "shield_bias": -0.027590566710666287
+  },
+  "status": "NO-GO until long-horizon evaluation beats the frozen rival"
+}

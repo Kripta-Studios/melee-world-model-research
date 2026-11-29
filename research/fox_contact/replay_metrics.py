@@ -16,6 +16,17 @@ sys.path.insert(0, str(ROOT / "pilot" / "e0"))
 from parse_a6 import parse_game
 
 
+def zero_damage_losses(losses, damage):
+    # A lost stock without recorded damage is a proxy. The replay may omit a
+    # stock-ending hit's percent increase, so this cannot prove a self-destruct.
+    start = 0
+    count = 0
+    for at in np.flatnonzero(losses):
+        count += int(not damage[start:at + 1].any())
+        start = at + 1
+    return count
+
+
 def measure(path, candidate_port):
     data, meta = parse_game(str(path))
     own = list(meta["ports"]).index(candidate_port - 1)
@@ -49,6 +60,8 @@ def measure(path, candidate_port):
         "opening": opening, "opening_frame": first_frame,
         "damage_dealt": float(increments[:, rival].sum()),
         "damage_received": float(increments[:, own].sum()),
+        "own_stock_losses_without_recorded_damage": zero_damage_losses(stock_losses[:, own], damage[:, own]),
+        "rival_stock_losses_without_recorded_damage": zero_damage_losses(stock_losses[:, rival], damage[:, rival]),
         "recorded_controls": len(np.unique(controls, axis=0)),
         "control_changes": int(np.any(controls[1:] != controls[:-1], axis=1).sum()),
     }

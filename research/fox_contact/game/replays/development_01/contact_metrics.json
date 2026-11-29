@@ -1,0 +1,120 @@
+{
+  "openings_main": {
+    "received_first": 5,
+    "own_first": 3
+  },
+  "games": [
+    {
+      "game": "dev__tactical_bf_p1_s61201",
+      "phase": "main",
+      "arm": "tactical",
+      "sha256": "0187de0bc5dfd66e8931b46539eb13bfd0004c4d14da47e0b75f0a46fb514839",
+      "opening": "received_first",
+      "opening_frame": 22,
+      "damage_dealt": 119.2400131225586,
+      "damage_received": 160.7199935913086,
+      "own_stock_losses_without_recorded_damage": 1,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 16,
+      "control_changes": 260
+    },
+    {
+      "game": "dev__tactical_v2_bf_p2_s61202",
+      "phase": "main",
+      "arm": "tactical",
+      "sha256": "f158122dbaa0766b98a222f9db0d9ec7b8535b470a06f75085d650d0eef8bb16",
+      "opening": "received_first",
+      "opening_frame": 0,
+      "damage_dealt": 102.8899917602539,
+      "damage_received": 87.47999620437622,
+      "own_stock_losses_without_recorded_damage": 2,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 16,
+      "control_changes": 218
+    },
+    {
+      "game": "duelist__dev02_cpu9_bf",
+      "phase": "main",
+      "arm": "duelist",
+      "sha256": "75b074527e3244a5afabe86dd251cdcc0362ca84907266e7ae39dec65af642f3",
+      "opening": "own_first",
+      "opening_frame": -19,
+      "damage_dealt": 589.6400146484375,
+      "damage_received": 491.61007499694824,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 164,
+      "control_changes": 1446
+    },
+    {
+      "game": "duelist__dev03_cpu9_bf",
+      "phase": "main",
+      "arm": "duelist",
+      "sha256": "97d4e755ee56d98d3ba3437acc99db9c85f44958935e4626318e3d504dd5b1c3",
+      "opening": "own_first",
+      "opening_frame": -17,
+      "damage_dealt": 377.2199897766113,
+      "damage_received": 406.91002655029297,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 92,
+      "control_changes": 994
+    },
+    {
+      "game": "duelist__freeze02_faynt_arena_bf",
+      "phase": "main",
+      "arm": "duelist",
+      "sha256": "4d6c1db5b985ddee19863de3c8f0a0ed8462c7d5ad26c62cb73572d42317f544",
+      "opening": "received_first",
+      "opening_frame": 57,
+      "damage_dealt": 6.0,
+      "damage_received": 283.63999795913696,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 130,
+      "control_changes": 337
+    },
+    {
+      "game": "human_dev__human_v1_bf_p2_s61500",
+      "phase": "main",
+      "arm": "human",
+      "sha256": "65997950c22b014f8e9a027ad1dc215b2a8cef1464e5739e9120e98348b0f284",
+      "opening": "received_first",
+      "opening_frame": -8,
+      "damage_dealt": 8.0,
+      "damage_received": 108.68999481201172,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 3,
+      "control_changes": 28
+    },
+    {
+      "game": "selector_dev__selector_v3_bf_p1_s61402",
+      "phase": "main",
+      "arm": "selector",
+      "sha256": "20e01964e1fba1ef436eeb7da2dc0d569a313d6a5bf3d305ebb40b05ba480fdf",
+      "opening": "received_first",
+      "opening_frame": -4,
+      "damage_dealt": 79.75999450683594,
+      "damage_received": 344.76999855041504,
+      "own_stock_losses_without_recorded_damage": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 67,
+      "control_changes": 475
+    },
+    {
+      "game": "student__bf_p1_seed20261140",
+      "phase": "main",
+      "arm": "student",
+      "sha256": "7d1f244042059adcb970ecca98cc725667bc0acc4488df2c5f9836a2fae14a4e",
+      "opening": "own_first",
+      "opening_frame": 44,
+      "damage_dealt": 145.49888610839844,
+      "damage_received": 215.40001678466797,
+      "own_stock_losses_without_recorded_damage": 1,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "recorded_controls": 15,
+      "control_changes": 580
+    }
+  ]
+}

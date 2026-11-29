@@ -1,0 +1,3082 @@
+{
+  "schema": "e1-w1l-fixed-panel-pseudonyms-v1",
+  "domain": "e1-w1-pair-panel-v1",
+  "raw_selection_sha256": "21958116fd9d3e3f9e388ef234b099c416078dc6f2486bc41d165ecd75697c92",
+  "cache_index_sha256": "6c39d723b4d02fe9559adb652c75b77d7cace582180f42d9cc0cbe01a0bfb4ed",
+  "count": 512,
+  "ids": [
+    {
+      "id": "67f45462c0d3c90e6466",
+      "game_rank": 0,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "f01e6770c1ba5a1ef20f",
+      "game_rank": 0,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "237114c62b25de176ac2",
+      "game_rank": 0,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "2f090ad7f676a5ce21c6",
+      "game_rank": 0,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "fa70525a4c8d186f5114",
+      "game_rank": 0,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "10a098b24cd0290b2384",
+      "game_rank": 0,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "329abf41caf3db986b40",
+      "game_rank": 0,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "8f82b03c9ae6c91f4b38",
+      "game_rank": 0,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "a68f079a9311c9a2eb2b",
+      "game_rank": 0,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "da670ff625c39045ef3a",
+      "game_rank": 0,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "bd878e575fe8d486c212",
+      "game_rank": 0,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "80ce8c39f7632cebe28f",
+      "game_rank": 0,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "56e704ae5b02c8f23490",
+      "game_rank": 0,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "64acd4117760a48766fe",
+      "game_rank": 0,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "a3ee375443e58f52a76a",
+      "game_rank": 0,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "5bb60495d778dc769abc",
+      "game_rank": 0,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "485e14ddad26371092ac",
+      "game_rank": 0,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "3275d71e93a8c9681ae1",
+      "game_rank": 0,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "45d45f4653640f46c204",
+      "game_rank": 0,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "e51d190d24a39930e644",
+      "game_rank": 0,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "0c78779de8070380ab13",
+      "game_rank": 0,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "7e4edefff3dc349518ee",
+      "game_rank": 0,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "da571fea614fc252c339",
+      "game_rank": 0,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "eae8a38b4903e1bb7f80",
+      "game_rank": 0,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "f8a4f04b78624951fc81",
+      "game_rank": 0,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "a5be7bbb5b4e07a85a54",
+      "game_rank": 0,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "b45d3b703117539bc139",
+      "game_rank": 0,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "c5c4fccfe3fa54385853",
+      "game_rank": 0,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "5c9511e4ed3166c8035b",
+      "game_rank": 0,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "7a4113a5dcd0827922d8",
+      "game_rank": 0,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "cc5ed8298eba1fbb2889",
+      "game_rank": 0,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "26c968d44df4474cd15b",
+      "game_rank": 0,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "0ba5d2effb3bf2da11c5",
+      "game_rank": 0,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "c99895f2727c7b1a297e",
+      "game_rank": 0,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "94ef405b79fa43dbf1ff",
+      "game_rank": 0,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "be399fa248bb381a448e",
+      "game_rank": 0,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "8d321d1b8b961fc58179",
+      "game_rank": 0,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "be178db5dc6a8ed5b2c0",
+      "game_rank": 0,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "db85d0d4c0cb064c3c36",
+      "game_rank": 0,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "99f49b9b0b410c48fbb4",
+      "game_rank": 0,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "5cf53ef088e5dfa935ba",
+      "game_rank": 0,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "4577a348fb11b5e5f746",
+      "game_rank": 0,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "73284a307f4465d75d17",
+      "game_rank": 0,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "f1a6de2a1089b354c3ab",
+      "game_rank": 0,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "9b6d2059d8b0000f689f",
+      "game_rank": 0,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "343d623dadafeb454be9",
+      "game_rank": 0,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "9c110d2929ea5ccb105b",
+      "game_rank": 0,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "3b7ad9b4f1310d0e3510",
+      "game_rank": 0,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "ba867ea7b66ab96475e8",
+      "game_rank": 0,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "c91191b503af7ca55fbd",
+      "game_rank": 0,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "1c82376fd36079fa9a2e",
+      "game_rank": 0,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "83291f0fa62ea333f73d",
+      "game_rank": 0,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "3e8e5ee9582dc8a73616",
+      "game_rank": 0,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "5eb20b66e66ea5d9e9a4",
+      "game_rank": 0,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "234551bd3d289360f4aa",
+      "game_rank": 0,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "68409625b4795bb12449",
+      "game_rank": 0,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "7dcdd56a0f88befa7f40",
+      "game_rank": 0,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "2a545fc2ef2e97629e5b",
+      "game_rank": 0,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "1169133b755a47afd0ca",
+      "game_rank": 0,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "5fb51881e1dc6283c9d3",
+      "game_rank": 0,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "4684781bd61afb4ab7cd",
+      "game_rank": 0,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "2da83fac35c6412bb85a",
+      "game_rank": 0,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "8853ae2b2bae95224b0a",
+      "game_rank": 0,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "385fe1e28df426e86b5e",
+      "game_rank": 0,
+      "anchor_rank": 31,
+      "perspective": 1
+    },
+    {
+      "id": "c21857106547bf6323a0",
+      "game_rank": 1,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "4dd41c50ff4514ad1090",
+      "game_rank": 1,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "ec712b30a10c9cdc2c48",
+      "game_rank": 1,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "3cedb0714bf93e267f98",
+      "game_rank": 1,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "73e0b9699aedc57ea6f7",
+      "game_rank": 1,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "dfa7c8c0267190502d96",
+      "game_rank": 1,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "3cfc89f5178d6a23a7f1",
+      "game_rank": 1,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "3dbec0502b9f17e5c8d2",
+      "game_rank": 1,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "531af576b91b49e2ecca",
+      "game_rank": 1,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "db0b8817aac58e6b0670",
+      "game_rank": 1,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "bd05ad3d4e8ef3de74f6",
+      "game_rank": 1,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "9f2d5d6122d44ad94395",
+      "game_rank": 1,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "9450246d1220f8eb0187",
+      "game_rank": 1,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "caa127e1ec0d99bb4b15",
+      "game_rank": 1,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "327064209fa0bc167b91",
+      "game_rank": 1,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "52f5a9bdfbe9db7739e7",
+      "game_rank": 1,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "778d7b8cb97638b658d9",
+      "game_rank": 1,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "4cc377a7122ae8352a98",
+      "game_rank": 1,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "32f7d792e049dc59790b",
+      "game_rank": 1,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "8707cca0ac38227a104b",
+      "game_rank": 1,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "7f19905625d5d6977e1b",
+      "game_rank": 1,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "ac6f346dd254eb180ff5",
+      "game_rank": 1,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "12c1d9b078c633022620",
+      "game_rank": 1,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "66d330777288979e5570",
+      "game_rank": 1,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "829481633f9e5b7d6136",
+      "game_rank": 1,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "07aef0d136cf761678c0",
+      "game_rank": 1,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "fea614bdf2832abcaa0e",
+      "game_rank": 1,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "1c3f54384ea23c8344f0",
+      "game_rank": 1,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "0998d6dd741a962cd921",
+      "game_rank": 1,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "8c455547cba884b9dd86",
+      "game_rank": 1,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "d3572d5f0e97858850e0",
+      "game_rank": 1,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "bca94a8405d9de37066e",
+      "game_rank": 1,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "a027626e78146564ef41",
+      "game_rank": 1,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "5cb20fb94f9371772dd2",
+      "game_rank": 1,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "9ffd4294f31941ffed8f",
+      "game_rank": 1,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "bdcc9c479a1e91283129",
+      "game_rank": 1,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "a61b3135af6d21522c79",
+      "game_rank": 1,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "c0028f2ab81385d0afc9",
+      "game_rank": 1,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "643d9b787a39df955aef",
+      "game_rank": 1,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "56ee8111301534a1b4a0",
+      "game_rank": 1,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "948a1e2ccf87667e1280",
+      "game_rank": 1,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "5a115bed41e51f69b6db",
+      "game_rank": 1,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "3fae7a08d409811b0248",
+      "game_rank": 1,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "52c75de5b84938fdb0f0",
+      "game_rank": 1,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "6204c4682f3062e3c19f",
+      "game_rank": 1,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "74c0344b8f5f4fe40c37",
+      "game_rank": 1,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "6ece8eedd3d8f8fad00a",
+      "game_rank": 1,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "b8561e21074acddd6e1e",
+      "game_rank": 1,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "57f999d640131c6b0912",
+      "game_rank": 1,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "74a6ba6c16c4f9f86c2b",
+      "game_rank": 1,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "a3833ac375ee444aefb9",
+      "game_rank": 1,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "512759d52185e9431170",
+      "game_rank": 1,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "64f552ab531ba9a7ad23",
+      "game_rank": 1,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "8943cc8540597d95d729",
+      "game_rank": 1,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "43942df57996f224a000",
+      "game_rank": 1,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "64d8d739f3255428d935",
+      "game_rank": 1,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "b6c9cc689ab5bde3b065",
+      "game_rank": 1,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "774f9a7b551e1ee1fce3",
+      "game_rank": 1,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "fbc119a69d3f1e22361f",
+      "game_rank": 1,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "4459eab496a4349f8fcb",
+      "game_rank": 1,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "231e16661057d3cdcba0",
+      "game_rank": 1,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "303196b22f937746b2d6",
+      "game_rank": 1,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "a892233ddff745880c15",
+      "game_rank": 1,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "b261c0e7d6dfa30f944c",
+      "game_rank": 1,
+      "anchor_rank": 31,
+      "perspective": 1
+    },
+    {
+      "id": "73c12e6dd97c1e9c4a96",
+      "game_rank": 2,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "6eb05654fe8231c2b14e",
+      "game_rank": 2,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "849cfbf212c02108f54b",
+      "game_rank": 2,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "ff2de4ce570dc8acaa15",
+      "game_rank": 2,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "10d369bdb658210bd433",
+      "game_rank": 2,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "052240c5392d52e31e5b",
+      "game_rank": 2,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "7575b589ce5467a45eff",
+      "game_rank": 2,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "39601e02ec980f8fb9b4",
+      "game_rank": 2,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "76842a2ed1aa6a15b08a",
+      "game_rank": 2,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "df470586d24843c84a96",
+      "game_rank": 2,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "794ac453a9aae4a55fee",
+      "game_rank": 2,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "a37ba06f63ce51ef13bf",
+      "game_rank": 2,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "80cb7e0aad89b71cb170",
+      "game_rank": 2,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "ccb7a327345e8bfcd4ec",
+      "game_rank": 2,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "036d08becaf0b0cbf60d",
+      "game_rank": 2,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "240cd10eb6c36bd4db26",
+      "game_rank": 2,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "2520f0e58f9abaa1952a",
+      "game_rank": 2,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "96a86c66a9e6385e2e8d",
+      "game_rank": 2,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "d40fa8ffb14d8fbeffda",
+      "game_rank": 2,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "7b771b4d92b6f29fe255",
+      "game_rank": 2,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "c19ab54277b7336ce9a5",
+      "game_rank": 2,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "913257a8dd751a861970",
+      "game_rank": 2,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "bb0a357c4f16d1186ffb",
+      "game_rank": 2,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "30c2dd14cb213c9463cb",
+      "game_rank": 2,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "8989c9bb648b1bbd28bc",
+      "game_rank": 2,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "29131c9ddc1a233a2905",
+      "game_rank": 2,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "6bc5aa9b9625a9b2a771",
+      "game_rank": 2,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "895c5f3261661fd1dae6",
+      "game_rank": 2,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "6d94a740905e6a590b45",
+      "game_rank": 2,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "1debd72b906fcaa6a46e",
+      "game_rank": 2,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "05f70c9e5d2638ffc608",
+      "game_rank": 2,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "286de52c88a4e2a98d79",
+      "game_rank": 2,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "80ff22680d44ea11e59e",
+      "game_rank": 2,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "d87d7c13e8ddfb601e11",
+      "game_rank": 2,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "77e573fde94f4e37f948",
+      "game_rank": 2,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "2252f067004164c49a65",
+      "game_rank": 2,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "ef5d96aae4e69f860987",
+      "game_rank": 2,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "89cf68ba34651c3c60d2",
+      "game_rank": 2,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "26e4040266dca3a4ab81",
+      "game_rank": 2,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "a1eb7c5106a2ab6277c2",
+      "game_rank": 2,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "bb6ca6f48cfd4f9f2a4f",
+      "game_rank": 2,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "3741505bac9fab101a72",
+      "game_rank": 2,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "333a32678d9c7db72507",
+      "game_rank": 2,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "5e08e1f8a276dbc10ba6",
+      "game_rank": 2,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "8682f9918f77f3f4dfb4",
+      "game_rank": 2,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "6ed626f756607fd586ec",
+      "game_rank": 2,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "642c2337cdbe75a8a0a0",
+      "game_rank": 2,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "6b4ad19f4a8e82a33cc3",
+      "game_rank": 2,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "f59678a365255852c92d",
+      "game_rank": 2,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "8543c820eabfea1f5aff",
+      "game_rank": 2,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "62441e3bc8a8a2ca669b",
+      "game_rank": 2,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "f4201ea80f3222db9555",
+      "game_rank": 2,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "1307956edd16f3ebaba8",
+      "game_rank": 2,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "901d5026e9d0db4936f0",
+      "game_rank": 2,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "02fa827d81652e7f2ba2",
+      "game_rank": 2,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "30f5fc5db10c493658c7",
+      "game_rank": 2,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "7be00478329e7ec22c4d",
+      "game_rank": 2,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "5366a127c18169291957",
+      "game_rank": 2,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "084197a2e443261855bd",
+      "game_rank": 2,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "3735b264babd6c710104",
+      "game_rank": 2,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "d7f01a1fe3b0db4fcde7",
+      "game_rank": 2,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "76c57b51c4d9270fad4c",
+      "game_rank": 2,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "c39a3355861e1c91f490",
+      "game_rank": 2,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "01c51841014e38573b77",
+      "game_rank": 2,
+      "anchor_rank": 31,
+      "perspective": 1
+    },
+    {
+      "id": "ac0af8a829f7eeba8041",
+      "game_rank": 3,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "50bd1002fc207f73cfaa",
+      "game_rank": 3,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "61e8daa5a6e6271b14c4",
+      "game_rank": 3,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "c7cca552259b4f1b6f1d",
+      "game_rank": 3,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "7275e7cfcf1754c32a00",
+      "game_rank": 3,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "cc0259a29d42b75791f1",
+      "game_rank": 3,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "5b06d8168a00aadd1f8f",
+      "game_rank": 3,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "c15ba8d4beda0134a950",
+      "game_rank": 3,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "d4dfc2ce1ca48eba58db",
+      "game_rank": 3,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "72318255a7a0a9bed978",
+      "game_rank": 3,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "e63c049180de7823c1cf",
+      "game_rank": 3,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "f463fc782226195e21fd",
+      "game_rank": 3,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "3c2c099f3367efd1f4ab",
+      "game_rank": 3,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "b502410689c91be58e9b",
+      "game_rank": 3,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "0de4639992ece890d202",
+      "game_rank": 3,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "b82ebcb76a4bd0a64b63",
+      "game_rank": 3,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "54e7e623bab1541e60b8",
+      "game_rank": 3,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "cf6ea8d321ce33ff4400",
+      "game_rank": 3,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "82fd32c059d0cae83992",
+      "game_rank": 3,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "f1847ba8ec84e118cdc6",
+      "game_rank": 3,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "dc9716597f04e6f2c007",
+      "game_rank": 3,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "12cc518042dcc043496f",
+      "game_rank": 3,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "260f69f30f9ad0478052",
+      "game_rank": 3,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "653484818961704cb528",
+      "game_rank": 3,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "054c2e41729204303a1c",
+      "game_rank": 3,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "97e6b822706416f97dd5",
+      "game_rank": 3,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "f7600b397d65829a0d51",
+      "game_rank": 3,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "94ce7ebc950576f5f9df",
+      "game_rank": 3,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "31db70366c00a458fe80",
+      "game_rank": 3,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "9de7698a1e47a2f352f5",
+      "game_rank": 3,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "6c2aa73bd007bd9ca708",
+      "game_rank": 3,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "e7383254f1d7fe8d4c11",
+      "game_rank": 3,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "1a574b774f31b37f14dc",
+      "game_rank": 3,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "a20662988c7023c5b58d",
+      "game_rank": 3,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "b17261f3f3a716d57101",
+      "game_rank": 3,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "7bc5129f3ffd5f122e31",
+      "game_rank": 3,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "585995938ae5274fc2fd",
+      "game_rank": 3,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "ac6501faff56e3991694",
+      "game_rank": 3,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "24bf79ab093cfe7ddfe5",
+      "game_rank": 3,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "7b3f2d13d357db7f4800",
+      "game_rank": 3,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "7a83bbaf95d24fd9c83b",
+      "game_rank": 3,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "0ac3e7fc3901ebd024e4",
+      "game_rank": 3,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "33fc368931e017cfe763",
+      "game_rank": 3,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "21a917b30bdae0eb6321",
+      "game_rank": 3,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "7f9a279fe3ab9e2c4ddc",
+      "game_rank": 3,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "331266cc31cc79e92e84",
+      "game_rank": 3,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "86550dbc59f42e8d7b6b",
+      "game_rank": 3,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "1fa098ad04796e5b725c",
+      "game_rank": 3,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "0432bc0de872744a0288",
+      "game_rank": 3,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "115ec46ec5be0ac7f999",
+      "game_rank": 3,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "468bec3de86e5e50506b",
+      "game_rank": 3,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "e5a43e1edb198624bc20",
+      "game_rank": 3,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "0ac1717575be8745a43a",
+      "game_rank": 3,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "bf9eff2d104e21b54550",
+      "game_rank": 3,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "0aa6e49df0d59fe67888",
+      "game_rank": 3,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "aadc868459d48f1305ad",
+      "game_rank": 3,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "20eef5b7435ab7d33f20",
+      "game_rank": 3,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "8ff5504057a29468312d",
+      "game_rank": 3,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "0d2b827e6b4fe2a500fa",
+      "game_rank": 3,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "f275fe43200787002fab",
+      "game_rank": 3,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "4bd129f70d48ea130195",
+      "game_rank": 3,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "2d70847e3b34299396a7",
+      "game_rank": 3,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "79b59bdf5da8801b897b",
+      "game_rank": 3,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "99839e3bdc1d56fc135e",
+      "game_rank": 3,
+      "anchor_rank": 31,
+      "perspective": 1
+    },
+    {
+      "id": "310c14ca835745b4150a",
+      "game_rank": 4,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "6cae99a47770df263c3c",
+      "game_rank": 4,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "89bfdbc69ffa1798b353",
+      "game_rank": 4,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "879e98526216ade4987d",
+      "game_rank": 4,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "51d8ced637238204b34b",
+      "game_rank": 4,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "fe1ff4f1d98109a59eb5",
+      "game_rank": 4,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "b09bbee686278b6c4554",
+      "game_rank": 4,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "1930f624b04996661139",
+      "game_rank": 4,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "81b39f21eda308a4715b",
+      "game_rank": 4,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "610ebbcfc92d61f490a5",
+      "game_rank": 4,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "31919e16adc4ebc3b548",
+      "game_rank": 4,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "ec39800def7c39b26514",
+      "game_rank": 4,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "dba53d6f657f3984dd4f",
+      "game_rank": 4,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "d583255f2b13d62d7a13",
+      "game_rank": 4,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "1bc23743f9cda028ef12",
+      "game_rank": 4,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "c3344893499d7ab973d8",
+      "game_rank": 4,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "0118f3bd2c4dcabc0c14",
+      "game_rank": 4,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "995041e91c11c1ce9b0a",
+      "game_rank": 4,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "f444f7ae11f501a6d16c",
+      "game_rank": 4,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "c149d9a5a471c6457f12",
+      "game_rank": 4,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "8fe5e9ae12f69481506f",
+      "game_rank": 4,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "e3f1517e865480a4dfa8",
+      "game_rank": 4,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "3a95ad67338dcfd820b7",
+      "game_rank": 4,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "8b035a90f5b8a869a350",
+      "game_rank": 4,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "130b757362585bb4825a",
+      "game_rank": 4,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "eb99953239c2c61a9ac8",
+      "game_rank": 4,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "c15123f1418bc03933d7",
+      "game_rank": 4,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "16a78fe8d98a68fc0a9e",
+      "game_rank": 4,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "dc2bd511e3ddfe6becc8",
+      "game_rank": 4,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "6559de6a15789fd4491a",
+      "game_rank": 4,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "1cc0183185ad761f7a7d",
+      "game_rank": 4,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "1e8bf36f38ec793f472e",
+      "game_rank": 4,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "c9925e5b9567ce4ff589",
+      "game_rank": 4,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "17070e1e93ef7025cc1a",
+      "game_rank": 4,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "711a3f7bde60f07523bb",
+      "game_rank": 4,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "76e06a82a32f44e6206e",
+      "game_rank": 4,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "37b8597888d68b289434",
+      "game_rank": 4,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "fcc157da67f06a2eb877",
+      "game_rank": 4,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "f6044c7d444827ee96ca",
+      "game_rank": 4,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "8ba1fc83013ae9bb7a40",
+      "game_rank": 4,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "6618abc66e61940af1b9",
+      "game_rank": 4,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "c2f92cce0b4370c811eb",
+      "game_rank": 4,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "519d903202d9e138f31a",
+      "game_rank": 4,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "a767b63ce64a8a7819bc",
+      "game_rank": 4,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "58c244d907c359de5cb7",
+      "game_rank": 4,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "f19bd1b14b5f3ea2a965",
+      "game_rank": 4,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "12b48763cd9e1aec4e16",
+      "game_rank": 4,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "eacd1ec8c3d057461503",
+      "game_rank": 4,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "d85a4baad62ce805cdc3",
+      "game_rank": 4,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "0183aa97746c95b74d53",
+      "game_rank": 4,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "3fb067f2562158acee49",
+      "game_rank": 4,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "ce18df8a7200d83cc22b",
+      "game_rank": 4,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "bb4bd2b473450da3bba3",
+      "game_rank": 4,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "b96b3b2e27a1abe93cac",
+      "game_rank": 4,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "31fd47155da2c2b63ab8",
+      "game_rank": 4,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "6e0aec49c4c7148a545d",
+      "game_rank": 4,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "88f38820a011d0aad17c",
+      "game_rank": 4,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "e6f605e3c81100e2969b",
+      "game_rank": 4,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "2e8aaf97ac105a941dbf",
+      "game_rank": 4,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "00b8a5b2251705d41e02",
+      "game_rank": 4,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "f963abfd631e15f85a44",
+      "game_rank": 4,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "fb737bb764c8f3489956",
+      "game_rank": 4,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "937ef47d1cf2f1a7ff01",
+      "game_rank": 4,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "12f325e6e247d968947a",
+      "game_rank": 4,
+      "anchor_rank": 31,
+      "perspective": 1
+    },
+    {
+      "id": "97932382c46ce265828f",
+      "game_rank": 5,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "c75314d31b4852af24e9",
+      "game_rank": 5,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "cce9e652149199a43565",
+      "game_rank": 5,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "f415eb303892638fdc47",
+      "game_rank": 5,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "a1755bfc9e58acbe013a",
+      "game_rank": 5,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "b3e4680b122ae60d5e12",
+      "game_rank": 5,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "362b305192eea952fdac",
+      "game_rank": 5,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "14a3ecdb0bd5782dbb93",
+      "game_rank": 5,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "0b7faa3fe90b0ce714be",
+      "game_rank": 5,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "b9b80762d2fa168ee326",
+      "game_rank": 5,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "b3de0ab9edd316d2203d",
+      "game_rank": 5,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "3d19e42525db6fd531a5",
+      "game_rank": 5,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "3ccdeed7f11e8fd7c1e0",
+      "game_rank": 5,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "1d29f52fa776e45f7e0a",
+      "game_rank": 5,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "dc0783dfcfcc95203eb7",
+      "game_rank": 5,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "08abe65af01f3c13d320",
+      "game_rank": 5,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "18ca9df5b04c9e01b602",
+      "game_rank": 5,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "d03f0145cf303fbc0778",
+      "game_rank": 5,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "b9b8a7c3c229367790ba",
+      "game_rank": 5,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "02a8b2ae82295ad968b1",
+      "game_rank": 5,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "4756d956acf1ea68a121",
+      "game_rank": 5,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "c562b7feb98174bb4508",
+      "game_rank": 5,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "5438334d9e41b9f96a72",
+      "game_rank": 5,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "13ebb6e494a57047d8c5",
+      "game_rank": 5,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "671bee593e7bb6fd5314",
+      "game_rank": 5,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "50e47c3c7a3fbb9fea2a",
+      "game_rank": 5,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "8ac2712132ddefbe73e1",
+      "game_rank": 5,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "8ef4e21453c2d84f57b5",
+      "game_rank": 5,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "a52cba1cebbbb7915232",
+      "game_rank": 5,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "f6cfcf853bb02d22d8c9",
+      "game_rank": 5,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "fb567f586bdb25f7b745",
+      "game_rank": 5,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "98edd6ccab7b722bada9",
+      "game_rank": 5,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "5a6c0c556b841b313aa2",
+      "game_rank": 5,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "bf5c45b00dbe665d315b",
+      "game_rank": 5,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "43e129bc2c3a98119e22",
+      "game_rank": 5,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "239443fc98e7f4a540f2",
+      "game_rank": 5,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "a0baf83dd7949e80ff8c",
+      "game_rank": 5,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "053045d35f141ba398d4",
+      "game_rank": 5,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "a9814d3b5c0b7c8ce609",
+      "game_rank": 5,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "c2f7e344fcd181aa16d7",
+      "game_rank": 5,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "c4d77023701cc519a477",
+      "game_rank": 5,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "990c51cc2be8fda89da4",
+      "game_rank": 5,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "47bc6c7339ea8ca4a375",
+      "game_rank": 5,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "bffa53c8d6d1bc63520c",
+      "game_rank": 5,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "91b97e669107945084aa",
+      "game_rank": 5,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "a895d0e855e4828186b5",
+      "game_rank": 5,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "00b0fb3f33946948b994",
+      "game_rank": 5,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "fe54628fee181b405247",
+      "game_rank": 5,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "8aeb4d5f973b08856ede",
+      "game_rank": 5,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "ce8b1fec234cc15bc7a5",
+      "game_rank": 5,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "0c90504545980ea64af4",
+      "game_rank": 5,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "08e348b646f2ac16098e",
+      "game_rank": 5,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "3f5e816650e11269c2a2",
+      "game_rank": 5,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "31e166193c0937f9730e",
+      "game_rank": 5,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "21d2ad3415f546e59527",
+      "game_rank": 5,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "4405f2d0f2ffac0137a6",
+      "game_rank": 5,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "db6b1e83322b78800d33",
+      "game_rank": 5,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "a3525126df0f63b560b6",
+      "game_rank": 5,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "6579fc958a32dd485ec5",
+      "game_rank": 5,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "7c57320ba41ef4b5c981",
+      "game_rank": 5,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "6cef162d1a15949e7821",
+      "game_rank": 5,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "6dbfa9ac8441e02e83ae",
+      "game_rank": 5,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "50abfc4d5f0c6a6e11b6",
+      "game_rank": 5,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "ba705928f576b5dcf842",
+      "game_rank": 5,
+      "anchor_rank": 31,
+      "perspective": 1
+    },
+    {
+      "id": "270be165779920afbea1",
+      "game_rank": 6,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "bd5545fe4e3c6b8617c0",
+      "game_rank": 6,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "321583e60906acf21cb1",
+      "game_rank": 6,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "12757878778dd4cbf5ce",
+      "game_rank": 6,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "3ee7062352644c18f870",
+      "game_rank": 6,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "02f16afd7ce4ae17b2f1",
+      "game_rank": 6,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "1c82d023fad9482fd414",
+      "game_rank": 6,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "b6cb54f03599f3cd5c60",
+      "game_rank": 6,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "f173b316c2b4807e16d1",
+      "game_rank": 6,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "93ffed7c626aa5ff1f55",
+      "game_rank": 6,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "97898c0a81ca8f8e47d6",
+      "game_rank": 6,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "5c973845444a56f9aed0",
+      "game_rank": 6,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "ae3466053611851d6c14",
+      "game_rank": 6,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "afcd0d10fab73a7b3ce8",
+      "game_rank": 6,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "f6eee16d31dff052e297",
+      "game_rank": 6,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "7ffe54733ff41523643f",
+      "game_rank": 6,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "057ceb7dec5af74d5c5b",
+      "game_rank": 6,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "fc9f592111e097dd89f9",
+      "game_rank": 6,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "6f4679cd08721ff84ed7",
+      "game_rank": 6,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "55302c9db60d33a013ea",
+      "game_rank": 6,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "6e86cfa6ed0fcd579ca7",
+      "game_rank": 6,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "3cf318db88c6579ded97",
+      "game_rank": 6,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "af20617c7bb5fa8c01e3",
+      "game_rank": 6,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "29d7c944589b818ac953",
+      "game_rank": 6,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "cd71487f0c4d6f8f9a4d",
+      "game_rank": 6,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "9a3dbcba334d1afff514",
+      "game_rank": 6,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "9ed11cd9a17cf518840d",
+      "game_rank": 6,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "21abfe2ae7026ebabc3e",
+      "game_rank": 6,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "56cc4afc611c1c6c5ba1",
+      "game_rank": 6,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "d0acae24fae330dc3921",
+      "game_rank": 6,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "240dba1492ae6c022928",
+      "game_rank": 6,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "f4f51de5917b9cf5b9ad",
+      "game_rank": 6,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "c127b05519428317b944",
+      "game_rank": 6,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "2e0b48991a272a9bdd74",
+      "game_rank": 6,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "398b2dd67186c4c4a35b",
+      "game_rank": 6,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "a2a74d24b583730993a7",
+      "game_rank": 6,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "8c5037e1cac0e33d15e4",
+      "game_rank": 6,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "7badc57926f5d10ee52d",
+      "game_rank": 6,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "b75eefa3b16906bf55b3",
+      "game_rank": 6,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "037a1bd0599c1420fb2b",
+      "game_rank": 6,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "ebab732190ed6ff79714",
+      "game_rank": 6,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "76c9312af506e7be7201",
+      "game_rank": 6,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "16088c8458290692b44d",
+      "game_rank": 6,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "a6b5f49263242ef1fa53",
+      "game_rank": 6,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "42a9cf025388ba60868c",
+      "game_rank": 6,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "8ce3ee48721791d92a40",
+      "game_rank": 6,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "bbefe63b799e4cdf663f",
+      "game_rank": 6,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "79579d8c74258b6cb22b",
+      "game_rank": 6,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "a3f41b1ff87d6462cc52",
+      "game_rank": 6,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "8306da2b3398eeef7aaf",
+      "game_rank": 6,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "01a2f93dc483fa0efbdb",
+      "game_rank": 6,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "f742919a7a09a2b71e71",
+      "game_rank": 6,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "490e4af382b0a7780912",
+      "game_rank": 6,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "72a027156ace574300c2",
+      "game_rank": 6,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "f39e5e9964db5e642c09",
+      "game_rank": 6,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "8e6de5c7e2d31654c00e",
+      "game_rank": 6,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "94ab710a8c12e8083389",
+      "game_rank": 6,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "d6b12e307419e7c06160",
+      "game_rank": 6,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "f498fae6bc42d63359ef",
+      "game_rank": 6,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "4a4113e36f05b20f4848",
+      "game_rank": 6,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "d16f6d1e3e504d919f73",
+      "game_rank": 6,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "85635a7e6bfb607c678e",
+      "game_rank": 6,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "8de2c030c269a105b3a0",
+      "game_rank": 6,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "521788336b0ff64a928c",
+      "game_rank": 6,
+      "anchor_rank": 31,
+      "perspective": 1
+    },
+    {
+      "id": "6492322ad04786938e99",
+      "game_rank": 7,
+      "anchor_rank": 0,
+      "perspective": 0
+    },
+    {
+      "id": "33a4eef5c2e448f13924",
+      "game_rank": 7,
+      "anchor_rank": 0,
+      "perspective": 1
+    },
+    {
+      "id": "8494ca49e87f168134a1",
+      "game_rank": 7,
+      "anchor_rank": 1,
+      "perspective": 0
+    },
+    {
+      "id": "62bd74dd66bbfc6bd5e8",
+      "game_rank": 7,
+      "anchor_rank": 1,
+      "perspective": 1
+    },
+    {
+      "id": "26f937e9d7b4a786d787",
+      "game_rank": 7,
+      "anchor_rank": 2,
+      "perspective": 0
+    },
+    {
+      "id": "3f167276b70831aee688",
+      "game_rank": 7,
+      "anchor_rank": 2,
+      "perspective": 1
+    },
+    {
+      "id": "d133ae1a986d6fc91fa3",
+      "game_rank": 7,
+      "anchor_rank": 3,
+      "perspective": 0
+    },
+    {
+      "id": "60da08bb2e5d618b3c8a",
+      "game_rank": 7,
+      "anchor_rank": 3,
+      "perspective": 1
+    },
+    {
+      "id": "1f61d32e8c181ddab70b",
+      "game_rank": 7,
+      "anchor_rank": 4,
+      "perspective": 0
+    },
+    {
+      "id": "a80685ac6ac4c1fed506",
+      "game_rank": 7,
+      "anchor_rank": 4,
+      "perspective": 1
+    },
+    {
+      "id": "4ec528b2df17d84f3ce7",
+      "game_rank": 7,
+      "anchor_rank": 5,
+      "perspective": 0
+    },
+    {
+      "id": "d5305b60ef276894bc40",
+      "game_rank": 7,
+      "anchor_rank": 5,
+      "perspective": 1
+    },
+    {
+      "id": "1ad35a4432a0931ffe72",
+      "game_rank": 7,
+      "anchor_rank": 6,
+      "perspective": 0
+    },
+    {
+      "id": "48e3e938aab8cf946bd9",
+      "game_rank": 7,
+      "anchor_rank": 6,
+      "perspective": 1
+    },
+    {
+      "id": "60760ea6e4e5afbd90aa",
+      "game_rank": 7,
+      "anchor_rank": 7,
+      "perspective": 0
+    },
+    {
+      "id": "77e009a26a6fb43ef310",
+      "game_rank": 7,
+      "anchor_rank": 7,
+      "perspective": 1
+    },
+    {
+      "id": "11eb6d7a97a2112b8d01",
+      "game_rank": 7,
+      "anchor_rank": 8,
+      "perspective": 0
+    },
+    {
+      "id": "52666869a37432ccc31b",
+      "game_rank": 7,
+      "anchor_rank": 8,
+      "perspective": 1
+    },
+    {
+      "id": "d69b52d9d39fcad8442a",
+      "game_rank": 7,
+      "anchor_rank": 9,
+      "perspective": 0
+    },
+    {
+      "id": "36eb6dd9a4a9c81b52a3",
+      "game_rank": 7,
+      "anchor_rank": 9,
+      "perspective": 1
+    },
+    {
+      "id": "aedd6bab375a613f9c5c",
+      "game_rank": 7,
+      "anchor_rank": 10,
+      "perspective": 0
+    },
+    {
+      "id": "dd1ef418b310ca42e1c4",
+      "game_rank": 7,
+      "anchor_rank": 10,
+      "perspective": 1
+    },
+    {
+      "id": "cac92205bb9d14ca2f5a",
+      "game_rank": 7,
+      "anchor_rank": 11,
+      "perspective": 0
+    },
+    {
+      "id": "88245b077e5fbf8fc1f7",
+      "game_rank": 7,
+      "anchor_rank": 11,
+      "perspective": 1
+    },
+    {
+      "id": "bc86d92b26de6fc1ce98",
+      "game_rank": 7,
+      "anchor_rank": 12,
+      "perspective": 0
+    },
+    {
+      "id": "251dd36bfb24411d5b34",
+      "game_rank": 7,
+      "anchor_rank": 12,
+      "perspective": 1
+    },
+    {
+      "id": "dbd1f62d4b8493267cb9",
+      "game_rank": 7,
+      "anchor_rank": 13,
+      "perspective": 0
+    },
+    {
+      "id": "8f0c86dff1b98fe12902",
+      "game_rank": 7,
+      "anchor_rank": 13,
+      "perspective": 1
+    },
+    {
+      "id": "8097e4037a6c7b13d829",
+      "game_rank": 7,
+      "anchor_rank": 14,
+      "perspective": 0
+    },
+    {
+      "id": "6cdf8c29af5818ab15ee",
+      "game_rank": 7,
+      "anchor_rank": 14,
+      "perspective": 1
+    },
+    {
+      "id": "a0b3c67189ca850f29e6",
+      "game_rank": 7,
+      "anchor_rank": 15,
+      "perspective": 0
+    },
+    {
+      "id": "37205bc6bb5f336a4fab",
+      "game_rank": 7,
+      "anchor_rank": 15,
+      "perspective": 1
+    },
+    {
+      "id": "61f4cc2355830b6b9900",
+      "game_rank": 7,
+      "anchor_rank": 16,
+      "perspective": 0
+    },
+    {
+      "id": "15cf9e23bb10a78485e3",
+      "game_rank": 7,
+      "anchor_rank": 16,
+      "perspective": 1
+    },
+    {
+      "id": "e504ee74b098a8926bad",
+      "game_rank": 7,
+      "anchor_rank": 17,
+      "perspective": 0
+    },
+    {
+      "id": "a65c8b04128db7fe1735",
+      "game_rank": 7,
+      "anchor_rank": 17,
+      "perspective": 1
+    },
+    {
+      "id": "46db4b9c9edc514edf3f",
+      "game_rank": 7,
+      "anchor_rank": 18,
+      "perspective": 0
+    },
+    {
+      "id": "df09fc500cfddbf5838e",
+      "game_rank": 7,
+      "anchor_rank": 18,
+      "perspective": 1
+    },
+    {
+      "id": "783c9459cd33169bc82e",
+      "game_rank": 7,
+      "anchor_rank": 19,
+      "perspective": 0
+    },
+    {
+      "id": "a9722ec7dea5fd5c33d5",
+      "game_rank": 7,
+      "anchor_rank": 19,
+      "perspective": 1
+    },
+    {
+      "id": "74b4ace5463409287bc9",
+      "game_rank": 7,
+      "anchor_rank": 20,
+      "perspective": 0
+    },
+    {
+      "id": "a618f04863e8bc9d3759",
+      "game_rank": 7,
+      "anchor_rank": 20,
+      "perspective": 1
+    },
+    {
+      "id": "9455e4533ee234402b14",
+      "game_rank": 7,
+      "anchor_rank": 21,
+      "perspective": 0
+    },
+    {
+      "id": "916abf59624abda7c2c1",
+      "game_rank": 7,
+      "anchor_rank": 21,
+      "perspective": 1
+    },
+    {
+      "id": "28d47259ec296e4e61fe",
+      "game_rank": 7,
+      "anchor_rank": 22,
+      "perspective": 0
+    },
+    {
+      "id": "b7dd55e856e49f437f79",
+      "game_rank": 7,
+      "anchor_rank": 22,
+      "perspective": 1
+    },
+    {
+      "id": "75943196295c15df7de1",
+      "game_rank": 7,
+      "anchor_rank": 23,
+      "perspective": 0
+    },
+    {
+      "id": "a961208d942a803ab812",
+      "game_rank": 7,
+      "anchor_rank": 23,
+      "perspective": 1
+    },
+    {
+      "id": "69285502a8d9084d3444",
+      "game_rank": 7,
+      "anchor_rank": 24,
+      "perspective": 0
+    },
+    {
+      "id": "5880b5268ac970de54bd",
+      "game_rank": 7,
+      "anchor_rank": 24,
+      "perspective": 1
+    },
+    {
+      "id": "dd7b820d9af1155ad43f",
+      "game_rank": 7,
+      "anchor_rank": 25,
+      "perspective": 0
+    },
+    {
+      "id": "2748ffd86d08028a740c",
+      "game_rank": 7,
+      "anchor_rank": 25,
+      "perspective": 1
+    },
+    {
+      "id": "a826122fbf8be114452d",
+      "game_rank": 7,
+      "anchor_rank": 26,
+      "perspective": 0
+    },
+    {
+      "id": "8aca7debfd87d54edc48",
+      "game_rank": 7,
+      "anchor_rank": 26,
+      "perspective": 1
+    },
+    {
+      "id": "7709186908f09f422f9e",
+      "game_rank": 7,
+      "anchor_rank": 27,
+      "perspective": 0
+    },
+    {
+      "id": "9322e85cac42daa5c41f",
+      "game_rank": 7,
+      "anchor_rank": 27,
+      "perspective": 1
+    },
+    {
+      "id": "8d768f24370e39fc7e82",
+      "game_rank": 7,
+      "anchor_rank": 28,
+      "perspective": 0
+    },
+    {
+      "id": "d311a2e00efa23fd2d01",
+      "game_rank": 7,
+      "anchor_rank": 28,
+      "perspective": 1
+    },
+    {
+      "id": "128644373e60de3848da",
+      "game_rank": 7,
+      "anchor_rank": 29,
+      "perspective": 0
+    },
+    {
+      "id": "49e11af054ac0716a9fc",
+      "game_rank": 7,
+      "anchor_rank": 29,
+      "perspective": 1
+    },
+    {
+      "id": "4e7d9e2912518dacc7f9",
+      "game_rank": 7,
+      "anchor_rank": 30,
+      "perspective": 0
+    },
+    {
+      "id": "1ed8e542ff159c60037e",
+      "game_rank": 7,
+      "anchor_rank": 30,
+      "perspective": 1
+    },
+    {
+      "id": "1ee227aea8e9a634b4a2",
+      "game_rank": 7,
+      "anchor_rank": 31,
+      "perspective": 0
+    },
+    {
+      "id": "c073f4fc0ade7f686b6e",
+      "game_rank": 7,
+      "anchor_rank": 31,
+      "perspective": 1
+    }
+  ],
+  "recalculation": "SHA256(domain + NUL + game_sha1 + ':' + frame_offset + ':' + perspective), first 20 hex; raw identifiers are intentionally omitted"
+}

@@ -64,3 +64,11 @@ Network Volumes.
 Local action training took 2,416.9271 seconds; zero-action training took 2,165.8555 seconds. The
 exhaustive post-checkpoint evaluator was stopped symmetrically after each checkpoint to release the
 GPU; the fixed reduced panel replaces it for secondary observable diagnostics.
+
+## Public curve trace
+
+`training_curves.json`, `.csv` and `.svg` export the complete persisted training/validation history
+without local paths. `panel_ids.json` publishes reproducible pseudonyms for every observable-panel
+anchor and perspective without exposing replay hashes or frame offsets. See `TRACEABILITY.md` for
+independent checks and exact recalculation instructions. These repository additions do not alter the
+already-published release asset.

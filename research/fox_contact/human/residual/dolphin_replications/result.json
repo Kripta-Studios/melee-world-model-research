@@ -1,0 +1,15 @@
+{
+  "schema": "fox-contact-human-conditional-replications-v1",
+  "decision": "NO_GO",
+  "freeze_sha256": "950b5e84113be11431fa568a9b0f35dade95a33b9808b546b8badf222922bba8",
+  "shared": {"opponent": "cpu9", "execution": "strictly sequential", "teacher_sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9", "weights_sha256": "592615013b26e6f1b23c30b2a59439c9689da646ea04ef11f1674312d32e90ff"},
+  "pairs": [
+    {"id": "pair1", "stage": "BATTLEFIELD", "candidate_port": 2, "seed": 61600, "control": {"result": "LOSS_0_2", "frames": 10209, "first_hit_by": "candidate", "first_hit_frame": 105, "inferred_unassisted_deaths": 0, "damage_dealt": 330.7200012207031, "replay_sha256": "8fee76a8049dfbddb3a4c83dc3903bade8e00f576f1ebf9f99e1dd90a804516a"}, "conditional": {"result": "LOSS_0_1", "frames": 9360, "first_hit_by": "candidate", "first_hit_frame": 105, "inferred_unassisted_deaths": 0, "damage_dealt": 334.4400053024292, "replay_sha256": "cf66297f2bc6610c07c708d5567112944f0ebd7afe9efac5c5f36b6a6ece2392"}, "paired_candidate_stock_margin_delta": 1},
+    {"id": "pair2", "stage": "BATTLEFIELD", "candidate_port": 1, "seed": 61601, "control": {"result": "WIN_1_0", "frames": 12375, "first_hit_by": "candidate", "first_hit_frame": 106, "inferred_unassisted_deaths": 0, "damage_dealt": 531.5500030517578, "replay_sha256": "57634dca6c437d3140386ed31599333b016c8e26a43b29013543d963a8ea42be"}, "conditional": {"result": "LOSS_0_1", "frames": 12232, "first_hit_by": "candidate", "first_hit_frame": 108, "inferred_unassisted_deaths": 0, "damage_dealt": 375.25001192092896, "replay_sha256": "ab34dea2fddb08cfc8a42876fe3c7de52cb8d659758b70f697ca6ea38954571f"}, "paired_candidate_stock_margin_delta": -2},
+    {"id": "pair3", "stage": "FINAL_DESTINATION", "candidate_port": 1, "seed": 61602, "control": {"result": "LOSS_0_1", "frames": 14684, "first_hit_by": "opponent", "first_hit_frame": 119, "inferred_unassisted_deaths": 0, "damage_dealt": 476.9800148010254, "replay_sha256": "f0f8ecad4d470948339422452197f8e3d324aa7b969af8d22fa3b51e5c4e0334"}, "conditional": {"result": "LOSS_0_1", "frames": 13408, "first_hit_by": "candidate", "first_hit_frame": 109, "inferred_unassisted_deaths": 0, "damage_dealt": 457.429988861084, "replay_sha256": "e399ee70942e07b7ab124d59b74fcb680fbb1f27180554a3d290f925796f6d08"}, "paired_candidate_stock_margin_delta": 0}
+  ],
+  "aggregate": {"conditional_wins": 0, "control_wins": 1, "pairs": 3, "paired_candidate_stock_margin_deltas": [1, -2, 0], "mean_paired_candidate_stock_margin_delta": -0.3333333333333333, "inferred_unassisted_deaths": 0},
+  "shadow": {"different_intervals": 102, "hit_proxy_rate_60f": 0.5196078431372549, "positive_value_proxy_rate_60f": 0.5098039215686274, "causal": false, "artifact": "../shadow_pairs.json"},
+  "privacy": "raw paths, usernames and replay payloads omitted",
+  "caveat": "n=3 paired games; descriptive evidence only"
+}

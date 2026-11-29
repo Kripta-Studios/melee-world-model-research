@@ -1,0 +1,2530 @@
+{
+  "schema": "fox-contact-human-shadow-v1",
+  "outcome_window_frames": 60,
+  "causal": false,
+  "games": [
+    {
+      "arm": "control",
+      "stage": "BATTLEFIELD",
+      "candidate_port": 2,
+      "replay_sha256": "8fee76a8049dfbddb3a4c83dc3903bade8e00f576f1ebf9f99e1dd90a804516a",
+      "frames": 10086,
+      "shadow_different_intervals": 12,
+      "hit_intervals": 4,
+      "positive_value_intervals": 4,
+      "rows": [
+        {
+          "start": 2172,
+          "end": 2172,
+          "shadow_frames": 1,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "confidence": 0.5704919099807739,
+          "me_x": -23.134239196777344,
+          "opp_x": -44.65171813964844,
+          "gap": 21.517478942871094,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 2475,
+          "end": 2475,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.3831840753555298,
+          "me_x": -55.24164962768555,
+          "opp_x": -68.4000015258789,
+          "gap": 13.15835189819336,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.671875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.671875
+        },
+        {
+          "start": 2512,
+          "end": 2512,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.48818081617355347,
+          "me_x": -47.68516540527344,
+          "opp_x": -61.679534912109375,
+          "gap": 13.994369506835938,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.0
+        },
+        {
+          "start": 2626,
+          "end": 2626,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5424078106880188,
+          "me_x": -33.63660430908203,
+          "opp_x": -19.882713317871094,
+          "gap": 13.753890991210938,
+          "damage_dealt_next60": 20.65625,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 20.65625
+        },
+        {
+          "start": 5355,
+          "end": 5356,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8142049908638,
+          "me_x": 21.850509643554688,
+          "opp_x": 11.672168731689453,
+          "gap": 10.178340911865234,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 7.34375,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -7.34375
+        },
+        {
+          "start": 5513,
+          "end": 5513,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8582553863525391,
+          "me_x": -1.102473258972168,
+          "opp_x": -12.007474899291992,
+          "gap": 10.905001640319824,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.1875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.1875
+        },
+        {
+          "start": 6058,
+          "end": 6058,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.7623820900917053,
+          "me_x": 15.851395606994629,
+          "opp_x": 10.806683540344238,
+          "gap": 5.044712066650391,
+          "damage_dealt_next60": 7.46875,
+          "damage_received_next60": 2.875,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 4.59375
+        },
+        {
+          "start": 6421,
+          "end": 6421,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.4711166024208069,
+          "me_x": 22.58000373840332,
+          "opp_x": 9.352851867675781,
+          "gap": 13.227151870727539,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 5.625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -5.625
+        },
+        {
+          "start": 7259,
+          "end": 7259,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5062020421028137,
+          "me_x": -54.480712890625,
+          "opp_x": -56.23566818237305,
+          "gap": 1.7549552917480469,
+          "damage_dealt_next60": 18.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 18.0
+        },
+        {
+          "start": 8279,
+          "end": 8279,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5029579997062683,
+          "me_x": -53.93457794189453,
+          "opp_x": -66.70021057128906,
+          "gap": 12.765632629394531,
+          "damage_dealt_next60": 11.0546875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.0546875
+        },
+        {
+          "start": 8427,
+          "end": 8427,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.8031807541847229,
+          "me_x": -17.267810821533203,
+          "opp_x": -1.8637070655822754,
+          "gap": 15.404103755950928,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 9.15625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -9.15625
+        },
+        {
+          "start": 8428,
+          "end": 8428,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.7628391981124878,
+          "me_x": -15.434863090515137,
+          "opp_x": -2.9637064933776855,
+          "gap": 12.471156597137451,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 9.15625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -9.15625
+        }
+      ],
+      "pair": "pair1"
+    },
+    {
+      "arm": "conditional",
+      "stage": "BATTLEFIELD",
+      "candidate_port": 2,
+      "replay_sha256": "cf66297f2bc6610c07c708d5567112944f0ebd7afe9efac5c5f36b6a6ece2392",
+      "frames": 9237,
+      "shadow_different_intervals": 13,
+      "hit_intervals": 7,
+      "positive_value_intervals": 7,
+      "rows": [
+        {
+          "start": 566,
+          "end": 566,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.47510194778442383,
+          "me_x": 18.05740737915039,
+          "opp_x": 4.380162239074707,
+          "gap": 13.677245140075684,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 11.71875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -11.71875
+        },
+        {
+          "start": 883,
+          "end": 883,
+          "shadow_frames": 1,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.49767637252807617,
+          "me_x": -17.232152938842773,
+          "opp_x": -31.329601287841797,
+          "gap": 14.097448348999023,
+          "damage_dealt_next60": 7.46875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 7.46875
+        },
+        {
+          "start": 1956,
+          "end": 1956,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.6284307837486267,
+          "me_x": 5.03731632232666,
+          "opp_x": 19.034700393676758,
+          "gap": 13.997384071350098,
+          "damage_dealt_next60": 24.375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 24.375
+        },
+        {
+          "start": 2565,
+          "end": 2565,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8607681393623352,
+          "me_x": 6.985264778137207,
+          "opp_x": 18.388437271118164,
+          "gap": 11.403172492980957,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 6.5,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -6.5
+        },
+        {
+          "start": 2590,
+          "end": 2590,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.8325009942054749,
+          "me_x": -4.047244071960449,
+          "opp_x": 11.668437957763672,
+          "gap": 15.715682029724121,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.71875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.71875
+        },
+        {
+          "start": 3078,
+          "end": 3078,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8162841796875,
+          "me_x": 4.095470428466797,
+          "opp_x": 12.65814208984375,
+          "gap": 8.562671661376953,
+          "damage_dealt_next60": 6.859375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 6.859375
+        },
+        {
+          "start": 3252,
+          "end": 3252,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.6606763601303101,
+          "me_x": 6.594964981079102,
+          "opp_x": -7.870573043823242,
+          "gap": 14.465538024902344,
+          "damage_dealt_next60": 1.71875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 1.71875
+        },
+        {
+          "start": 3291,
+          "end": 3291,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5260886549949646,
+          "me_x": -19.033029556274414,
+          "opp_x": -6.8160176277160645,
+          "gap": 12.21701192855835,
+          "damage_dealt_next60": 4.90625,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 4.90625
+        },
+        {
+          "start": 3339,
+          "end": 3339,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5497900247573853,
+          "me_x": -7.389030456542969,
+          "opp_x": 5.2008442878723145,
+          "gap": 12.589874744415283,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 7465,
+          "end": 7465,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5498170852661133,
+          "me_x": 35.27021789550781,
+          "opp_x": 44.15210723876953,
+          "gap": 8.881889343261719,
+          "damage_dealt_next60": 11.375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.375
+        },
+        {
+          "start": 7696,
+          "end": 7696,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5948789715766907,
+          "me_x": 28.852876663208008,
+          "opp_x": 24.907100677490234,
+          "gap": 3.9457759857177734,
+          "damage_dealt_next60": 6.34375,
+          "damage_received_next60": 3.53125,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 2.8125
+        },
+        {
+          "start": 8023,
+          "end": 8023,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5577951073646545,
+          "me_x": 53.82154846191406,
+          "opp_x": 59.78750991821289,
+          "gap": 5.965961456298828,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 7.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -7.0
+        },
+        {
+          "start": 8815,
+          "end": 8815,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.9163639545440674,
+          "me_x": -52.651065826416016,
+          "opp_x": -44.069828033447266,
+          "gap": 8.58123779296875,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 4.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -4.0
+        }
+      ],
+      "pair": "pair1"
+    },
+    {
+      "arm": "control",
+      "stage": "BATTLEFIELD",
+      "candidate_port": 1,
+      "replay_sha256": "57634dca6c437d3140386ed31599333b016c8e26a43b29013543d963a8ea42be",
+      "frames": 12252,
+      "shadow_different_intervals": 19,
+      "hit_intervals": 12,
+      "positive_value_intervals": 12,
+      "rows": [
+        {
+          "start": 551,
+          "end": 551,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.9009446501731873,
+          "me_x": 4.234390735626221,
+          "opp_x": -0.6548638343811035,
+          "gap": 4.889254570007324,
+          "damage_dealt_next60": 17.984375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 17.984375
+        },
+        {
+          "start": 600,
+          "end": 601,
+          "shadow_frames": 2,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "confidence": 0.46918603777885437,
+          "me_x": 5.1343913078308105,
+          "opp_x": 17.507343292236328,
+          "gap": 12.372951984405518,
+          "damage_dealt_next60": 9.0,
+          "damage_received_next60": 2.96875,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 6.03125
+        },
+        {
+          "start": 903,
+          "end": 904,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5426798462867737,
+          "me_x": -48.856407165527344,
+          "opp_x": -37.65119171142578,
+          "gap": 11.205215454101562,
+          "damage_dealt_next60": 16.71875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 16.71875
+        },
+        {
+          "start": 1670,
+          "end": 1671,
+          "shadow_frames": 2,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.525145947933197,
+          "me_x": 57.60000228881836,
+          "opp_x": 43.86870574951172,
+          "gap": 13.73129653930664,
+          "damage_dealt_next60": 1.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 1.0
+        },
+        {
+          "start": 2986,
+          "end": 2986,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5052510499954224,
+          "me_x": 2.3908050060272217,
+          "opp_x": -15.435773849487305,
+          "gap": 17.826578855514526,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 12.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -12.0
+        },
+        {
+          "start": 3883,
+          "end": 3884,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5060535073280334,
+          "me_x": 29.679431915283203,
+          "opp_x": 37.20410919189453,
+          "gap": 7.524677276611328,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 7.15625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -7.15625
+        },
+        {
+          "start": 3904,
+          "end": 3904,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.8649839162826538,
+          "me_x": 21.60272789001465,
+          "opp_x": 37.20410919189453,
+          "gap": 15.601381301879883,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.8828125,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.8828125
+        },
+        {
+          "start": 4017,
+          "end": 4018,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5710170865058899,
+          "me_x": 25.85974884033203,
+          "opp_x": 12.107709884643555,
+          "gap": 13.752038955688477,
+          "damage_dealt_next60": 11.28125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.28125
+        },
+        {
+          "start": 4019,
+          "end": 4022,
+          "shadow_frames": 4,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.6065365076065063,
+          "me_x": 25.85974884033203,
+          "opp_x": 12.107709884643555,
+          "gap": 13.752038955688477,
+          "damage_dealt_next60": 11.28125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.28125
+        },
+        {
+          "start": 5604,
+          "end": 5604,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.627490758895874,
+          "me_x": -36.335601806640625,
+          "opp_x": -21.49115753173828,
+          "gap": 14.844444274902344,
+          "damage_dealt_next60": 11.046875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.046875
+        },
+        {
+          "start": 5605,
+          "end": 5606,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.780253529548645,
+          "me_x": -34.37560272216797,
+          "opp_x": -21.49115753173828,
+          "gap": 12.884445190429688,
+          "damage_dealt_next60": 11.046875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.046875
+        },
+        {
+          "start": 5706,
+          "end": 5706,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.826530933380127,
+          "me_x": -11.21560001373291,
+          "opp_x": -11.970756530761719,
+          "gap": 0.7551565170288086,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 5891,
+          "end": 5891,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8498327136039734,
+          "me_x": -1.8795439004898071,
+          "opp_x": 6.337241172790527,
+          "gap": 8.216785073280334,
+          "damage_dealt_next60": 14.921875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 14.921875
+        },
+        {
+          "start": 6992,
+          "end": 6992,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.3298584818840027,
+          "me_x": -6.180002689361572,
+          "opp_x": 4.667815208435059,
+          "gap": 10.84781789779663,
+          "damage_dealt_next60": 13.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 13.0
+        },
+        {
+          "start": 6993,
+          "end": 6993,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.41626420617103577,
+          "me_x": -6.180002689361572,
+          "opp_x": 4.667815208435059,
+          "gap": 10.84781789779663,
+          "damage_dealt_next60": 13.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 13.0
+        },
+        {
+          "start": 7828,
+          "end": 7828,
+          "shadow_frames": 1,
+          "base": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "confidence": 0.7533858418464661,
+          "me_x": -6.210233211517334,
+          "opp_x": 3.567948818206787,
+          "gap": 9.778182029724121,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 6.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -6.0
+        },
+        {
+          "start": 9674,
+          "end": 9675,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.37746086716651917,
+          "me_x": 0.10125561058521271,
+          "opp_x": -13.518970489501953,
+          "gap": 13.620226100087166,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 6.3125,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -6.3125
+        },
+        {
+          "start": 9874,
+          "end": 9879,
+          "shadow_frames": 6,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5146045088768005,
+          "me_x": 2.9619252681732178,
+          "opp_x": -9.802511215209961,
+          "gap": 12.764436483383179,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 14.75,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -14.75
+        },
+        {
+          "start": 10619,
+          "end": 10620,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.9169801473617554,
+          "me_x": -6.399700164794922,
+          "opp_x": 10.594480514526367,
+          "gap": 16.99418067932129,
+          "damage_dealt_next60": 18.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 18.0
+        }
+      ],
+      "pair": "pair2"
+    },
+    {
+      "arm": "conditional",
+      "stage": "BATTLEFIELD",
+      "candidate_port": 1,
+      "replay_sha256": "ab34dea2fddb08cfc8a42876fe3c7de52cb8d659758b70f697ca6ea38954571f",
+      "frames": 12109,
+      "shadow_different_intervals": 18,
+      "hit_intervals": 10,
+      "positive_value_intervals": 10,
+      "rows": [
+        {
+          "start": 554,
+          "end": 554,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.8861266374588013,
+          "me_x": 1.4845048189163208,
+          "opp_x": -14.193706512451172,
+          "gap": 15.678211331367493,
+          "damage_dealt_next60": 8.1875,
+          "damage_received_next60": 7.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 1.1875
+        },
+        {
+          "start": 750,
+          "end": 751,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.4068134129047394,
+          "me_x": -16.49244499206543,
+          "opp_x": -2.681446075439453,
+          "gap": 13.810998916625977,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 14.71875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -14.71875
+        },
+        {
+          "start": 949,
+          "end": 949,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.36131390929222107,
+          "me_x": -10.69501781463623,
+          "opp_x": 2.638786792755127,
+          "gap": 13.333804607391357,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 12.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -12.0
+        },
+        {
+          "start": 1214,
+          "end": 1215,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.39370667934417725,
+          "me_x": -7.209285736083984,
+          "opp_x": 6.124523162841797,
+          "gap": 13.333808898925781,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.75,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.75
+        },
+        {
+          "start": 1622,
+          "end": 1627,
+          "shadow_frames": 6,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.6883969902992249,
+          "me_x": 37.316280364990234,
+          "opp_x": 43.93986511230469,
+          "gap": 6.623584747314453,
+          "damage_dealt_next60": 10.71875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 10.71875
+        },
+        {
+          "start": 2820,
+          "end": 2820,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5020267963409424,
+          "me_x": -53.58728790283203,
+          "opp_x": -58.27387237548828,
+          "gap": 4.68658447265625,
+          "damage_dealt_next60": 18.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 18.0
+        },
+        {
+          "start": 4843,
+          "end": 4846,
+          "shadow_frames": 4,
+          "base": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.7583481073379517,
+          "me_x": 21.47557830810547,
+          "opp_x": 21.44042205810547,
+          "gap": 0.03515625,
+          "damage_dealt_next60": 12.75,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 12.75
+        },
+        {
+          "start": 5234,
+          "end": 5237,
+          "shadow_frames": 4,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.4287344813346863,
+          "me_x": -4.519421577453613,
+          "opp_x": -12.642890930175781,
+          "gap": 8.123469352722168,
+          "damage_dealt_next60": 16.75,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 16.75
+        },
+        {
+          "start": 5238,
+          "end": 5255,
+          "shadow_frames": 18,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.7878831624984741,
+          "me_x": -4.197421550750732,
+          "opp_x": -12.032890319824219,
+          "gap": 7.835468769073486,
+          "damage_dealt_next60": 16.75,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 16.75
+        },
+        {
+          "start": 5905,
+          "end": 5905,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.876211404800415,
+          "me_x": -9.06608772277832,
+          "opp_x": 1.8154748678207397,
+          "gap": 10.88156259059906,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 8.65625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -8.65625
+        },
+        {
+          "start": 6420,
+          "end": 6424,
+          "shadow_frames": 5,
+          "base": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.6777565479278564,
+          "me_x": -16.72333526611328,
+          "opp_x": -18.994361877441406,
+          "gap": 2.271026611328125,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.8125,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.8125
+        },
+        {
+          "start": 6430,
+          "end": 6435,
+          "shadow_frames": 5,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5663905143737793,
+          "me_x": -15.523336410522461,
+          "opp_x": -20.194358825683594,
+          "gap": 4.671022415161133,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.8125,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.8125
+        },
+        {
+          "start": 7306,
+          "end": 7307,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.6349106431007385,
+          "me_x": 4.436331272125244,
+          "opp_x": -4.2297773361206055,
+          "gap": 8.66610860824585,
+          "damage_dealt_next60": 7.453125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 7.453125
+        },
+        {
+          "start": 7351,
+          "end": 7351,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.724579930305481,
+          "me_x": 3.7163312435150146,
+          "opp_x": 4.471487522125244,
+          "gap": 0.7551562786102295,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 7499,
+          "end": 7499,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5817916989326477,
+          "me_x": 7.358348846435547,
+          "opp_x": 20.715822219848633,
+          "gap": 13.357473373413086,
+          "damage_dealt_next60": 17.53125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 17.53125
+        },
+        {
+          "start": 7673,
+          "end": 7673,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.6783677339553833,
+          "me_x": 31.434362411499023,
+          "opp_x": 34.675209045410156,
+          "gap": 3.240846633911133,
+          "damage_dealt_next60": 4.9375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 4.9375
+        },
+        {
+          "start": 8029,
+          "end": 8030,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5497097969055176,
+          "me_x": 10.198826789855957,
+          "opp_x": 9.095980644226074,
+          "gap": 1.1028461456298828,
+          "damage_dealt_next60": 6.0625,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 6.0625
+        },
+        {
+          "start": 10960,
+          "end": 10960,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5039685964584351,
+          "me_x": 12.274618148803711,
+          "opp_x": -1.7943698167800903,
+          "gap": 14.068987965583801,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.0
+        }
+      ],
+      "pair": "pair2"
+    },
+    {
+      "arm": "control",
+      "stage": "FINAL_DESTINATION",
+      "candidate_port": 1,
+      "replay_sha256": "f0f8ecad4d470948339422452197f8e3d324aa7b969af8d22fa3b51e5c4e0334",
+      "frames": 14561,
+      "shadow_different_intervals": 17,
+      "hit_intervals": 8,
+      "positive_value_intervals": 8,
+      "rows": [
+        {
+          "start": 980,
+          "end": 980,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.9268302321434021,
+          "me_x": -6.65204381942749,
+          "opp_x": -23.030332565307617,
+          "gap": 16.378288745880127,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 9.46875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -9.46875
+        },
+        {
+          "start": 2060,
+          "end": 2065,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5295928716659546,
+          "me_x": -51.10955810546875,
+          "opp_x": -39.054935455322266,
+          "gap": 12.054622650146484,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 9.6875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -9.6875
+        },
+        {
+          "start": 4100,
+          "end": 4101,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5590891242027283,
+          "me_x": -70.62222290039062,
+          "opp_x": -84.49544525146484,
+          "gap": 13.873222351074219,
+          "damage_dealt_next60": 11.828125,
+          "damage_received_next60": 3.6875,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 8.140625
+        },
+        {
+          "start": 4359,
+          "end": 4360,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.8992975354194641,
+          "me_x": 50.63079833984375,
+          "opp_x": 34.171024322509766,
+          "gap": 16.459774017333984,
+          "damage_dealt_next60": 15.296875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 15.296875
+        },
+        {
+          "start": 5110,
+          "end": 5114,
+          "shadow_frames": 5,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.45162853598594666,
+          "me_x": 56.91297912597656,
+          "opp_x": 43.588523864746094,
+          "gap": 13.324455261230469,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.6875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.6875
+        },
+        {
+          "start": 5115,
+          "end": 5117,
+          "shadow_frames": 3,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.4009570777416229,
+          "me_x": 56.91297912597656,
+          "opp_x": 43.588523864746094,
+          "gap": 13.324455261230469,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.6875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.6875
+        },
+        {
+          "start": 5410,
+          "end": 5410,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.6468953490257263,
+          "me_x": 70.67518615722656,
+          "opp_x": 83.38199615478516,
+          "gap": 12.706809997558594,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 3.4375,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -3.4375
+        },
+        {
+          "start": 5484,
+          "end": 5487,
+          "shadow_frames": 4,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.4457225501537323,
+          "me_x": 66.5596694946289,
+          "opp_x": 79.59390258789062,
+          "gap": 13.034233093261719,
+          "damage_dealt_next60": 17.8125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 17.8125
+        },
+        {
+          "start": 6067,
+          "end": 6067,
+          "shadow_frames": 1,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "confidence": 0.7061178684234619,
+          "me_x": -9.027819633483887,
+          "opp_x": -29.85323143005371,
+          "gap": 20.825411796569824,
+          "damage_dealt_next60": 6.375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 6.375
+        },
+        {
+          "start": 7360,
+          "end": 7367,
+          "shadow_frames": 8,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5090148448944092,
+          "me_x": 17.164751052856445,
+          "opp_x": 10.181623458862305,
+          "gap": 6.983127593994141,
+          "damage_dealt_next60": 7.375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 7.375
+        },
+        {
+          "start": 7892,
+          "end": 7896,
+          "shadow_frames": 5,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.6720045208930969,
+          "me_x": 3.8631186485290527,
+          "opp_x": 12.97802448272705,
+          "gap": 9.114905834197998,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 1.9140625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -1.9140625
+        },
+        {
+          "start": 8244,
+          "end": 8244,
+          "shadow_frames": 1,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5637297630310059,
+          "me_x": 33.114410400390625,
+          "opp_x": 18.499866485595703,
+          "gap": 14.614543914794922,
+          "damage_dealt_next60": 13.875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 13.875
+        },
+        {
+          "start": 9443,
+          "end": 9443,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.9057826399803162,
+          "me_x": -64.00946044921875,
+          "opp_x": -56.612037658691406,
+          "gap": 7.397422790527344,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 13.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -13.0
+        },
+        {
+          "start": 9564,
+          "end": 9565,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8245320916175842,
+          "me_x": -45.345726013183594,
+          "opp_x": -34.2076530456543,
+          "gap": 11.138072967529297,
+          "damage_dealt_next60": 14.1015625,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 14.1015625
+        },
+        {
+          "start": 9731,
+          "end": 9731,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.7796133160591125,
+          "me_x": -25.27872085571289,
+          "opp_x": -24.5235652923584,
+          "gap": 0.7551555633544922,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 13366,
+          "end": 13367,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8708011507987976,
+          "me_x": -21.25652503967285,
+          "opp_x": -13.237115859985352,
+          "gap": 8.0194091796875,
+          "damage_dealt_next60": 11.828125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.828125
+        },
+        {
+          "start": 14264,
+          "end": 14265,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.9334825873374939,
+          "me_x": -38.72825241088867,
+          "opp_x": -36.83127212524414,
+          "gap": 1.8969802856445312,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 10.5,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -10.5
+        }
+      ],
+      "pair": "pair3"
+    },
+    {
+      "arm": "conditional",
+      "stage": "FINAL_DESTINATION",
+      "candidate_port": 1,
+      "replay_sha256": "e399ee70942e07b7ab124d59b74fcb680fbb1f27180554a3d290f925796f6d08",
+      "frames": 13285,
+      "shadow_different_intervals": 23,
+      "hit_intervals": 12,
+      "positive_value_intervals": 11,
+      "rows": [
+        {
+          "start": 953,
+          "end": 953,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.6120105981826782,
+          "me_x": -0.4773297607898712,
+          "opp_x": 7.979314804077148,
+          "gap": 8.45664456486702,
+          "damage_dealt_next60": 2.0,
+          "damage_received_next60": 6.78125,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": -4.78125
+        },
+        {
+          "start": 996,
+          "end": 996,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.6150898933410645,
+          "me_x": 8.535870552062988,
+          "opp_x": 1.2593154907226562,
+          "gap": 7.276555061340332,
+          "damage_dealt_next60": 7.46875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 7.46875
+        },
+        {
+          "start": 1108,
+          "end": 1109,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5098063945770264,
+          "me_x": -6.27340841293335,
+          "opp_x": 6.5036821365356445,
+          "gap": 12.777090549468994,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 1363,
+          "end": 1364,
+          "shadow_frames": 2,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5409230589866638,
+          "me_x": -16.465425491333008,
+          "opp_x": -30.85563850402832,
+          "gap": 14.390213012695312,
+          "damage_dealt_next60": 16.375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 16.375
+        },
+        {
+          "start": 1631,
+          "end": 1632,
+          "shadow_frames": 2,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "confidence": 0.7864453792572021,
+          "me_x": 0.5692811608314514,
+          "opp_x": -18.55340576171875,
+          "gap": 19.1226869225502,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 6.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -6.0
+        },
+        {
+          "start": 2403,
+          "end": 2404,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5344130992889404,
+          "me_x": -3.791856050491333,
+          "opp_x": -19.345340728759766,
+          "gap": 15.553484678268433,
+          "damage_dealt_next60": 14.9375,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 14.9375
+        },
+        {
+          "start": 2690,
+          "end": 2691,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.5001136660575867,
+          "me_x": -37.43185806274414,
+          "opp_x": -44.6035041809082,
+          "gap": 7.1716461181640625,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 5.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -5.0
+        },
+        {
+          "start": 4855,
+          "end": 4855,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8742687106132507,
+          "me_x": 5.2371344566345215,
+          "opp_x": -5.73403263092041,
+          "gap": 10.971167087554932,
+          "damage_dealt_next60": 7.453125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 7.453125
+        },
+        {
+          "start": 5025,
+          "end": 5025,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5096544027328491,
+          "me_x": -23.17485237121582,
+          "opp_x": -9.34805679321289,
+          "gap": 13.82679557800293,
+          "damage_dealt_next60": 6.8125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 6.8125
+        },
+        {
+          "start": 5074,
+          "end": 5074,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.611382007598877,
+          "me_x": -22.76685333251953,
+          "opp_x": -23.522008895874023,
+          "gap": 0.7551555633544922,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 5781,
+          "end": 5781,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8242009282112122,
+          "me_x": -30.9688720703125,
+          "opp_x": -25.790306091308594,
+          "gap": 5.178565979003906,
+          "damage_dealt_next60": 5.96875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 5.96875
+        },
+        {
+          "start": 5825,
+          "end": 5825,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5033183097839355,
+          "me_x": -27.812870025634766,
+          "opp_x": -9.894597053527832,
+          "gap": 17.918272972106934,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 6090,
+          "end": 6091,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.42668867111206055,
+          "me_x": -12.759413719177246,
+          "opp_x": 0.01767745614051819,
+          "gap": 12.777091175317764,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 8.6875,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -8.6875
+        },
+        {
+          "start": 6295,
+          "end": 6296,
+          "shadow_frames": 2,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "confidence": 0.4650765359401703,
+          "me_x": -16.938264846801758,
+          "opp_x": -4.161170482635498,
+          "gap": 12.77709436416626,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 11.25,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -11.25
+        },
+        {
+          "start": 8471,
+          "end": 8472,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5212073922157288,
+          "me_x": 10.517117500305176,
+          "opp_x": -4.912609100341797,
+          "gap": 15.429726600646973,
+          "damage_dealt_next60": 7.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 7.0
+        },
+        {
+          "start": 8506,
+          "end": 8507,
+          "shadow_frames": 2,
+          "base": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "residual": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "confidence": 0.8199074268341064,
+          "me_x": -2.1028850078582764,
+          "opp_x": -22.132089614868164,
+          "gap": 20.029204607009888,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        },
+        {
+          "start": 9986,
+          "end": 9986,
+          "shadow_frames": 1,
+          "base": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.4360221326351166,
+          "me_x": 18.63551139831543,
+          "opp_x": 32.46467971801758,
+          "gap": 13.829168319702148,
+          "damage_dealt_next60": 11.5625,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 11.5625
+        },
+        {
+          "start": 10933,
+          "end": 10933,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.5275518298149109,
+          "me_x": 37.674259185791016,
+          "opp_x": 44.67533874511719,
+          "gap": 7.001079559326172,
+          "damage_dealt_next60": 6.8125,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 6.8125
+        },
+        {
+          "start": 11429,
+          "end": 11429,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "short",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.5512150526046753,
+          "me_x": 25.083847045898438,
+          "opp_x": 8.9574613571167,
+          "gap": 16.12638568878174,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 4.640625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -4.640625
+        },
+        {
+          "start": 11914,
+          "end": 11915,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8577909469604492,
+          "me_x": -35.69765853881836,
+          "opp_x": -45.28343200683594,
+          "gap": 9.585773468017578,
+          "damage_dealt_next60": 6.69921875,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 6.69921875
+        },
+        {
+          "start": 12094,
+          "end": 12094,
+          "shadow_frames": 1,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8836642503738403,
+          "me_x": -27.067270278930664,
+          "opp_x": -37.26252365112305,
+          "gap": 10.195253372192383,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 8.65625,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": -8.65625
+        },
+        {
+          "start": 12195,
+          "end": 12196,
+          "shadow_frames": 2,
+          "base": {
+            "action": "usmash",
+            "dir": "toward"
+          },
+          "residual": {
+            "action": "grab",
+            "throw": "u",
+            "dir": "toward"
+          },
+          "confidence": 0.8081152439117432,
+          "me_x": -22.802350997924805,
+          "opp_x": -31.04251480102539,
+          "gap": 8.240163803100586,
+          "damage_dealt_next60": 9.00390625,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": true,
+          "value_proxy": 9.00390625
+        },
+        {
+          "start": 12560,
+          "end": 12560,
+          "shadow_frames": 1,
+          "base": {
+            "action": "uair",
+            "jump": "full",
+            "dir": "toward",
+            "fastfall": false
+          },
+          "residual": {
+            "action": "nair",
+            "jump": "none",
+            "dir": "toward",
+            "fastfall": true
+          },
+          "confidence": 0.751052737236023,
+          "me_x": -5.0975236892700195,
+          "opp_x": -5.85267972946167,
+          "gap": 0.7551560401916504,
+          "damage_dealt_next60": 0.0,
+          "damage_received_next60": 0.0,
+          "death_next60": false,
+          "hit_proxy": false,
+          "value_proxy": 0.0
+        }
+      ],
+      "pair": "pair3"
+    }
+  ],
+  "aggregate": {
+    "intervals": 102,
+    "hit_rate": 0.5196078431372549,
+    "positive_value_rate": 0.5098039215686274,
+    "death_rate": 0.0
+  }
+}

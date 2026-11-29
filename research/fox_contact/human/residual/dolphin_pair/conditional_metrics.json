@@ -1,0 +1,9 @@
+{
+  "schema": "fox-contact-human-conditional-telemetry-v1",
+  "frames": 9360,
+  "first_damage": "dealt",
+  "threshold": 0.20000000298023224,
+  "residual_counts": {"GRAB": 214, "NAIR_AIR": 5, "NAIR_SHORT": 60, "UAIR": 40, "USMASH": 24},
+  "total_residual_emissions": 343,
+  "macro_decisions": {"approach": 1151, "dash_dance": 4, "drop_platform": 5, "grab": 36, "laser": 34, "nair": 42, "recover": 441, "shield": 19, "uair": 16, "usmash": 8, "wait": 474}
+}

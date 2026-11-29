@@ -1,0 +1,16 @@
+{
+  "schema": "fox-contact-human-conditional-replications-freeze-v1",
+  "execution": "each pair strictly sequential: control then conditional; pairs run only when global AppRuns <=3",
+  "resources": {"cpu_affinity": "24-27", "nice": 10},
+  "constant": {"opponent": "cpu9", "model": "conditional_residual_v1", "control": "frozen Duelist v1", "mode": "fast"},
+  "pairs": [
+    {"id": "pair2", "stage": "BATTLEFIELD", "candidate_port": 1, "seed": 61601, "ports": {"control": 52626, "conditional": 52627}},
+    {"id": "pair3", "stage": "FINAL_DESTINATION", "candidate_port": 1, "seed": 61602, "ports": {"control": 52633, "conditional": 52634}}
+  ],
+  "artifacts": [
+    {"path": "research/fox_contact/human/residual/run_game.py", "bytes": 2995, "sha256": "c4145c4777ca676f6806795dbe207af5f3c7d410775cd284dfd626f46585ea4b"},
+    {"path": "research/fox_contact/human/residual/policy.py", "bytes": 2872, "sha256": "cf4625bcf6fdce576bbef3cb227afd0f6bd79bbd67a30510627bf0f38c7a1cc8"},
+    {"path": "research/fox_contact/duelist/policy.py", "bytes": 8692, "sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9"},
+    {"path": "research/fox_contact/human/residual/conditional_weights/conditional_residual.npz", "bytes": 25185, "sha256": "592615013b26e6f1b23c30b2a59439c9689da646ea04ef11f1674312d32e90ff"}
+  ]
+}

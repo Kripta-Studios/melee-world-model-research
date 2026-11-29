@@ -1,14 +1,17 @@
 {
   "schema": "fox-contact-human-conditional-game-decision-v1",
-  "decision": "QUEUED_AFTER_TEMPORARY_RESOURCE_PAUSE",
-  "scientific_status": "offline hypothesis supported; paired competitive evaluation authorized and pending",
-  "planned_pair": "sequential frozen Duelist control vs conditional conversion residual, identical CPU9/stage/port/seed/executor",
-  "reason": "arena observed six active AppRuns; temporary capacity pause, not a veto",
-  "queued_ports": [52626, 52627],
+  "decision": "NO_GO_AFTER_THREE_PREREGISTERED_PAIRS",
+  "scientific_status": "conditional won 0/3 and frozen control won 1/3",
+  "evaluation": "three sequential paired games against CPU9: BF/P2, BF/P1, FD/P1",
+  "resource_note": "launches were temporarily paused while six AppRuns were active, then explicitly authorized; this was not a scientific veto",
   "offline_validation": {
     "attack_states": 2459,
     "coverage": 1.0,
     "exact_teacher_precision": 0.9076860512403416
   },
-  "extremes_sha256": "84aa0441c64b85805f51805b30ff074cfb843725d544dd4079b8ed8b33fa2fee"
+  "paired_candidate_stock_margin_deltas": [1, -2, 0],
+  "mean_paired_candidate_stock_margin_delta": -0.3333333333333333,
+  "inferred_unassisted_deaths": 0,
+  "extremes_sha256": "84aa0441c64b85805f51805b30ff074cfb843725d544dd4079b8ed8b33fa2fee",
+  "receipt": "dolphin_replications/result.json"
 }

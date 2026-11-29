@@ -1,0 +1,10 @@
+{
+  "schema": "fox-contact-human-conditional-pair-result-v1",
+  "freeze_sha256": "a712695f0e55d992bc9458350932945ae4f858093ae8413173f130b1b3f0544d",
+  "shared": {"opponent": "cpu9", "stage": "BATTLEFIELD", "candidate_port": 2, "seed": 61600, "execution": "sequential", "cpu_affinity": "24-27"},
+  "control": {"status": "ok", "winner": "cpu9", "frames": 10209, "stocks": {"cpu9": 2, "candidate": 0}, "candidate_damage_dealt": 330.7200012207031, "first_hit_by": "candidate", "first_hit_frame": 105, "inferred_unassisted_deaths": 0, "replay_sha256": "8fee76a8049dfbddb3a4c83dc3903bade8e00f576f1ebf9f99e1dd90a804516a"},
+  "conditional": {"status": "ok", "winner": "cpu9", "frames": 9360, "stocks": {"cpu9": 1, "candidate": 0}, "candidate_damage_dealt": 334.4400053024292, "first_hit_by": "candidate", "first_hit_frame": 105, "inferred_unassisted_deaths": 0, "replay_sha256": "cf66297f2bc6610c07c708d5567112944f0ebd7afe9efac5c5f36b6a6ece2392"},
+  "paired_delta": {"candidate_stock_margin": 1, "cpu9_stocks_removed": 1, "candidate_damage_dealt": 3.7200040817261},
+  "decision": "NO-GO outcome at n=1; descriptive +1 stock margin requires replication",
+  "privacy": "raw paths and replay payloads omitted"
+}

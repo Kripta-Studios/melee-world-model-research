@@ -1,8 +1,1643 @@
 {
-  "schema": "fox_neutral2_public_replays.v1",
+  "archives": [
+    {
+      "bytes": 4121592,
+      "file": "neutral2_vs_faynt_dolphin4.zip",
+      "format": "ZIP/Deflate",
+      "members": [
+        {
+          "bytes": 4626366,
+          "game": "neutral2_faynt_bf_p1",
+          "path": "Game_20261128T225532.slp",
+          "sha256": "884b0881b2dcb90d6933a5376f66e168fc420e915ce394a782522fd51f1aaf28"
+        },
+        {
+          "bytes": 6177472,
+          "game": "neutral2_faynt_bf_p2",
+          "path": "Game_20261128T232821.slp",
+          "sha256": "f0e8bb2b57cd04c3935d27e94084e16bf7191706ada71d0a4f011f9170cccf0b"
+        },
+        {
+          "bytes": 9522208,
+          "game": "neutral2_faynt_fd_p1",
+          "path": "Game_20261128T233450.slp",
+          "sha256": "e5f3f79423ae600cf9698a2c6e3659f5d826d6f4792f8c73c80763b6f463e60c"
+        },
+        {
+          "bytes": 9536248,
+          "game": "neutral2_faynt_fd_p2",
+          "path": "Game_20261128T234404.slp",
+          "sha256": "beb9bf55a571dab73cddf99e316b07d0d944fb6e0fb27466dcae2bd346ecdc89"
+        }
+      ],
+      "sha256": "cd7371d345f195b7740769fd7ea4674d9296951595bb381af6d0852129e416db",
+      "source_manifest": {
+        "path": "../dolphin4/manifest.json",
+        "sha256": "8b9c577e7d19a639b86d1bad711d5c69635116e53e9b0ca5a9bfd43b80977a40"
+      }
+    },
+    {
+      "bytes": 1221809,
+      "file": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "format": "ZIP/Deflate",
+      "members": [
+        {
+          "bytes": 1417916,
+          "game": "neutral2_phillip_gm_bf_p1",
+          "path": "Game_20261129T000433.slp",
+          "sha256": "47f9c080ca62d1e5f23515cebd2b2a9bcffafa12ec047427d4d75b0bdb643c48"
+        },
+        {
+          "bytes": 1590541,
+          "game": "neutral2_phillip_gm_bf_p2",
+          "path": "Game_20261129T003328.slp",
+          "sha256": "c24d8e0b39c9d0e4d654a86530b08195d4cbae0f571ab949c9e735db0e3edb10"
+        },
+        {
+          "bytes": 1425166,
+          "game": "neutral2_phillip_gm_fd_p1",
+          "path": "Game_20261129T005817.slp",
+          "sha256": "63515c0ac1d196e5aa73b85d651c2a6833e19ac56d38f39dad36d01100665381"
+        },
+        {
+          "bytes": 1175771,
+          "game": "neutral2_phillip_gm_fd_p2",
+          "path": "Game_20261129T010017.slp",
+          "sha256": "3527223b89e8d52b36efcac3b053c2d25e0f8267a0a6ba233f5e2a7d6edbac82"
+        }
+      ],
+      "selection_note": "BF/P2 is the valid completed bf_p2_retry3 run; earlier BF/P2 attempts produced no eligible result",
+      "sha256": "840c3e4413a661c803519123faa439c0a8263ae028fa9439d50a2eb720eb3612",
+      "source_manifest": {
+        "path": "../official_phillip_gm4/manifest.json",
+        "sha256": "6d84da9218916afd571032ebf2c128f5c74b69c342df19b362bbd697d9b917f6"
+      }
+    },
+    {
+      "bytes": 27838373,
+      "campaign_rows": {
+        "assigned": 32,
+        "eligible_complete_replays": 29,
+        "technical_failures_excluded": 3
+      },
+      "exclusions": [
+        {
+          "attempt": 5,
+          "candidate_port": 2,
+          "id": "r03_bf_p2",
+          "reason": "external_timeout",
+          "replay_artifacts_not_packaged": [
+            {
+              "bytes": 7372800,
+              "sha256": "fce00ab08ab2ac5f70e6301397207d39dd93465fb677f2795b479ae75c51ed56",
+              "source_name": "Game_20261129T014724.slp"
+            }
+          ],
+          "score": null,
+          "stage": "BATTLEFIELD"
+        },
+        {
+          "attempt": 5,
+          "candidate_port": 1,
+          "id": "r03_fd_p1",
+          "reason": "external_timeout",
+          "replay_artifacts_not_packaged": [
+            {
+              "bytes": 3899392,
+              "sha256": "163acfbcb7d17019475b4cec430066c18f512ec0019daadaac4ca176ca10a787",
+              "source_name": "Game_20261129T015542.slp"
+            }
+          ],
+          "score": null,
+          "stage": "FINAL_DESTINATION"
+        },
+        {
+          "attempt": 5,
+          "candidate_port": 1,
+          "id": "r04_fd_p1",
+          "reason": "external_timeout",
+          "replay_artifacts_not_packaged": [
+            {
+              "bytes": 4313088,
+              "sha256": "010470c915c5dd3ef4b78d2b3b46683aed48d1468f032c74df407f2a89f90a50",
+              "source_name": "Game_20261129T023156.slp"
+            }
+          ],
+          "score": null,
+          "stage": "FINAL_DESTINATION"
+        }
+      ],
+      "file": "neutral2_vs_faynt_n32_dolphin.zip",
+      "format": "ZIP/Deflate deterministic-v1",
+      "members": [
+        {
+          "bytes": 5936276,
+          "game": "r01_bf_p1",
+          "path": "faynt32/r01_bf_p1.slp",
+          "sha256": "f4f8761b869a786eef241db49e1fbb695eda04bf68e96fc7fbc047bba8e2e660"
+        },
+        {
+          "bytes": 8311084,
+          "game": "r01_bf_p2",
+          "path": "faynt32/r01_bf_p2.slp",
+          "sha256": "41199eb59126d481f07df344120a389f087794d7a20688d5a55c960095d7e300"
+        },
+        {
+          "bytes": 6844111,
+          "game": "r01_fd_p1",
+          "path": "faynt32/r01_fd_p1.slp",
+          "sha256": "07de853ed2cbacbbc81d974ae613d37db4fa7a94a808d29433fd90e2cc4fb72d"
+        },
+        {
+          "bytes": 8028086,
+          "game": "r01_fd_p2",
+          "path": "faynt32/r01_fd_p2.slp",
+          "sha256": "fcb281cc519ba5ed12eccb3cbb04ba8226b97662677aa4defb6eeff75a4cccea"
+        },
+        {
+          "bytes": 5936276,
+          "game": "r02_bf_p1",
+          "path": "faynt32/r02_bf_p1.slp",
+          "sha256": "e5a791aac4700ae5ba5a785482f324805efc709ac0e2d68196a8c4e3fad2b4ea"
+        },
+        {
+          "bytes": 8311084,
+          "game": "r02_bf_p2",
+          "path": "faynt32/r02_bf_p2.slp",
+          "sha256": "f5d0a3295c3b6a8e6899a5c129ce9525485c79f8b93182adbefd6f919f20a680"
+        },
+        {
+          "bytes": 5845046,
+          "game": "r02_fd_p1",
+          "path": "faynt32/r02_fd_p1.slp",
+          "sha256": "2d08f5daf2cab730b6950746de7a222833fa3f1849859bf8d842ac2a26280ffb"
+        },
+        {
+          "bytes": 8028086,
+          "game": "r02_fd_p2",
+          "path": "faynt32/r02_fd_p2.slp",
+          "sha256": "12278aecdd15898fe8fd55d249704a40ddb35b0168b5a83f9c2043493de45dae"
+        },
+        {
+          "bytes": 5936276,
+          "game": "r03_bf_p1",
+          "path": "faynt32/r03_bf_p1.slp",
+          "sha256": "f7a6e0c180927d938d3af9e3549fb35bd956a34e3fb5a49d6fba0767682934fe"
+        },
+        {
+          "bytes": 6108728,
+          "game": "r03_fd_p2",
+          "path": "faynt32/r03_fd_p2.slp",
+          "sha256": "e55d5c08936ca198a35ccc5575f3958948c0adf3da5bf3f9783bab1db6ff8704"
+        },
+        {
+          "bytes": 5936276,
+          "game": "r04_bf_p1",
+          "path": "faynt32/r04_bf_p1.slp",
+          "sha256": "8f352fe16b8daa70615b60b1de691b9a4a86d6a6174fc3be894ae677a0396910"
+        },
+        {
+          "bytes": 8311084,
+          "game": "r04_bf_p2",
+          "path": "faynt32/r04_bf_p2.slp",
+          "sha256": "20d768c81e649b4daba2fa10329eb637181ce2fdd513e8986974d2f644381fe3"
+        },
+        {
+          "bytes": 8597224,
+          "game": "r04_fd_p2",
+          "path": "faynt32/r04_fd_p2.slp",
+          "sha256": "85aaa949e3131bbc11b254f06b920269febb066f7e24d7fdc0972c2de826480f"
+        },
+        {
+          "bytes": 5936276,
+          "game": "r05_bf_p1",
+          "path": "faynt32/r05_bf_p1.slp",
+          "sha256": "c3deb5db0d956d477f8830f2966dd422bb7ed4bb50d67e11896513cbd9beebf9"
+        },
+        {
+          "bytes": 8311084,
+          "game": "r05_bf_p2",
+          "path": "faynt32/r05_bf_p2.slp",
+          "sha256": "caffb62e260746096b8bb80a981b878b38d7ae21f7508569a24630a9d94209fc"
+        },
+        {
+          "bytes": 5845046,
+          "game": "r05_fd_p1",
+          "path": "faynt32/r05_fd_p1.slp",
+          "sha256": "be0bf06fff15cc5bb9e7cc9d1f3c1261328fe9d7f5bb79b4ae18ea22b40edc58"
+        },
+        {
+          "bytes": 8028086,
+          "game": "r05_fd_p2",
+          "path": "faynt32/r05_fd_p2.slp",
+          "sha256": "12d34d4667ce0dcae07567ecd812c6b2d7e7833a5d0f995209b2248becbc181c"
+        },
+        {
+          "bytes": 5936276,
+          "game": "r06_bf_p1",
+          "path": "faynt32/r06_bf_p1.slp",
+          "sha256": "a72ec2f40d53f8b448a744c56e95fc07b1c93c821fc33adfdfee89651a5509a5"
+        },
+        {
+          "bytes": 8311084,
+          "game": "r06_bf_p2",
+          "path": "faynt32/r06_bf_p2.slp",
+          "sha256": "4cd64c78d0f3c9f94e52668540c4dda842688f8537f5f287f7e2b43758894068"
+        },
+        {
+          "bytes": 5470969,
+          "game": "r06_fd_p1",
+          "path": "faynt32/r06_fd_p1.slp",
+          "sha256": "97c5f6966da9406aec7c93c32204267dc8ab57c5e7420e2a9a2b0a5dd2f768bf"
+        },
+        {
+          "bytes": 8028086,
+          "game": "r06_fd_p2",
+          "path": "faynt32/r06_fd_p2.slp",
+          "sha256": "898ca3d5b5b01ed4d66d86e42c67a6fb013112afe5e5c329793fbb19b7b5f07a"
+        },
+        {
+          "bytes": 5936276,
+          "game": "r07_bf_p1",
+          "path": "faynt32/r07_bf_p1.slp",
+          "sha256": "a16fc75d8ce7744512c8000d593dc9cac2584c064326c9f971655d8ea02830d3"
+        },
+        {
+          "bytes": 8311084,
+          "game": "r07_bf_p2",
+          "path": "faynt32/r07_bf_p2.slp",
+          "sha256": "e609327f379f382c247ad34ae6e3cc1f07f560add20469192c554215a32c069a"
+        },
+        {
+          "bytes": 5830959,
+          "game": "r07_fd_p1",
+          "path": "faynt32/r07_fd_p1.slp",
+          "sha256": "6cc0396b65d011e3d2a0ed27c4458c4ac91f8895140206ac3f798838d6d518d0"
+        },
+        {
+          "bytes": 2955033,
+          "game": "r07_fd_p2",
+          "path": "faynt32/r07_fd_p2.slp",
+          "sha256": "a8ba00d169be10405d8eb9b29a38b875ae159410ca52166ab30cf82b758f00d5"
+        },
+        {
+          "bytes": 5936276,
+          "game": "r08_bf_p1",
+          "path": "faynt32/r08_bf_p1.slp",
+          "sha256": "5f72cbc885e150cc934f980f9f63118db2e04c52806a12ff50878ed76d7d760f"
+        },
+        {
+          "bytes": 8311084,
+          "game": "r08_bf_p2",
+          "path": "faynt32/r08_bf_p2.slp",
+          "sha256": "d74434b3a1195a34aeac4247e7f7074536f9305c2b18fda51a60d030292738ea"
+        },
+        {
+          "bytes": 8143504,
+          "game": "r08_fd_p1",
+          "path": "faynt32/r08_fd_p1.slp",
+          "sha256": "33ec3a80c3c9160e34c88a649bb313af932d9e5176c0970e8a48ebecc26cc090"
+        },
+        {
+          "bytes": 8028086,
+          "game": "r08_fd_p2",
+          "path": "faynt32/r08_fd_p2.slp",
+          "sha256": "77b41c6f261b127a93a6d4e5a61dab6c53eece2b1150adb128af60b1a5688bac"
+        }
+      ],
+      "sha256": "f6a92f3c6960aa6cbbbba218b8e6377822b5268cb3bff5a2a6e8c39c1ffc46cb",
+      "source_manifest": {
+        "availability": "external manifest verified during packaging; hash retained without local path",
+        "schema": "fox_neutral2_faynt32_dolphin_ingestion.v1",
+        "sha256": "f16a38b8d791d041c989ee3a56c86e4ee8a4460255a65016c45eb75e3cb765e0"
+      }
+    }
+  ],
   "created": "2026-11-29",
-  "scope": "Original local bot-vs-bot Slippi replays produced by this project; no official rating claim",
+  "games": [
+    {
+      "archive": "neutral2_vs_faynt_dolphin4.zip",
+      "candidate_port": 1,
+      "candidate_won": true,
+      "end_method": "GAME",
+      "final_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "frame_rows": 13892,
+      "id": "neutral2_faynt_bf_p1",
+      "last_frame": 13768,
+      "lras_initiator": null,
+      "member": "Game_20261128T225532.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "b100d140ff94b23a1f7c66c05b97881c52ec36399a35297a2486a3622326cd3d",
+        "result.json": "45e8d9f7675ebc01ed21cfb9f22bc5d608d3fd398df31b1f79da78b5ad7a539c"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31
+    },
+    {
+      "archive": "neutral2_vs_faynt_dolphin4.zip",
+      "candidate_port": 2,
+      "candidate_won": true,
+      "end_method": "GAME",
+      "final_stocks": {
+        "1": 0,
+        "2": 2
+      },
+      "frame_rows": 18658,
+      "id": "neutral2_faynt_bf_p2",
+      "last_frame": 18534,
+      "lras_initiator": null,
+      "member": "Game_20261128T232821.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "7d96f8b92e59960443215a5eb2bc41b37c1afd5c4249f332ac3c32c4f1ef4998",
+        "result.json": "234ed8eb219fa83e4aeb8b7c89f4f0cde22a1df7b94c5ff7e4a75739fb6b7d92"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31
+    },
+    {
+      "archive": "neutral2_vs_faynt_dolphin4.zip",
+      "candidate_port": 1,
+      "candidate_won": false,
+      "end_method": "TIME",
+      "final_stocks": {
+        "1": 1,
+        "2": 3
+      },
+      "frame_rows": 28924,
+      "id": "neutral2_faynt_fd_p1",
+      "last_frame": 28800,
+      "lras_initiator": null,
+      "member": "Game_20261128T233450.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "985082c5802ad4c9cdb89ea519ccfdcf777ec38b41f77f9b8050ae3304c0d357",
+        "result.json": "908b1a9c08e5397a186b9426f817a81e6711d30a3e410b8f017cf75a488f08f2"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32
+    },
+    {
+      "archive": "neutral2_vs_faynt_dolphin4.zip",
+      "candidate_port": 2,
+      "candidate_won": true,
+      "end_method": "TIME",
+      "final_stocks": {
+        "1": 1,
+        "2": 2
+      },
+      "frame_rows": 28924,
+      "id": "neutral2_faynt_fd_p2",
+      "last_frame": 28800,
+      "lras_initiator": null,
+      "member": "Game_20261128T234404.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "94c545e6dc63e36165647ea4d5b5b13202a06b95d699d6bed8f2edb2df9f0c2c",
+        "result.json": "f713cffe29a935ee7ec9f618d2856c757b4cb7ff98fb3c19b9243c60d4da17cf"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32
+    },
+    {
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "candidate_port": 1,
+      "candidate_won": true,
+      "end_method": "GAME",
+      "final_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "frame_rows": 4107,
+      "id": "neutral2_phillip_gm_bf_p1",
+      "last_frame": 3983,
+      "lras_initiator": null,
+      "member": "Game_20261129T000433.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Phillip GM"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "f14199b2bd868164d75fa7e77ba0425e32c9bb75efa86e92ef41cd733e4e974d",
+        "result.json": "f88cae6938b36ede5e0839281211cb79803680ba2d8acb146f85491325d78add"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31
+    },
+    {
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "candidate_port": 2,
+      "candidate_won": true,
+      "end_method": "GAME",
+      "final_stocks": {
+        "1": 0,
+        "2": 3
+      },
+      "frame_rows": 4672,
+      "id": "neutral2_phillip_gm_bf_p2",
+      "last_frame": 4548,
+      "lras_initiator": null,
+      "member": "Game_20261129T003328.slp",
+      "ports": {
+        "1": "Phillip GM",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "e68dd551f66de27403131c12231b108422efb6b1e926a3045a703dbd47cee8d4",
+        "result.json": "82bd01927ead8bd2dac9169b2ff154e44a38bf18e5ffe7510c603c1d636ce46c"
+      },
+      "source_run": "bf_p2_retry3",
+      "stage": "BATTLEFIELD",
+      "stage_id": 31
+    },
+    {
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "candidate_port": 1,
+      "candidate_won": true,
+      "end_method": "GAME",
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 3997,
+      "id": "neutral2_phillip_gm_fd_p1",
+      "last_frame": 3873,
+      "lras_initiator": null,
+      "member": "Game_20261129T005817.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Phillip GM"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "38b38590c58f9fa380bd79f2e9b0125aeb1a2021832c5b98254dd445e47b1283",
+        "result.json": "3f23064f2bc20c2389dbcb27b8c676c5c15c8ed60ce792b73d5941ba9c1ff12c"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32
+    },
+    {
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "candidate_port": 2,
+      "candidate_won": true,
+      "end_method": "GAME",
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 3342,
+      "id": "neutral2_phillip_gm_fd_p2",
+      "last_frame": 3218,
+      "lras_initiator": null,
+      "member": "Game_20261129T010017.slp",
+      "ports": {
+        "1": "Phillip GM",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "source_data_sha256": {
+        "candidate_metrics.json": "1e2bca58b12a3a98f02a934193843a38891ee3663c894eabd3e78331a74cc6e7",
+        "result.json": "ee54f5dccae8dd4c431a4afc9ee99974e4f57b3b05021fb163762a6fd3f4b7d9"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 2907309520,
+      "id": "r01_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r01_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ce61eb2b1eb86673c1e5c57495817df3cf0ca52b8bf4be7c8ef248d12a72ca0c",
+        "result.json": "9b0d0ef1ab4a2bc5818377399177e34e6ecaa0cf3ecf0e7efedb9e6142cdadc6"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 42.95000076293945,
+        "2": 108.93000793457031
+      },
+      "final_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "frame_rows": 24282,
+      "game_random_seed_replay": 1780672592,
+      "id": "r01_fd_p2",
+      "last_frame": 24158,
+      "lras_initiator": null,
+      "member": "faynt32/r01_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "4b49d65c607d9c450f45cb953008c121d6dde33e8aeb88b3ada742f7a09009d9",
+        "result.json": "cdbb273f6dd8ab8650ce3e24e8a9f6299d8673a975279adda0e1668ee40c89da"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 87.91000366210938,
+        "2": 41.5
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25255,
+      "game_random_seed_replay": 1780672592,
+      "id": "r01_bf_p2",
+      "last_frame": 25131,
+      "lras_initiator": null,
+      "member": "faynt32/r01_bf_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ef42bd846376ed902f383cf836f66b1120e7eadd8377426134cf8e06d44b09c1",
+        "result.json": "10cb500752a1d5779eff89c873a28dbf699c7ed769e6451644f6a8dd73c089dd"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 26.0,
+        "2": 91.82000732421875
+      },
+      "final_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "frame_rows": 20692,
+      "game_random_seed_replay": 1301629296,
+      "id": "r01_fd_p1",
+      "last_frame": 20568,
+      "lras_initiator": null,
+      "member": "faynt32/r01_fd_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "b1fba1ff6aef6c070fd8969118207f11e0aa87631c56a4c112969c24af852982",
+        "result.json": "4b278c275eabddee8c932760efbfebc1bce992dbf56f97c907240ee82b7ef0bd"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 42.95000076293945,
+        "2": 108.93000793457031
+      },
+      "final_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "frame_rows": 24282,
+      "game_random_seed_replay": 2186970032,
+      "id": "r02_fd_p2",
+      "last_frame": 24158,
+      "lras_initiator": null,
+      "member": "faynt32/r02_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "4b49d65c607d9c450f45cb953008c121d6dde33e8aeb88b3ada742f7a09009d9",
+        "result.json": "6e91f58e6c27797a6081e3b87cc152faf728501271f369871713edfcffd6406c"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 87.91000366210938,
+        "2": 41.5
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25255,
+      "game_random_seed_replay": 1459091344,
+      "id": "r02_bf_p2",
+      "last_frame": 25131,
+      "lras_initiator": null,
+      "member": "faynt32/r02_bf_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ef42bd846376ed902f383cf836f66b1120e7eadd8377426134cf8e06d44b09c1",
+        "result.json": "ef097e20bb7c40ecb3779c9787e54311c4050393345c39d0922e12f81e681f3e"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 99.5,
+        "2": 134.1800079345703
+      },
+      "final_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "frame_rows": 17577,
+      "game_random_seed_replay": 720124368,
+      "id": "r02_fd_p1",
+      "last_frame": 17453,
+      "lras_initiator": null,
+      "member": "faynt32/r02_fd_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "355c5c8ad535f9726c9d2d6ec5ee0f6ba3d76fa218329ba8a9a3e9f6ad3e50fb",
+        "result.json": "46413a94b803de9810aa0c4b00daf314d537235695867794852f4bda99ad7d97"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 1020411088,
+      "id": "r02_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r02_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ce61eb2b1eb86673c1e5c57495817df3cf0ca52b8bf4be7c8ef248d12a72ca0c",
+        "result.json": "785f2020f355d8d7c1bc6cddcf101d8c81ab6c1dc56a033936abe50a595a30b0"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 691731664,
+      "id": "r03_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r03_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ce61eb2b1eb86673c1e5c57495817df3cf0ca52b8bf4be7c8ef248d12a72ca0c",
+        "result.json": "83a0094f87c50b5b292a933d5db8bef2f8b3bd0236bd63bd17989bb466ab0b60"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 139.64999389648438,
+        "2": 100.0999984741211
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 3
+      },
+      "frame_rows": 18369,
+      "game_random_seed_replay": 124864112,
+      "id": "r03_fd_p2",
+      "last_frame": 18245,
+      "lras_initiator": null,
+      "member": "faynt32/r03_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ac5e916cdb6ca1b996f6c2e8555f5e1b37708ff5d50586829365295f896288a2",
+        "result.json": "bcb635fc14d26917585825af8026fba02688360b35f9fae85e57dc3c2be9f6f7"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 4085817904,
+      "id": "r04_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r04_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ce61eb2b1eb86673c1e5c57495817df3cf0ca52b8bf4be7c8ef248d12a72ca0c",
+        "result.json": "29fe6300c20f06d20b8fcb0abbf509361e2dca52e9bd24bbd2c7b5861becd837"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 127.08999633789062,
+        "2": 34.2599983215332
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25900,
+      "game_random_seed_replay": 968938864,
+      "id": "r04_fd_p2",
+      "last_frame": 25776,
+      "lras_initiator": null,
+      "member": "faynt32/r04_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "3e7e0109faff571d62a4a787ff04ea3346d809ab5f8f0fc0fb1d8e032a8280c5",
+        "result.json": "306cab8e40ae84000a8732c0dc3e5f3a0a26a9c1abfa43befdeb492e8aa411cc"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 87.91000366210938,
+        "2": 41.5
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25255,
+      "game_random_seed_replay": 4005532848,
+      "id": "r04_bf_p2",
+      "last_frame": 25131,
+      "lras_initiator": null,
+      "member": "faynt32/r04_bf_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ef42bd846376ed902f383cf836f66b1120e7eadd8377426134cf8e06d44b09c1",
+        "result.json": "9d0532c95755990a43ae7f2ab1275ee91d194a9c977c5b69c13e9194a48b41bd"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 208236336,
+      "id": "r05_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r05_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ce61eb2b1eb86673c1e5c57495817df3cf0ca52b8bf4be7c8ef248d12a72ca0c",
+        "result.json": "9ea4d9c30cbd3948ecd20104e1fb935d37108ea236d7618afd6a821c8001491f"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 42.95000076293945,
+        "2": 108.93000793457031
+      },
+      "final_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "frame_rows": 24282,
+      "game_random_seed_replay": 131500368,
+      "id": "r05_fd_p2",
+      "last_frame": 24158,
+      "lras_initiator": null,
+      "member": "faynt32/r05_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "22835e40081d59e9ce99c73f6815337b2770432b62d1ca47dc11fe56f7bd195e",
+        "result.json": "62a7ea0f80d4593962f686253783f87ced231e972c3f2f3d90dc54f17c0f5729"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 87.91000366210938,
+        "2": 41.5
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25255,
+      "game_random_seed_replay": 1397412880,
+      "id": "r05_bf_p2",
+      "last_frame": 25131,
+      "lras_initiator": null,
+      "member": "faynt32/r05_bf_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ef42bd846376ed902f383cf836f66b1120e7eadd8377426134cf8e06d44b09c1",
+        "result.json": "a37910d579b1064728a9e7f81b2f5a594167e576153d6f1c709c397f90552cfb"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 99.5,
+        "2": 134.1800079345703
+      },
+      "final_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "frame_rows": 17577,
+      "game_random_seed_replay": 965830800,
+      "id": "r05_fd_p1",
+      "last_frame": 17453,
+      "lras_initiator": null,
+      "member": "faynt32/r05_fd_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "d9bf2d5adf0bc2532947f912371897b4a20c762109dd613b3fd844c8e5f42eba",
+        "result.json": "32cda9f9bb0b976bf2fabf2a77318ab903ebe76c758a96b0164d67d1d4c8a385"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 42.95000076293945,
+        "2": 108.93000793457031
+      },
+      "final_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "frame_rows": 24282,
+      "game_random_seed_replay": 2557314672,
+      "id": "r06_fd_p2",
+      "last_frame": 24158,
+      "lras_initiator": null,
+      "member": "faynt32/r06_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "4b49d65c607d9c450f45cb953008c121d6dde33e8aeb88b3ada742f7a09009d9",
+        "result.json": "baa150646d38897dcd8c2159177f4431846621e72999da48a0b95c59b3e69008"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 87.91000366210938,
+        "2": 41.5
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25255,
+      "game_random_seed_replay": 4251260176,
+      "id": "r06_bf_p2",
+      "last_frame": 25131,
+      "lras_initiator": null,
+      "member": "faynt32/r06_bf_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ef42bd846376ed902f383cf836f66b1120e7eadd8377426134cf8e06d44b09c1",
+        "result.json": "11eeca8ddddfd8abe75bc4ddea028759fc41e99ce039f0fa61543393f7c8ee90"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 9.0,
+        "2": 119.84000396728516
+      },
+      "final_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "frame_rows": 16420,
+      "game_random_seed_replay": 1236842768,
+      "id": "r06_fd_p1",
+      "last_frame": 16296,
+      "lras_initiator": null,
+      "member": "faynt32/r06_fd_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "5a05c8b967064f95c22c205ee7afe16366839600c25bc40fec37401c2ec1b161",
+        "result.json": "ebad8b411cd384151ac7fc47684503e5d3d2af8bdff6324885e14fcf28d3456c"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 1942985904,
+      "id": "r06_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r06_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ce61eb2b1eb86673c1e5c57495817df3cf0ca52b8bf4be7c8ef248d12a72ca0c",
+        "result.json": "d07b9070f972b7afd0b974ec318dc425f2c066c4e64c3e0464553ffcb34f2e48"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 87.91000366210938,
+        "2": 41.5
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25255,
+      "game_random_seed_replay": 3106436784,
+      "id": "r07_bf_p2",
+      "last_frame": 25131,
+      "lras_initiator": null,
+      "member": "faynt32/r07_bf_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ef42bd846376ed902f383cf836f66b1120e7eadd8377426134cf8e06d44b09c1",
+        "result.json": "b7c408f3bedc30d7a69acc0a18bb7855fd90fbafc7ba012026f354ea5f2759da"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 99.5,
+        "2": 134.1800079345703
+      },
+      "final_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "frame_rows": 17540,
+      "game_random_seed_replay": 92019376,
+      "id": "r07_fd_p1",
+      "last_frame": 17416,
+      "lras_initiator": null,
+      "member": "faynt32/r07_fd_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "4c30e53c711d618c1894a3890593e35b93a8bb67bb8125794adb0ae17e92018e",
+        "result.json": "379020213ae795529e1cc1a3e96030d91261fe8684788160d44dc59a883dccbb"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 2967602224,
+      "id": "r07_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r07_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ce61eb2b1eb86673c1e5c57495817df3cf0ca52b8bf4be7c8ef248d12a72ca0c",
+        "result.json": "5bc94153614d915042a3f64dae4a9ebfce9b7c738757e4378c450ed3a8445a1a"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 92.92000579833984,
+        "2": 82.9000015258789
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 8759,
+      "game_random_seed_replay": 3703020112,
+      "id": "r07_fd_p2",
+      "last_frame": 8635,
+      "lras_initiator": null,
+      "member": "faynt32/r07_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "beba7a47c7fbf2972a15b3fab6300f2a4427ebe94e23a8f5f06b83f0ad40ec5d",
+        "result.json": "32b683c00b8058fd435b218017ea90282e370a68072beccc81c67e4e56b785c9"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 2
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 99.5,
+        "2": 130.32000732421875
+      },
+      "final_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "frame_rows": 24625,
+      "game_random_seed_replay": 3864031248,
+      "id": "r08_fd_p1",
+      "last_frame": 24501,
+      "lras_initiator": null,
+      "member": "faynt32/r08_fd_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "cee773d3eac0c27bea21b8b95fc06a8d1ddaaa8ade6b4366ef62c5926f94614d",
+        "result.json": "abf1c0830913a81d83ee5445eab5022597b17a826f85ea39389895e7e55172a3"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 1,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 46.0,
+        "2": 124.33000183105469
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 17967,
+      "game_random_seed_replay": 406943472,
+      "id": "r08_bf_p1",
+      "last_frame": 17843,
+      "lras_initiator": null,
+      "member": "faynt32/r08_bf_p1.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena + neutral2",
+        "2": "Faynt-10M-Arena"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "6c24517b38063140491669e2de4e6c7752cf6733afe28e4e605ce3ecedbe462d",
+        "result.json": "dcca654bf281b8aed6a7f6dbed6e752aa0ed7284e9f91a54f53876f1a953fa1b"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 42.95000076293945,
+        "2": 108.93000793457031
+      },
+      "final_stocks": {
+        "1": 2,
+        "2": 0
+      },
+      "frame_rows": 24282,
+      "game_random_seed_replay": 2426460336,
+      "id": "r08_fd_p2",
+      "last_frame": 24158,
+      "lras_initiator": null,
+      "member": "faynt32/r08_fd_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "4b49d65c607d9c450f45cb953008c121d6dde33e8aeb88b3ada742f7a09009d9",
+        "result.json": "cd45149b4bb9be49551c25d5dcac8c999c3beb2ad7008150c385ef62f307f449"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1
+    },
+    {
+      "archive": "neutral2_vs_faynt_n32_dolphin.zip",
+      "candidate_port": 2,
+      "draw": false,
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 87.91000366210938,
+        "2": 41.5
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "frame_rows": 25255,
+      "game_random_seed_replay": 1124174896,
+      "id": "r08_bf_p2",
+      "last_frame": 25131,
+      "lras_initiator": null,
+      "member": "faynt32/r08_bf_p2.slp",
+      "ports": {
+        "1": "Faynt-10M-Arena",
+        "2": "Faynt-10M-Arena + neutral2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 1.0,
+      "source_data_sha256": {
+        "candidate_metrics.json": "ef42bd846376ed902f383cf836f66b1120e7eadd8377426134cf8e06d44b09c1",
+        "result.json": "cdd2614b00250830bfb1b259ac557682429a414ebc84317788eff60d4b83f067"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2
+    }
+  ],
   "privacy": {
+    "excluded": [
+      "game ISO",
+      "model weights",
+      "Python environments",
+      "absolute source paths",
+      "logs containing local paths"
+    ],
     "human_players": false,
     "third_party_player_identifiers": false,
     "verified_empty_fields": [
@@ -11,263 +1646,8 @@
       "start.players.*.netplay.name",
       "start.players.*.netplay.code",
       "start.players.*.netplay.suid"
-    ],
-    "excluded": [
-      "game ISO",
-      "model weights",
-      "Python environments",
-      "absolute source paths",
-      "logs containing local paths"
     ]
   },
-  "archives": [
-    {
-      "file": "neutral2_vs_faynt_dolphin4.zip",
-      "bytes": 4121592,
-      "sha256": "cd7371d345f195b7740769fd7ea4674d9296951595bb381af6d0852129e416db",
-      "format": "ZIP/Deflate",
-      "source_manifest": {
-        "path": "../dolphin4/manifest.json",
-        "sha256": "8b9c577e7d19a639b86d1bad711d5c69635116e53e9b0ca5a9bfd43b80977a40"
-      },
-      "members": [
-        {
-          "game": "neutral2_faynt_bf_p1",
-          "path": "Game_20261128T225532.slp",
-          "bytes": 4626366,
-          "sha256": "884b0881b2dcb90d6933a5376f66e168fc420e915ce394a782522fd51f1aaf28"
-        },
-        {
-          "game": "neutral2_faynt_bf_p2",
-          "path": "Game_20261128T232821.slp",
-          "bytes": 6177472,
-          "sha256": "f0e8bb2b57cd04c3935d27e94084e16bf7191706ada71d0a4f011f9170cccf0b"
-        },
-        {
-          "game": "neutral2_faynt_fd_p1",
-          "path": "Game_20261128T233450.slp",
-          "bytes": 9522208,
-          "sha256": "e5f3f79423ae600cf9698a2c6e3659f5d826d6f4792f8c73c80763b6f463e60c"
-        },
-        {
-          "game": "neutral2_faynt_fd_p2",
-          "path": "Game_20261128T234404.slp",
-          "bytes": 9536248,
-          "sha256": "beb9bf55a571dab73cddf99e316b07d0d944fb6e0fb27466dcae2bd346ecdc89"
-        }
-      ]
-    },
-    {
-      "file": "neutral2_vs_phillip_gm_dolphin4.zip",
-      "bytes": 1221809,
-      "sha256": "840c3e4413a661c803519123faa439c0a8263ae028fa9439d50a2eb720eb3612",
-      "format": "ZIP/Deflate",
-      "selection_note": "BF/P2 is the valid completed bf_p2_retry3 run; earlier BF/P2 attempts produced no eligible result",
-      "source_manifest": {
-        "path": "../official_phillip_gm4/manifest.json",
-        "sha256": "6d84da9218916afd571032ebf2c128f5c74b69c342df19b362bbd697d9b917f6"
-      },
-      "members": [
-        {
-          "game": "neutral2_phillip_gm_bf_p1",
-          "path": "Game_20261129T000433.slp",
-          "bytes": 1417916,
-          "sha256": "47f9c080ca62d1e5f23515cebd2b2a9bcffafa12ec047427d4d75b0bdb643c48"
-        },
-        {
-          "game": "neutral2_phillip_gm_bf_p2",
-          "path": "Game_20261129T003328.slp",
-          "bytes": 1590541,
-          "sha256": "c24d8e0b39c9d0e4d654a86530b08195d4cbae0f571ab949c9e735db0e3edb10"
-        },
-        {
-          "game": "neutral2_phillip_gm_fd_p1",
-          "path": "Game_20261129T005817.slp",
-          "bytes": 1425166,
-          "sha256": "63515c0ac1d196e5aa73b85d651c2a6833e19ac56d38f39dad36d01100665381"
-        },
-        {
-          "game": "neutral2_phillip_gm_fd_p2",
-          "path": "Game_20261129T010017.slp",
-          "bytes": 1175771,
-          "sha256": "3527223b89e8d52b36efcac3b053c2d25e0f8267a0a6ba233f5e2a7d6edbac82"
-        }
-      ]
-    }
-  ],
-  "games": [
-    {
-      "id": "neutral2_faynt_bf_p1",
-      "archive": "neutral2_vs_faynt_dolphin4.zip",
-      "member": "Game_20261128T225532.slp",
-      "stage": "BATTLEFIELD",
-      "stage_id": 31,
-      "candidate_port": 1,
-      "ports": {
-        "1": "Faynt-10M-Arena + neutral2",
-        "2": "Faynt-10M-Arena"
-      },
-      "end_method": "GAME",
-      "lras_initiator": null,
-      "frame_rows": 13892,
-      "last_frame": 13768,
-      "final_stocks": {"1": 2, "2": 0},
-      "candidate_won": true,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "45e8d9f7675ebc01ed21cfb9f22bc5d608d3fd398df31b1f79da78b5ad7a539c",
-        "candidate_metrics.json": "b100d140ff94b23a1f7c66c05b97881c52ec36399a35297a2486a3622326cd3d"
-      }
-    },
-    {
-      "id": "neutral2_faynt_bf_p2",
-      "archive": "neutral2_vs_faynt_dolphin4.zip",
-      "member": "Game_20261128T232821.slp",
-      "stage": "BATTLEFIELD",
-      "stage_id": 31,
-      "candidate_port": 2,
-      "ports": {
-        "1": "Faynt-10M-Arena",
-        "2": "Faynt-10M-Arena + neutral2"
-      },
-      "end_method": "GAME",
-      "lras_initiator": null,
-      "frame_rows": 18658,
-      "last_frame": 18534,
-      "final_stocks": {"1": 0, "2": 2},
-      "candidate_won": true,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "234ed8eb219fa83e4aeb8b7c89f4f0cde22a1df7b94c5ff7e4a75739fb6b7d92",
-        "candidate_metrics.json": "7d96f8b92e59960443215a5eb2bc41b37c1afd5c4249f332ac3c32c4f1ef4998"
-      }
-    },
-    {
-      "id": "neutral2_faynt_fd_p1",
-      "archive": "neutral2_vs_faynt_dolphin4.zip",
-      "member": "Game_20261128T233450.slp",
-      "stage": "FINAL_DESTINATION",
-      "stage_id": 32,
-      "candidate_port": 1,
-      "ports": {
-        "1": "Faynt-10M-Arena + neutral2",
-        "2": "Faynt-10M-Arena"
-      },
-      "end_method": "TIME",
-      "lras_initiator": null,
-      "frame_rows": 28924,
-      "last_frame": 28800,
-      "final_stocks": {"1": 1, "2": 3},
-      "candidate_won": false,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "908b1a9c08e5397a186b9426f817a81e6711d30a3e410b8f017cf75a488f08f2",
-        "candidate_metrics.json": "985082c5802ad4c9cdb89ea519ccfdcf777ec38b41f77f9b8050ae3304c0d357"
-      }
-    },
-    {
-      "id": "neutral2_faynt_fd_p2",
-      "archive": "neutral2_vs_faynt_dolphin4.zip",
-      "member": "Game_20261128T234404.slp",
-      "stage": "FINAL_DESTINATION",
-      "stage_id": 32,
-      "candidate_port": 2,
-      "ports": {
-        "1": "Faynt-10M-Arena",
-        "2": "Faynt-10M-Arena + neutral2"
-      },
-      "end_method": "TIME",
-      "lras_initiator": null,
-      "frame_rows": 28924,
-      "last_frame": 28800,
-      "final_stocks": {"1": 1, "2": 2},
-      "candidate_won": true,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "f713cffe29a935ee7ec9f618d2856c757b4cb7ff98fb3c19b9243c60d4da17cf",
-        "candidate_metrics.json": "94c545e6dc63e36165647ea4d5b5b13202a06b95d699d6bed8f2edb2df9f0c2c"
-      }
-    },
-    {
-      "id": "neutral2_phillip_gm_bf_p1",
-      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
-      "member": "Game_20261129T000433.slp",
-      "stage": "BATTLEFIELD",
-      "stage_id": 31,
-      "candidate_port": 1,
-      "ports": {"1": "Faynt-10M-Arena + neutral2", "2": "Phillip GM"},
-      "end_method": "GAME",
-      "lras_initiator": null,
-      "frame_rows": 4107,
-      "last_frame": 3983,
-      "final_stocks": {"1": 3, "2": 0},
-      "candidate_won": true,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "f88cae6938b36ede5e0839281211cb79803680ba2d8acb146f85491325d78add",
-        "candidate_metrics.json": "f14199b2bd868164d75fa7e77ba0425e32c9bb75efa86e92ef41cd733e4e974d"
-      }
-    },
-    {
-      "id": "neutral2_phillip_gm_bf_p2",
-      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
-      "member": "Game_20261129T003328.slp",
-      "source_run": "bf_p2_retry3",
-      "stage": "BATTLEFIELD",
-      "stage_id": 31,
-      "candidate_port": 2,
-      "ports": {"1": "Phillip GM", "2": "Faynt-10M-Arena + neutral2"},
-      "end_method": "GAME",
-      "lras_initiator": null,
-      "frame_rows": 4672,
-      "last_frame": 4548,
-      "final_stocks": {"1": 0, "2": 3},
-      "candidate_won": true,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "82bd01927ead8bd2dac9169b2ff154e44a38bf18e5ffe7510c603c1d636ce46c",
-        "candidate_metrics.json": "e68dd551f66de27403131c12231b108422efb6b1e926a3045a703dbd47cee8d4"
-      }
-    },
-    {
-      "id": "neutral2_phillip_gm_fd_p1",
-      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
-      "member": "Game_20261129T005817.slp",
-      "stage": "FINAL_DESTINATION",
-      "stage_id": 32,
-      "candidate_port": 1,
-      "ports": {"1": "Faynt-10M-Arena + neutral2", "2": "Phillip GM"},
-      "end_method": "GAME",
-      "lras_initiator": null,
-      "frame_rows": 3997,
-      "last_frame": 3873,
-      "final_stocks": {"1": 4, "2": 0},
-      "candidate_won": true,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "3f23064f2bc20c2389dbcb27b8c676c5c15c8ed60ce792b73d5941ba9c1ff12c",
-        "candidate_metrics.json": "38b38590c58f9fa380bd79f2e9b0125aeb1a2021832c5b98254dd445e47b1283"
-      }
-    },
-    {
-      "id": "neutral2_phillip_gm_fd_p2",
-      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
-      "member": "Game_20261129T010017.slp",
-      "stage": "FINAL_DESTINATION",
-      "stage_id": 32,
-      "candidate_port": 2,
-      "ports": {"1": "Phillip GM", "2": "Faynt-10M-Arena + neutral2"},
-      "end_method": "GAME",
-      "lras_initiator": null,
-      "frame_rows": 3342,
-      "last_frame": 3218,
-      "final_stocks": {"1": 0, "2": 4},
-      "candidate_won": true,
-      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
-      "source_data_sha256": {
-        "result.json": "ee54f5dccae8dd4c431a4afc9ee99974e4f57b3b05021fb163762a6fd3f4b7d9",
-        "candidate_metrics.json": "1e2bca58b12a3a98f02a934193843a38891ee3663c894eabd3e78331a74cc6e7"
-      }
-    }
-  ]
+  "schema": "fox_neutral2_public_replays.v1",
+  "scope": "Original local bot-vs-bot Slippi replays produced by this project; no official rating claim"
 }

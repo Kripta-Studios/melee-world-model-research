@@ -1,0 +1,1227 @@
+{
+  "aggregate": {
+    "assigned": 32,
+    "candidate_draws": 0,
+    "candidate_losses": 5,
+    "candidate_win_ko_fraction": 1.0,
+    "candidate_win_timeout_fraction": 0.0,
+    "candidate_wins": 24,
+    "candidate_wins_by_end": {
+      "GAME": 24,
+      "TIME": 0
+    },
+    "eligible": 29,
+    "eligible_score": 0.8275862068965517,
+    "external_timeouts": 3,
+    "gate_reason": "strict N32 gate fails when any assigned row is technically ineligible",
+    "internal_timeouts": 0,
+    "local_top1_gate": false,
+    "stock_margin_per_eligible_game": 1.8620689655172413,
+    "technical_failures": 3,
+    "timeout_tiebreak_candidate_win_fraction": null,
+    "trajectory_sensitivity": {
+      "max_exact_trajectory_multiplicity": 7,
+      "trajectory_weighted_losses": 3.0,
+      "trajectory_weighted_score": 0.8,
+      "trajectory_weighted_wins": 12.0,
+      "unique_exact_trajectories": 15
+    }
+  },
+  "assigned_rows": [
+    {
+      "candidate_port": 1,
+      "id": "r01_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r01_fd_p2",
+      "opponent": "faynt",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r01_bf_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r01_fd_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r02_fd_p2",
+      "opponent": "faynt",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r02_bf_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r02_fd_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r02_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r03_bf_p2",
+      "opponent": "faynt",
+      "score": null,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r03_fd_p1",
+      "opponent": "faynt",
+      "score": null,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r03_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r03_fd_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r04_fd_p1",
+      "opponent": "faynt",
+      "score": null,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r04_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r04_fd_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r04_bf_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r05_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r05_fd_p2",
+      "opponent": "faynt",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r05_bf_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r05_fd_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r06_fd_p2",
+      "opponent": "faynt",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r06_bf_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r06_fd_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r06_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r07_bf_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r07_fd_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r07_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r07_fd_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r08_fd_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 1,
+      "id": "r08_bf_p1",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r08_fd_p2",
+      "opponent": "faynt",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "candidate_port": 2,
+      "id": "r08_bf_p2",
+      "opponent": "faynt",
+      "score": 1.0,
+      "stage": "BATTLEFIELD"
+    }
+  ],
+  "exclusions": [
+    {
+      "attempt": 5,
+      "candidate_port": 2,
+      "id": "r03_bf_p2",
+      "opponent": "faynt",
+      "reason": "external_timeout",
+      "score": null,
+      "stage": "BATTLEFIELD",
+      "timed_out": true
+    },
+    {
+      "attempt": 5,
+      "candidate_port": 1,
+      "id": "r03_fd_p1",
+      "opponent": "faynt",
+      "reason": "external_timeout",
+      "score": null,
+      "stage": "FINAL_DESTINATION",
+      "timed_out": true
+    },
+    {
+      "attempt": 5,
+      "candidate_port": 1,
+      "id": "r04_fd_p1",
+      "opponent": "faynt",
+      "reason": "external_timeout",
+      "score": null,
+      "stage": "FINAL_DESTINATION",
+      "timed_out": true
+    }
+  ],
+  "games": [
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 2907309520,
+      "id": "r01_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "f4f8761b869a786eef241db49e1fbb695eda04bf68e96fc7fbc047bba8e2e660",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb",
+      "wall_seconds": 332.72852540016174,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": false,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1780672592,
+      "id": "r01_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "fcb281cc519ba5ed12eccb3cbb04ba8226b97662677aa4defb6eeff75a4cccea",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "999274c74bc428fee65b8c13e43dfb3ca2bd952232273e482c508179d465bac2",
+      "wall_seconds": 553.281919002533,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1780672592,
+      "id": "r01_bf_p2",
+      "opponent": "faynt",
+      "replay_sha256": "41199eb59126d481f07df344120a389f087794d7a20688d5a55c960095d7e300",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd",
+      "wall_seconds": 571.6325781345367,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1301629296,
+      "id": "r01_fd_p1",
+      "opponent": "faynt",
+      "replay_sha256": "07de853ed2cbacbbc81d974ae613d37db4fa7a94a808d29433fd90e2cc4fb72d",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "9055279b44bdf488a05aaa15ce752808e7db8833b47869d49b68d62a3b28da88",
+      "wall_seconds": 401.62857460975647,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": false,
+      "game_end": "GAME",
+      "game_random_seed_replay": 2186970032,
+      "id": "r02_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "12278aecdd15898fe8fd55d249704a40ddb35b0168b5a83f9c2043493de45dae",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "389a36a7db2b510290a618fd44309a5a0a1ec303a652b113cf84ef088e9b3b24",
+      "wall_seconds": 465.3858640193939,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1459091344,
+      "id": "r02_bf_p2",
+      "opponent": "faynt",
+      "replay_sha256": "f5d0a3295c3b6a8e6899a5c129ce9525485c79f8b93182adbefd6f919f20a680",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd",
+      "wall_seconds": 980.1993095874786,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 720124368,
+      "id": "r02_fd_p1",
+      "opponent": "faynt",
+      "replay_sha256": "2d08f5daf2cab730b6950746de7a222833fa3f1849859bf8d842ac2a26280ffb",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "4c5d4d05297dcc4263ca4ed3b61d3c6192c728825fdbbebfd530e4b0ba98dede",
+      "wall_seconds": 789.8888268470764,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1020411088,
+      "id": "r02_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "e5a791aac4700ae5ba5a785482f324805efc709ac0e2d68196a8c4e3fad2b4ea",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb",
+      "wall_seconds": 602.1458818912506,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 691731664,
+      "id": "r03_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "f7a6e0c180927d938d3af9e3549fb35bd956a34e3fb5a49d6fba0767682934fe",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb",
+      "wall_seconds": 904.1458396911621,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 124864112,
+      "id": "r03_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "e55d5c08936ca198a35ccc5575f3958948c0adf3da5bf3f9783bab1db6ff8704",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "df2b11ac379c8c1d11efc4aa5c65e76054450f5958ad11af6fce61623f94aea8",
+      "wall_seconds": 456.9856872558594,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 4085817904,
+      "id": "r04_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "8f352fe16b8daa70615b60b1de691b9a4a86d6a6174fc3be894ae677a0396910",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb",
+      "wall_seconds": 218.12515926361084,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 968938864,
+      "id": "r04_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "85aaa949e3131bbc11b254f06b920269febb066f7e24d7fdc0972c2de826480f",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "bb486c0779272b1f862df01f3784343b964422a199db2f0407f493763f514f5a",
+      "wall_seconds": 313.9689416885376,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 4005532848,
+      "id": "r04_bf_p2",
+      "opponent": "faynt",
+      "replay_sha256": "20d768c81e649b4daba2fa10329eb637181ce2fdd513e8986974d2f644381fe3",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd",
+      "wall_seconds": 340.51058983802795,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 208236336,
+      "id": "r05_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "c3deb5db0d956d477f8830f2966dd422bb7ed4bb50d67e11896513cbd9beebf9",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb",
+      "wall_seconds": 241.06775164604187,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": false,
+      "game_end": "GAME",
+      "game_random_seed_replay": 131500368,
+      "id": "r05_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "12d34d4667ce0dcae07567ecd812c6b2d7e7833a5d0f995209b2248becbc181c",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "cba58e93a949ed73c6e4ad5f949842dd198be2d429fa9984e7f0a74b0c541260",
+      "wall_seconds": 278.1173644065857,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1397412880,
+      "id": "r05_bf_p2",
+      "opponent": "faynt",
+      "replay_sha256": "caffb62e260746096b8bb80a981b878b38d7ae21f7508569a24630a9d94209fc",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd",
+      "wall_seconds": 291.17694544792175,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 965830800,
+      "id": "r05_fd_p1",
+      "opponent": "faynt",
+      "replay_sha256": "be0bf06fff15cc5bb9e7cc9d1f3c1261328fe9d7f5bb79b4ae18ea22b40edc58",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "120fdd929518219bf800ed8730327d849fc0a13d0daafc9811ffe7e4452ca0bf",
+      "wall_seconds": 207.64681148529053,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": false,
+      "game_end": "GAME",
+      "game_random_seed_replay": 2557314672,
+      "id": "r06_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "898ca3d5b5b01ed4d66d86e42c67a6fb013112afe5e5c329793fbb19b7b5f07a",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "999274c74bc428fee65b8c13e43dfb3ca2bd952232273e482c508179d465bac2",
+      "wall_seconds": 276.5434498786926,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 4251260176,
+      "id": "r06_bf_p2",
+      "opponent": "faynt",
+      "replay_sha256": "4cd64c78d0f3c9f94e52668540c4dda842688f8537f5f287f7e2b43758894068",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd",
+      "wall_seconds": 287.8249788284302,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1236842768,
+      "id": "r06_fd_p1",
+      "opponent": "faynt",
+      "replay_sha256": "97c5f6966da9406aec7c93c32204267dc8ab57c5e7420e2a9a2b0a5dd2f768bf",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "32d67ee2dd7e43bfef29b4370dacd21d73b7f04d248fee5e7c381b5ef27254a4",
+      "wall_seconds": 189.4326822757721,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1942985904,
+      "id": "r06_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "a72ec2f40d53f8b448a744c56e95fc07b1c93c821fc33adfdfee89651a5509a5",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb",
+      "wall_seconds": 208.02226567268372,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 3106436784,
+      "id": "r07_bf_p2",
+      "opponent": "faynt",
+      "replay_sha256": "e609327f379f382c247ad34ae6e3cc1f07f560add20469192c554215a32c069a",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd",
+      "wall_seconds": 288.3432672023773,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 92019376,
+      "id": "r07_fd_p1",
+      "opponent": "faynt",
+      "replay_sha256": "6cc0396b65d011e3d2a0ed27c4458c4ac91f8895140206ac3f798838d6d518d0",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "d314ae7dce4861ad4e70b5b03039ff41240a32be053602c4c307acd628b9b005",
+      "wall_seconds": 203.2701289653778,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 2967602224,
+      "id": "r07_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "a16fc75d8ce7744512c8000d593dc9cac2584c064326c9f971655d8ea02830d3",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb",
+      "wall_seconds": 209.77932262420654,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 3703020112,
+      "id": "r07_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "a8ba00d169be10405d8eb9b29a38b875ae159410ca52166ab30cf82b758f00d5",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "8dc05a169797c17f53e7ba7a7f4de5a430e2a518b3976f6afa22242d035f583f",
+      "wall_seconds": 109.9582006931305,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 3864031248,
+      "id": "r08_fd_p1",
+      "opponent": "faynt",
+      "replay_sha256": "33ec3a80c3c9160e34c88a649bb313af932d9e5176c0970e8a48ebecc26cc090",
+      "score": 1.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "81ffcf282328520e93fa2c98c453a280d025f122d6ae448d8706bf63248be6c2",
+      "wall_seconds": 278.34260964393616,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 1,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 406943472,
+      "id": "r08_bf_p1",
+      "opponent": "faynt",
+      "replay_sha256": "5f72cbc885e150cc934f980f9f63118db2e04c52806a12ff50878ed76d7d760f",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "8ccba8e37f8ec10a011658873b29dde906cab1db2d4f8a777a61e2d8706309a1",
+      "wall_seconds": 206.48135375976562,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": false,
+      "game_end": "GAME",
+      "game_random_seed_replay": 2426460336,
+      "id": "r08_fd_p2",
+      "opponent": "faynt",
+      "replay_sha256": "77b41c6f261b127a93a6d4e5a61dab6c53eece2b1150adb128af60b1a5688bac",
+      "score": 0.0,
+      "stage": "FINAL_DESTINATION",
+      "trajectory_sha256": "999274c74bc428fee65b8c13e43dfb3ca2bd952232273e482c508179d465bac2",
+      "wall_seconds": 283.60708498954773,
+      "winner_port": 1,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "candidate_port": 2,
+      "candidate_won": true,
+      "game_end": "GAME",
+      "game_random_seed_replay": 1124174896,
+      "id": "r08_bf_p2",
+      "opponent": "faynt",
+      "replay_sha256": "d74434b3a1195a34aeac4247e7f7074536f9305c2b18fda51a60d030292738ea",
+      "score": 1.0,
+      "stage": "BATTLEFIELD",
+      "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd",
+      "wall_seconds": 291.76072120666504,
+      "winner_port": 2,
+      "winner_verified_from_replay_placement": true
+    }
+  ],
+  "provenance": {
+    "equivalence": "ids, scores, stage, port, winner and every complete/partial replay hash verified",
+    "private_source_manifest_sha256": "f16a38b8d791d041c989ee3a56c86e4ee8a4460255a65016c45eb75e3cb765e0",
+    "published_replay_archive_sha256": "f6a92f3c6960aa6cbbbba218b8e6377822b5268cb3bff5a2a6e8c39c1ffc46cb",
+    "published_replay_manifest_sha256": "bd9e821ac3ebf6c5b3809bb5bbbd699a3b80cee9c139fb4dcb1454fc0c536e91"
+  },
+  "rng": {
+    "duplicate_groups": [
+      {
+        "count": 2,
+        "game_ids": [
+          "r01_fd_p2",
+          "r01_bf_p2"
+        ],
+        "random_seed": 1780672592
+      }
+    ],
+    "duplicates_excluded": 0,
+    "policy_seed": 0,
+    "policy_seed_source": "implicit Faynt default",
+    "unique_game_random_seeds": 28
+  },
+  "schema": "fox_neutral2_faynt32_rating_projection.v1",
+  "scope": "sanitized projection for the local rating overlay and trajectory sensitivity",
+  "trajectory": {
+    "exact_duplicate_groups": [
+      {
+        "count": 7,
+        "game_ids": [
+          "r01_bf_p2",
+          "r02_bf_p2",
+          "r04_bf_p2",
+          "r05_bf_p2",
+          "r06_bf_p2",
+          "r07_bf_p2",
+          "r08_bf_p2"
+        ],
+        "trajectory_sha256": "5687a3334dde817633bb6488b683caa18993b91e5f876d0e2239a5ae1dd210dd"
+      },
+      {
+        "count": 7,
+        "game_ids": [
+          "r01_bf_p1",
+          "r02_bf_p1",
+          "r03_bf_p1",
+          "r04_bf_p1",
+          "r05_bf_p1",
+          "r06_bf_p1",
+          "r07_bf_p1"
+        ],
+        "trajectory_sha256": "6269a1e837d0b098bc9d28e7ebe0b86d84c22313819149ccd91db451cb951eeb"
+      },
+      {
+        "count": 3,
+        "game_ids": [
+          "r01_fd_p2",
+          "r06_fd_p2",
+          "r08_fd_p2"
+        ],
+        "trajectory_sha256": "999274c74bc428fee65b8c13e43dfb3ca2bd952232273e482c508179d465bac2"
+      }
+    ],
+    "method": "SHA256 of per-frame ids; both ports stocks, percent, x/y, state, buttons, joystick and cstick",
+    "near_repeat_method": "aligned 60-frame coarse tuples; report threshold >=0.90",
+    "near_repeat_pairs": [
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p1",
+          "r02_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p1",
+          "r03_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p1",
+          "r04_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p1",
+          "r05_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p1",
+          "r06_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p1",
+          "r07_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p1",
+          "r08_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p2",
+          "r02_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p2",
+          "r04_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p2",
+          "r05_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p2",
+          "r06_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p2",
+          "r07_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_bf_p2",
+          "r08_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9901234567901235,
+        "game_ids": [
+          "r01_fd_p2",
+          "r02_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9975308641975309,
+        "game_ids": [
+          "r01_fd_p2",
+          "r05_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_fd_p2",
+          "r06_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r01_fd_p2",
+          "r08_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p1",
+          "r03_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p1",
+          "r04_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p1",
+          "r05_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p1",
+          "r06_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p1",
+          "r07_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p1",
+          "r08_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p2",
+          "r04_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p2",
+          "r05_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p2",
+          "r06_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p2",
+          "r07_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_bf_p2",
+          "r08_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r02_fd_p1",
+          "r05_fd_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9931740614334471,
+        "game_ids": [
+          "r02_fd_p1",
+          "r07_fd_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9876543209876543,
+        "game_ids": [
+          "r02_fd_p2",
+          "r05_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9901234567901235,
+        "game_ids": [
+          "r02_fd_p2",
+          "r06_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9901234567901235,
+        "game_ids": [
+          "r02_fd_p2",
+          "r08_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r03_bf_p1",
+          "r04_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r03_bf_p1",
+          "r05_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r03_bf_p1",
+          "r06_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r03_bf_p1",
+          "r07_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r03_bf_p1",
+          "r08_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p1",
+          "r05_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p1",
+          "r06_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p1",
+          "r07_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p1",
+          "r08_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p2",
+          "r05_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p2",
+          "r06_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p2",
+          "r07_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r04_bf_p2",
+          "r08_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r05_bf_p1",
+          "r06_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r05_bf_p1",
+          "r07_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r05_bf_p1",
+          "r08_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r05_bf_p2",
+          "r06_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r05_bf_p2",
+          "r07_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r05_bf_p2",
+          "r08_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9931740614334471,
+        "game_ids": [
+          "r05_fd_p1",
+          "r07_fd_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9975308641975309,
+        "game_ids": [
+          "r05_fd_p2",
+          "r06_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 0.9975308641975309,
+        "game_ids": [
+          "r05_fd_p2",
+          "r08_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r06_bf_p1",
+          "r07_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r06_bf_p1",
+          "r08_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r06_bf_p2",
+          "r07_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r06_bf_p2",
+          "r08_bf_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r06_fd_p2",
+          "r08_fd_p2"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r07_bf_p1",
+          "r08_bf_p1"
+        ]
+      },
+      {
+        "aligned_coarse_similarity": 1.0,
+        "game_ids": [
+          "r07_bf_p2",
+          "r08_bf_p2"
+        ]
+      }
+    ],
+    "unique_exact_hashes": 15
+  }
+}

@@ -30,6 +30,9 @@ def test_manifest_eligibility_ceiling_and_local_fit():
     nested=dict(row); nested.pop("wall_seconds"); nested["attempt"]={"wall_seconds":1499.0}
     nested.pop("winner_verified"); nested["winner_verified_from_replay_placement"]=True
     assert manifest.eligible(nested)==[]
+    numbered=dict(nested); numbered["attempt"]=3
+    assert manifest.wall_seconds_of(numbered) is None
+    assert manifest.eligible(numbered)==["wall_seconds_not_finite"]
     snapshot=plan.load_public_snapshot()
     games,players=plan.graph_from_standings(snapshot)
     result=manifest.fit_overlay(games,players,[(plan.NEW,"faynt",1.0)]*9,boot=3,boot_sensitivity=5)
@@ -101,6 +104,16 @@ def test_assigned_rows_partition_and_unscored_exclusions():
     bad=json.loads(json.dumps(payload)); bad["games"].append(dict(bad["exclusions"][0]))
     with pytest.raises(ValueError,match="partition"):
         manifest.assigned_design_rows(bad,"faynt")
+
+
+def test_unique_trajectory_collapse_and_conflict():
+    raw=[{"trajectory_sha256":"a"},{"trajectory_sha256":"a"},{"trajectory_sha256":"b"}]
+    rows=[{"id":"1","score":1.0},{"id":"2","score":1.0},{"id":"3","score":0.0}]
+    got=manifest.unique_trajectory_rows(raw,rows)
+    assert len(got)==2 and sum(x["score"] for x in got)==1
+    rows[1]["score"]=0.0
+    with pytest.raises(ValueError,match="conflicting"):
+        manifest.unique_trajectory_rows(raw,rows)
 
 
 def test_frozen_hashes_and_base_are_hard_failures(tmp_path):

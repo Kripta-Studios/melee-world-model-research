@@ -7,6 +7,7 @@ from pathlib import Path
 
 
 def add_scores(payload: dict) -> dict:
+    scores = {}
     for game in payload["games"]:
         if not game.get("winner_verified_from_replay_placement"):
             raise ValueError(f"{game.get('id')}: winner is not replay-verified")
@@ -23,6 +24,16 @@ def add_scores(payload: dict) -> dict:
         if bool(game["candidate_won"]) != (score == 1.0):
             raise ValueError(f"{game.get('id')}: candidate_won conflicts with score")
         game["score"] = score
+        scores[game["id"]] = score
+    if "assigned_rows" in payload:
+        for row in payload["assigned_rows"]:
+            if row["status"] == "eligible_complete":
+                row["score"] = scores[row["id"]]
+            elif row["status"] == "technical_failure":
+                if row.get("score") is not None:
+                    raise ValueError(f"{row['id']}: technical failure must be unscored")
+            else:
+                raise ValueError(f"{row['id']}: invalid assigned status")
     payload["schema"] = "fox_neutral2_faynt32_dolphin_ingestion.v1"
     payload["score_derivation"] = {
         "draw": 0.5,

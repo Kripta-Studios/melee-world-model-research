@@ -1,0 +1,118 @@
+{
+  "assigned_exclusion_point_bounds": {
+    "all_as_losses": {
+      "delta_elo": 38.435617578461915,
+      "games_added": 25,
+      "highest_incumbent": "faynt",
+      "highest_incumbent_elo": 3262.033978768107,
+      "neutral2_elo": 3300.469596346569,
+      "neutral2_rank": 1,
+      "point_rank_1": true
+    },
+    "all_as_wins": {
+      "delta_elo": 139.57722154024668,
+      "games_added": 25,
+      "highest_incumbent": "faynt",
+      "highest_incumbent_elo": 3254.9189496613144,
+      "neutral2_elo": 3394.496171201561,
+      "neutral2_rank": 1,
+      "point_rank_1": true
+    }
+  },
+  "assigned_faynt_rows": 32,
+  "clusters_by_cell": [
+    {
+      "candidate_port": 1,
+      "draws": 0,
+      "losses": 0,
+      "stage": "BATTLEFIELD",
+      "wins": 2
+    },
+    {
+      "candidate_port": 2,
+      "draws": 0,
+      "losses": 0,
+      "stage": "BATTLEFIELD",
+      "wins": 1
+    },
+    {
+      "candidate_port": 1,
+      "draws": 0,
+      "losses": 0,
+      "stage": "FINAL_DESTINATION",
+      "wins": 6
+    },
+    {
+      "candidate_port": 2,
+      "draws": 0,
+      "losses": 3,
+      "stage": "FINAL_DESTINATION",
+      "wins": 3
+    }
+  ],
+  "eligible_faynt_games": 29,
+  "excluded_faynt_rows": 3,
+  "faynt_cluster_record": {
+    "draws": 0,
+    "losses": 3,
+    "wins": 12
+  },
+  "interpretation": "Point rank 1 survives exact-trajectory weighting, but the conservative delta CI crosses zero; this does not rescue the failed strict-N32 gate.",
+  "overlay_with_eligible_prior_and_phillip": {
+    "bootstrap_replicates": 300,
+    "bootstrap_replicates_sensitivity": 1000,
+    "delta_ci95_bootstrap": [
+      -69.4440287545283,
+      243.0727416838893
+    ],
+    "delta_ci95_bootstrap_replicate_sensitivity": [
+      -65.93452974834298,
+      245.36910981511542
+    ],
+    "delta_ci95_conservative_envelope": [
+      -69.4440287545283,
+      264.0950830048396
+    ],
+    "delta_ci95_laplace": [
+      -60.76061769640933,
+      264.0950830048396
+    ],
+    "delta_elo": 101.6672326542157,
+    "games_added": 22,
+    "highest_incumbent": "faynt",
+    "highest_incumbent_elo": 3257.534164759236,
+    "local_top5": [
+      {
+        "elo": 3359.2013974134516,
+        "id": "neutral2"
+      },
+      {
+        "elo": 3257.534164759236,
+        "id": "faynt"
+      },
+      {
+        "elo": 2512.9038090036133,
+        "id": "phillip:gm"
+      },
+      {
+        "elo": 2429.6440999606148,
+        "id": "reyn:stock_protection"
+      },
+      {
+        "elo": 2383.45280313443,
+        "id": "coach_jev"
+      }
+    ],
+    "neutral2_elo": 3359.2013974134516,
+    "neutral2_rank": 1,
+    "point_rank_1": true
+  },
+  "pins": {
+    "faynt_rating_manifest_sha256": "9b5ec90a63877e3208b2f57b8528fc5b6120caa42f3ff3883ff5fbf9d2306313",
+    "phillip_manifest_sha256": "6d84da9218916afd571032ebf2c128f5c74b69c342df19b362bbd697d9b917f6"
+  },
+  "schema": "fox_neutral2_exact_trajectory_sensitivity.v1",
+  "status": "POST_HOC_SENSITIVITY_NOT_PREREGISTERED_PRIMARY",
+  "unique_exact_faynt_trajectories": 15,
+  "unit": "one equally weighted vote per unique exact Faynt trajectory; Phillip games remain individual"
+}

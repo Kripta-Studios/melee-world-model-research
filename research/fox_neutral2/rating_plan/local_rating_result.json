@@ -1,0 +1,897 @@
+{
+  "assigned_exclusion_identification": {
+    "all_exclusions_as_losses": {
+      "delta_elo": 124.75064489820079,
+      "games_added": 39,
+      "highest_incumbent": "faynt",
+      "highest_incumbent_elo": 3255.9352499298016,
+      "neutral2_elo": 3380.6858948280023,
+      "neutral2_rank": 1,
+      "point_rank_1": true
+    },
+    "all_exclusions_as_wins": {
+      "delta_elo": 195.49508669020724,
+      "games_added": 39,
+      "highest_incumbent": "faynt",
+      "highest_incumbent_elo": 3251.152383932339,
+      "neutral2_elo": 3446.6474706225463,
+      "neutral2_rank": 1,
+      "point_rank_1": true
+    },
+    "excluded_assigned_faynt_games": 3,
+    "interpretation": "Identification bounds only; exclusions remain absent from the preregistered primary."
+  },
+  "base_reconstruction": {
+    "games": 4082,
+    "players": 70,
+    "rounded_70_of_70_exact": true
+  },
+  "faynt32_confirmatory_gate": {
+    "assigned_games": 32,
+    "eligible_games": 29,
+    "must_fail_for_incomplete_n32": true,
+    "note": "Confirmatory Faynt32 gate is distinct from the preregistered rating overlay over eligible games.",
+    "reported_gate": false
+  },
+  "limitations": [
+    "Local Dolphin edges are conditionally overlaid on a public graph from a different execution source.",
+    "Bootstrap treats the reconstructed public outcome multiset as the game sample; identities/order are unavailable from the API.",
+    "Point rank 1 is not proof that delta > 0; inspect both delta confidence intervals."
+  ],
+  "new_design_audit": {
+    "balanced_stage_port_exact": true,
+    "draw_scoring": "explicit score=0.5; Faynt32 schema rejects implicit candidate_won=False",
+    "expected_32_faynt_4_phillip": true,
+    "observed_cells": [
+      {
+        "candidate_port": 1,
+        "games": 8,
+        "opponent": "faynt",
+        "stage": "BATTLEFIELD"
+      },
+      {
+        "candidate_port": 2,
+        "games": 8,
+        "opponent": "faynt",
+        "stage": "BATTLEFIELD"
+      },
+      {
+        "candidate_port": 1,
+        "games": 8,
+        "opponent": "faynt",
+        "stage": "FINAL_DESTINATION"
+      },
+      {
+        "candidate_port": 2,
+        "games": 8,
+        "opponent": "faynt",
+        "stage": "FINAL_DESTINATION"
+      },
+      {
+        "candidate_port": 1,
+        "games": 1,
+        "opponent": "phillip:gm",
+        "stage": "BATTLEFIELD"
+      },
+      {
+        "candidate_port": 2,
+        "games": 1,
+        "opponent": "phillip:gm",
+        "stage": "BATTLEFIELD"
+      },
+      {
+        "candidate_port": 1,
+        "games": 1,
+        "opponent": "phillip:gm",
+        "stage": "FINAL_DESTINATION"
+      },
+      {
+        "candidate_port": 2,
+        "games": 1,
+        "opponent": "phillip:gm",
+        "stage": "FINAL_DESTINATION"
+      }
+    ]
+  },
+  "pins": {
+    "distributed_public_snapshot_sha256": "0b25d0f60ae6c7bbf914310cc7d6872acfc4710fe9208c06c7dc31d917ef8344",
+    "evaluation_prereg_sha256": "334ff9cee990fe8065ca0397892bd3081fdd0f40a65ec79e68c02522ede634ca",
+    "new_manifests": [
+      {
+        "path": "research/fox_neutral2/rating_plan/faynt32_rating_manifest.json",
+        "published_replay_manifest_sha256": "bd9e821ac3ebf6c5b3809bb5bbbd699a3b80cee9c139fb4dcb1454fc0c536e91",
+        "schema": "fox_neutral2_faynt32_rating_projection.v1",
+        "sha256": "9b5ec90a63877e3208b2f57b8528fc5b6120caa42f3ff3883ff5fbf9d2306313",
+        "source_manifest_sha256": "f16a38b8d791d041c989ee3a56c86e4ee8a4460255a65016c45eb75e3cb765e0"
+      },
+      {
+        "path": "research/fox_neutral2/official_phillip_gm4/manifest.json",
+        "schema": "fox_neutral2_official_phillip_gm4_manifest.v1",
+        "sha256": "6d84da9218916afd571032ebf2c128f5c74b69c342df19b362bbd697d9b917f6"
+      }
+    ],
+    "original_api_raw_sha256": "7ef47a46f83b35bd4a639265b31556fb064a06b4e34adae413e1f4332af44242",
+    "prior_manifest_sha256": "8b9c577e7d19a639b86d1bad711d5c69635116e53e9b0ca5a9bfd43b80977a40"
+  },
+  "primary": {
+    "bootstrap_replicates": 300,
+    "bootstrap_replicates_sensitivity": 1000,
+    "delta_ci95_bootstrap": [
+      63.06028194820349,
+      309.27083902958077
+    ],
+    "delta_ci95_bootstrap_replicate_sensitivity": [
+      57.45169040635797,
+      299.0456444247682
+    ],
+    "delta_ci95_conservative_envelope": [
+      41.95208449915165,
+      309.27083902958077
+    ],
+    "delta_ci95_laplace": [
+      41.95208449915165,
+      308.7671005973996
+    ],
+    "delta_elo": 175.3595925482755,
+    "games_added": 36,
+    "highest_incumbent": "faynt",
+    "highest_incumbent_elo": 3252.4973901688772,
+    "local_top5": [
+      {
+        "elo": 3427.8569827171527,
+        "id": "neutral2"
+      },
+      {
+        "elo": 3252.4973901688772,
+        "id": "faynt"
+      },
+      {
+        "elo": 2511.49842348936,
+        "id": "phillip:gm"
+      },
+      {
+        "elo": 2428.7870886758815,
+        "id": "reyn:stock_protection"
+      },
+      {
+        "elo": 2382.6838362884746,
+        "id": "coach_jev"
+      }
+    ],
+    "neutral2_elo": 3427.8569827171527,
+    "neutral2_rank": 1,
+    "point_rank_1": true
+  },
+  "records": {
+    "all": [
+      {
+        "candidate_port": 1,
+        "eligible": false,
+        "exclusion_reasons": [
+          "wall_seconds_gt_1500"
+        ],
+        "id": "bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "prior_dolphin4",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 1756.4410362243652
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "prior_dolphin4",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 354.1651134490967
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "fd_p1",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "prior_dolphin4",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 483.89761877059937
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "fd_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "prior_dolphin4",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 485.83530259132385
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r01_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 332.72852540016174
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r01_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 553.281919002533
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r01_bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 571.6325781345367
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r01_fd_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 401.62857460975647
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r02_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 465.3858640193939
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r02_bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 980.1993095874786
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r02_fd_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 789.8888268470764
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r02_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 602.1458818912506
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r03_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 904.1458396911621
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r03_fd_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 456.9856872558594
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r04_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 218.12515926361084
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r04_fd_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 313.9689416885376
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r04_bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 340.51058983802795
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r05_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 241.06775164604187
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r05_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 278.1173644065857
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r05_bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 291.17694544792175
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r05_fd_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 207.64681148529053
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r06_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 276.5434498786926
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r06_bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 287.8249788284302
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r06_fd_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 189.4326822757721
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r06_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 208.02226567268372
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r07_bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 288.3432672023773
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r07_fd_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 203.2701289653778
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r07_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 209.77932262420654
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r07_fd_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 109.9582006931305
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r08_fd_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 278.34260964393616
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r08_bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 206.48135375976562
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r08_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 283.60708498954773
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r08_bf_p2",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 291.76072120666504
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "neutral2_phillip_gm4_bf_p1",
+        "opponent": "phillip:gm",
+        "score": 1.0,
+        "source": "new:manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 928.9876062870026
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "neutral2_phillip_gm4_bf_p2",
+        "opponent": "phillip:gm",
+        "score": 1.0,
+        "source": "new:manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 491.66052055358887
+      },
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "neutral2_phillip_gm4_fd_p1",
+        "opponent": "phillip:gm",
+        "score": 1.0,
+        "source": "new:manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 94.53792643547058
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "neutral2_phillip_gm4_fd_p2",
+        "opponent": "phillip:gm",
+        "score": 1.0,
+        "source": "new:manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 121.30303287506104
+      },
+      {
+        "candidate_port": 2,
+        "eligible": false,
+        "exclusion_reasons": [
+          "external_timeout"
+        ],
+        "id": "r03_bf_p2",
+        "opponent": "faynt",
+        "score": null,
+        "source": "exclusion:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": null
+      },
+      {
+        "candidate_port": 1,
+        "eligible": false,
+        "exclusion_reasons": [
+          "external_timeout"
+        ],
+        "id": "r03_fd_p1",
+        "opponent": "faynt",
+        "score": null,
+        "source": "exclusion:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": null
+      },
+      {
+        "candidate_port": 1,
+        "eligible": false,
+        "exclusion_reasons": [
+          "external_timeout"
+        ],
+        "id": "r04_fd_p1",
+        "opponent": "faynt",
+        "score": null,
+        "source": "exclusion:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": null
+      }
+    ],
+    "excluded": [
+      {
+        "candidate_port": 1,
+        "eligible": false,
+        "exclusion_reasons": [
+          "wall_seconds_gt_1500"
+        ],
+        "id": "bf_p1",
+        "opponent": "faynt",
+        "score": 1.0,
+        "source": "prior_dolphin4",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": 1756.4410362243652
+      },
+      {
+        "candidate_port": 2,
+        "eligible": false,
+        "exclusion_reasons": [
+          "external_timeout"
+        ],
+        "id": "r03_bf_p2",
+        "opponent": "faynt",
+        "score": null,
+        "source": "exclusion:faynt32_rating_manifest.json",
+        "stage": "BATTLEFIELD",
+        "wall_seconds": null
+      },
+      {
+        "candidate_port": 1,
+        "eligible": false,
+        "exclusion_reasons": [
+          "external_timeout"
+        ],
+        "id": "r03_fd_p1",
+        "opponent": "faynt",
+        "score": null,
+        "source": "exclusion:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": null
+      },
+      {
+        "candidate_port": 1,
+        "eligible": false,
+        "exclusion_reasons": [
+          "external_timeout"
+        ],
+        "id": "r04_fd_p1",
+        "opponent": "faynt",
+        "score": null,
+        "source": "exclusion:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": null
+      }
+    ],
+    "losses": [
+      {
+        "candidate_port": 1,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "fd_p1",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "prior_dolphin4",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 483.89761877059937
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r01_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 553.281919002533
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r02_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 465.3858640193939
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r05_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 278.1173644065857
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r06_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 276.5434498786926
+      },
+      {
+        "candidate_port": 2,
+        "eligible": true,
+        "exclusion_reasons": [],
+        "id": "r08_fd_p2",
+        "opponent": "faynt",
+        "score": 0.0,
+        "source": "new:faynt32_rating_manifest.json",
+        "stage": "FINAL_DESTINATION",
+        "wall_seconds": 283.60708498954773
+      }
+    ]
+  },
+  "schema": "fox_neutral2_local_rating_overlay.v1",
+  "scope": "LOCAL REPOSITORY OVERLAY ONLY; NOT AN OFFICIAL RATING; PUBLIC BOARD UNCHANGED",
+  "sensitivity_new_only": {
+    "bootstrap_replicates": 300,
+    "bootstrap_replicates_sensitivity": 1000,
+    "delta_ci95_bootstrap": [
+      52.895086083157594,
+      295.86131377737956
+    ],
+    "delta_ci95_bootstrap_replicate_sensitivity": [
+      41.048986407568364,
+      303.01615574444315
+    ],
+    "delta_ci95_conservative_envelope": [
+      40.288967160174195,
+      322.1702131412244
+    ],
+    "delta_ci95_laplace": [
+      40.288967160174195,
+      322.1702131412244
+    ],
+    "delta_elo": 181.22959015069955,
+    "games_added": 33,
+    "highest_incumbent": "faynt",
+    "highest_incumbent_elo": 3252.1040443575293,
+    "local_top5": [
+      {
+        "elo": 3433.333634508229,
+        "id": "neutral2"
+      },
+      {
+        "elo": 3252.1040443575293,
+        "id": "faynt"
+      },
+      {
+        "elo": 2511.386254589641,
+        "id": "phillip:gm"
+      },
+      {
+        "elo": 2428.718684621226,
+        "id": "reyn:stock_protection"
+      },
+      {
+        "elo": 2382.622450501407,
+        "id": "coach_jev"
+      }
+    ],
+    "neutral2_elo": 3433.333634508229,
+    "neutral2_rank": 1,
+    "point_rank_1": true
+  },
+  "trajectory_cluster_sensitivity": {
+    "faynt_record": {
+      "draws": 0,
+      "losses": 3,
+      "wins": 12
+    },
+    "faynt_unique_trajectories": 15,
+    "new_only": {
+      "bootstrap_replicates": 300,
+      "bootstrap_replicates_sensitivity": 1000,
+      "delta_ci95_bootstrap": [
+        -76.44246157959171,
+        248.93157987426636
+      ],
+      "delta_ci95_bootstrap_replicate_sensitivity": [
+        -71.83020494507977,
+        240.56430329926243
+      ],
+      "delta_ci95_conservative_envelope": [
+        -78.18301660161302,
+        274.67297142374593
+      ],
+      "delta_ci95_laplace": [
+        -78.18301660161302,
+        274.67297142374593
+      ],
+      "delta_elo": 98.24497741106643,
+      "games_added": 19,
+      "highest_incumbent": "faynt",
+      "highest_incumbent_elo": 3257.7730399917023,
+      "local_top5": [
+        {
+          "elo": 3356.0180174027687,
+          "id": "neutral2"
+        },
+        {
+          "elo": 3257.7730399917023,
+          "id": "faynt"
+        },
+        {
+          "elo": 2512.968924836545,
+          "id": "phillip:gm"
+        },
+        {
+          "elo": 2429.6838064956733,
+          "id": "reyn:stock_protection"
+        },
+        {
+          "elo": 2383.4884252583897,
+          "id": "coach_jev"
+        }
+      ],
+      "neutral2_elo": 3356.0180174027687,
+      "neutral2_rank": 1,
+      "point_rank_1": true
+    },
+    "unit": "one equally weighted row per unique exact Faynt trajectory; Phillip games remain individual",
+    "with_eligible_prior": {
+      "bootstrap_replicates": 300,
+      "bootstrap_replicates_sensitivity": 1000,
+      "delta_ci95_bootstrap": [
+        -69.4440287545283,
+        243.0727416838893
+      ],
+      "delta_ci95_bootstrap_replicate_sensitivity": [
+        -65.93452974834298,
+        245.36910981511542
+      ],
+      "delta_ci95_conservative_envelope": [
+        -69.4440287545283,
+        264.0950830048396
+      ],
+      "delta_ci95_laplace": [
+        -60.76061769640933,
+        264.0950830048396
+      ],
+      "delta_elo": 101.6672326542157,
+      "games_added": 22,
+      "highest_incumbent": "faynt",
+      "highest_incumbent_elo": 3257.534164759236,
+      "local_top5": [
+        {
+          "elo": 3359.2013974134516,
+          "id": "neutral2"
+        },
+        {
+          "elo": 3257.534164759236,
+          "id": "faynt"
+        },
+        {
+          "elo": 2512.9038090036133,
+          "id": "phillip:gm"
+        },
+        {
+          "elo": 2429.6440999606148,
+          "id": "reyn:stock_protection"
+        },
+        {
+          "elo": 2383.45280313443,
+          "id": "coach_jev"
+        }
+      ],
+      "neutral2_elo": 3359.2013974134516,
+      "neutral2_rank": 1,
+      "point_rank_1": true
+    }
+  }
+}

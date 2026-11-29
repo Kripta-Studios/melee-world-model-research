@@ -28,6 +28,13 @@ def game_score(g):
     raise ValueError(f"game {g.get('id', g.get('cell'))}: missing valid score")
 
 
+def wall_seconds_of(g):
+    if g.get("wall_seconds") is not None:
+        return g["wall_seconds"]
+    attempt=g.get("attempt")
+    return attempt.get("wall_seconds") if isinstance(attempt,dict) else None
+
+
 def eligible(g):
     reasons = []
     if g.get("technical_failure", False): reasons.append("technical_failure")
@@ -38,7 +45,8 @@ def eligible(g):
                     g.get("winner_verified_from_replay_placement", False)))
     if not winner_ok:
         reasons.append("winner_not_verified")
-    wall=float(g.get("wall_seconds", (g.get("attempt") or {}).get("wall_seconds", math.inf)))
+    value=wall_seconds_of(g)
+    wall=float(math.inf if value is None else value)
     if not math.isfinite(wall): reasons.append("wall_seconds_not_finite")
     elif wall > 1500: reasons.append("wall_seconds_gt_1500")
     return reasons
@@ -50,7 +58,7 @@ def normalized(g, source, default_opponent=None, require_explicit_score=False):
     if require_explicit_score and not g.get("technical_failure",False) and "score" not in g:
         raise ValueError(f"game {g.get('id',g.get('cell'))}: this manifest schema requires explicit score, including 0.5 for draws")
     score = None if g.get("technical_failure", False) and g.get("score") is None and g.get("candidate_won") is None else game_score(g)
-    wall=g.get("wall_seconds",(g.get("attempt") or {}).get("wall_seconds"))
+    wall=wall_seconds_of(g)
     return {"id": g.get("id", g.get("cell")), "source": source, "opponent": opponent,
             "score": score, "stage": g.get("stage"), "candidate_port": g.get("candidate_port"),
             "wall_seconds": wall, "eligible": not reasons,
@@ -99,6 +107,18 @@ def assigned_design_rows(payload, default_opponent):
     if any(x.get("score") is not None for x in exclusions):
         raise ValueError("excluded assigned rows must have null/absent score")
     return assigned_rows,exclusions
+
+
+def unique_trajectory_rows(raw_games, normalized_rows):
+    if len(raw_games)!=len(normalized_rows): raise ValueError("trajectory inputs differ in length")
+    groups={}
+    for raw,row in zip(raw_games,normalized_rows):
+        key=raw.get("trajectory_sha256")
+        if not key: raise ValueError(f"{row['id']}: missing trajectory_sha256")
+        if key in groups and groups[key]["score"]!=row["score"]:
+            raise ValueError("one exact trajectory has conflicting scores")
+        groups.setdefault(key,row)
+    return list(groups.values())
 
 
 def verify_frozen_inputs(here, prereg, snapshot_path, prior_path):
@@ -184,7 +204,7 @@ def main():
     prior_path=here.parent/"dolphin4"/"manifest.json"; prior=json.loads(prior_path.read_text())
     verify_frozen_inputs(here,prereg,snapshot_path,prior_path)
     prior_rows=[normalized(g,"prior_dolphin4","faynt") for g in prior["games"]]
-    new_rows=[]; new_hashes=[]; design_rows=[]; assigned_exclusions=[]; faynt_aggregate=None
+    new_rows=[]; new_hashes=[]; design_rows=[]; assigned_exclusions=[]; faynt_aggregate=None; trajectory_rows=[]
     for path in args.new_manifests:
         blob=json.loads(path.read_text()); default=default_opponent_for_schema(blob.get("schema"))
         explicit_score="faynt32" in (blob.get("schema") or "").lower()
@@ -198,11 +218,19 @@ def main():
             for x in exclusions:
                 assigned_exclusions.append({"id":x.get("id"),"source":f"exclusion:{path.name}",
                     "opponent":default,"score":None,"stage":x.get("stage"),"candidate_port":x.get("candidate_port"),
-                    "wall_seconds":x.get("wall_seconds",(x.get("attempt") or {}).get("wall_seconds")),
+                    "wall_seconds":wall_seconds_of(x),
                     "eligible":False,"exclusion_reasons":[x.get("reason","assigned_technical_exclusion")]})
+            trajectory_rows.extend(unique_trajectory_rows(blob["games"],rows))
         else:
             design_rows.extend(rows)
-        new_rows.extend(rows); new_hashes.append({"path":str(path),"sha256":plan.sha256(path),"schema":blob.get("schema")})
+            trajectory_rows.extend(rows)
+        manifest_pin={"path":path.as_posix(),"sha256":plan.sha256(path),"schema":blob.get("schema")}
+        provenance=blob.get("provenance") or {}
+        if provenance.get("private_source_manifest_sha256"):
+            manifest_pin["source_manifest_sha256"]=provenance["private_source_manifest_sha256"]
+        if provenance.get("published_replay_manifest_sha256"):
+            manifest_pin["published_replay_manifest_sha256"]=provenance["published_replay_manifest_sha256"]
+        new_rows.extend(rows); new_hashes.append(manifest_pin)
     require_unique_ids(prior_rows,"prior")
     counts,cells=validate_new_design(design_rows)
     def additions(rows):
@@ -211,6 +239,8 @@ def main():
     excluded_faynt=len(assigned_exclusions)
     identification_losses=primary+[(plan.NEW,"faynt",0.0)]*excluded_faynt
     identification_wins=primary+[(plan.NEW,"faynt",1.0)]*excluded_faynt
+    trajectory_primary=additions(prior_rows+trajectory_rows)
+    trajectory_new=additions(trajectory_rows)
     base_rating=verify_base_exact(snapshot,base,players)
     result={"schema":"fox_neutral2_local_rating_overlay.v1",
       "scope":"LOCAL REPOSITORY OVERLAY ONLY; NOT AN OFFICIAL RATING; PUBLIC BOARD UNCHANGED",
@@ -229,6 +259,13 @@ def main():
           "must_fail_for_incomplete_n32":excluded_faynt>0,
           "note":"Confirmatory Faynt32 gate is distinct from the preregistered rating overlay over eligible games."},
       "primary":fit_overlay(base,players,primary), "sensitivity_new_only":fit_overlay(base,players,sensitivity),
+      "trajectory_cluster_sensitivity":{"unit":"one equally weighted row per unique exact Faynt trajectory; Phillip games remain individual",
+          "faynt_unique_trajectories":len([r for r in trajectory_rows if r["opponent"]=="faynt"]),
+          "faynt_record":{"wins":sum(r["opponent"]=="faynt" and r["score"]==1 for r in trajectory_rows),
+                          "losses":sum(r["opponent"]=="faynt" and r["score"]==0 for r in trajectory_rows),
+                          "draws":sum(r["opponent"]=="faynt" and r["score"]==.5 for r in trajectory_rows)},
+          "with_eligible_prior":fit_overlay(base,players,trajectory_primary),
+          "new_only":fit_overlay(base,players,trajectory_new)},
       "assigned_exclusion_identification":{"excluded_assigned_faynt_games":excluded_faynt,
           "all_exclusions_as_losses":point_overlay(base,players,identification_losses),
           "all_exclusions_as_wins":point_overlay(base,players,identification_wins),

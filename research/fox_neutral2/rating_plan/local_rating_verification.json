@@ -1,0 +1,15 @@
+{
+  "assigned_faynt_rows": 32,
+  "base_rounded_exact": "70/70",
+  "confirmatory_gate": false,
+  "delta_elo": 175.3595925482755,
+  "eligible_faynt_games": 29,
+  "excluded_faynt_rows": 3,
+  "highest_incumbent": "faynt",
+  "identification_extremes_verified": true,
+  "neutral2_elo": 3427.8569827171527,
+  "primary_games": 36,
+  "rank_1": true,
+  "status": "PASS",
+  "unique_trajectory_sensitivity_verified": true
+}

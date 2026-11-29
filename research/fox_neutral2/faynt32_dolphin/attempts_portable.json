@@ -1,0 +1,1108 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "id": "r01_bf_p1",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r01_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0159056186676025
+    },
+    {
+      "attempt": 3,
+      "id": "r01_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.919582605361938
+    },
+    {
+      "attempt": 4,
+      "id": "r01_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.11359977722168
+    },
+    {
+      "attempt": 5,
+      "id": "r01_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 332.72852540016174
+    },
+    {
+      "attempt": 1,
+      "id": "r01_bf_p2",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r01_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 4.003178358078003
+    },
+    {
+      "attempt": 3,
+      "id": "r01_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 15.02359127998352
+    },
+    {
+      "attempt": 4,
+      "id": "r01_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.171894073486328
+    },
+    {
+      "attempt": 5,
+      "id": "r01_bf_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 571.6325781345367
+    },
+    {
+      "attempt": 1,
+      "id": "r01_fd_p1",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r01_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 4.052749872207642
+    },
+    {
+      "attempt": 3,
+      "id": "r01_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 16.378868103027344
+    },
+    {
+      "attempt": 4,
+      "id": "r01_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.060065984725952
+    },
+    {
+      "attempt": 5,
+      "id": "r01_fd_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 401.62857460975647
+    },
+    {
+      "attempt": 1,
+      "id": "r01_fd_p2",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r01_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0192768573760986
+    },
+    {
+      "attempt": 3,
+      "id": "r01_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 16.30191445350647
+    },
+    {
+      "attempt": 4,
+      "id": "r01_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.912798166275024
+    },
+    {
+      "attempt": 5,
+      "id": "r01_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 553.281919002533
+    },
+    {
+      "attempt": 1,
+      "id": "r02_bf_p1",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r02_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0521748065948486
+    },
+    {
+      "attempt": 3,
+      "id": "r02_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.934418439865112
+    },
+    {
+      "attempt": 4,
+      "id": "r02_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.059284925460815
+    },
+    {
+      "attempt": 5,
+      "id": "r02_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 602.1458818912506
+    },
+    {
+      "attempt": 1,
+      "id": "r02_bf_p2",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r02_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0459749698638916
+    },
+    {
+      "attempt": 3,
+      "id": "r02_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 16.21391224861145
+    },
+    {
+      "attempt": 4,
+      "id": "r02_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.095009565353394
+    },
+    {
+      "attempt": 5,
+      "id": "r02_bf_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 980.1993095874786
+    },
+    {
+      "attempt": 1,
+      "id": "r02_fd_p1",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r02_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0319905281066895
+    },
+    {
+      "attempt": 3,
+      "id": "r02_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.329638957977295
+    },
+    {
+      "attempt": 4,
+      "id": "r02_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 11.009511232376099
+    },
+    {
+      "attempt": 5,
+      "id": "r02_fd_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 789.8888268470764
+    },
+    {
+      "attempt": 1,
+      "id": "r02_fd_p2",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r02_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0055177211761475
+    },
+    {
+      "attempt": 3,
+      "id": "r02_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 15.108084678649902
+    },
+    {
+      "attempt": 4,
+      "id": "r02_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 11.00111198425293
+    },
+    {
+      "attempt": 5,
+      "id": "r02_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 465.3858640193939
+    },
+    {
+      "attempt": 1,
+      "id": "r03_bf_p1",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r03_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.009956121444702
+    },
+    {
+      "attempt": 3,
+      "id": "r03_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.370086193084717
+    },
+    {
+      "attempt": 4,
+      "id": "r03_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.00831937789917
+    },
+    {
+      "attempt": 5,
+      "id": "r03_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 904.1458396911621
+    },
+    {
+      "attempt": 1,
+      "id": "r03_bf_p2",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 2,
+      "id": "r03_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0164589881896973
+    },
+    {
+      "attempt": 3,
+      "id": "r03_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.185238361358643
+    },
+    {
+      "attempt": 4,
+      "id": "r03_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.101049423217773
+    },
+    {
+      "attempt": 5,
+      "id": "r03_bf_p2",
+      "outcomeExists": false,
+      "returncode": 124,
+      "type": "external_timeout_partial_replay",
+      "wall_seconds": 1423.8108105659485
+    },
+    {
+      "attempt": 1,
+      "id": "r03_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0327816009521484
+    },
+    {
+      "attempt": 2,
+      "id": "r03_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.026867628097534
+    },
+    {
+      "attempt": 3,
+      "id": "r03_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.977193117141724
+    },
+    {
+      "attempt": 4,
+      "id": "r03_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.989027500152588
+    },
+    {
+      "attempt": 5,
+      "id": "r03_fd_p1",
+      "outcomeExists": false,
+      "returncode": 124,
+      "type": "external_timeout_partial_replay",
+      "wall_seconds": 1424.1961612701416
+    },
+    {
+      "attempt": 1,
+      "id": "r03_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0023281574249268
+    },
+    {
+      "attempt": 2,
+      "id": "r03_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0009350776672363
+    },
+    {
+      "attempt": 3,
+      "id": "r03_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.307302951812744
+    },
+    {
+      "attempt": 4,
+      "id": "r03_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.118738651275635
+    },
+    {
+      "attempt": 5,
+      "id": "r03_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 456.9856872558594
+    },
+    {
+      "attempt": 1,
+      "id": "r04_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 4.01035213470459
+    },
+    {
+      "attempt": 2,
+      "id": "r04_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0043797492980957
+    },
+    {
+      "attempt": 3,
+      "id": "r04_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.132267236709595
+    },
+    {
+      "attempt": 4,
+      "id": "r04_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.303613662719727
+    },
+    {
+      "attempt": 5,
+      "id": "r04_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 218.12515926361084
+    },
+    {
+      "attempt": 1,
+      "id": "r04_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 4.104521989822388
+    },
+    {
+      "attempt": 2,
+      "id": "r04_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0038557052612305
+    },
+    {
+      "attempt": 3,
+      "id": "r04_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.249963283538818
+    },
+    {
+      "attempt": 4,
+      "id": "r04_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.087005853652954
+    },
+    {
+      "attempt": 5,
+      "id": "r04_bf_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 340.51058983802795
+    },
+    {
+      "attempt": 1,
+      "id": "r04_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.832103729248047
+    },
+    {
+      "attempt": 2,
+      "id": "r04_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0090060234069824
+    },
+    {
+      "attempt": 3,
+      "id": "r04_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.86300015449524
+    },
+    {
+      "attempt": 4,
+      "id": "r04_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.927581071853638
+    },
+    {
+      "attempt": 5,
+      "id": "r04_fd_p1",
+      "outcomeExists": false,
+      "returncode": 124,
+      "type": "external_timeout_partial_replay",
+      "wall_seconds": 1500.0
+    },
+    {
+      "attempt": 1,
+      "id": "r04_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 4.007711172103882
+    },
+    {
+      "attempt": 2,
+      "id": "r04_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0143778324127197
+    },
+    {
+      "attempt": 3,
+      "id": "r04_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.845439672470093
+    },
+    {
+      "attempt": 4,
+      "id": "r04_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 11.099197626113892
+    },
+    {
+      "attempt": 5,
+      "id": "r04_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 313.9689416885376
+    },
+    {
+      "attempt": 1,
+      "id": "r05_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.037247657775879
+    },
+    {
+      "attempt": 2,
+      "id": "r05_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.74387788772583
+    },
+    {
+      "attempt": 3,
+      "id": "r05_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.311214447021484
+    },
+    {
+      "attempt": 4,
+      "id": "r05_bf_p1",
+      "outcomeExists": false,
+      "returncode": null,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": null
+    },
+    {
+      "attempt": 5,
+      "id": "r05_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 241.06775164604187
+    },
+    {
+      "attempt": 1,
+      "id": "r05_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.070925712585449
+    },
+    {
+      "attempt": 2,
+      "id": "r05_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.002201557159424
+    },
+    {
+      "attempt": 3,
+      "id": "r05_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.373010158538818
+    },
+    {
+      "attempt": 4,
+      "id": "r05_bf_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 291.17694544792175
+    },
+    {
+      "attempt": 1,
+      "id": "r05_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0714356899261475
+    },
+    {
+      "attempt": 2,
+      "id": "r05_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0130252838134766
+    },
+    {
+      "attempt": 3,
+      "id": "r05_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.94261884689331
+    },
+    {
+      "attempt": 4,
+      "id": "r05_fd_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 207.64681148529053
+    },
+    {
+      "attempt": 1,
+      "id": "r05_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0548722743988037
+    },
+    {
+      "attempt": 2,
+      "id": "r05_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.020334243774414
+    },
+    {
+      "attempt": 3,
+      "id": "r05_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 10.949284076690674
+    },
+    {
+      "attempt": 4,
+      "id": "r05_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 278.1173644065857
+    },
+    {
+      "attempt": 1,
+      "id": "r06_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0468077659606934
+    },
+    {
+      "attempt": 2,
+      "id": "r06_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0371322631835938
+    },
+    {
+      "attempt": 3,
+      "id": "r06_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.218679189682007
+    },
+    {
+      "attempt": 4,
+      "id": "r06_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 208.02226567268372
+    },
+    {
+      "attempt": 1,
+      "id": "r06_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.007373332977295
+    },
+    {
+      "attempt": 2,
+      "id": "r06_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 4.002772569656372
+    },
+    {
+      "attempt": 3,
+      "id": "r06_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.144131183624268
+    },
+    {
+      "attempt": 4,
+      "id": "r06_bf_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 287.8249788284302
+    },
+    {
+      "attempt": 1,
+      "id": "r06_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.001760721206665
+    },
+    {
+      "attempt": 2,
+      "id": "r06_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0668649673461914
+    },
+    {
+      "attempt": 3,
+      "id": "r06_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.780116558074951
+    },
+    {
+      "attempt": 4,
+      "id": "r06_fd_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 189.4326822757721
+    },
+    {
+      "attempt": 1,
+      "id": "r06_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0103020668029785
+    },
+    {
+      "attempt": 2,
+      "id": "r06_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.02618145942688
+    },
+    {
+      "attempt": 3,
+      "id": "r06_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.230205059051514
+    },
+    {
+      "attempt": 4,
+      "id": "r06_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 276.5434498786926
+    },
+    {
+      "attempt": 1,
+      "id": "r07_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0025312900543213
+    },
+    {
+      "attempt": 2,
+      "id": "r07_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.749952793121338
+    },
+    {
+      "attempt": 3,
+      "id": "r07_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 209.77932262420654
+    },
+    {
+      "attempt": 1,
+      "id": "r07_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 0.8521409034729004
+    },
+    {
+      "attempt": 2,
+      "id": "r07_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.865033864974976
+    },
+    {
+      "attempt": 3,
+      "id": "r07_bf_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 288.3432672023773
+    },
+    {
+      "attempt": 1,
+      "id": "r07_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.048816442489624
+    },
+    {
+      "attempt": 2,
+      "id": "r07_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.278253078460693
+    },
+    {
+      "attempt": 3,
+      "id": "r07_fd_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 203.2701289653778
+    },
+    {
+      "attempt": 1,
+      "id": "r07_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.001572847366333
+    },
+    {
+      "attempt": 2,
+      "id": "r07_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.112359762191772
+    },
+    {
+      "attempt": 3,
+      "id": "r07_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 109.9582006931305
+    },
+    {
+      "attempt": 1,
+      "id": "r08_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0053491592407227
+    },
+    {
+      "attempt": 2,
+      "id": "r08_bf_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 12.736159324645996
+    },
+    {
+      "attempt": 3,
+      "id": "r08_bf_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 206.48135375976562
+    },
+    {
+      "attempt": 1,
+      "id": "r08_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0108702182769775
+    },
+    {
+      "attempt": 2,
+      "id": "r08_bf_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.960665941238403
+    },
+    {
+      "attempt": 3,
+      "id": "r08_bf_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 291.76072120666504
+    },
+    {
+      "attempt": 1,
+      "id": "r08_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 2.0059781074523926
+    },
+    {
+      "attempt": 2,
+      "id": "r08_fd_p1",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.514537334442139
+    },
+    {
+      "attempt": 3,
+      "id": "r08_fd_p1",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 278.34260964393616
+    },
+    {
+      "attempt": 1,
+      "id": "r08_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 4.0698161125183105
+    },
+    {
+      "attempt": 2,
+      "id": "r08_fd_p2",
+      "outcomeExists": false,
+      "returncode": 1,
+      "type": "startup_failure_no_replay",
+      "wall_seconds": 14.284084796905518
+    },
+    {
+      "attempt": 3,
+      "id": "r08_fd_p2",
+      "outcomeExists": true,
+      "returncode": 0,
+      "type": "complete_game",
+      "wall_seconds": 283.60708498954773
+    }
+  ],
+  "counts": {
+    "attempts": 137,
+    "complete_game": 29,
+    "external_timeout_partial_replay": 3,
+    "startup_failure_no_replay": 105
+  },
+  "schema": "fox_neutral2_faynt32_portable_attempts.v1",
+  "source_manifest_sha256": "f16a38b8d791d041c989ee3a56c86e4ee8a4460255a65016c45eb75e3cb765e0"
+}

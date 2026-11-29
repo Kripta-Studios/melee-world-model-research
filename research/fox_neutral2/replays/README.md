@@ -49,8 +49,8 @@ create the public bundle with:
 
 ```sh
 python research/fox_neutral2/replays/package_faynt32.py \
-  --campaign-root /home/alvaro/melee-data/neutral2_faynt32_dolphin/campaign \
-  --campaign-manifest /home/alvaro/melee-data/neutral2_faynt32_dolphin/campaign/manifest.next.json
+  --campaign-root /path/to/campaign \
+  --campaign-manifest /path/to/campaign/manifest.next.json
 ```
 
 The packager requires an exhaustive, non-overlapping partition of those rows.

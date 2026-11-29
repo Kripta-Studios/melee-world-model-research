@@ -122,3 +122,11 @@ def test_scheduler_never_launches_two_games_on_same_core_set():
     assert m.next_core_is_free(
         pending, {1: {"row": {"core_set": "12-15"}}}) is True
 
+
+def test_near_repeat_detection_uses_aligned_coarse_trajectory():
+    m = load("validate_assigned_campaign")
+    samples = {"a": [(1,), (2,), (3,)], "b": [(1,), (2,), (3,)],
+               "c": [(9,), (9,), (9,)]}
+    assert m.near_repeat_pairs(samples) == [
+        {"game_ids": ["a", "b"], "aligned_coarse_similarity": 1.0}]
+

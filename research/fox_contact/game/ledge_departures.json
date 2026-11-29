@@ -1,0 +1,624 @@
+[
+  {
+    "game": "dev__tactical_bf_p1_s61201",
+    "sha256": "0187de0bc5dfd66e8931b46539eb13bfd0004c4d14da47e0b75f0a46fb514839",
+    "arm": "tactical",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 465,
+        "outcome": "landed"
+      },
+      {
+        "frame": 1136,
+        "outcome": "landed"
+      },
+      {
+        "frame": 2139,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 3
+    }
+  },
+  {
+    "game": "dev__tactical_v2_bf_p2_s61202",
+    "sha256": "f158122dbaa0766b98a222f9db0d9ec7b8535b470a06f75085d650d0eef8bb16",
+    "arm": "tactical",
+    "opponent": "cpu9",
+    "cases": [],
+    "counts": {}
+  },
+  {
+    "game": "duelist__dev02_cpu9_bf",
+    "sha256": "75b074527e3244a5afabe86dd251cdcc0362ca84907266e7ae39dec65af642f3",
+    "arm": "duelist",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 891,
+        "outcome": "landed"
+      },
+      {
+        "frame": 10579,
+        "outcome": "landed"
+      },
+      {
+        "frame": 12506,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 3
+    }
+  },
+  {
+    "game": "duelist__dev03_cpu9_bf",
+    "sha256": "97d4e755ee56d98d3ba3437acc99db9c85f44958935e4626318e3d504dd5b1c3",
+    "arm": "duelist",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 848,
+        "outcome": "landed"
+      },
+      {
+        "frame": 1130,
+        "outcome": "landed"
+      },
+      {
+        "frame": 1414,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8487,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 4
+    }
+  },
+  {
+    "game": "duelist__freeze02_faynt_arena_bf",
+    "sha256": "4d6c1db5b985ddee19863de3c8f0a0ed8462c7d5ad26c62cb73572d42317f544",
+    "arm": "duelist",
+    "opponent": "faynt_arena",
+    "cases": [
+      {
+        "frame": 1814,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "lost": 1
+    }
+  },
+  {
+    "game": "human_dev__human_v1_bf_p2_s61500",
+    "sha256": "65997950c22b014f8e9a027ad1dc215b2a8cef1464e5739e9120e98348b0f284",
+    "arm": "human",
+    "opponent": "cpu9",
+    "cases": [],
+    "counts": {}
+  },
+  {
+    "game": "selector_dev__selector_v3_bf_p1_s61402",
+    "sha256": "20e01964e1fba1ef436eeb7da2dc0d569a313d6a5bf3d305ebb40b05ba480fdf",
+    "arm": "selector",
+    "opponent": "cpu9",
+    "cases": [],
+    "counts": {}
+  },
+  {
+    "game": "student__bf_p1_seed20261140",
+    "sha256": "7d1f244042059adcb970ecca98cc725667bc0acc4488df2c5f9836a2fae14a4e",
+    "arm": "student",
+    "opponent": "cpu9",
+    "cases": [],
+    "counts": {}
+  },
+  {
+    "game": "duelist__promote01_v4_faynt_base_bf_p1",
+    "sha256": "b42302a226a1fed15dc0d5ea61dd8ee3bab868ac17b8e0b219e6c9de1757207f",
+    "arm": "duelist_v4",
+    "opponent": "faynt_base",
+    "cases": [
+      {
+        "frame": 765,
+        "outcome": "lost"
+      },
+      {
+        "frame": 5128,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "lost": 2
+    }
+  },
+  {
+    "game": "duelist__reference01_v1_faynt_base_bf_p2",
+    "sha256": "8bb3699e36dca9187382f74381bebf8a8207f782cc0eaa59568f6d494fe695e5",
+    "arm": "duelist_v1",
+    "opponent": "faynt_base",
+    "cases": [
+      {
+        "frame": 1860,
+        "outcome": "lost"
+      },
+      {
+        "frame": 3698,
+        "outcome": "lost"
+      },
+      {
+        "frame": 4361,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "lost": 3
+    }
+  },
+  {
+    "game": "duelist__confirm01_v1_cpu9_fd_p2",
+    "sha256": "5096c1fc7b7afe5f8414cbd3b1038666f2d6887a26afcf03df8c08ba92252193",
+    "arm": "duelist",
+    "opponent": "cpu9",
+    "cases": [],
+    "counts": {}
+  },
+  {
+    "game": "duelist__confirm02_v1_cpu9_bf_p1",
+    "sha256": "0bd16d1f9bea92baf7aa3293582335437785e4319c7e4a9052caa79a5c540be7",
+    "arm": "duelist",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 7949,
+        "outcome": "lost"
+      },
+      {
+        "frame": 9544,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "lost": 2
+    }
+  },
+  {
+    "game": "duelist__confirm03_v1_cpu9_fd_p1",
+    "sha256": "6d499d0250f6681d76fd358f83ad22f14237582abdec7d2e2126e80686dfdf23",
+    "arm": "duelist",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 2292,
+        "outcome": "landed"
+      },
+      {
+        "frame": 4497,
+        "outcome": "lost"
+      },
+      {
+        "frame": 5400,
+        "outcome": "landed"
+      },
+      {
+        "frame": 11538,
+        "outcome": "landed"
+      },
+      {
+        "frame": 13392,
+        "outcome": "landed"
+      },
+      {
+        "frame": 13898,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 5,
+      "lost": 1
+    }
+  },
+  {
+    "game": "duelist__confirm04_v1_cpu9_bf_p2",
+    "sha256": "5d661d3bfccfbb80ae4518643a52704eb26a262aee26d19fe4d029550d066773",
+    "arm": "duelist",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 3667,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8126,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "landed": 1,
+      "lost": 1
+    }
+  },
+  {
+    "game": "duelist__dev07_v4_cpu9_bf_p1",
+    "sha256": "2fe01a6ac23813ba06008fea5eea384ae99646fcc5af1185ff53b501cfc87795",
+    "arm": "duelist_v4",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 1366,
+        "outcome": "landed"
+      },
+      {
+        "frame": 1532,
+        "outcome": "landed"
+      },
+      {
+        "frame": 4632,
+        "outcome": "landed"
+      },
+      {
+        "frame": 6143,
+        "outcome": "lost"
+      },
+      {
+        "frame": 7009,
+        "outcome": "landed"
+      },
+      {
+        "frame": 7215,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "landed": 4,
+      "lost": 2
+    }
+  },
+  {
+    "game": "arena_exchanges__v3_arena_bf_p2_s3191",
+    "sha256": "df451c094bc3754e88b20a7e3c8fe3043f67b96af768468380486ddf91d0cc33",
+    "arm": "arena_exchange_v3",
+    "opponent": "faynt:10M-Arena",
+    "cases": [
+      {
+        "frame": 5334,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "lost": 1
+    }
+  },
+  {
+    "game": "selector_v4__prior_fd_p2_s61600",
+    "sha256": "017d09e1aabc48594dd0456d8b31d62ab066b078bd4b2f6f164175d581433ad5",
+    "arm": "selector_v4_prior",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 761,
+        "outcome": "landed"
+      },
+      {
+        "frame": 1504,
+        "outcome": "landed"
+      },
+      {
+        "frame": 3668,
+        "outcome": "landed"
+      },
+      {
+        "frame": 4122,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 4
+    }
+  },
+  {
+    "game": "selector_v4__v4_fd_p2_s61600",
+    "sha256": "fb9d10f3e32531ffde0042d773ff7e06e3fa86588d3ff98a4cb6a0cb11b73016",
+    "arm": "selector_v4",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 907,
+        "outcome": "landed"
+      },
+      {
+        "frame": 1214,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 2
+    }
+  },
+  {
+    "game": "selector_v5__prior_fd_p2_s61700",
+    "sha256": "b2a3b6b47fef2c1fafcd546ac04b55635e548fde0432ffb9ad16f697cbfe7ed5",
+    "arm": "selector_v5_prior",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 722,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 1
+    }
+  },
+  {
+    "game": "selector_v5__v5_fd_p2_s61700",
+    "sha256": "be22a4652fc97361274e4928601b25e654d472ca081230a71b336609260cac17",
+    "arm": "selector_v5",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 3243,
+        "outcome": "landed"
+      },
+      {
+        "frame": 5277,
+        "outcome": "landed"
+      },
+      {
+        "frame": 5551,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8182,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8376,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 5
+    }
+  },
+  {
+    "game": "student__winner_tree_v3_fd_p1_seed20261146",
+    "sha256": "6d2b985db3662ec9e889482c541dd5ef9bba0e4c8298086734540caf0908a1ff",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 6977,
+        "outcome": "landed"
+      },
+      {
+        "frame": 7335,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8159,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 3
+    }
+  },
+  {
+    "game": "student__winner_tree_v3_fd_p2_seed20261145",
+    "sha256": "e7b54968ce0a2ad647099c1656e4ec7b91e178c404f4fb3af65d15c00bef3db1",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 4247,
+        "outcome": "landed"
+      },
+      {
+        "frame": 6302,
+        "outcome": "lost"
+      },
+      {
+        "frame": 8940,
+        "outcome": "lost"
+      },
+      {
+        "frame": 10575,
+        "outcome": "landed"
+      },
+      {
+        "frame": 12362,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 3,
+      "lost": 2
+    }
+  },
+  {
+    "game": "student__winner_tree_v4_bf_p1_seed20261148",
+    "sha256": "2fcec856f7ed985cb1c9259f450d5a68e9d35bee82ef8345e60fe3b9344ddf9f",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [],
+    "counts": {}
+  },
+  {
+    "game": "student__winner_tree_v4_fd_p2_seed20261147",
+    "sha256": "c948148d5d678b1843318284d58bb792fefbcfe5d9fccab4c9c8136a125c0a2e",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 3287,
+        "outcome": "landed"
+      },
+      {
+        "frame": 3682,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8367,
+        "outcome": "landed"
+      },
+      {
+        "frame": 9280,
+        "outcome": "landed"
+      },
+      {
+        "frame": 10884,
+        "outcome": "landed"
+      },
+      {
+        "frame": 12525,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "landed": 5,
+      "lost": 1
+    }
+  },
+  {
+    "game": "arena_exchanges__v3_cpu9_bf_p2_s3190",
+    "sha256": "ee53a7c51ffcad0699419cc45daf20e36d96ac399ae623fc1386c0ead5d59104",
+    "arm": "arena_exchange_v3",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 670,
+        "outcome": "landed"
+      },
+      {
+        "frame": 4148,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "landed": 1,
+      "lost": 1
+    }
+  },
+  {
+    "game": "duelist__dev05_v2_cpu9_bf_p1",
+    "sha256": "98067a338041ebfa3f83882626229f7b6dbcb0907956f536ef19cda930b815af",
+    "arm": "duelist_v2",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 4822,
+        "outcome": "landed"
+      },
+      {
+        "frame": 10324,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "landed": 1,
+      "lost": 1
+    }
+  },
+  {
+    "game": "human_conditional_pair__conditional_bf_p2_s61600",
+    "sha256": "cf66297f2bc6610c07c708d5567112944f0ebd7afe9efac5c5f36b6a6ece2392",
+    "arm": "human_conditional",
+    "opponent": "cpu9",
+    "cases": [],
+    "counts": {}
+  },
+  {
+    "game": "human_conditional_pair__control_bf_p2_s61600",
+    "sha256": "8fee76a8049dfbddb3a4c83dc3903bade8e00f576f1ebf9f99e1dd90a804516a",
+    "arm": "human_control",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 743,
+        "outcome": "landed"
+      },
+      {
+        "frame": 2279,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 2
+    }
+  },
+  {
+    "game": "student__winner_bf_p2_seed20261141",
+    "sha256": "a49a5f20e2d670246ce06ad397eeb01c3ccb9a4dcdb222a11e65c77d2133eaf0",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 3476,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 1
+    }
+  },
+  {
+    "game": "student__winner_tree_bf_p2_seed20261143",
+    "sha256": "dfbd49e962529151636d995de6e5959ad8cc56f7454d76476ae8c44c3622aa3f",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 2206,
+        "outcome": "lost"
+      },
+      {
+        "frame": 6779,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "lost": 2
+    }
+  },
+  {
+    "game": "student__winner_tree_v3_bf_p2_seed20261144",
+    "sha256": "8d1edf2ebe9afe403b099367b0360b941e491f6edcfb8e5c76aff86e82b10d88",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 966,
+        "outcome": "landed"
+      },
+      {
+        "frame": 4024,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 2
+    }
+  },
+  {
+    "game": "student__winner_v2_bf_p2_seed20261142",
+    "sha256": "82ac76aa5477fbc28c69c87a1109573ec8a9497eb09ef4de4766a0daf8d3ae05",
+    "arm": "winner_student",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 2258,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "lost": 1
+    }
+  }
+]

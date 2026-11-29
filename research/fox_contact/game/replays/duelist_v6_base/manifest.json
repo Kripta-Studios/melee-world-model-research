@@ -1,0 +1,58 @@
+{
+  "schema": "fox_contact_games.v1",
+  "games": [
+    {
+      "id": "duelist__promote03_v6_faynt_base_bf_p1",
+      "arm": "duelist_v6",
+      "candidate_port": 1,
+      "opponent": "faynt_base",
+      "policy_seed": 8201,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2,
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "final_percents": {
+        "1": 145.5500030517578,
+        "2": 85.79000091552734
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 8679,
+      "frame_rows": 8803,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "ef96d6837d70d4ebfad0af8b65fd14112777e0162ee8c661cdd1cd07c0c1b692",
+      "replay": {
+        "member": "duelist__promote03_v6_faynt_base_bf_p1.slp",
+        "bytes": 3039397,
+        "sha256": "5dbce0928bf60f5cd4630d2f90f3508930ff49a4aed8f1ce6e0d7d78701ef2f6"
+      },
+      "measured": {
+        "opening": "received_first",
+        "opening_frame": 13,
+        "damage_dealt": 242.02000427246094,
+        "damage_received": 337.02000427246094,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 1,
+        "recorded_controls": 162,
+        "control_changes": 1083
+      },
+      "code_sha256": {
+        "policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "policy_v4.py": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155",
+        "policy_v6.py": "99a79903a4e3b50d8fd7507167b4696deb2b2d3b70dfc90a317dc28271682709",
+        "run_game.py": "6fb3fdb52c9620a8881306e16e1cd068c206112d2c211c5d83ec87ab97d01889"
+      }
+    }
+  ],
+  "archive": {
+    "file": "games.zip",
+    "sha256": "1160942dbae4814e211269e90c54c3e148b3a16b742a5c9050e99ba3122dbac2",
+    "bytes": 620046
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "accuracy": 0.9750238095238095,
+  "artifact_sha256": "fd94b138b3a557ad545f269e1494dbb4c45fed23bb65a825895a0c8ceb2da3a5",
+  "by_class": {
+    "0": {
+      "decision": "{\"action\": \"recover\"}",
+      "n": 4925,
+      "recall": 1.0
+    },
+    "1": {
+      "decision": "{\"action\": \"laser\", \"count\": 1, \"jump\": \"none\"}",
+      "n": 4478,
+      "recall": 0.9926306386779813
+    },
+    "10": {
+      "decision": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+      "n": 2473,
+      "recall": 0.9393449251920744
+    },
+    "11": {
+      "decision": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+      "n": 805,
+      "recall": 0.9515527950310559
+    },
+    "12": {
+      "decision": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"short\"}",
+      "n": 3172,
+      "recall": 0.9719419924337958
+    },
+    "13": {
+      "decision": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"none\"}",
+      "n": 637,
+      "recall": 0.9905808477237049
+    },
+    "14": {
+      "decision": "{\"action\": \"ledge\", \"ledge\": \"getup\"}",
+      "n": 2490,
+      "recall": 0.9979919678714859
+    },
+    "15": {
+      "decision": "{\"action\": \"shine\", \"dir\": \"toward\", \"then\": \"jump\"}",
+      "n": 782,
+      "recall": 0.9437340153452686
+    },
+    "3": {
+      "decision": "{\"action\": \"approach\", \"frames\": 9}",
+      "n": 16296,
+      "recall": 0.9693789887088856
+    },
+    "4": {
+      "decision": "{\"action\": \"dash_dance\", \"frames\": 8}",
+      "n": 504,
+      "recall": 1.0
+    },
+    "5": {
+      "decision": "{\"action\": \"dash_dance\", \"frames\": 10}",
+      "n": 2370,
+      "recall": 0.979746835443038
+    },
+    "6": {
+      "decision": "{\"action\": \"drop_platform\"}",
+      "n": 424,
+      "recall": 0.9787735849056604
+    },
+    "7": {
+      "decision": "{\"action\": \"shield\", \"frames\": 12}",
+      "n": 443,
+      "recall": 0.873589164785553
+    },
+    "8": {
+      "decision": "{\"action\": \"wait\", \"frames\": 2}",
+      "n": 2030,
+      "recall": 0.9753694581280788
+    },
+    "9": {
+      "decision": "{\"action\": \"uair\", \"dir\": \"toward\", \"fastfall\": false, \"jump\": \"full\"}",
+      "n": 171,
+      "recall": 0.8771929824561403
+    }
+  },
+  "by_source": {
+    "fresh_broad": {
+      "accuracy": 0.9818333333333333,
+      "n": 30000
+    },
+    "fresh_threshold_edge": {
+      "accuracy": 0.9765,
+      "n": 4000
+    },
+    "fresh_threshold_gap": {
+      "accuracy": 0.9325,
+      "n": 4000
+    },
+    "fresh_threshold_vertical": {
+      "accuracy": 0.965,
+      "n": 4000
+    }
+  },
+  "challenge_seed": 73202,
+  "contains_test": false,
+  "macro_recall": 0.9627885464468483,
+  "n": 42000,
+  "schema": "fox-contact-predicate-replica.v1",
+  "seed": 73201
+}

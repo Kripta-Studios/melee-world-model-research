@@ -1,0 +1,216 @@
+{
+  "losing_student_replays_training_readback": {
+    "accuracy": 0.9364848213285538,
+    "n": 17854,
+    "top_disagreements": [
+      {
+        "n": 516,
+        "student": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 397,
+        "student": "{\"action\": \"shine\", \"dir\": \"toward\", \"then\": \"jump\"}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 44,
+        "student": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 33,
+        "student": "{\"action\": \"ledge\", \"ledge\": \"getup\"}",
+        "teacher": "{\"action\": \"recover\"}"
+      },
+      {
+        "n": 23,
+        "student": "{\"action\": \"shield\", \"frames\": 12}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 20,
+        "student": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 18,
+        "student": "{\"action\": \"shine\", \"dir\": \"toward\", \"then\": \"jump\"}",
+        "teacher": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}"
+      },
+      {
+        "n": 14,
+        "student": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+        "teacher": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}"
+      },
+      {
+        "n": 13,
+        "student": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+        "teacher": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"short\"}"
+      },
+      {
+        "n": 12,
+        "student": "{\"action\": \"shield\", \"frames\": 12}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 8,
+        "student": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"short\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 5,
+        "student": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 5,
+        "student": "{\"action\": \"laser\", \"count\": 1, \"jump\": \"none\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 5,
+        "student": "{\"action\": \"shine\", \"dir\": \"toward\", \"then\": \"jump\"}",
+        "teacher": "{\"action\": \"usmash\", \"dir\": \"toward\"}"
+      },
+      {
+        "n": 4,
+        "student": "{\"action\": \"dash_dance\", \"frames\": 10}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 2,
+        "student": "{\"action\": \"dash_dance\", \"frames\": 10}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 2,
+        "student": "{\"action\": \"wait\", \"frames\": 2}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 2,
+        "student": "{\"action\": \"uair\", \"dir\": \"toward\", \"fastfall\": false, \"jump\": \"full\"}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 2,
+        "student": "{\"action\": \"uair\", \"dir\": \"toward\", \"fastfall\": false, \"jump\": \"full\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 2,
+        "student": "{\"action\": \"approach\", \"frames\": 9}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      }
+    ]
+  },
+  "note": "DAgger losing replay rows are training readback, not held-out evidence.",
+  "schema": "fox-contact-predicate-shadow.v1",
+  "validation": {
+    "accuracy": 0.9833921030865004,
+    "n": 45942,
+    "top_disagreements": [
+      {
+        "n": 93,
+        "student": "{\"action\": \"dash_dance\", \"frames\": 10}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 80,
+        "student": "{\"action\": \"shield\", \"frames\": 12}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 55,
+        "student": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"short\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 43,
+        "student": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 40,
+        "student": "{\"action\": \"shield\", \"frames\": 12}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 22,
+        "student": "{\"action\": \"laser\", \"count\": 1, \"jump\": \"none\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 20,
+        "student": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 18,
+        "student": "{\"action\": \"uair\", \"dir\": \"toward\", \"fastfall\": false, \"jump\": \"full\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 18,
+        "student": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"short\"}",
+        "teacher": "{\"action\": \"usmash\", \"dir\": \"toward\"}"
+      },
+      {
+        "n": 17,
+        "student": "{\"action\": \"recover\"}",
+        "teacher": "{\"action\": \"ledge\", \"ledge\": \"getup\"}"
+      },
+      {
+        "n": 16,
+        "student": "{\"action\": \"shine\", \"dir\": \"toward\", \"then\": \"jump\"}",
+        "teacher": "{\"action\": \"usmash\", \"dir\": \"toward\"}"
+      },
+      {
+        "n": 15,
+        "student": "{\"action\": \"approach\", \"frames\": 9}",
+        "teacher": "{\"action\": \"dash_dance\", \"frames\": 10}"
+      },
+      {
+        "n": 15,
+        "student": "{\"action\": \"ledge\", \"ledge\": \"getup\"}",
+        "teacher": "{\"action\": \"recover\"}"
+      },
+      {
+        "n": 14,
+        "student": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"none\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 14,
+        "student": "{\"action\": \"approach\", \"frames\": 9}",
+        "teacher": "{\"action\": \"wait\", \"frames\": 2}"
+      },
+      {
+        "n": 13,
+        "student": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+        "teacher": "{\"action\": \"approach\", \"frames\": 9}"
+      },
+      {
+        "n": 12,
+        "student": "{\"action\": \"shield\", \"frames\": 12}",
+        "teacher": "{\"action\": \"usmash\", \"dir\": \"toward\"}"
+      },
+      {
+        "n": 12,
+        "student": "{\"action\": \"dash_dance\", \"frames\": 10}",
+        "teacher": "{\"action\": \"laser\", \"count\": 1, \"jump\": \"none\"}"
+      },
+      {
+        "n": 11,
+        "student": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+        "teacher": "{\"action\": \"shield\", \"frames\": 12}"
+      },
+      {
+        "n": 11,
+        "student": "{\"action\": \"laser\", \"count\": 1, \"jump\": \"none\"}",
+        "teacher": "{\"action\": \"dash_dance\", \"frames\": 10}"
+      }
+    ]
+  }
+}

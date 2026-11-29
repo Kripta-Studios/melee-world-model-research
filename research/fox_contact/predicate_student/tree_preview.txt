@@ -1,0 +1,361 @@
+|--- me_ledge <= 0.500
+|   |--- me_offstage <= 0.500
+|   |   |--- me_edge_margin <= 12.994
+|   |   |   |--- outward <= 0.500
+|   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |--- gap <= 16.868
+|   |   |   |   |   |   |--- dy <= -8.987
+|   |   |   |   |   |   |   |--- me_platform <= 0.500
+|   |   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |   |   |   |--- me_platform >  0.500
+|   |   |   |   |   |   |   |   |--- class: 6
+|   |   |   |   |   |   |--- dy >  -8.987
+|   |   |   |   |   |   |   |--- me_ground <= 0.500
+|   |   |   |   |   |   |   |   |--- me_edge_margin <= -1.120
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- me_edge_margin >  -1.120
+|   |   |   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |   |   |   |--- me_ground >  0.500
+|   |   |   |   |   |   |   |   |--- closing035 <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- closing035 >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |--- gap >  16.868
+|   |   |   |   |   |   |--- opp_edge_margin <= 26.477
+|   |   |   |   |   |   |   |--- me_platform <= 0.500
+|   |   |   |   |   |   |   |   |--- me_shielding <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- me_shielding >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |--- me_platform >  0.500
+|   |   |   |   |   |   |   |   |--- gap <= 43.333
+|   |   |   |   |   |   |   |   |   |--- class: 6
+|   |   |   |   |   |   |   |   |--- gap >  43.333
+|   |   |   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |   |   |--- opp_edge_margin >  26.477
+|   |   |   |   |   |   |   |--- me_edge_margin <= -1.649
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- me_edge_margin >  -1.649
+|   |   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |--- gap <= 16.940
+|   |   |   |   |   |   |--- me_ground <= 0.500
+|   |   |   |   |   |   |   |--- gap <= 13.276
+|   |   |   |   |   |   |   |   |--- dy <= -12.523
+|   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |--- dy >  -12.523
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |--- gap >  13.276
+|   |   |   |   |   |   |   |   |--- me_vx <= -0.784
+|   |   |   |   |   |   |   |   |   |--- class: 9
+|   |   |   |   |   |   |   |   |--- me_vx >  -0.784
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |--- me_ground >  0.500
+|   |   |   |   |   |   |   |--- opp_hitstun <= 0.500
+|   |   |   |   |   |   |   |   |--- dy <= -8.298
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- dy >  -8.298
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |   |   |   |--- opp_hitstun >  0.500
+|   |   |   |   |   |   |   |   |--- dy <= 7.898
+|   |   |   |   |   |   |   |   |   |--- class: 7
+|   |   |   |   |   |   |   |   |--- dy >  7.898
+|   |   |   |   |   |   |   |   |   |--- class: 9
+|   |   |   |   |   |--- gap >  16.940
+|   |   |   |   |   |   |--- closing035 <= 0.500
+|   |   |   |   |   |   |   |--- opp_hitstun <= 0.500
+|   |   |   |   |   |   |   |   |--- my <= -11.500
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- my >  -11.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |--- opp_hitstun >  0.500
+|   |   |   |   |   |   |   |   |--- opp_edge_margin <= 27.824
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- opp_edge_margin >  27.824
+|   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |--- closing035 >  0.500
+|   |   |   |   |   |   |   |--- gap <= 45.836
+|   |   |   |   |   |   |   |   |--- gap <= 24.939
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- gap >  24.939
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |--- gap >  45.836
+|   |   |   |   |   |   |   |   |--- dy <= 28.090
+|   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |--- dy >  28.090
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- outward >  0.500
+|   |   |   |   |--- me_facing_toward <= 0.500
+|   |   |   |   |   |--- class: 4
+|   |   |   |   |--- me_facing_toward >  0.500
+|   |   |   |   |   |--- opp_offstage <= 0.500
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- opp_offstage >  0.500
+|   |   |   |   |   |   |--- class: 1
+|   |   |--- me_edge_margin >  12.994
+|   |   |   |--- me_ground <= 0.500
+|   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |--- class: 8
+|   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |--- gap <= 14.964
+|   |   |   |   |   |   |--- dy <= 11.809
+|   |   |   |   |   |   |   |--- me_shielding <= 0.500
+|   |   |   |   |   |   |   |   |--- opp_hitstun <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |--- opp_hitstun >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |--- me_shielding >  0.500
+|   |   |   |   |   |   |   |   |--- opp_invulnerable <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |--- opp_invulnerable >  0.500
+|   |   |   |   |   |   |   |   |   |--- class: 13
+|   |   |   |   |   |   |--- dy >  11.809
+|   |   |   |   |   |   |   |--- opp_hitstun <= 0.500
+|   |   |   |   |   |   |   |   |--- dy <= 12.187
+|   |   |   |   |   |   |   |   |   |--- class: 13
+|   |   |   |   |   |   |   |   |--- dy >  12.187
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |--- opp_hitstun >  0.500
+|   |   |   |   |   |   |   |   |--- class: 9
+|   |   |   |   |   |--- gap >  14.964
+|   |   |   |   |   |   |--- opp_hitstun <= 0.500
+|   |   |   |   |   |   |   |--- my <= -11.500
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- my >  -11.500
+|   |   |   |   |   |   |   |   |--- opp_throw_action <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |--- opp_throw_action >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |--- opp_hitstun >  0.500
+|   |   |   |   |   |   |   |--- dy <= 7.000
+|   |   |   |   |   |   |   |   |--- gap <= 15.426
+|   |   |   |   |   |   |   |   |   |--- class: 13
+|   |   |   |   |   |   |   |   |--- gap >  15.426
+|   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |--- dy >  7.000
+|   |   |   |   |   |   |   |   |--- dx <= -18.000
+|   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |--- dx >  -18.000
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- me_ground >  0.500
+|   |   |   |   |--- dy <= -9.048
+|   |   |   |   |   |--- gap <= 32.728
+|   |   |   |   |   |   |--- dx <= 15.001
+|   |   |   |   |   |   |   |--- dx <= -14.993
+|   |   |   |   |   |   |   |   |--- dy <= -13.000
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- dy >  -13.000
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |--- dx >  -14.993
+|   |   |   |   |   |   |   |   |--- opp_shielding <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |--- opp_shielding >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |--- dx >  15.001
+|   |   |   |   |   |   |   |--- dy <= -13.001
+|   |   |   |   |   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |--- dy >  -13.001
+|   |   |   |   |   |   |   |   |--- dx <= 29.000
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 9
+|   |   |   |   |   |   |   |   |--- dx >  29.000
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |--- gap >  32.728
+|   |   |   |   |   |   |--- dy <= -29.808
+|   |   |   |   |   |   |   |--- gap <= 56.947
+|   |   |   |   |   |   |   |   |--- dx <= 15.016
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |--- dx >  15.016
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |--- gap >  56.947
+|   |   |   |   |   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |--- dy >  -29.808
+|   |   |   |   |   |   |   |--- gap <= 44.882
+|   |   |   |   |   |   |   |   |--- closing035 <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |--- closing035 >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |--- gap >  44.882
+|   |   |   |   |   |   |   |   |--- me_facing_toward <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |--- me_facing_toward >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |--- dy >  -9.048
+|   |   |   |   |   |--- gap <= 18.008
+|   |   |   |   |   |   |--- opp_shielding <= 0.500
+|   |   |   |   |   |   |   |--- gap <= 7.505
+|   |   |   |   |   |   |   |   |--- closing035 <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 14
+|   |   |   |   |   |   |   |   |--- closing035 >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 10
+|   |   |   |   |   |   |   |--- gap >  7.505
+|   |   |   |   |   |   |   |   |--- opp_hitstun <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 18
+|   |   |   |   |   |   |   |   |--- opp_hitstun >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |--- opp_shielding >  0.500
+|   |   |   |   |   |   |   |--- dx <= -11.995
+|   |   |   |   |   |   |   |   |--- dy <= 10.000
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- dy >  10.000
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |--- dx >  -11.995
+|   |   |   |   |   |   |   |   |--- dx <= 11.999
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 8
+|   |   |   |   |   |   |   |   |--- dx >  11.999
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |   |--- gap >  18.008
+|   |   |   |   |   |   |--- gap <= 29.008
+|   |   |   |   |   |   |   |--- dy <= 12.995
+|   |   |   |   |   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 7
+|   |   |   |   |   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |--- dy >  12.995
+|   |   |   |   |   |   |   |   |--- opp_hitstun <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |   |--- opp_hitstun >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |--- gap >  29.008
+|   |   |   |   |   |   |   |--- gap <= 42.579
+|   |   |   |   |   |   |   |   |--- closing035 <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |   |--- closing035 >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |--- gap >  42.579
+|   |   |   |   |   |   |   |   |--- me_facing_toward <= 0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 12
+|   |   |   |   |   |   |   |   |--- me_facing_toward >  0.500
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 11
+|   |--- me_offstage >  0.500
+|   |   |--- class: 0
+|--- me_ledge >  0.500
+|   |--- me_action_frame <= 24.500
+|   |   |--- me_offstage <= 0.500
+|   |   |   |--- dy <= -17.491
+|   |   |   |   |--- opp_edge_margin <= 9.844
+|   |   |   |   |   |--- me_near_edge13 <= 0.500
+|   |   |   |   |   |   |--- class: 8
+|   |   |   |   |   |--- me_near_edge13 >  0.500
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |--- opp_edge_margin >  9.844
+|   |   |   |   |   |--- class: 8
+|   |   |   |--- dy >  -17.491
+|   |   |   |   |--- my <= 18.118
+|   |   |   |   |   |--- oy <= -8.860
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- oy >  -8.860
+|   |   |   |   |   |   |--- my <= -0.287
+|   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |   |   |--- my >  -0.287
+|   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |--- my >  18.118
+|   |   |   |   |   |--- class: 8
+|   |   |--- me_offstage >  0.500
+|   |   |   |--- my <= -13.111
+|   |   |   |   |--- me_edge_margin <= -1.910
+|   |   |   |   |   |--- me_edge_margin <= -1.968
+|   |   |   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |   |   |--- my <= -14.317
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- my >  -14.317
+|   |   |   |   |   |   |   |   |--- me_edge_margin <= -4.726
+|   |   |   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |   |   |   |--- me_edge_margin >  -4.726
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |--- me_edge_margin >  -1.968
+|   |   |   |   |   |   |--- opp_edge_margin <= -36.982
+|   |   |   |   |   |   |   |--- relative_vx <= 0.603
+|   |   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |   |   |--- relative_vx >  0.603
+|   |   |   |   |   |   |   |   |--- opp_vx <= 0.990
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- opp_vx >  0.990
+|   |   |   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |   |--- opp_edge_margin >  -36.982
+|   |   |   |   |   |   |   |--- opp_percent <= 49.292
+|   |   |   |   |   |   |   |   |--- ox <= -32.017
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |--- ox >  -32.017
+|   |   |   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |   |   |--- opp_percent >  49.292
+|   |   |   |   |   |   |   |   |--- gap <= 15.988
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |   |   |   |   |--- gap >  15.988
+|   |   |   |   |   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- me_edge_margin >  -1.910
+|   |   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |   |--- me_action_frame <= 7.500
+|   |   |   |   |   |   |   |--- my <= -17.817
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- my >  -17.817
+|   |   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |   |--- me_action_frame >  7.500
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |   |--- class: 14
+|   |   |   |--- my >  -13.111
+|   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |--- me_action_frame <= 2.500
+|   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |--- me_action_frame >  2.500
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |--- class: 14
+|   |--- me_action_frame >  24.500
+|   |   |--- me_offstage <= 0.500
+|   |   |   |--- me_edge_margin <= 12.835
+|   |   |   |   |--- outward <= 0.500
+|   |   |   |   |   |--- class: 8
+|   |   |   |   |--- outward >  0.500
+|   |   |   |   |   |--- class: 4
+|   |   |   |--- me_edge_margin >  12.835
+|   |   |   |   |--- contact7_5 <= 0.500
+|   |   |   |   |   |--- oy <= -25.349
+|   |   |   |   |   |   |--- opp_edge_margin <= 15.298
+|   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |   |   |--- opp_edge_margin >  15.298
+|   |   |   |   |   |   |   |--- class: 7
+|   |   |   |   |   |--- oy >  -25.349
+|   |   |   |   |   |   |--- gap <= 15.864
+|   |   |   |   |   |   |   |--- oy <= 2.355
+|   |   |   |   |   |   |   |   |--- class: 10
+|   |   |   |   |   |   |   |--- oy >  2.355
+|   |   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |   |   |--- gap >  15.864
+|   |   |   |   |   |   |   |--- class: 8
+|   |   |   |   |--- contact7_5 >  0.500
+|   |   |   |   |   |--- class: 11
+|   |   |--- me_offstage >  0.500
+|   |   |   |--- opp_edge_margin <= -20.580
+|   |   |   |   |--- my <= -12.360
+|   |   |   |   |   |--- me_percent <= 2.500
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- me_percent >  2.500
+|   |   |   |   |   |   |--- class: 14
+|   |   |   |   |--- my >  -12.360
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- opp_edge_margin >  -20.580
+|   |   |   |   |--- oy <= -91.943
+|   |   |   |   |   |--- me_actionable <= 0.500
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- me_actionable >  0.500
+|   |   |   |   |   |   |--- class: 14
+|   |   |   |   |--- oy >  -91.943
+|   |   |   |   |   |--- dy <= 14.400
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- dy >  14.400
+|   |   |   |   |   |   |--- opp_action_frame <= 19.031
+|   |   |   |   |   |   |   |--- ox <= -61.724
+|   |   |   |   |   |   |   |   |--- class: 14
+|   |   |   |   |   |   |   |--- ox >  -61.724
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- opp_action_frame >  19.031
+|   |   |   |   |   |   |   |--- class: 14

@@ -1,0 +1,37 @@
+{
+  "schema": "fox_contact_freeze.v1",
+  "label": "predicate_student_v1_fd94b138",
+  "created_utc": "2026-11-29T17:49:42Z",
+  "teacher": {
+    "path": "research/fox_contact/duelist/policy_v4.py",
+    "sha256": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155"
+  },
+  "artifacts": [
+    {"path": "research/fox_contact/duelist/policy_v4.py", "sha256": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155"},
+    {"path": "research/fox_contact/predicate_student/predicate_student.npz", "sha256": "fd94b138b3a557ad545f269e1494dbb4c45fed23bb65a825895a0c8ceb2da3a5"},
+    {"path": "research/fox_contact/predicate_student/predicates.py", "sha256": "9fb97abcdfa483991e73bed74235abcd1acecb40973bb700a4503cd2950e72e1"},
+    {"path": "research/fox_contact/predicate_student/policy.py", "sha256": "330be4c971d2ee415ba8ea75bcc08a8e1104cab52762e4484ec70f8cbb1ebb0e"},
+    {"path": "research/fox_contact/game/run_game.py", "sha256": "c8b1a9c9783a96fa275b5117ec5a1ae298a8c7b6082766fecf1df572c84bcec4"}
+  ],
+  "files": {
+    "predicate_student.npz": "fd94b138b3a557ad545f269e1494dbb4c45fed23bb65a825895a0c8ceb2da3a5",
+    "predicate_samples.npz": "be00fcfcd6535a549ea58359e227613e11c66d19baef9d415109ae02f0ed48b4",
+    "replica/replica_predictions.npz": "09bd8d7fac3efebf77f276454e4d9dc86affd7c637a32624fca5f8a7673ed9c0",
+    "result.json": "d44762c1832e595cac28cdbd98c63ded6fc9ad6fab565d65a4c610d76b00b388",
+    "dataset_manifest.json": "305909215eb1c035514707bdb23213d213ebee512c51b035918572a71ca4ed94",
+    "replica/replica_result.json": "23f689ebb7f027e3231d6130624e056026c08155b1f8af27c6d6df464810ec77",
+    "shadow_result.json": "b59723907538772512531bcf05f6e7be0810c25fbef2e9587e90c40a94177de5",
+    "predicates.py": "9fb97abcdfa483991e73bed74235abcd1acecb40973bb700a4503cd2950e72e1",
+    "policy.py": "330be4c971d2ee415ba8ea75bcc08a8e1104cab52762e4484ec70f8cbb1ebb0e",
+    "build_dataset.py": "4c52abcadc6d0eb038c69abf92a3f105282c4a028d3bcdb1b81849d3e91202b0",
+    "train.py": "a46d46869506e7d4987cf988d252ecad7fde8292eba28f23d8bdae18e073e494",
+    "replica.py": "9b7085e782569527c4d41f32bee7dee771add94e8569f433d36141cd5a42d7cc",
+    "verify.py": "09564d095f6cb2a1ed5c601e600993e2217fdf2fb9ca2ecc3ac670c3f25734d1",
+    "../game/run_game.py": "c8b1a9c9783a96fa275b5117ec5a1ae298a8c7b6082766fecf1df572c84bcec4"
+  },
+  "dolphin": {
+    "status": "pending_fresh_paired_run",
+    "reserved_seeds": [61800, 61801],
+    "reserved_ports": [52637, 52638]
+  }
+}

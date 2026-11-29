@@ -24,6 +24,8 @@ if str(ROOT) not in sys.path:
 from research.fox_contact.game.tactical_policy import TacticalPolicy
 from research.fox_contact.student.dolphin_adapter import StudentDolphinPolicy
 from research.fox_contact.student.winner_adapter import WinnerStudentPolicy
+from research.fox_contact.predicate_student.policy import PredicateStudentPolicy
+from research.fox_contact.duelist.policy_v4 import ContactDuelistPolicy
 
 
 def sha256(path: Path) -> str:
@@ -83,6 +85,12 @@ class ContactAgent(Agent):
             if selector is None:
                 raise ValueError("winner_student requires --selector pointing to winner_policy.npz")
             self.policy = WinnerStudentPolicy(selector, port, opponent_port)
+        elif policy == "predicate_student":
+            if selector is None:
+                raise ValueError("predicate_student requires --selector pointing to predicate_student.npz")
+            self.policy = PredicateStudentPolicy(selector, port, opponent_port)
+        elif policy == "duelist_v4":
+            self.policy = ContactDuelistPolicy(port, opponent_port)
         elif policy == "human":
             if selector is None:
                 raise ValueError("human policy requires --selector pointing to contact_policy.ts")
@@ -100,11 +108,11 @@ class ContactAgent(Agent):
 
     def setup(self, controller, port: int, opponent_port: int) -> None:
         super().setup(controller, port, opponent_port)
-        if self.policy_name == "winner_student":
+        if self.policy_name in ("winner_student", "predicate_student", "duelist_v4"):
             self.policy.setup(controller)
 
     def step(self, gs) -> None:
-        if self.policy_name == "winner_student":
+        if self.policy_name in ("winner_student", "predicate_student", "duelist_v4"):
             self.frames += 1
             self.policy.step(gs)
             return
@@ -137,7 +145,7 @@ def opponent_spec(opponent: str, seed: int) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--iso", required=True)
-    ap.add_argument("--policy", choices=("tactical", "selector", "selector_v4", "selector_v4_prior", "selector_v5", "selector_v5_prior", "student", "winner_student", "human", "neutral2"), required=True)
+    ap.add_argument("--policy", choices=("tactical", "selector", "selector_v4", "selector_v4_prior", "selector_v5", "selector_v5_prior", "student", "winner_student", "predicate_student", "duelist_v4", "human", "neutral2"), required=True)
     ap.add_argument("--selector", type=Path)
     ap.add_argument("--opponent", choices=("cpu9", "faynt_base", "faynt_arena"), default="cpu9")
     ap.add_argument("--stage", choices=("BATTLEFIELD", "FINAL_DESTINATION"), required=True)

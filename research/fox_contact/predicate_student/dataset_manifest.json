@@ -1,0 +1,49 @@
+{
+  "canonical": {
+    "kinds_train": {
+      "ledge_guard": 12000,
+      "neutral_boundary": 6000,
+      "recovery_guard": 6000,
+      "vertical_boundary": 6000
+    },
+    "kinds_validation": {
+      "ledge_guard": 4000,
+      "neutral_boundary": 2000,
+      "recovery_guard": 2000,
+      "vertical_boundary": 2000
+    },
+    "train": 30000,
+    "train_seed": 73103,
+    "validation": 10000,
+    "validation_seed": 73104
+  },
+  "challenge": {
+    "kinds_train": {
+      "edge": 8000,
+      "gap": 8000,
+      "vertical": 8000
+    },
+    "kinds_validation": {
+      "edge": 3000,
+      "gap": 3000,
+      "vertical": 3000
+    },
+    "train": 24000,
+    "train_seed": 73101,
+    "validation": 9000,
+    "validation_seed": 73102
+  },
+  "contains_test": false,
+  "features": 55,
+  "samples": {
+    "train": 212315,
+    "validation": 45942
+  },
+  "schema": "fox-contact-predicate-samples.v2",
+  "sources": {
+    "dagger_rows_reused": 17854,
+    "dagger_sha256": "783b8ecf05a18378b5fcb985a77b4b22b6c5a2b396b666ac8e3de41462784bf5",
+    "v5_sha256": "a910255fb1cdc82c766f29535f12ac530fe83b55c3fb73b5645de2b140fc90fc"
+  },
+  "teacher_sha256": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155"
+}

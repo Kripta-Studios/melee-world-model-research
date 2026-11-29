@@ -1,0 +1,38 @@
+{
+  "schema": "fox-contact-predicate-student-dolphin.v1",
+  "status": "block_a_complete_block_b_and_base_pending",
+  "design": {
+    "opponent": "cpu9", "stage": "BATTLEFIELD", "candidate_port": 1,
+    "seed": 61800, "order": ["duelist_v4", "predicate_student"],
+    "execution": "sequential_same_cores",
+    "freeze_manifest_sha256": "fed66e374629f58f6eddcdd37e44183418290627f39a091812271e018c1829f0",
+    "model_sha256": "fd94b138b3a557ad545f269e1494dbb4c45fed23bb65a825895a0c8ceb2da3a5"
+  },
+  "arms": {
+    "duelist_v4": {
+      "winner": true, "stocks": {"candidate": 1, "opponent": 0}, "frames": 11419,
+      "final_percent": {"candidate": 31.959999084472656, "opponent": 142.47998046875},
+      "first_damage": "dealt", "controller_frames": 11419, "none_frames": 0,
+      "nonfinite_values": 0, "out_of_range_values": 0,
+      "sha256": {
+        "result_json": "9c2a0d4e1f7b627c897c2cad417ef1ca8ae8147ea48b567c274623ada4ca13ed",
+        "candidate_metrics_json": "1018673224a6c06789b026d569ed9af5aa2676c7cf78b1e7c1669a6de2f6659a",
+        "replay_slp": "a8ba7513a7410e85c8e365c0b142e599f34c8dbd18badf360cce7e042f7a863e"
+      }
+    },
+    "predicate_student": {
+      "winner": true, "stocks": {"candidate": 1, "opponent": 0}, "frames": 9888,
+      "final_percent": {"candidate": 156.92001342773438, "opponent": 31.729999542236328},
+      "first_damage": "dealt", "controller_frames": 9888, "none_frames": 0,
+      "nonfinite_values": 0, "out_of_range_values": 0,
+      "sha256": {
+        "result_json": "9a699dc915e755dfa4a734d699f4b46eab595c1f6df80ef5644c0da6877244ac",
+        "candidate_metrics_json": "a45a7743296177640e41bf954e9a689ace06b13e98a7814988782a8ae63708bf",
+        "replay_slp": "39a4fd69df47da8066eca1ec9f685210a64eba8c36860c6dde1abfe58e4821ad"
+      }
+    }
+  },
+  "raw_receipt": "block_a_bf_p1_s61800_retry1",
+  "excluded": "supervisor-aborted pre-comparison launch (not counted)",
+  "interpretation": "Both arms won 1-0 and dealt first damage. This single paired block supports executable behavioral fidelity, not superiority. The student ended at 156.92%, so its win was materially less safe than the teacher's. A second CPU9 block and a fresh paired Base benchmark are pending. Wall-clock duration is excluded because concurrent workload pauses inflated the teacher run."
+}

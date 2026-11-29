@@ -1,0 +1,253 @@
+{
+  "after_correction": {
+    "accuracy": 0.9833921030865004,
+    "by_class": {
+      "0": {
+        "decision": "{\"action\": \"recover\"}",
+        "errors": 15,
+        "n": 8622,
+        "recall": 0.9982602644398052
+      },
+      "1": {
+        "decision": "{\"action\": \"laser\", \"count\": 1, \"jump\": \"none\"}",
+        "errors": 14,
+        "n": 2087,
+        "recall": 0.9932918064206996
+      },
+      "10": {
+        "decision": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+        "errors": 68,
+        "n": 3130,
+        "recall": 0.9782747603833866
+      },
+      "11": {
+        "decision": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+        "errors": 19,
+        "n": 790,
+        "recall": 0.9759493670886076
+      },
+      "12": {
+        "decision": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"short\"}",
+        "errors": 32,
+        "n": 2025,
+        "recall": 0.9841975308641975
+      },
+      "13": {
+        "decision": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"none\"}",
+        "errors": 3,
+        "n": 247,
+        "recall": 0.9878542510121457
+      },
+      "14": {
+        "decision": "{\"action\": \"ledge\", \"ledge\": \"getup\"}",
+        "errors": 17,
+        "n": 5022,
+        "recall": 0.9966148944643568
+      },
+      "15": {
+        "decision": "{\"action\": \"shine\", \"dir\": \"toward\", \"then\": \"jump\"}",
+        "errors": 24,
+        "n": 881,
+        "recall": 0.9727582292849035
+      },
+      "3": {
+        "decision": "{\"action\": \"approach\", \"frames\": 9}",
+        "errors": 316,
+        "n": 9751,
+        "recall": 0.9675930673777049
+      },
+      "4": {
+        "decision": "{\"action\": \"dash_dance\", \"frames\": 8}",
+        "errors": 1,
+        "n": 391,
+        "recall": 0.9974424552429667
+      },
+      "5": {
+        "decision": "{\"action\": \"dash_dance\", \"frames\": 10}",
+        "errors": 39,
+        "n": 981,
+        "recall": 0.9602446483180428
+      },
+      "6": {
+        "decision": "{\"action\": \"drop_platform\"}",
+        "errors": 7,
+        "n": 332,
+        "recall": 0.9789156626506024
+      },
+      "7": {
+        "decision": "{\"action\": \"shield\", \"frames\": 12}",
+        "errors": 49,
+        "n": 890,
+        "recall": 0.9449438202247191
+      },
+      "8": {
+        "decision": "{\"action\": \"wait\", \"frames\": 2}",
+        "errors": 150,
+        "n": 10636,
+        "recall": 0.9858969537420083
+      },
+      "9": {
+        "decision": "{\"action\": \"uair\", \"dir\": \"toward\", \"fastfall\": false, \"jump\": \"full\"}",
+        "errors": 9,
+        "n": 157,
+        "recall": 0.9426751592356688
+      }
+    },
+    "by_source": {
+      "canonical_boundary": {
+        "accuracy": 0.999,
+        "n": 10000
+      },
+      "counterfactual_grid": {
+        "accuracy": 0.9795,
+        "n": 8000
+      },
+      "replay": {
+        "accuracy": 0.9853764122056805,
+        "n": 18942
+      },
+      "threshold_challenge": {
+        "accuracy": 0.9653333333333334,
+        "n": 9000
+      }
+    },
+    "macro_recall": 0.9776608580499876,
+    "n": 45942
+  },
+  "before_correction": {
+    "accuracy": 0.9833921030865004,
+    "by_class": {
+      "0": {
+        "decision": "{\"action\": \"recover\"}",
+        "errors": 15,
+        "n": 8622,
+        "recall": 0.9982602644398052
+      },
+      "1": {
+        "decision": "{\"action\": \"laser\", \"count\": 1, \"jump\": \"none\"}",
+        "errors": 14,
+        "n": 2087,
+        "recall": 0.9932918064206996
+      },
+      "10": {
+        "decision": "{\"action\": \"usmash\", \"dir\": \"toward\"}",
+        "errors": 68,
+        "n": 3130,
+        "recall": 0.9782747603833866
+      },
+      "11": {
+        "decision": "{\"action\": \"grab\", \"dir\": \"toward\", \"throw\": \"u\"}",
+        "errors": 19,
+        "n": 790,
+        "recall": 0.9759493670886076
+      },
+      "12": {
+        "decision": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"short\"}",
+        "errors": 32,
+        "n": 2025,
+        "recall": 0.9841975308641975
+      },
+      "13": {
+        "decision": "{\"action\": \"nair\", \"dir\": \"toward\", \"fastfall\": true, \"jump\": \"none\"}",
+        "errors": 3,
+        "n": 247,
+        "recall": 0.9878542510121457
+      },
+      "14": {
+        "decision": "{\"action\": \"ledge\", \"ledge\": \"getup\"}",
+        "errors": 17,
+        "n": 5022,
+        "recall": 0.9966148944643568
+      },
+      "15": {
+        "decision": "{\"action\": \"shine\", \"dir\": \"toward\", \"then\": \"jump\"}",
+        "errors": 24,
+        "n": 881,
+        "recall": 0.9727582292849035
+      },
+      "3": {
+        "decision": "{\"action\": \"approach\", \"frames\": 9}",
+        "errors": 316,
+        "n": 9751,
+        "recall": 0.9675930673777049
+      },
+      "4": {
+        "decision": "{\"action\": \"dash_dance\", \"frames\": 8}",
+        "errors": 1,
+        "n": 391,
+        "recall": 0.9974424552429667
+      },
+      "5": {
+        "decision": "{\"action\": \"dash_dance\", \"frames\": 10}",
+        "errors": 39,
+        "n": 981,
+        "recall": 0.9602446483180428
+      },
+      "6": {
+        "decision": "{\"action\": \"drop_platform\"}",
+        "errors": 7,
+        "n": 332,
+        "recall": 0.9789156626506024
+      },
+      "7": {
+        "decision": "{\"action\": \"shield\", \"frames\": 12}",
+        "errors": 49,
+        "n": 890,
+        "recall": 0.9449438202247191
+      },
+      "8": {
+        "decision": "{\"action\": \"wait\", \"frames\": 2}",
+        "errors": 150,
+        "n": 10636,
+        "recall": 0.9858969537420083
+      },
+      "9": {
+        "decision": "{\"action\": \"uair\", \"dir\": \"toward\", \"fastfall\": false, \"jump\": \"full\"}",
+        "errors": 9,
+        "n": 157,
+        "recall": 0.9426751592356688
+      }
+    },
+    "by_source": {
+      "canonical_boundary": {
+        "accuracy": 0.999,
+        "n": 10000
+      },
+      "counterfactual_grid": {
+        "accuracy": 0.9795,
+        "n": 8000
+      },
+      "replay": {
+        "accuracy": 0.9853764122056805,
+        "n": 18942
+      },
+      "threshold_challenge": {
+        "accuracy": 0.9653333333333334,
+        "n": 9000
+      }
+    },
+    "macro_recall": 0.9776608580499876,
+    "n": 45942
+  },
+  "contains_test": false,
+  "elapsed_seconds": 32.85403370857239,
+  "guardrails": [
+    "No teacher decision/logit is a feature.",
+    "Validation tunes leaf corrections and is not final test.",
+    "Runtime retains frozen Duelist Executor(reflexes=True) flow."
+  ],
+  "leaf_corrections": [],
+  "model": {
+    "artifact": "predicate_student.npz",
+    "depth": 26,
+    "features": 55,
+    "kind": "balanced CART plus validation decision-list leaf corrections",
+    "leaves": 1024,
+    "nodes": 2047,
+    "sha256": "fd94b138b3a557ad545f269e1494dbb4c45fed23bb65a825895a0c8ceb2da3a5",
+    "threshold_challenge_weight": 1.5
+  },
+  "schema": "fox-contact-predicate-student-result.v1",
+  "teacher_sha256": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155",
+  "validation_is_test": false
+}

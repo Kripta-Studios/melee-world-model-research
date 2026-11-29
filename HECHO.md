@@ -1,5 +1,7 @@
 # HECHO — estado del trabajo a 2026-11-22
 
+**Actualización del 29 de noviembre de 2026.** Kripta-Studios entrenó un Fox desde pesos aleatorios, publicó tres checkpoints y los evaluó en 16 partidas de Dolphin. El Fox propio perdió las 16, incluidas cuatro contra Faynt 10M Arena. El primer puesto en el ajuste local anterior corresponde a `neutral2`, construido sobre los pesos de Faynt. [Entrenamiento, pruebas y replays del Fox propio](research/own_fox/README.md) · [Clasificación local de neutral2](research/fox_neutral2/rating_plan/RESULT.md)
+
 **Actualización del 28 de noviembre.** La granja WSL2 ya ejecuta las partidas. Fox ganó 64/64 contra gm sin demora adicional. A D=1, dar a Yoshi su último mando decidido mejoró su margen medio en 1,71 stocks en las primeras 48 semillas. En validación de Fox, el predictor lineal de desplazamiento obtuvo RMSE 2,809 frente a 2,831 al repetir el desplazamiento previo, incluidos los cambios de stock. La medición offline y las victorias corresponden a experimentos distintos. [Fox contra gm](research/fox_gm/README.md) · [Control de Yoshi](research/yoshi_delay/README.md) · [Validación del desplazamiento](research/fox_displacement/README.md)
 
 Documento de traspaso. Dice qué existe, dónde está y cuánto se puede confiar en ello.

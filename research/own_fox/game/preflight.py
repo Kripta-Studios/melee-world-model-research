@@ -47,7 +47,8 @@ def main() -> None:
     manifest_step = manifest.get("training_step", manifest.get("step"))
     if manifest_step is not None and int(ck.get("step", -1)) != int(manifest_step):
         raise ValueError(f"checkpoint step {ck.get('step')} != manifest step {manifest_step}")
-    parent_expected = manifest.get("parent_checkpoint_sha256")
+    parent_expected = (manifest.get("parent_checkpoint_sha256") or
+                       lineage.get("parent_step5300_sha256"))
     parent = None
     if parent_expected:
         if args.parent_checkpoint is None:

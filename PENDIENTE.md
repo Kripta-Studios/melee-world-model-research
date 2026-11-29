@@ -5,6 +5,8 @@ El plan completo y sus puertas están en `deliverables/EXPERIMENT_PLAN.md` (§8)
 
 ## Estado del puesto local
 
+El Fox entrenado desde cero acumuló 25.300 pasos. Los tres checkpoints perdieron todos los cruces evaluados en Dolphin y ninguno obtuvo una posición en el benchmark. El resultado de `neutral2` pertenece a una política distinta. [Resultados y líneas de investigación del Fox propio](research/own_fox/README.md)
+
 El ajuste de Kripta-Studios coloca a neutral2 en el primer puesto local. La réplica nueva frente a Faynt terminó 24–5 en 29 partidas completas, con tres cortes de proceso. Las 15 trayectorias distintas dieron 12–3. Para establecer superioridad con mayor precisión, queda una réplica independiente con semillas de política distintas y una máquina que complete los límites de tiempo. La evaluación solicitada y su publicación se hicieron íntegramente en el repositorio propio. [Clasificación local](research/fox_neutral2/rating_plan/local_rating_result.json) · [Replays](research/fox_neutral2/replays/)
 
 El diagnóstico pendiente sobre risk1 ya se ejecutó con 12 semillas idénticas en tres condiciones. El candidato obtuvo 11/24 en los cruces y el control vanilla ganó 5/12 como primer jugador declarado. [Resultados por semilla](research/fox_bench/order_cross/README.md)

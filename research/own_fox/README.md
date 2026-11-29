@@ -20,6 +20,8 @@ PYTHONPATH="$MELEE_LLM/train" python research/own_fox/verify_replay_inputs.py "$
 
 En Dolphin, el checkpoint de 1.000 pasos perdió los cuatro cruces contra CPU 9 y los cuatro contra Faynt 10M Arena. De los 32 stocks perdidos, siete se perdieron fuera del escenario sin haber recibido daño desde la reaparición. El siguiente checkpoint, entrenado hasta 5.300 pasos, mejoró del 55,82 % al 63,81 % de acierto de mando completo en validación. Volvió a perder los cuatro cruces emparejados contra CPU 9. En las doce partidas el rival conservó sus cuatro stocks. [Informe Dolphin](game/RESULT.md) · [Replays y verificador](game/replays/) · [Diagnóstico de las pérdidas](diagnostics/REPORT.md)
 
+El tercer checkpoint acumuló **25.300 pasos y 207.257.600 posiciones muestreadas**. Se especializó para jugar a demora cero con rango y resultado desconocidos. Bajo esa condición exacta, en las mismas ventanas de 24 replays, el acierto de mando completo subió del **63,65 % al 69,07 %** entre los pasos 5.300 y 25.300. En Dolphin perdió también los cuatro cruces de CPU 9 por 0–4 stocks. Así, los tres checkpoints suman **0 victorias en 16 partidas locales**. Los rivales conservaron sus cuatro stocks en cada una. Se publicaron los pesos de la última política para que pueda evaluarse y compararse directamente. [Checkpoint de 25.300 pasos](train/weights/step25300.pt) · [Mediciones bajo demora cero](train/step25300_d0_offline.json) · [Cuatro partidas del último checkpoint](game/manifest_step25300_cpu9.json) · [Replays finales](game/replays_step25300/)
+
 | Línea | Qué se mide |
 |---|---|
 | [Imitación](train/) | Predicción del mando completo, comparación con el modelo aleatorio y con repetir el mando anterior. |

@@ -1,0 +1,79 @@
+{
+  "archive": {
+    "bytes": 1145964,
+    "file": "own_fox_step25300_cpu9_replays.zip",
+    "sha256": "cc7aa6995ef7ac839f8696347b53e11636d0652ada07e847f2fafc5b96827e70"
+  },
+  "games": [
+    {
+      "bytes": 1582487,
+      "candidate_port": 1,
+      "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+      "id": "cpu9_bf_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step25300/cpu9_bf_p1.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "a5cc78a4ccec843effa28826603500f2c8a9e0aa6bf045c38b9097d53aebc02e",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 1130783,
+      "candidate_port": 2,
+      "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+      "id": "cpu9_bf_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step25300/cpu9_bf_p2.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "1174398222cab07de0dcfd61eaebc6c90cbb9a4c08835e41788bc567e72d47bb",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 1439304,
+      "candidate_port": 1,
+      "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+      "id": "cpu9_fd_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step25300/cpu9_fd_p1.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "ffb574a0e822f89ba77c93bdc778c7c5b6b9d5d16eff698893baee8fee3e60f0",
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "bytes": 1527332,
+      "candidate_port": 2,
+      "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+      "id": "cpu9_fd_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step25300/cpu9_fd_p2.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "8ba99153b27875e5afec1af4bc790f307f8c20fb00cd5e9fe9d70bf86c7426f4",
+      "stage": "FINAL_DESTINATION"
+    }
+  ],
+  "schema": "own_fox_step25300_replays.v1",
+  "scope": "four bot-vs-CPU replays; no ISO, weights, logs or player identifiers",
+  "source_manifest": {
+    "file": "manifest_step25300_cpu9.json",
+    "sha256": "5ad6e5ed30d62f72d4680a31d67aa6a5e7646beab90b945b65aa8cf89bcd4119"
+  }
+}

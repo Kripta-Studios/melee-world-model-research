@@ -1,14 +1,18 @@
 {
   "schema": "own_fox_step25300_cpu9_final_prereg.v1",
-  "frozen_at": "2026-11-29T12:46:42+01:00",
+  "frozen_at": "2026-11-29T12:47:28+01:00",
   "purpose": "final paired CPU9 comparison of the immutable sanitized step25300 checkpoint",
   "scope": "local Dolphin evidence only; step1000 and step5300 outcomes were known before this preregistration",
+  "supersedes_before_any_smoke_or_game": [
+    "0003aa7ede08f34ea07aa0a0c686d366da73a167d453c5f4c35552b66b19bc8b",
+    "880c5b88d8897af0ea6421aba6e3cf674a85c4d3ad821f68784f3f85185e27e0"
+  ],
   "candidate": {
     "checkpoint": "research/own_fox/train/weights/step25300.pt",
     "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
     "state_sha256": "5bc31d073022f7b48ce56d6dffaaaa19b62820f518f767f4c105292df5dcd942",
     "sidecar": "research/own_fox/train/weights/step25300.json",
-    "sidecar_sha256": "85ba99079318952478aecb10701347c59936ec53f1f6d10a8cd215ed3d52e192",
+    "sidecar_sha256": "6bdf5c695352aa50a4b13a672d3c3bac2acb6f57c42ac363f942d15ecc643515",
     "step": 25300,
     "parent_checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
     "character": "FOX",

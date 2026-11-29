@@ -173,6 +173,17 @@ class TestNoFutureLeak(unittest.TestCase):
         self.assertTrue(torch.allclose(p1[:, :2], p2[:, :2], atol=1e-6))
         self.assertFalse(torch.allclose(p1[:, 2:], p2[:, 2:]))
 
+    def test_w1l_action_ablation_keeps_capacity_and_removes_action_information(self):
+        w1 = self.m["w1l"]
+        acts1 = torch.randn(3, 6, 4, 2, 15)
+        acts2 = acts1 + 2.0
+        n_params = sum(p.numel() for p in w1.parameters())
+        self.assertFalse(torch.equal(w1.condition(acts1), w1.condition(acts2)))
+        w1.condition_actions = False
+        self.assertEqual(sum(p.numel() for p in w1.parameters()), n_params)
+        self.assertTrue(torch.equal(w1.condition(acts1), torch.zeros_like(w1.condition(acts1))))
+        self.assertTrue(torch.equal(w1.condition(acts1), w1.condition(acts2)))
+
     def test_i_human_hides_rival_ctrl(self):
         R = synth_rows()
         w = DT.gather(R, torch.arange(20, 24), -15, 1)

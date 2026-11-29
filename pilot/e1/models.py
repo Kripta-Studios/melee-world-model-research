@@ -662,6 +662,9 @@ class W1L(nn.Module):
                  proj_hidden=512, dec_hid=512, sigreg_proj=1024, sigreg_knots=17):
         super().__init__()
         self.enc, self.nb, self.k = enc, nb, enc.k
+        # Experimental switch: keep the full action-conditioning modules and
+        # parameter count, but permit an information ablation at their output.
+        self.condition_actions = True
         D = enc.D
         self.n_act = n_act
         self.act_self = LW.Embedder(input_dim=self.k * CTRL_DIM, smoothed_dim=self.k * CTRL_DIM, emb_dim=D)
@@ -682,6 +685,16 @@ class W1L(nn.Module):
         r = a[..., 1, :].reshape(B, T, -1)
         return self.act_self(s) + self.act_riv(r) + self.role
 
+    def condition(self, acts):
+        """Action context, or an exact-zero control with identical capacity.
+
+        Zeroing after the embedding removes both players' raw controls,
+        visibility bits and the learned role token from the predictor while
+        retaining every module and parameter in the matched control.
+        """
+        c = self.act_emb(acts)
+        return c if self.condition_actions else c * 0
+
     def predict(self, z, c):
         """z [B, T, D], c [B, T, D] -> ẑ del bloque siguiente para cada posición (causal)."""
         p = self.predictor(z, c)
@@ -698,7 +711,7 @@ class W1L(nn.Module):
         el bloque t (= mandos de las filas del bloque t+1). -> ẑ de los n_future bloques siguientes [B, n_future, D].
         El contexto se trunca a nb bloques, como `JEPA.rollout` de le-wm con history_size."""
         seq = z_hist
-        c_all = self.act_emb(tacts[:, :self.nb + n_future - 1])
+        c_all = self.condition(tacts[:, :self.nb + n_future - 1])
         outs = []
         for _ in range(n_future):
             T = seq.shape[1]

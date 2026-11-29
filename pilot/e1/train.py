@@ -116,6 +116,8 @@ def build_parser():
     ap.add_argument("--ar-blocks", type=int, default=2, help="W1-L: bloques extra de despliegue AR en la pérdida")
     ap.add_argument("--pred-depth", type=int, default=4)
     ap.add_argument("--dec-hid", type=int, default=256, help="decodificador de campos de W1-L (paridad ±10 %% con W0-S)")
+    ap.add_argument("--w1l-no-actions", action="store_true",
+                    help="control W1-L: anula el condicionamiento de acciones tras su embedding; conserva capacidad")
     ap.add_argument("--sadl", action="store_true", help="SADL (Algoritmo 1 de 2611.21596v1; desactivado por defecto)")
     ap.add_argument("--sadl-lambda", type=float, default=0.01)
     ap.add_argument("--sadl-alpha", type=float, default=0.5)
@@ -175,6 +177,8 @@ def parse_args(argv=None):
     a.q_act_h = parse_hs(a.q_act_h)
     if (a.q_seq_h or a.q_act_h) and a.arm != "q":
         ap.error("--q-seq-h/--q-act-h solo valen para --arm q")
+    if a.w1l_no_actions and a.arm != "w1l":
+        ap.error("--w1l-no-actions solo vale para --arm w1l")
     return a
 
 
@@ -288,6 +292,7 @@ def build_model(args, V: DT.Vocab, mu, sd, dsd, dsd_h):
     else:
         m = MD.W1L(enc, V.n_act, nb=args.hist // args.k, depth=args.pred_depth, sigreg_proj=args.sigreg_proj,
                    dec_hid=getattr(args, "dec_hid", 256))
+        m.condition_actions = not getattr(args, "w1l_no_actions", False)
     return m
 
 
@@ -441,7 +446,7 @@ class Stepper:
             mk = torch.rand(B, generator=self.gen, device=rows.device) < a.riv_unk_p
             tacts[mk, nb - 1:, :, 1, :] = 0
         h, z = m.enc(blocks, stage)                                      # [B, T, d], [B, T, D]
-        c = m.act_emb(tacts)                                             # [B, T-1, D]
+        c = m.condition(tacts)                                           # [B, T-1, D]
         pred = m.predict(z[:, :nb], c[:, :nb])
         pred_loss = (pred.float() - z[:, 1:nb + 1].float()).pow(2).mean()
         ar_loss = torch.zeros((), device=rows.device)

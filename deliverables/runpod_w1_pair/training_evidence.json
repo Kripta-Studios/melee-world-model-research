@@ -1,0 +1,42 @@
+{
+  "schema": "e1-w1l-paired-training-evidence-v1",
+  "final_training": {
+    "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "attention_backend": "auto",
+    "seed": 1,
+    "steps": 4883,
+    "batch": 1024,
+    "n_parameters_per_arm": 2326468,
+    "actions": {
+      "train_seconds": 2416.9271,
+      "selected_step": 4883,
+      "selected_val_loss": 6.159440457820892,
+      "checkpoint_sha256": "20a9335437bd1e3f3e8de802cda888fbb0d4a6d74950dbf00dee16b82d116491"
+    },
+    "zero_actions": {
+      "train_seconds": 2165.8555,
+      "selected_step": 4883,
+      "selected_val_loss": 6.199458092451096,
+      "checkpoint_sha256": "30425864016be93702a4dab4452ccab28e359383c67454a8cfd31a00885c76e8"
+    }
+  },
+  "runpod": {
+    "hourly_gpu_price_usd": 0.89,
+    "attempts": [
+      {"started_utc": "2026-11-29T01:19:15Z", "finished_utc": "2026-11-29T01:20:25Z", "trained": false, "billed_usd": 0.019931796938180923},
+      {"started_utc": "2026-11-29T01:24:02Z", "finished_utc": "2026-11-29T01:24:46Z", "trained": false, "billed_usd": 0.012998202815651894}
+    ],
+    "total_pod_billing_usd": 0.03292999975383282,
+    "network_volume_billing_usd": 0.0,
+    "final_pods": 0,
+    "final_network_volumes": 0
+  },
+  "release_zip": {
+    "path": "D:\\melee-data\\neutral2-release-assets\\w1-action-ablation-20261129.zip",
+    "bytes": 16221711,
+    "sha256": "0895bbd951e00683577fb3969e20fccb0aa404c91631644555cc366676e9c76a",
+    "verified": true
+  }
+}

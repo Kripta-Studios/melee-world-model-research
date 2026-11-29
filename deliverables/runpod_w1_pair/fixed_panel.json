@@ -1,0 +1,49 @@
+{
+  "schema": "e1-w1l-action-ablation-fixed-panel-v1",
+  "interpretation": "diagnostic decoded observables; not gameplay performance",
+  "horizon_frames": 4,
+  "regime": "I_full",
+  "future_controls": "oracle",
+  "games": 8,
+  "anchors_per_game": 32,
+  "perspectives_per_anchor": 2,
+  "selection_sha256": "21958116fd9d3e3f9e388ef234b099c416078dc6f2486bc41d165ecd75697c92",
+  "cache_index_sha256": "6c39d723b4d02fe9559adb652c75b77d7cace582180f42d9cc0cbe01a0bfb4ed",
+  "arms": {
+    "actions": {
+      "checkpoint_sha256": "20a9335437bd1e3f3e8de802cda888fbb0d4a6d74950dbf00dee16b82d116491",
+      "selected_step": 4883,
+      "selected_val_loss": 6.159440457820892,
+      "w1l_no_actions": false,
+      "n_parameters": 2326468,
+      "n_player_predictions": 1024,
+      "action_nll": 3.302968591451645,
+      "action_accuracy": 0.203125,
+      "position_mae": 14.894699215888977,
+      "position_rmse": 28.109938390576765
+    },
+    "zero_actions": {
+      "checkpoint_sha256": "30425864016be93702a4dab4452ccab28e359383c67454a8cfd31a00885c76e8",
+      "selected_step": 4883,
+      "selected_val_loss": 6.199458092451096,
+      "w1l_no_actions": true,
+      "n_parameters": 2326468,
+      "n_player_predictions": 1024,
+      "action_nll": 3.2757669389247894,
+      "action_accuracy": 0.201171875,
+      "position_mae": 15.034838557243347,
+      "position_rmse": 28.4138749467535
+    }
+  },
+  "config_differences_excluding_provenance": {},
+  "allowed_differences": {
+    "name": [
+      "w1l_seed1_actions_auto",
+      "w1l_seed1_zero_actions_auto"
+    ],
+    "w1l_no_actions": [
+      false,
+      true
+    ]
+  }
+}

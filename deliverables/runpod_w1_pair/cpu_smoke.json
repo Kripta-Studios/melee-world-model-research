@@ -1,0 +1,21 @@
+{
+  "schema": "e1-w1l-paired-cpu-smoke-v1",
+  "device": "cpu",
+  "threads": 1,
+  "seed": 1,
+  "steps_per_arm": 1,
+  "batch": 2,
+  "common_train_games": 1,
+  "common_val_games": 1,
+  "n_params": 2317186,
+  "n_params_trainable": 2317186,
+  "actions": {
+    "config_sha256": "364d590fc54539bdf809e090fbcfe806c8e715a9964588c40bc6af4bfc106b64",
+    "checkpoint_sha256": "2cb2424a9a24df44a7653c286a1dc279a87f171f847cf4150270350fc6cd1950"
+  },
+  "zero_actions": {
+    "config_sha256": "02307fbac254ad279defa480e02bd64398667fc9bf1765962cbf70689318d274",
+    "checkpoint_sha256": "9dc3543bc9bec9c69db8a5dc50f2b2616bfd1bdd3beb9b89bbc346bedf86fcd6"
+  },
+  "result": "PASS"
+}

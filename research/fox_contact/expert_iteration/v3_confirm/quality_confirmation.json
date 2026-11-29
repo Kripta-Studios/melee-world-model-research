@@ -1,0 +1,1989 @@
+{
+  "decision_frames": 12,
+  "depth": 2,
+  "limits": [
+    "120-frame backed return, not stock/game outcome",
+    "snapshot frozen before these roots"
+  ],
+  "rows": [
+    {
+      "guided": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97600,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97601,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          3,
+          1,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97602,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97603,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97604,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97605,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97606,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97607,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97608,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97609,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97610,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97611,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 3,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": -0.05,
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97612,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 3,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": -0.05,
+        "visits": [
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97613,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97614,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 3,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97615,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97616,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97617,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97618,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97619,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97620,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97621,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97622,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97623,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97624,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": -0.05,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97625,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": -0.05,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 3,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97626,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 3,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97627,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97628,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97629,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97630,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.14,
+        "visits": [
+          3,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97631,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.14,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97632,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97633,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97634,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97635,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97636,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97637,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97638,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97639,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97640,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97641,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 2,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": -0.05,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97642,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": -0.05,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97643,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97644,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 6,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97645,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 4,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97646,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97647,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 5,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    }
+  ],
+  "runtime": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "torch": "2.15.0"
+  },
+  "same_root": true,
+  "schema": "fox_contact_expert_iteration_v3_quality_confirmation.v1",
+  "seeds": [
+    97600,
+    97601,
+    97602,
+    97603,
+    97604,
+    97605,
+    97606,
+    97607,
+    97608,
+    97609,
+    97610,
+    97611,
+    97612,
+    97613,
+    97614,
+    97615,
+    97616,
+    97617,
+    97618,
+    97619,
+    97620,
+    97621,
+    97622,
+    97623,
+    97624,
+    97625,
+    97626,
+    97627,
+    97628,
+    97629,
+    97630,
+    97631,
+    97632,
+    97633,
+    97634,
+    97635,
+    97636,
+    97637,
+    97638,
+    97639,
+    97640,
+    97641,
+    97642,
+    97643,
+    97644,
+    97645,
+    97646,
+    97647
+  ],
+  "selection": "reproducible sampling from visits; independent identical RNG seed per arm",
+  "sims": 16,
+  "snapshot_sha256": "e9111872c1580bc7544c7874c890d0b253538022f4ff34b0bcaaebf4d59e84e7"
+}

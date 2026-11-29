@@ -88,6 +88,20 @@ def main():
     v3_sets += [set(v3["seeds"]["final_direct"])]
     for i, left in enumerate(v3_sets):
         for right in v3_sets[i+1:]: assert left.isdisjoint(right)
+    confirmation_manifest = all_manifest["v3_confirmation"]
+    for name, expected in confirmation_manifest["artifacts"].items():
+        assert sha(HERE/name) == expected
+    confirm = json.loads((HERE/"v3_confirm/result.json").read_text())
+    assert confirm["masked_macros"] == [] and len(confirm["cycles"]) == 4
+    confirm_sets = [set(x) for x in confirm["seeds"]["development_by_cycle"]]
+    confirm_sets += [set(x) for x in confirm["seeds"]["quality_by_cycle"]]
+    confirm_sets += [set(confirm["seeds"]["final_quality"]),set(confirm["seeds"]["final_direct"])]
+    corrected = [json.loads((HERE/name).read_text()) for name in
+                 ("v3_confirm/quality_confirmation.json","v3_confirm/quality_close.json")]
+    confirm_sets += [set(x["seeds"]) for x in corrected]
+    for i,left in enumerate(confirm_sets):
+        for right in confirm_sets[i+1:]: assert left.isdisjoint(right)
+    assert len(corrected[0]["rows"]) == len(corrected[1]["rows"]) == 48
     print("PASS: hashes, disjoint seeds, paired modes/sides, snapshots, budgets")
 
 

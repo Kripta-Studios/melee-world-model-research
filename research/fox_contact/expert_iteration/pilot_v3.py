@@ -12,7 +12,9 @@ from v3_repertoire import Executor, FEATURE_NAMES, Macro, features_v3
 
 N_ACTIONS = len(Macro)
 DECISION_FRAMES = 12
-ACTION_MASK = np.asarray([m != Macro.LEDGE_EXIT for m in Macro], dtype=bool)
+# All eight options have native traces. LEDGE_EXIT was admitted only after the
+# natural-hang same-root receipt in v3_ledge_validated/result.json passed.
+ACTION_MASK = np.ones(N_ACTIONS, dtype=bool)
 
 
 class NetV3(nn.Module):
@@ -144,11 +146,26 @@ def episode(candidate, opponent, seed, stage, source, sims, collect=False,
     finally: env.close()
 
 
-def target_quality(candidate, opponent, seed, stage, source, sims, side):
+def _seek_close(env, target=28, max_steps=180):
+    """Deterministic, policy-independent approach used only to select roots."""
+    dtype=env.env.raw_action_view.dtype["players"].base
+    for _ in range(max_steps):
+        slots=env.env.current_frame[0]["slots"][:2]
+        if abs(float(slots[1]["pos_x"])-float(slots[0]["pos_x"])) <= target: break
+        pair=np.zeros((1,2),dtype=dtype)
+        pair[0,0]["main_x"]=80 if float(slots[1]["pos_x"])>=float(slots[0]["pos_x"]) else -80
+        pair[0,1]["main_x"]=80 if float(slots[0]["pos_x"])>=float(slots[1]["pos_x"]) else -80
+        _,done,_=env.step(pair)
+        if bool(done[0]): break
+
+
+def target_quality(candidate, opponent, seed, stage, source, sims, side, seek_close=False):
     """Back both priors from an identical root with a common 120-frame rollout."""
     env = fixed_env(seed, stage, 360, source); raw = env.env
     try:
-        active(env, stage); root = raw.current_frame[0]["slots"][:2].copy()
+        active(env, stage)
+        if seek_close: _seek_close(env)
+        root = raw.current_frame[0]["slots"][:2].copy()
         outer = raw.checkpoint(0); rows = {}
         for mode in ("uniform", "guided"):
             raw.rollback(0, outer)
@@ -156,7 +173,11 @@ def target_quality(candidate, opponent, seed, stage, source, sims, side):
             raw.observe()
             search = SearchV3(env, stage, sims)
             visits, used = search.run(candidate, opponent, side, mode == "uniform", seed+99)
-            chosen = int(np.argmax(visits)); opp_rng = np.random.default_rng(seed+303)
+            # Reproducible sampling avoids the action-0 artefact when uniform
+            # PUCT allocates exactly equal visits to every option.
+            choice_rng = np.random.default_rng(seed+404)
+            chosen = int(choice_rng.choice(N_ACTIONS, p=visits/visits.sum()))
+            opp_rng = np.random.default_rng(seed+303)
             for depth in range(10):
                 slots = raw.current_frame[0]["slots"][:2]
                 own = chosen if depth == 0 else int(np.argmax(pv(
@@ -169,7 +190,8 @@ def target_quality(candidate, opponent, seed, stage, source, sims, side):
             rows[mode] = {"action": chosen, "value": reward(root, end, side),
                           "visits": visits.tolist(), **used,
                           "backed_native_steps": used["native_steps"]+120}
-        return {"seed": seed, "side": side, "stage": stage, **rows,
+        return {"seed": seed, "side": side, "stage": stage,
+                "root_gap":abs(float(root[1]["pos_x"])-float(root[0]["pos_x"])), **rows,
                 "guided_minus_uniform": rows["guided"]["value"]-rows["uniform"]["value"]}
     finally: env.close()
 
@@ -180,7 +202,9 @@ def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 def main():
     p = argparse.ArgumentParser(); p.add_argument("--source", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True); p.add_argument("--sims", type=int, default=8)
-    p.add_argument("--cycles", type=int, default=2); a = p.parse_args()
+    p.add_argument("--cycles", type=int, default=2); p.add_argument("--dev-n",type=int,default=4)
+    p.add_argument("--quality-n",type=int,default=4); p.add_argument("--final-n",type=int,default=6)
+    p.add_argument("--seed-base",type=int,default=96000); a = p.parse_args()
     a.out.mkdir(parents=True, exist_ok=False); started = time.perf_counter()
     torch.manual_seed(96001); np.random.seed(96001)
     net = NetV3(); initial = NetV3(); initial.load_state_dict(net.state_dict()); initial.eval()
@@ -190,21 +214,29 @@ def main():
     for cycle in range(a.cycles):
         before = NetV3(); before.load_state_dict(net.state_dict()); before.eval()
         generated, games = [], []
-        for i, seed in enumerate(range(96100+cycle*20, 96104+cycle*20)):
+        dev_seeds=list(range(a.seed_base+100+cycle*50,a.seed_base+100+cycle*50+a.dev_n))
+        for i, seed in enumerate(dev_seeds):
             rows, game = episode(before, opponent, seed, (31,32)[i%2], a.source,
                                  a.sims, collect=True, side=i%2)
             generated += rows; games.append(game)
         replay += generated; stats = train(net, replay, before, epochs=40); net.eval()
         path = a.out/f"snapshot_cycle{cycle+1}.pt"; torch.save(net.state_dict(), path)
+        quality_seeds=list(range(a.seed_base+400+cycle*50,
+                                 a.seed_base+400+cycle*50+a.quality_n))
         quality = [target_quality(net, opponent, seed, (31,32)[i%2], a.source,
                                   a.sims, i%2)
-                   for i, seed in enumerate(range(96200+cycle*10, 96204+cycle*10))]
+                   for i, seed in enumerate(quality_seeds)]
         cycles.append({"cycle": cycle+1, "new_examples": len(generated),
                        "replay_examples": len(replay), "development": games,
+                       "development_seeds":dev_seeds,"quality_seeds":quality_seeds,
                        "target_quality": quality, "train": stats,
                        "snapshot_sha256": sha(path)})
     final = []
-    for i, seed in enumerate(range(96300, 96306)):
+    final_quality_seeds=list(range(a.seed_base+800,a.seed_base+800+a.final_n))
+    final_quality=[target_quality(net,opponent,seed,(31,32)[i%2],a.source,a.sims,i%2)
+                   for i,seed in enumerate(final_quality_seeds)]
+    final_direct_seeds=list(range(a.seed_base+900,a.seed_base+900+a.final_n))
+    for i, seed in enumerate(final_direct_seeds):
         for label, model in (("initial", initial), ("learned", net)):
             _, game = episode(model, opponent, seed, (31,32)[i%2], a.source,
                               a.sims, policy_only=True, side=i%2)
@@ -212,13 +244,13 @@ def main():
     result = {"schema":"fox_contact_expert_iteration_v3_pilot.v1",
       "method":"candidate-only depth-2 root PUCT; 10% uniform prior floor; public action/phase ABI",
       "feature_names":list(FEATURE_NAMES), "macros":[m.name for m in Macro],
-      "masked_macros":[Macro.LEDGE_EXIT.name],
+      "masked_macros":[],
       "budget":{"sims":a.sims,"depth":2,"decision_frames":12,
                 "native_steps_per_search":a.sims*24},
-      "seeds":{"development_by_cycle":[list(range(96100+c*20,96104+c*20)) for c in range(a.cycles)],
-               "quality_by_cycle":[list(range(96200+c*10,96204+c*10)) for c in range(a.cycles)],
-               "final_direct":list(range(96300,96306))},
-      "cycles":cycles,"final_direct":final,"initial_sha256":sha(init_path),
+      "seeds":{"development_by_cycle":[c["development_seeds"] for c in cycles],
+               "quality_by_cycle":[c["quality_seeds"] for c in cycles],
+               "final_quality":final_quality_seeds,"final_direct":final_direct_seeds},
+      "cycles":cycles,"final_quality":final_quality,"final_direct":final,"initial_sha256":sha(init_path),
       "runtime":{"platform":platform.platform(),"torch":torch.__version__,
                  "wall_seconds":time.perf_counter()-started},
       "limits":["target quality is a common-root 120-frame backed return, not a game outcome",

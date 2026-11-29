@@ -40,11 +40,12 @@
   },
   "v3": {
     "sources": {
-      "pilot_v3.py": "bf35ebfdddc03a85c1ee8e9dc35e7de2d02a5969983d4970074ece18f4d12108",
+      "pilot_v3.py": "e21d0c86474451262453a5c3c1c00bdce04e5515718d02e8e2f91dc3a43f04d5",
       "v3_ablation.py": "c8805883b8fd02c7250274f7a3bf8742538671ecad2b7d9fe79589cd37e7269f",
       "v3_repertoire.py": "d9f422129719d1bbdbe12068f8e4530b91a946e791f110fac263f9f560a435a1"
     },
     "runtime_repertoire_sha256": "fc895f676dc571d7aed78500eee044216b61f80e476de5949b4c047ae113f08b",
+    "runtime_pilot_sha256": "bf35ebfdddc03a85c1ee8e9dc35e7de2d02a5969983d4970074ece18f4d12108",
     "runtime_source_note": "Runtime copy differs from the repository source only by one trailing blank line.",
     "native_trace": "6545150bbd9228540d839cd88b4864bbd88474785b26c3c3e5d50f0fc5ee74c8",
     "artifacts": {
@@ -56,6 +57,27 @@
     },
     "wall_seconds": 19.190494166017743,
     "verdict": "NO-GO: weak target-quality hint and 1W/2L/3T direct policy on N=6"
+  },
+  "v3_confirmation": {
+    "runtime_pilot_sha256": "825453cf95a5941e974604821363838f4557f55801d78dcd2b48f70924e306da",
+    "quality_runtime_sources": {
+      "match_start_pilot": "e0fd3da456fb8cc6f215f513c9e41cf5fe3a15ac0810fb52f4525ab643c68dcd",
+      "match_start_driver": "da6977aac0a7958b870e5a20bf30ff71b8c37a4c1965df02f5dd998a2e32378f",
+      "close_root_pilot": "e21d0c86474451262453a5c3c1c00bdce04e5515718d02e8e2f91dc3a43f04d5",
+      "close_root_driver": "ce06cabfa6fe322f9ff23d211f0f907c8d9c9992000c77b44fba81fc3af75118"
+    },
+    "artifacts": {
+      "v3_confirm/result.json": "16ba56c62843e3a003da027b781b2135e5e4b3516539f805ca4b4f20f002b497",
+      "v3_confirm/snapshot_initial.pt": "faa1bb139336819e3dc42965524b6606d6c309e267df6d8d9e2bdd9a0f6e8eee",
+      "v3_confirm/snapshot_cycle1.pt": "a0570034181f9205ab2a192f7c142f63cc437841fb3d7f3226d59c1e42c8ca5a",
+      "v3_confirm/snapshot_cycle2.pt": "dd8e06b0e168f56ad67151f373b30b4ffd8c35daad38b1b205aba88630725a23",
+      "v3_confirm/snapshot_cycle3.pt": "d6939d0d715c2753d38c719a3885f90f2467d6888c1e29afc6924357d842da8d",
+      "v3_confirm/snapshot_cycle4.pt": "e9111872c1580bc7544c7874c890d0b253538022f4ff34b0bcaaebf4d59e84e7",
+      "v3_confirm/quality_confirmation.json": "f61ebb2f907e25579d7cb2243fc277b3675a7acb0f15e28fd1f8a54dd9fd81bd",
+      "v3_confirm/quality_close.json": "262575da2c3eb6018f4362b390a9b3ee6ebe89c14119f30f3b1b2ceda56fbf5d"
+    },
+    "wall_seconds": 121.17124462500215,
+    "verdict": "NO-GO: direct value hint, but learned-prior target quality tied or trailed uniform on fresh roots"
   }
 }
 

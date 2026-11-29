@@ -97,6 +97,35 @@ rollback (max delta 0), `_pending_reset` was false, and the next wrapper step
 matched an unsearched twin exactly (max delta 0). This validates the relevant
 ring-wrap path for the tested state, not every hidden simulator state.
 
+## v3 larger confirmation
+
+After the natural same-root ledge receipt passed, the confirmation admitted all
+eight actions and ran four cycles: 48 development games, 2,281 accumulated
+examples, 48 diagnostic roots, and untouched blocks of 24 final target-quality
+roots and 24 direct-policy seeds. Runtime was 121.17 seconds at 16 expansions.
+
+Direct execution moved from 6W/6L/12 truncations for the initial network to
+8W/4L/12 truncations for the learned network. Paired value improved on 15 roots,
+tied on 5 and worsened on 4 (exact sign p=0.019), but first-stock discordances
+were only 3 improvements versus 1 regression (exact McNemar p=0.625). Thus the
+value signal is mainly damage/truncation-sensitive rather than confirmed stock
+conversion.
+
+An audit then found that exact uniform visit ties in the diagnostic were being
+resolved by `argmax` to option zero. This did not affect training (training
+samples visits), but invalidated that quality comparison. With the snapshot
+frozen, two corrections used reproducible sampling from visits on new roots:
+
+* 48 match-start roots: guided and uniform backed returns tied 48/48.
+* 48 deterministic close roots (gap 23.68--26.86): guided was better on 4,
+  equal on 40 and worse on 4; mean guided-minus-uniform return was -0.00245.
+
+The action distributions were now diverse, so this is no longer an option-zero
+artefact. Learned target entropy also stayed near the eight-action maximum
+(2.055 versus ln(8)=2.079). The learned prior therefore did **not** prioritize
+better options under a compute-matched control. Larger v3 is a **NO-GO** for
+Dolphin despite the direct-policy value hint.
+
 ## Reproduction and provenance
 
 The v1 Mac command was:

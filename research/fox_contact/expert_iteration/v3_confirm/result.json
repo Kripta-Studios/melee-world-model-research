@@ -1,0 +1,4492 @@
+{
+  "budget": {
+    "decision_frames": 12,
+    "depth": 2,
+    "native_steps_per_search": 384,
+    "sims": 16
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "development": [
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97100,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.1586485042974989
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97101,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.01999733375993093
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97102,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.03997868031116357
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97103,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97104,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.17808086811733018
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97105,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 432,
+          "native_steps": 10368,
+          "seed": 97106,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97107,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.23549574953849794
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97108,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.0762516970007014
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97109,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 832,
+          "native_steps": 19968,
+          "seed": 97110,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9378630316806652
+        },
+        {
+          "expansions": 544,
+          "native_steps": 13056,
+          "seed": 97111,
+          "side": 1,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": 0.9792925249378165
+        }
+      ],
+      "development_seeds": [
+        97100,
+        97101,
+        97102,
+        97103,
+        97104,
+        97105,
+        97106,
+        97107,
+        97108,
+        97109,
+        97110,
+        97111
+      ],
+      "new_examples": 653,
+      "quality_seeds": [
+        97400,
+        97401,
+        97402,
+        97403,
+        97404,
+        97405,
+        97406,
+        97407,
+        97408,
+        97409,
+        97410,
+        97411
+      ],
+      "replay_examples": 653,
+      "snapshot_sha256": "a0570034181f9205ab2a192f7c142f63cc437841fb3d7f3226d59c1e42c8ca5a",
+      "target_quality": [
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97400,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97401,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97402,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              3,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97403,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 7,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97404,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97405,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97406,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              3,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97407,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97408,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97409,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97410,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97411,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "train": {
+        "entropy": 2.074747085571289,
+        "examples": 653,
+        "kl_reference": 0.0024580720346421003,
+        "policy_ce": 2.0744194984436035,
+        "value_mse": 0.12497546523809433
+      }
+    },
+    {
+      "cycle": 2,
+      "development": [
+        {
+          "expansions": 192,
+          "native_steps": 4608,
+          "seed": 97150,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97151,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.18871076109919963
+        },
+        {
+          "expansions": 192,
+          "native_steps": 4608,
+          "seed": 97152,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97153,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.6401335401812258
+        },
+        {
+          "expansions": 640,
+          "native_steps": 15360,
+          "seed": 97154,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9766831668903339
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97155,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 256,
+          "native_steps": 6144,
+          "seed": 97156,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97157,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.4300842114019795
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97158,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.07982976911113136
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97159,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.48904167540868676
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97160,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.30624815909499287
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97161,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        }
+      ],
+      "development_seeds": [
+        97150,
+        97151,
+        97152,
+        97153,
+        97154,
+        97155,
+        97156,
+        97157,
+        97158,
+        97159,
+        97160,
+        97161
+      ],
+      "new_examples": 560,
+      "quality_seeds": [
+        97450,
+        97451,
+        97452,
+        97453,
+        97454,
+        97455,
+        97456,
+        97457,
+        97458,
+        97459,
+        97460,
+        97461
+      ],
+      "replay_examples": 1213,
+      "snapshot_sha256": "dd8e06b0e168f56ad67151f373b30b4ffd8c35daad38b1b205aba88630725a23",
+      "target_quality": [
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97450,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97451,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97452,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": -0.09,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": -0.09,
+          "seed": 97453,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97454,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97455,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97456,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97457,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97458,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97459,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97460,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97461,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "train": {
+        "entropy": 2.0710649490356445,
+        "examples": 1213,
+        "kl_reference": 0.001653926563449204,
+        "policy_ce": 2.070507764816284,
+        "value_mse": 0.166361004114151
+      }
+    },
+    {
+      "cycle": 3,
+      "development": [
+        {
+          "expansions": 656,
+          "native_steps": 15744,
+          "seed": 97200,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9792925249378165
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97201,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 816,
+          "native_steps": 19584,
+          "seed": 97202,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9425030081469201
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97203,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.6926335074385022
+        },
+        {
+          "expansions": 224,
+          "native_steps": 5376,
+          "seed": 97204,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97205,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.016598473877255146
+        },
+        {
+          "expansions": 640,
+          "native_steps": 15360,
+          "seed": 97206,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97207,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97208,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.4300842114019795
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97209,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.5736861032001668
+        },
+        {
+          "expansions": 240,
+          "native_steps": 5760,
+          "seed": 97210,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97211,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.13909244787845804
+        }
+      ],
+      "development_seeds": [
+        97200,
+        97201,
+        97202,
+        97203,
+        97204,
+        97205,
+        97206,
+        97207,
+        97208,
+        97209,
+        97210,
+        97211
+      ],
+      "new_examples": 581,
+      "quality_seeds": [
+        97500,
+        97501,
+        97502,
+        97503,
+        97504,
+        97505,
+        97506,
+        97507,
+        97508,
+        97509,
+        97510,
+        97511
+      ],
+      "replay_examples": 1794,
+      "snapshot_sha256": "d6939d0d715c2753d38c719a3885f90f2467d6888c1e29afc6924357d842da8d",
+      "target_quality": [
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97500,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 7,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97501,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97502,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97503,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.15,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97504,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.15,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97505,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.15,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97506,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.15,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 7,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97507,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              2,
+              2,
+              1,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97508,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              3,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97509,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97510,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97511,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "train": {
+        "entropy": 2.062006711959839,
+        "examples": 1794,
+        "kl_reference": 0.0019530504941940308,
+        "policy_ce": 2.059875726699829,
+        "value_mse": 0.19055327773094177
+      }
+    },
+    {
+      "cycle": 4,
+      "development": [
+        {
+          "expansions": 496,
+          "native_steps": 11904,
+          "seed": 97250,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9640275800758169
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97251,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.0
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97252,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": -0.1586485042974989
+        },
+        {
+          "expansions": 320,
+          "native_steps": 7680,
+          "seed": 97253,
+          "side": 1,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": -0.9640275800758169
+        },
+        {
+          "expansions": 224,
+          "native_steps": 5376,
+          "seed": 97254,
+          "side": 0,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": 0.9640275800758169
+        },
+        {
+          "expansions": 592,
+          "native_steps": 14208,
+          "seed": 97255,
+          "side": 1,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": 0.970451936613454
+        },
+        {
+          "expansions": 592,
+          "native_steps": 14208,
+          "seed": 97256,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9640275800758169
+        },
+        {
+          "expansions": 832,
+          "native_steps": 19968,
+          "seed": 97257,
+          "side": 1,
+          "stocks": [
+            4,
+            3
+          ],
+          "terminal": "stock",
+          "value": -0.9316837709692964
+        },
+        {
+          "expansions": 608,
+          "native_steps": 14592,
+          "seed": 97258,
+          "side": 0,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": -0.9360559700678913
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97259,
+          "side": 1,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.25429553262639115
+        },
+        {
+          "expansions": 960,
+          "native_steps": 23040,
+          "seed": 97260,
+          "side": 0,
+          "stocks": [
+            4,
+            4
+          ],
+          "terminal": "game",
+          "value": 0.32765590485855317
+        },
+        {
+          "expansions": 288,
+          "native_steps": 6912,
+          "seed": 97261,
+          "side": 1,
+          "stocks": [
+            3,
+            4
+          ],
+          "terminal": "stock",
+          "value": 0.9468060128462683
+        }
+      ],
+      "development_seeds": [
+        97250,
+        97251,
+        97252,
+        97253,
+        97254,
+        97255,
+        97256,
+        97257,
+        97258,
+        97259,
+        97260,
+        97261
+      ],
+      "new_examples": 487,
+      "quality_seeds": [
+        97550,
+        97551,
+        97552,
+        97553,
+        97554,
+        97555,
+        97556,
+        97557,
+        97558,
+        97559,
+        97560,
+        97561
+      ],
+      "replay_examples": 2281,
+      "snapshot_sha256": "e9111872c1580bc7544c7874c890d0b253538022f4ff34b0bcaaebf4d59e84e7",
+      "target_quality": [
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97550,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97551,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.15,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97552,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.15,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97553,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97554,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 7,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97555,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97556,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97557,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 7,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              1,
+              2,
+              2,
+              3
+            ]
+          },
+          "guided_minus_uniform": 0.07,
+          "seed": 97558,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": -0.07,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97559,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 7,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              1,
+              2,
+              2,
+              2,
+              2,
+              3
+            ]
+          },
+          "guided_minus_uniform": -0.15,
+          "seed": 97560,
+          "side": 0,
+          "stage": 31,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.15,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "guided": {
+            "action": 1,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              3,
+              2,
+              2,
+              2,
+              2,
+              1,
+              2
+            ]
+          },
+          "guided_minus_uniform": 0.0,
+          "seed": 97561,
+          "side": 1,
+          "stage": 32,
+          "uniform": {
+            "action": 0,
+            "backed_native_steps": 504,
+            "expansions": 16,
+            "native_steps": 384,
+            "value": 0.0,
+            "visits": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "train": {
+        "entropy": 2.0546655654907227,
+        "examples": 2281,
+        "kl_reference": 0.0009321568650193512,
+        "policy_ce": 2.0529963970184326,
+        "value_mse": 0.24063189327716827
+      }
+    }
+  ],
+  "feature_names": [
+    "me_x",
+    "me_y",
+    "opp_x",
+    "opp_y",
+    "dx",
+    "dy",
+    "me_vx",
+    "me_vy",
+    "opp_vx",
+    "opp_vy",
+    "me_facing_toward",
+    "opp_facing_toward",
+    "me_ground",
+    "opp_ground",
+    "me_offstage",
+    "opp_offstage",
+    "me_jumps",
+    "opp_jumps",
+    "me_action_id",
+    "opp_action_id",
+    "me_action_frame",
+    "stage_edge"
+  ],
+  "final_direct": [
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97900,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.13909244787845804
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97900,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.11942729853438588
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97901,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.07982976911113136
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97901,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.21651806149302882
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97902,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.4391683738053941
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97902,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9800963962661914
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97903,
+      "side": 1,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": -0.9800963962661914
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97903,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.2848936971677967
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97904,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97904,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97905,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.0
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97905,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.27290508056313273
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97906,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9378630316806652
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97906,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97907,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.43609615458589895
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97907,
+      "side": 1,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": -0.9402266403927275
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97908,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9667472877842368
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97908,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9154204563159325
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97909,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.24754888190830313
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97909,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.10323094079936743
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97910,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9378630316806652
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97910,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9378630316806652
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97911,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.059928103529143496
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97911,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.07466080395503724
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97912,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97912,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97913,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.2913126124515909
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97913,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.0635143914473299
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97914,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97914,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.0
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97915,
+      "side": 1,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97915,
+      "side": 1,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97916,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97916,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97917,
+      "side": 1,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97917,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.23549574953849794
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97918,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.17808086811733018
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97918,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9378630316806652
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97919,
+      "side": 1,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": -0.9726926818052982
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97919,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": 0.27290508056313273
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97920,
+      "side": 0,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.477700012168498
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97920,
+      "side": 0,
+      "stocks": [
+        4,
+        3
+      ],
+      "terminal": "stock",
+      "value": 0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97921,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.30950692121263845
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97921,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.27290508056313273
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97922,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.970451936613454
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97922,
+      "side": 0,
+      "stocks": [
+        3,
+        4
+      ],
+      "terminal": "stock",
+      "value": -0.9640275800758169
+    },
+    {
+      "expansions": 0,
+      "model": "initial",
+      "native_steps": 0,
+      "seed": 97923,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.25429553262639115
+    },
+    {
+      "expansions": 0,
+      "model": "learned",
+      "native_steps": 0,
+      "seed": 97923,
+      "side": 1,
+      "stocks": [
+        4,
+        4
+      ],
+      "terminal": "game",
+      "value": -0.1919875859056491
+    }
+  ],
+  "final_quality": [
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97800,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.07,
+      "seed": 97801,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          3,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97802,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97803,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97804,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97805,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.15,
+        "visits": [
+          2,
+          3,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97806,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.15,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97807,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97808,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97809,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97810,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97811,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          1,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97812,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": -0.15,
+      "seed": 97813,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.15,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97814,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97815,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97816,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          3,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97817,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97818,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.07,
+      "seed": 97819,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97820,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97821,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 1,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          3,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97822,
+      "side": 0,
+      "stage": 31,
+      "uniform": {
+        "action": 0,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.0,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "guided": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          3
+        ]
+      },
+      "guided_minus_uniform": 0.0,
+      "seed": 97823,
+      "side": 1,
+      "stage": 32,
+      "uniform": {
+        "action": 7,
+        "backed_native_steps": 504,
+        "expansions": 16,
+        "native_steps": 384,
+        "value": 0.07,
+        "visits": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          3
+        ]
+      }
+    }
+  ],
+  "initial_sha256": "faa1bb139336819e3dc42965524b6606d6c309e267df6d8d9e2bdd9a0f6e8eee",
+  "limits": [
+    "target quality is a common-root 120-frame backed return, not a game outcome",
+    "first-stock or 720-frame training/direct episodes",
+    "no teacher weights or actions"
+  ],
+  "macros": [
+    "NOOP",
+    "JUMP_PULSE",
+    "DRIFT_INWARD",
+    "UP_B",
+    "LEDGE_EXIT",
+    "SHINE",
+    "BAIR",
+    "FINISHER"
+  ],
+  "masked_macros": [],
+  "method": "candidate-only depth-2 root PUCT; 10% uniform prior floor; public action/phase ABI",
+  "runtime": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "torch": "2.15.0",
+    "wall_seconds": 121.17124462500215
+  },
+  "schema": "fox_contact_expert_iteration_v3_pilot.v1",
+  "seeds": {
+    "development_by_cycle": [
+      [
+        97100,
+        97101,
+        97102,
+        97103,
+        97104,
+        97105,
+        97106,
+        97107,
+        97108,
+        97109,
+        97110,
+        97111
+      ],
+      [
+        97150,
+        97151,
+        97152,
+        97153,
+        97154,
+        97155,
+        97156,
+        97157,
+        97158,
+        97159,
+        97160,
+        97161
+      ],
+      [
+        97200,
+        97201,
+        97202,
+        97203,
+        97204,
+        97205,
+        97206,
+        97207,
+        97208,
+        97209,
+        97210,
+        97211
+      ],
+      [
+        97250,
+        97251,
+        97252,
+        97253,
+        97254,
+        97255,
+        97256,
+        97257,
+        97258,
+        97259,
+        97260,
+        97261
+      ]
+    ],
+    "final_direct": [
+      97900,
+      97901,
+      97902,
+      97903,
+      97904,
+      97905,
+      97906,
+      97907,
+      97908,
+      97909,
+      97910,
+      97911,
+      97912,
+      97913,
+      97914,
+      97915,
+      97916,
+      97917,
+      97918,
+      97919,
+      97920,
+      97921,
+      97922,
+      97923
+    ],
+    "final_quality": [
+      97800,
+      97801,
+      97802,
+      97803,
+      97804,
+      97805,
+      97806,
+      97807,
+      97808,
+      97809,
+      97810,
+      97811,
+      97812,
+      97813,
+      97814,
+      97815,
+      97816,
+      97817,
+      97818,
+      97819,
+      97820,
+      97821,
+      97822,
+      97823
+    ],
+    "quality_by_cycle": [
+      [
+        97400,
+        97401,
+        97402,
+        97403,
+        97404,
+        97405,
+        97406,
+        97407,
+        97408,
+        97409,
+        97410,
+        97411
+      ],
+      [
+        97450,
+        97451,
+        97452,
+        97453,
+        97454,
+        97455,
+        97456,
+        97457,
+        97458,
+        97459,
+        97460,
+        97461
+      ],
+      [
+        97500,
+        97501,
+        97502,
+        97503,
+        97504,
+        97505,
+        97506,
+        97507,
+        97508,
+        97509,
+        97510,
+        97511
+      ],
+      [
+        97550,
+        97551,
+        97552,
+        97553,
+        97554,
+        97555,
+        97556,
+        97557,
+        97558,
+        97559,
+        97560,
+        97561
+      ]
+    ]
+  }
+}

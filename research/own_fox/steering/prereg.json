@@ -1,0 +1,23 @@
+{
+  "schema": "own_fox_steering_prereg.v1",
+  "frozen_at": "2026-11-29T12:04:55+01:00",
+  "question": "At temperature 1, does MASTER/win=1 improve step-5300 own-Fox simulator outcomes relative to UNKNOWN/win=None?",
+  "motivation": "Upstream E35 reported stronger Fox play under its Master code; this tests that steering direction on the independently trained own-Fox checkpoint.",
+  "checkpoint": {"label": "own-Fox BC step 5300 sanitized release", "path": "research/own_fox/train/weights/step5300.pt", "sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff", "master_training_perspectives": 1800},
+  "simulator": {"engine": "melee-sim-light EnvBatch via upstream meleebot.rl.env.SelfPlay", "characters": ["FOX", "FOX"], "stages_alternating": [31, 32], "max_frame": 3600, "temperature": 1.0, "delay": 0, "threads": 2},
+  "arms": {
+    "control": {"candidate": {"rank": "UNKNOWN", "win": null}, "opponent": {"rank": "UNKNOWN", "win": null}},
+    "steered": {"candidate": {"rank": "MASTER", "win": 1}, "opponent": {"rank": "UNKNOWN", "win": null}}
+  },
+  "pairing": {
+    "seeds": [7026112901, 7026112902, 7026112903, 7026112904, 7026112905, 7026112906, 7026112907, 7026112908, 7026112909, 7026112910, 7026112911, 7026112912, 7026112913, 7026112914, 7026112915, 7026112916],
+    "candidate_sides": [0, 1],
+    "common_random_numbers": "candidate and opponent each receive an explicit role-specific torch.Generator reset to the same seed across arms; actor call order is candidate then opponent",
+    "cells": 32,
+    "runs": 64
+  },
+  "primary": "paired steered-minus-control final stock margin across 32 seed/side cells",
+  "secondary": ["paired cumulative damage margin", "timer winner score", "controller transition rate", "unique physical actions", "non-neutral input rate", "attack-input rate", "path distance"],
+  "stopping_rule": "Run exactly both arms for all 16 seeds and both candidate sides once; no adaptive extension.",
+  "interpretation": "Simulator-only n=32 paired cells. Opponent policy and random stream are fixed by role but its observations react to candidate actions. Results do not establish Dolphin strength or reproduce upstream E35 scale."
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "own-fox-recovery-prereg-v1",
+  "frozen_before_execution": true,
+  "checkpoint": "../train/weights/step1000.pt",
+  "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "policy": "OWN BC1000, sampled temperature 1, rank UNKNOWN, win unconditioned, delay 0",
+  "classification": "explicit scripted hybrid; not a learned policy and not Faynt",
+  "scope": "controller replacement only while alive and offstage; baseline elsewhere",
+  "scenario_seeds": [41100, 41101, 41102, 41103, 41104, 41105, 41106, 41107, 41108, 41109, 41110, 41111, 41112, 41113, 41114, 41115, 41116, 41117, 41118, 41119, 41120, 41121, 41122, 41123],
+  "stages": "six legal stages cycled",
+  "state_selection": "first naturally reached offstage frame in OWN-vs-OWN sampled play; baseline and hybrid rerun from game start with identical simulator and torch seeds",
+  "offstage": "alive and (abs(x) > stage edge + 0.5 or y < 0)",
+  "recovery_success": "return inside stage edge with y >= -2 for five consecutive frames before stock loss, within 180 frames",
+  "recovery_failure": "stock loss before success or 180-frame recovery horizon",
+  "microplan": "when actionable: inward jump if available, then inward/up Fire Fox; hold recovery angle; baseline action during hitlag/hitstun",
+  "primary": "paired difference in recovery success over eligible identical trigger states",
+  "integrity": ["trigger frame/state hash equal across arms", "zero overrides onstage", "report exclusions and override count"],
+  "gate_to_games": "hybrid success count at least baseline + 4 with no integrity failure",
+  "game_block_if_gate": "16 paired seeds, same stage/RNG, ports reversed, hybrid versus baseline T=1; report stocks and accumulated damage",
+  "claim_boundary": "simulator-only recovery intervention; no general strength or Dolphin claim; never uses sealed test data"
+}

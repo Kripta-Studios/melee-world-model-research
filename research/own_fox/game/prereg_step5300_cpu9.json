@@ -1,0 +1,24 @@
+{
+  "schema": "own_fox_step5300_cpu9_paired_prereg.v1",
+  "frozen_at": "2026-11-29T12:06:58+01:00",
+  "purpose": "paired descriptive CPU9 confirmation of continuation checkpoint step5300 against the completed step1000 cells",
+  "scope": "local Dolphin evidence only; no promotion and no Faynt escalation unless both paired score and stock margin improve",
+  "candidate": {
+    "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+    "parent_checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+    "character": "FOX",
+    "steer": {"delay": 0, "rank": "UNKNOWN", "win": null, "temperature": 1.0},
+    "device": "cpu",
+    "threads": 2
+  },
+  "rules": {"mode": "fast", "stocks": 4, "timer_seconds": 480, "ucf": true, "games_per_cell": 1},
+  "cells": [
+    {"id": "cpu9_bf_p1", "opponent": "cpu:9", "stage": "BATTLEFIELD", "candidate_port": 1, "candidate_seed": 2026112901, "opponent_seed": null, "slippi_port": 52120},
+    {"id": "cpu9_bf_p2", "opponent": "cpu:9", "stage": "BATTLEFIELD", "candidate_port": 2, "candidate_seed": 2026112902, "opponent_seed": null, "slippi_port": 52121},
+    {"id": "cpu9_fd_p1", "opponent": "cpu:9", "stage": "FINAL_DESTINATION", "candidate_port": 1, "candidate_seed": 2026112903, "opponent_seed": null, "slippi_port": 52122},
+    {"id": "cpu9_fd_p2", "opponent": "cpu:9", "stage": "FINAL_DESTINATION", "candidate_port": 2, "candidate_seed": 2026112904, "opponent_seed": null, "slippi_port": 52123}
+  ],
+  "pairing": {"baseline_manifest": "manifest_step1000.json", "same_policy_seeds": true, "same_candidate_ports": true, "same_stages": true},
+  "escalation_gate": "step5300 aggregate score must be greater than step1000 AND mean stock margin must be greater; otherwise do not run Faynt",
+  "resources": {"schedule": "strictly sequential", "taskset": "28-31", "nice": 15, "gpu": false, "headless_display": ":0", "threads_per_bot": 2}
+}

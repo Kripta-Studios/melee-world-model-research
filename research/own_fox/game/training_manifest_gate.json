@@ -1,0 +1,69 @@
+{
+  "schema_version": "own-fox-bc-v1",
+  "status": "exploratory-expanded-run",
+  "checkpoint_path": "weights/step1000.pt",
+  "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "raw_checkpoint_sha256": "c67a2d44c118353b1b604b6a954c30b67bc6b67d85b2e5e1fc5f0530e9a5bfbe",
+  "state_sha256": "115c8e10190d4fdf71ec446efebef4c398138d058861243e2f7333f328c92e50",
+  "state_identical_to_raw": true,
+  "cpu_logits_bit_exact_to_raw": true,
+  "checkpoint_format": "meleebot.model.save",
+  "training_step": 1000,
+  "seed": 0,
+  "random_init": true,
+  "teacher_checkpoint": null,
+  "external_weights": [],
+  "initial_checkpoint_sha256": "4e5e2483bda2ef0672a9a128a401ebcbd85da27d61a278ca61ce3c6e78db64a4",
+  "raw_initial_checkpoint_sha256": "af6dacb06c7b11832eaf0177bbe33e2bc737d8081b226d32f0b046ca54a40869",
+  "initial_state_sha256": "6209f1a956e371ad4185f2821b9bda3a78fcd7f98caef58f3a4577e48eca7d81",
+  "architecture": {
+    "module": "meleebot.model.Policy",
+    "config": {"layers": 4, "width": 128, "heads": 4, "context": 256, "dropout": 0.1, "n_stick": 40, "pos": "rope", "features": "v1"},
+    "parameters": 1027668
+  },
+  "observation_spec": {
+    "num": {"shape": ["B", "T", 66], "dtype": "float32"},
+    "actions": {"shape": ["B", "T", 2], "dtype": "int64", "range": [0, 511]},
+    "conditioning": ["delay", "me_char", "opp_char", "stage", "rank", "win"]
+  },
+  "action_spec": {
+    "ordered_heads": ["shoulder", "cstick", "stick", "buttons"],
+    "classes": {"shoulder": 3, "cstick": 9, "stick": 40, "buttons": 32},
+    "physical_decode": {"shoulder_raw": [0, 60, 140], "cstick": "neutral_plus_8_directions", "main_stick": "learned_centres_div_80", "button_groups": ["A", "B", "Z", "X_or_Y", "L_or_R"]},
+    "complete_physical_controller": true
+  },
+  "data": {
+    "scope": "train_val_only",
+    "contains_test": false,
+    "train_replays": 2199,
+    "validation_replays": 333,
+    "train_perspectives": 4398,
+    "validation_perspectives": 666,
+    "train_frames": 43029740,
+    "source_index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "train_manifest_sha256": "01ca8087bf187fcb62e66a477539ef1d232a809ee2bb8f28185fa507566ffa2c",
+    "validation_manifest_sha256": "42da11f93c15ea73efaf32540ae702a9e6ae65951c7d314640867629c17f05bc",
+    "dataset_games_sha256": "e8df2e754cebf45a0aabfec976a901c8917aff7a706e153acebf1ec39f64d660",
+    "dataset_meta_sha256": "881ceac193a1959b34ff2fb87a0c3a606087d74fc7054cfcc7434e1dedf866f9",
+    "pilot24_view_games_sha256": "daee08e85798db8379091bde8c0d432d1ccba7808b51f79fea884cf50c357c69",
+    "pilot24_view_meta_sha256": "1d81dc5a21810e671a38bfb8940cb92b296fb073b27b42d94fcbb3703ae2692d"
+  },
+  "training": {"optimizer": "adamw", "lr": 0.0003, "schedule": "cosine", "batch": 32, "context": 256, "steps": 1000, "examples_frames": 8192000, "minutes": 8.55, "device": "RTX 5070 Ti Laptop"},
+  "expanded_validation": {"step0_loss": 10.685909, "step1000_loss": 1.6837, "step1000_accuracy": {"shoulder": 0.9623, "cstick": 0.9859, "stick": 0.6315, "buttons": 0.9233}},
+  "pilot24_validation": {
+    "same_20_target_batches": true,
+    "rank": "UNKNOWN",
+    "win": null,
+    "step0": {"loss": 10.682506, "joint_accuracy": 0.0, "persistence_joint_accuracy": 0.737622, "changed_joint_n": 42988, "changed_joint_accuracy": 0.0},
+    "step1000": {"loss": 1.684103, "joint_accuracy": 0.55816, "persistence_joint_accuracy": 0.737622, "changed_joint_n": 42988, "changed_joint_accuracy": 0.147646},
+    "step1000_heads": {"shoulder": {"nll": 0.119638, "accuracy": 0.963342}, "cstick": {"nll": 0.061044, "accuracy": 0.986816}, "stick": {"nll": 1.199852, "accuracy": 0.62688}, "buttons": {"nll": 0.303569, "accuracy": 0.922693}}
+  },
+  "code": {
+    "upstream_commit": "f274f930508af32498912d4583ed6040c7d196b9",
+    "model_py_sha256": "af3d25b06abef5be6f8b5d380d5cac4ff2e78881cc62267ae335c348588b717e",
+    "train_py_sha256": "afdb9e600f12a24a16c78e83c8f98d2c224eac39483dfee87a3b7c6b534af2d8",
+    "features_py_sha256": "5ad1159549067b5ff1759f8442c0493c9da00df12ff945056db4916beea8a1d9",
+    "schema_py_sha256": "dcd4aa6f2f7de08a5dfeb6b8fb3053500e20fe7f583724322c7f7c94db7f375b"
+  },
+  "protocol_deviation": "The frozen 128/24 pilot was not run. This authorised expanded 2199/333 run is exploratory; see DEVIATION.md."
+}

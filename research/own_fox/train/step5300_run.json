@@ -1,0 +1,13 @@
+{
+  "schema": "own-fox-mps-continuation-v1",
+  "steps": 4300,
+  "total_step": 5300,
+  "batch": 32,
+  "context": 256,
+  "sampled_frame_examples": 35225600,
+  "seed": 1,
+  "device": "mps-fp32",
+  "minutes": 4.12,
+  "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+  "contains_test": false
+}

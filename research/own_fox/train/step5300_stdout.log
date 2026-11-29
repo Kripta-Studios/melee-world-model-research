@@ -1,0 +1,49 @@
+{"step": 100, "loss": 1.694, "fps": 118392}
+{"step": 200, "loss": 1.6536, "fps": 130107}
+{"step": 300, "loss": 1.6068, "fps": 134516}
+{"step": 400, "loss": 1.5982, "fps": 136829}
+{"step": 500, "loss": 1.5557, "fps": 138229}
+{"step": 600, "loss": 1.5347, "fps": 139169}
+{"step": 700, "loss": 1.5106, "fps": 139808}
+{"step": 800, "loss": 1.5055, "fps": 140308}
+{"step": 900, "loss": 1.4904, "fps": 140691}
+{"step": 1000, "loss": 1.4786, "fps": 141002}
+{"continuation_step": 1000, "total_step": 2000, "train": 1.4786, "minutes": 0.97, "shoulder": 0.0967, "cstick": 0.0536, "stick": 1.0216, "buttons": 0.2688, "acc_shoulder": 0.9735, "acc_cstick": 0.9892, "acc_stick": 0.6684, "acc_buttons": 0.9304, "loss": 1.4407}
+{"step": 1100, "loss": 1.4715, "fps": 140550}
+{"step": 1200, "loss": 1.4528, "fps": 140754}
+{"step": 1300, "loss": 1.4423, "fps": 140991}
+{"step": 1400, "loss": 1.4476, "fps": 141192}
+{"step": 1500, "loss": 1.4304, "fps": 141370}
+{"step": 1600, "loss": 1.4186, "fps": 141524}
+{"step": 1700, "loss": 1.4227, "fps": 141661}
+{"step": 1800, "loss": 1.406, "fps": 141783}
+{"step": 1900, "loss": 1.3973, "fps": 141890}
+{"step": 2000, "loss": 1.3819, "fps": 141988}
+{"continuation_step": 2000, "total_step": 3000, "train": 1.3819, "minutes": 1.93, "shoulder": 0.0903, "cstick": 0.0515, "stick": 0.9713, "buttons": 0.2584, "acc_shoulder": 0.9758, "acc_cstick": 0.9895, "acc_stick": 0.6839, "acc_buttons": 0.932, "loss": 1.3715}
+{"step": 2100, "loss": 1.3908, "fps": 141780}
+{"step": 2200, "loss": 1.3827, "fps": 141873}
+{"step": 2300, "loss": 1.3956, "fps": 141958}
+{"step": 2400, "loss": 1.3761, "fps": 142034}
+{"step": 2500, "loss": 1.3815, "fps": 142109}
+{"step": 2600, "loss": 1.3702, "fps": 142177}
+{"step": 2700, "loss": 1.3798, "fps": 142240}
+{"step": 2800, "loss": 1.3667, "fps": 142299}
+{"step": 2900, "loss": 1.3648, "fps": 142354}
+{"step": 3000, "loss": 1.3648, "fps": 142403}
+{"continuation_step": 3000, "total_step": 4000, "train": 1.3648, "minutes": 2.88, "shoulder": 0.0924, "cstick": 0.0506, "stick": 0.9494, "buttons": 0.2536, "acc_shoulder": 0.9742, "acc_cstick": 0.9898, "acc_stick": 0.6946, "acc_buttons": 0.9325, "loss": 1.346}
+{"step": 3100, "loss": 1.3539, "fps": 142254}
+{"step": 3200, "loss": 1.3501, "fps": 142306}
+{"step": 3300, "loss": 1.349, "fps": 142349}
+{"step": 3400, "loss": 1.3497, "fps": 142392}
+{"step": 3500, "loss": 1.3489, "fps": 142427}
+{"step": 3600, "loss": 1.3493, "fps": 142464}
+{"step": 3700, "loss": 1.3519, "fps": 142493}
+{"step": 3800, "loss": 1.3436, "fps": 142526}
+{"step": 3900, "loss": 1.3552, "fps": 142558}
+{"step": 4000, "loss": 1.3571, "fps": 142588}
+{"continuation_step": 4000, "total_step": 5000, "train": 1.3571, "minutes": 3.83, "shoulder": 0.087, "cstick": 0.0503, "stick": 0.9387, "buttons": 0.2524, "acc_shoulder": 0.9756, "acc_cstick": 0.9898, "acc_stick": 0.7013, "acc_buttons": 0.9326, "loss": 1.3283}
+{"step": 4100, "loss": 1.3494, "fps": 142461}
+{"step": 4200, "loss": 1.342, "fps": 142493}
+{"step": 4300, "loss": 1.3384, "fps": 142524}
+{"continuation_step": 4300, "total_step": 5300, "train": 1.3384, "minutes": 4.12, "shoulder": 0.088, "cstick": 0.0502, "stick": 0.9368, "buttons": 0.2521, "acc_shoulder": 0.9753, "acc_cstick": 0.9899, "acc_stick": 0.7028, "acc_buttons": 0.9326, "loss": 1.327}
+{"schema": "own-fox-mps-continuation-v1", "steps": 4300, "total_step": 5300, "batch": 32, "context": 256, "sampled_frame_examples": 35225600, "seed": 1, "device": "mps-fp32", "minutes": 4.12, "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff", "contains_test": false}

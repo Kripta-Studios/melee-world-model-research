@@ -1,0 +1,16 @@
+{
+  "schema": "own-fox-mps-probe-v1",
+  "checkpoint": "weights/step1000.pt",
+  "device": "mps",
+  "precision": "fp32",
+  "batch": 32,
+  "context": 256,
+  "steps": 60,
+  "warmup": 10,
+  "frames_per_second": 146485.95,
+  "projected_continuation_minutes": 4.01,
+  "finite": true,
+  "gate_min_frames_per_second": 8000,
+  "gate_pass": true,
+  "weights_discarded": true
+}

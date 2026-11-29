@@ -7,6 +7,7 @@ Super Smash Bros. Melee frente a imitación, RL sin dinámica explícita y búsq
 
 | Pregunta | Dónde se explica y cómo comprobarla |
 |---|---|
+| ¿Cómo juega nuestro Fox entrenado desde cero? | [Datos, pesos, pruebas de juego y comparación con Mateo](research/own_fox/README.md). Los resultados de este agente propio se publican por checkpoint. |
 | ¿Qué implementó Kripta-Studios sobre Faynt y cuándo cambia el mando? | [Diseño del selector](research/fox_neutral2/README.md), [ablación frente a elegir siempre el mando más probable](research/fox_neutral2/greedy_ablation/) y [paridad con el agente instalable](deliverables/neutral2_upstream/EQUIVALENCE.md). |
 | ¿Cómo se calculó el primer puesto local y cuánto depende de las partidas repetidas? | [Informe con comandos de reproducción](research/fox_neutral2/rating_plan/RESULT.md), [registro de las 32 asignaciones](research/fox_neutral2/faynt32_dolphin/README.md) y [37 replays completos y su verificador](research/fox_neutral2/replays/README.md). |
 | ¿Qué pasó al entrenar modelos propios en E1? | [Comparación local de encoders congelados](evidence/E1/local_bc_representation_20261129/RESULT.md), [ajuste completo con tres semillas](evidence/E1/mac_w1l_finetune_multiseed_20261129/RESULT.md) y [tablas para reproducir medias e intervalos desde un clon](evidence/E1/public_per_game_20261129/README.md). |

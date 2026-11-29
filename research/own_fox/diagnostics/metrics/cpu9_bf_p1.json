@@ -1,0 +1,248 @@
+{
+  "schema": "own-fox-gameplay-diagnostic-v1",
+  "cell": "cpu9_bf_p1",
+  "result_sha256": "5f766926d64137c5a130628f5b92665d28af0a6334c49faf408782d05674068d",
+  "replay_sha256": "48e8c8a48f8cf64706a7f0ba6b7629f5df508abd8b100c4454e803c24f7dba16",
+  "candidate_port": 1,
+  "stage": "BATTLEFIELD",
+  "opponent": "cpu:9",
+  "outcome": {
+    "winner": 2,
+    "candidate_stocks": 0.0
+  },
+  "frames": 1802,
+  "stock_losses": 4,
+  "deaths_at_zero_percent": 3,
+  "deaths_without_damage_since_spawn": 3,
+  "inferred_unassisted_deaths": 3,
+  "death_details": [
+    {
+      "stock_loss_ordinal": 1,
+      "frame": 706,
+      "stocks_before_after": [
+        4,
+        3
+      ],
+      "percent_last_frame_before_loss": 41.2,
+      "death_at_zero_percent": false,
+      "damage_received_since_spawn": 41.2,
+      "no_damage_since_spawn": false,
+      "offstage_last_frame": true,
+      "offstage_fraction_last_60": 1.0,
+      "offstage_fraction_last_120": 0.7417,
+      "last_action_state": 35,
+      "last_position": [
+        -73.767,
+        -105.9455
+      ],
+      "inferred_unassisted_death": false,
+      "inference_rule": "no damage since spawn and offstage on last frame or >=50% of last 60 frames"
+    },
+    {
+      "stock_loss_ordinal": 2,
+      "frame": 1027,
+      "stocks_before_after": [
+        3,
+        2
+      ],
+      "percent_last_frame_before_loss": 0.0,
+      "death_at_zero_percent": true,
+      "damage_received_since_spawn": 0.0,
+      "no_damage_since_spawn": true,
+      "offstage_last_frame": true,
+      "offstage_fraction_last_60": 1.0,
+      "offstage_fraction_last_120": 0.5,
+      "last_action_state": 29,
+      "last_position": [
+        -95.7292,
+        -106.8599
+      ],
+      "inferred_unassisted_death": true,
+      "inference_rule": "no damage since spawn and offstage on last frame or >=50% of last 60 frames"
+    },
+    {
+      "stock_loss_ordinal": 3,
+      "frame": 1405,
+      "stocks_before_after": [
+        2,
+        1
+      ],
+      "percent_last_frame_before_loss": 0.0,
+      "death_at_zero_percent": true,
+      "damage_received_since_spawn": 0.0,
+      "no_damage_since_spawn": true,
+      "offstage_last_frame": true,
+      "offstage_fraction_last_60": 0.6833,
+      "offstage_fraction_last_120": 0.3417,
+      "last_action_state": 69,
+      "last_position": [
+        -82.8258,
+        -108.4599
+      ],
+      "inferred_unassisted_death": true,
+      "inference_rule": "no damage since spawn and offstage on last frame or >=50% of last 60 frames"
+    },
+    {
+      "stock_loss_ordinal": 4,
+      "frame": 1678,
+      "stocks_before_after": [
+        1,
+        0
+      ],
+      "percent_last_frame_before_loss": 0.0,
+      "death_at_zero_percent": true,
+      "damage_received_since_spawn": 0.0,
+      "no_damage_since_spawn": true,
+      "offstage_last_frame": true,
+      "offstage_fraction_last_60": 1.0,
+      "offstage_fraction_last_120": 0.8,
+      "last_action_state": 35,
+      "last_position": [
+        68.624,
+        -108.7667
+      ],
+      "inferred_unassisted_death": true,
+      "inference_rule": "no damage since spawn and offstage on last frame or >=50% of last 60 frames"
+    }
+  ],
+  "combat": {
+    "damage_dealt": 15.0,
+    "damage_received": 41.2,
+    "damage_event_clusters_dealt": 1,
+    "damage_event_clusters_received": 7,
+    "note": "clusters of consecutive positive percent deltas; proxy for hits, not an engine hit counter"
+  },
+  "position_and_actionability": {
+    "alive_frames": 1801,
+    "offstage_frames": 512,
+    "offstage_fraction_of_alive": 0.284287,
+    "actionable_proxy_frames": 1679,
+    "offstage_actionable_proxy_frames": 502,
+    "offstage_fraction_of_actionable_proxy": 0.298987,
+    "actionable_proxy_definition": "alive and not in measured hitstun/hitlag; not exact engine actionability",
+    "offstage_definition": "alive and (abs(x)>68.4 or y<0); stage-specific main ledge x",
+    "movement_per_frame": {
+      "p50": 0.933327,
+      "p90": 3.400002,
+      "p99": 4.73652
+    },
+    "total_path_length": 2905.2722,
+    "top_action_states": [
+      {
+        "action_state": 0,
+        "frames": 180,
+        "fraction": 0.099944
+      },
+      {
+        "action_state": 12,
+        "frames": 180,
+        "fraction": 0.099944
+      },
+      {
+        "action_state": 27,
+        "frames": 121,
+        "fraction": 0.067185
+      },
+      {
+        "action_state": 236,
+        "frames": 117,
+        "fraction": 0.064964
+      },
+      {
+        "action_state": 29,
+        "frames": 110,
+        "fraction": 0.061077
+      },
+      {
+        "action_state": 42,
+        "frames": 85,
+        "fraction": 0.047196
+      },
+      {
+        "action_state": 25,
+        "frames": 71,
+        "fraction": 0.039423
+      },
+      {
+        "action_state": 35,
+        "frames": 68,
+        "fraction": 0.037757
+      },
+      {
+        "action_state": 86,
+        "frames": 62,
+        "fraction": 0.034425
+      },
+      {
+        "action_state": 234,
+        "frames": 62,
+        "fraction": 0.034425
+      },
+      {
+        "action_state": 14,
+        "frames": 59,
+        "fraction": 0.03276
+      },
+      {
+        "action_state": 66,
+        "frames": 59,
+        "fraction": 0.03276
+      }
+    ]
+  },
+  "controller": {
+    "alive_frames": 1801,
+    "main_stick_zone_fraction": {
+      "down": 0.104386,
+      "down_left": 0.053304,
+      "down_right": 0.053859,
+      "left": 0.099944,
+      "neutral": 0.41588,
+      "right": 0.172127,
+      "up": 0.029428,
+      "up_left": 0.034425,
+      "up_right": 0.036646
+    },
+    "cstick_zone_fraction": {
+      "down": 0.023876,
+      "down_left": 0.004442,
+      "down_right": 0.001666,
+      "left": 0.02332,
+      "neutral": 0.937257,
+      "right": 0.006108,
+      "up": 0.002776,
+      "up_left": 0.000555
+    },
+    "main_stick_magnitude": {
+      "p50": 0.974198,
+      "p90": 1.0,
+      "p99": 1.0
+    },
+    "cstick_magnitude": {
+      "p50": 0.0,
+      "p90": 0.0,
+      "p99": 1.0
+    },
+    "button_held_fraction": {
+      "A": 0.027762,
+      "B": 0.043309,
+      "X": 0.050527,
+      "Y": 0.0,
+      "Z": 0.003331,
+      "L": 0.29317,
+      "R": 0.0,
+      "D_UP": 0.0
+    },
+    "left_trigger_physical": {
+      "p50": 0.0,
+      "p90": 1.0,
+      "p99": 1.0
+    },
+    "right_trigger_physical": {
+      "p50": 0.0,
+      "p90": 0.0,
+      "p99": 0.0
+    }
+  },
+  "caveat": "observational diagnostics; inferred_unassisted_death is not proof of intent or causal attribution"
+}

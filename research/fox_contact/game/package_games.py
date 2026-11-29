@@ -33,11 +33,21 @@ def read_game(directory, label, tmp):
     identity_clean(replay, label)
     port = int(receipt["candidate_port"])
     arm = receipt.get("policy")
-    if arm is None and receipt["schema"] == "fox_contact_duelist_freeze.v1":
-        arm = "duelist"
+    opponent = receipt.get("opponent")
+    if receipt["schema"] == "fox_contact_duelist_freeze.v1":
+        arm = "duelist_" + receipt.get("variant", "v1")
+    elif receipt["schema"] == "fox-contact-human-residual-game-freeze-v1":
+        arm = "human_" + receipt["arm"]
+        # This runner always requests CPU 9. Verify in the replay header below.
+        opponent = "cpu9"
+    elif receipt["schema"] == "arena_exchange_counter_v3_freeze.v1":
+        arm = "arena_exchange_v3"
+    if opponent == "cpu:9":
+        opponent = "cpu9"
     if not arm or port not in (1, 2):
         raise ValueError(f"{label}: unknown policy or port")
-    stage = receipt["stage"]
+    replay_stage = {31: "BATTLEFIELD", 32: "FINAL_DESTINATION"}[int(replay.start.stage)]
+    stage = receipt.get("stage", replay_stage)
     stage_id = {"BATTLEFIELD": 31, "FINAL_DESTINATION": 32}[stage]
     stocks = final(replay, "stocks", int)
     percents = final(replay, "percent", float)
@@ -52,13 +62,13 @@ def read_game(directory, label, tmp):
     if len(players) != 2 or any(p.stocks != 4 or int(p.character) != 2 or
             p.ucf.dash_back.name != "UCF" or p.ucf.shield_drop.name != "UCF" for p in players):
         raise ValueError(f"{label}: expected four-stock Fox mirror with UCF")
-    if receipt["opponent"] == "cpu9":
-        opponent = next(p for p in players if int(p.port) + 1 != port)
-        if opponent.type.name != "CPU" or opponent.cpu_level != 9:
+    if opponent == "cpu9":
+        other = next(p for p in players if int(p.port) + 1 != port)
+        if other.type.name != "CPU" or other.cpu_level != 9:
             raise ValueError(f"{label}: incorrect CPU opponent")
     member = f"{label}.slp"
     row = {
-        "id": label, "arm": arm, "candidate_port": port, "opponent": receipt["opponent"],
+        "id": label, "arm": arm, "candidate_port": port, "opponent": opponent,
         "policy_seed": receipt.get("policy_seed", receipt.get("seed")),
         "stage": stage, "stage_id": stage_id, "winner_port": winning_port,
         "final_stocks": stocks, "final_percents": percents, "won": winning_port == port,
@@ -68,7 +78,8 @@ def read_game(directory, label, tmp):
         "replay": {"member": member, "bytes": len(data), "sha256": sha(data)},
         "measured": measure(tmp, port),
     }
-    for key in ("selector_sha256", "code_sha256", "freeze_manifest_sha256"):
+    for key in ("selector_sha256", "code_sha256", "freeze_manifest_sha256",
+                "teacher_sha256", "weights_sha256", "policy_sha256"):
         if receipt.get(key):
             row[key] = receipt[key]
     return row, data

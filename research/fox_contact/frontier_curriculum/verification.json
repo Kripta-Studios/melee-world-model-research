@@ -1,0 +1,14 @@
+{
+  "artifact_sha256": {
+    "policy.json": "b22aeb3448a7092c5c68040fcd36ebce93655fb9c2a9c8930f0327cf38fd0860",
+    "report.json": "4f543bc2511819003c5dfc468bc7dc1219bcd18fee9a77ac13bc793c6c2684b6",
+    "result.json": "780d2f844493eb3ef6f9878ba597c2b9e0c29576cfb1480917a6d76dd7e22793"
+  },
+  "code_sha256": {
+    "analyze.py": "e50dd56a4f2e794cf8d94ebe9453e6b19bf57c3b266a1582cda308a486f24411",
+    "export.py": "0793b11b08e446eaad126b834396cc08001d80c29ada62a45fe4f82de7f4d044",
+    "train.py": "fccd90f66b213ba373cd8f6505202ed19fac5114bb856922291939cfba0cbf7a"
+  },
+  "schema": "fox_contact_frontier_curriculum_verify.v1",
+  "status": "PASS"
+}

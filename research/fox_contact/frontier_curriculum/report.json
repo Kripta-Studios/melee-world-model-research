@@ -1,0 +1,152 @@
+{
+  "holdout": {
+    "champion": {
+      "coverage": {
+        "close_20pct": 4,
+        "close_5pct": 5,
+        "edge30_25pct": 1,
+        "edge40_45pct": 0,
+        "spawn": 8,
+        "stock": 0
+      },
+      "damage_dealt": 142.5099973678589,
+      "damage_taken": 2497.399977684021,
+      "distributions": {
+        "damage_dealt": {
+          "max": 49.910000801086426,
+          "mean": 17.81374967098236,
+          "median": 19.094999313354492,
+          "p25": 2.25,
+          "p75": 25.057498455047607
+        },
+        "damage_taken": {
+          "max": 397.32999420166016,
+          "mean": 312.1749972105026,
+          "median": 339.380006313324,
+          "p25": 245.9099998474121,
+          "p75": 366.6749954223633
+        },
+        "max_close_percent": {
+          "max": 42.45000076293945,
+          "mean": 16.88124966621399,
+          "median": 19.094999313354492,
+          "p25": 2.25,
+          "p75": 25.057498455047607
+        },
+        "max_edge30_percent": {
+          "max": 42.45000076293945,
+          "mean": 16.00624966621399,
+          "median": 18.594999313354492,
+          "p25": 2.25,
+          "p75": 21.85249948501587
+        },
+        "max_edge40_percent": {
+          "max": 42.45000076293945,
+          "mean": 16.00624966621399,
+          "median": 18.594999313354492,
+          "p25": 2.25,
+          "p75": 21.85249948501587
+        },
+        "max_edge_x_at_close": {
+          "max": 108.7418212890625,
+          "mean": 88.44657611846924,
+          "median": 86.91006469726562,
+          "p25": 78.41312789916992,
+          "p75": 95.67008209228516
+        }
+      },
+      "games": 8,
+      "raw_stock_games": 1,
+      "stocks_taken": 1
+    },
+    "prior": {
+      "coverage": {
+        "close_20pct": 2,
+        "close_5pct": 6,
+        "edge30_25pct": 1,
+        "edge40_45pct": 0,
+        "spawn": 8,
+        "stock": 0
+      },
+      "damage_dealt": 120.20999956130981,
+      "damage_taken": 2129.420026779175,
+      "distributions": {
+        "damage_dealt": {
+          "max": 36.75,
+          "mean": 15.026249945163727,
+          "median": 16.614999771118164,
+          "p25": 5.047500014305115,
+          "p75": 18.625
+        },
+        "damage_taken": {
+          "max": 407.5400085449219,
+          "mean": 266.17750334739685,
+          "median": 286.0475082397461,
+          "p25": 198.5912504196167,
+          "p75": 326.49500608444214
+        },
+        "max_close_percent": {
+          "max": 36.75,
+          "mean": 15.026249945163727,
+          "median": 16.614999771118164,
+          "p25": 5.047500014305115,
+          "p75": 18.625
+        },
+        "max_edge30_percent": {
+          "max": 36.75,
+          "mean": 15.026249945163727,
+          "median": 16.614999771118164,
+          "p25": 5.047500014305115,
+          "p75": 18.625
+        },
+        "max_edge40_percent": {
+          "max": 36.75,
+          "mean": 15.026249945163727,
+          "median": 16.614999771118164,
+          "p25": 5.047500014305115,
+          "p75": 18.625
+        },
+        "max_edge_x_at_close": {
+          "max": 109.64802551269531,
+          "mean": 91.18365001678467,
+          "median": 92.85395431518555,
+          "p25": 77.35458183288574,
+          "p75": 99.61532402038574
+        }
+      },
+      "games": 8,
+      "raw_stock_games": 0,
+      "stocks_taken": 0
+    }
+  },
+  "levels": [
+    "spawn",
+    "close_5pct",
+    "close_20pct",
+    "edge30_25pct",
+    "edge40_45pct",
+    "stock"
+  ],
+  "progression": [
+    {
+      "accepted": true,
+      "best_target_coverage": 3,
+      "generation": 0,
+      "target": "close_20pct"
+    },
+    {
+      "accepted": true,
+      "best_target_coverage": 3,
+      "generation": 1,
+      "target": "edge30_25pct"
+    },
+    {
+      "accepted": true,
+      "best_target_coverage": 0,
+      "generation": 2,
+      "target": "edge40_45pct"
+    }
+  ],
+  "schema": "fox_contact_frontier_curriculum_report.v1",
+  "verdict": "Frontier signal transfers sparsely: champion reaches edge40/high-percent and one raw stock on holdout, but loses close/damage coverage; continue as frontier curriculum, not Arena promotion."
+}

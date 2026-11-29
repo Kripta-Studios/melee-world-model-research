@@ -1,0 +1,10 @@
+{
+  "schema": "own-fox-rl-paired-eval-amendment-v1",
+  "frozen_before_rerun": true,
+  "failed_attempt": "paired_eval_failed_inputs.json",
+  "observed_failure": "all 32 games had byte-identical neutral input trajectories, zero damage and zero input changes",
+  "root_cause": "NumPy advanced indexing returned a copy, so decoded controller rows were not assigned into the simulator input array",
+  "fix": "decode into a temporary structured array and explicitly assign inputs[idx, side] = decoded",
+  "protocol_changes": "none",
+  "rerun_output": "paired_eval.json"
+}

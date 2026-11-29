@@ -1,0 +1,31 @@
+{
+  "kind": "own-fox-rl-pilot",
+  "claim": "plumbing-only; no strength claim",
+  "args": {
+    "init": "step1000.pt",
+    "run_dir": "run_s37003_u2048_clean",
+    "source": "pinned melee-llm snapshot; see sources.lock.json",
+    "steps": 1,
+    "envs": 2,
+    "unroll": 2048,
+    "threads": 2,
+    "lr": 1e-05,
+    "value_lr": 0.0003,
+    "clip": 0.2,
+    "kl": 0.1,
+    "guard": 0.005,
+    "gamma": 0.997,
+    "lam": 0.95,
+    "damage": 0.01,
+    "seed": 37003,
+    "delay": 0
+  },
+  "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "checkpoint_state_sha256": "115c8e10190d4fdf71ec446efebef4c398138d058861243e2f7333f328c92e50",
+  "environment": "meleebot.rl.env.SelfPlay / melee-sim-light",
+  "opponent": "frozen BC Fox clone",
+  "reward": "stock differential + 0.01 * damage differential",
+  "device": "cpu",
+  "torch_version": "2.15.0",
+  "started_at": 1795949225.227286
+}

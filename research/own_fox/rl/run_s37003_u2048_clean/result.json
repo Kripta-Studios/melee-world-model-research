@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "input_checkpoint": "step1000.pt",
+  "input_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "input_state_sha256": "115c8e10190d4fdf71ec446efebef4c398138d058861243e2f7333f328c92e50",
+  "output_checkpoint": "rl_last.pt",
+  "output_sha256": "33941430f36a57f5b1547f6a3def30da3ed42ade8c68535c1e2bdae909e05131",
+  "output_state_sha256": "c9ba46aea127cee753b0f5ec227dac0bd6bb12cea17066abfb3d67937cdaf1b1",
+  "max_abs_parameter_delta": 1.0013580322265625e-05,
+  "policy_changed": true,
+  "bc_unchanged_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "steps": 1,
+  "seed": 37003,
+  "evidence": [
+    "rl.jsonl",
+    "run.json"
+  ],
+  "interpretation": "PPO plumbing verified; strength not evaluated"
+}

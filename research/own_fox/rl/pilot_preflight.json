@@ -1,0 +1,50 @@
+{
+  "status": "PASS_AFTER_DEPENDENCY_RESOLUTION",
+  "checked_at_local": "2026-11-29",
+  "checkpoint": {
+    "public_path": "../train/weights/step1000.pt",
+    "public_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+    "state_sha256": "115c8e10190d4fdf71ec446efebef4c398138d058861243e2f7333f328c92e50",
+    "raw_provenance_sha256": "c67a2d44c118353b1b604b6a954c30b67bc6b67d85b2e5e1fc5f0530e9a5bfbe",
+    "raw_and_public_state_identical": true,
+    "public_private_path_scan": "pass",
+    "step": 1000,
+    "format": "meleebot.model.save"
+  },
+  "initial_blocked_attempt": {
+    "ppo_steps_run": 0,
+    "reason": "The first data-directory probe used the wrong location. No rollout or output checkpoint was created.",
+    "dolphin_started": false,
+    "mps_used": false,
+    "cloud_gpu_started": false
+  },
+  "resolved_mac_runtime": {
+    "host": "user Mac mini arm64",
+    "python_environment": "existing melee-llm venv",
+    "torch": "2.15.0",
+    "melee_sim_import": "pass",
+    "simulator_data": "existing private extracted MSL data; not copied into this repository",
+    "source": "pinned melee-llm f274f930 snapshot copied privately for ABI identity",
+    "threads": 2,
+    "device": "cpu"
+  },
+  "successful_execution": {
+    "directory": "run_s37003_u2048_clean",
+    "ppo_steps": 1,
+    "seed": 37003,
+    "envs": 2,
+    "unroll": 2048,
+    "active_frames": 4096,
+    "reward_sum": 5.062539100646973,
+    "kl_step": 0.0008576360414735973,
+    "guard_threshold": 0.005,
+    "guarded": false,
+    "entropy_before": 2.0799694061279297,
+    "entropy_after": 2.072777032852173,
+    "output_sha256": "33941430f36a57f5b1547f6a3def30da3ed42ade8c68535c1e2bdae909e05131",
+    "output_state_sha256": "c9ba46aea127cee753b0f5ec227dac0bd6bb12cea17066abfb3d67937cdaf1b1",
+    "max_abs_parameter_delta": 1.0013580322265625e-05,
+    "bc_unchanged": true,
+    "interpretation": "PPO plumbing and a nonzero real-game reward batch are verified. Playing strength is not evaluated."
+  }
+}

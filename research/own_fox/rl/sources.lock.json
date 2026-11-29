@@ -1,0 +1,30 @@
+{
+  "schema": "own-fox-rl-sources-v1",
+  "melee_llm": {
+    "url": "https://github.com/mateo19182/melee-llm",
+    "code_snapshot_commit": "f274f930508af32498912d4583ed6040c7d196b9",
+    "e37_evidence_commit": "b905644c2770c343d8b46801e06836c497eca3cd",
+    "abi_files_unchanged_between_commits": true,
+    "files": {
+      "train/meleebot/model.py": "af3d25b06abef5be6f8b5d380d5cac4ff2e78881cc62267ae335c348588b717e",
+      "train/meleebot/features.py": "5ad1159549067b5ff1759f8442c0493c9da00df12ff945056db4916beea8a1d9",
+      "train/meleebot/rl/env.py": "120dc8e8146ec3beb252c4cef4559582a019e5b9e065132dd6059a9c5e99e00a",
+      "train/meleebot/rl/policy.py": "42de55e03b28b5595a1b4dc5590759bc084f4c439594bc0fd675618d3cf7eea7",
+      "train/meleebot/rl/ppo.py": "ab616babb8ad2c52bbb2023de966ae7955124dec8b98e2d254c64ba80e003788"
+    }
+  },
+  "primary_sources": [
+    {
+      "title": "Faynt: Scaling and Optimizing Policies for Competitive Melee",
+      "url": "https://arxiv.org/abs/2610.02144"
+    },
+    {
+      "title": "Faynt-10M-Arena model card",
+      "url": "https://huggingface.co/frisson-labs/Faynt-10M-Arena"
+    },
+    {
+      "title": "melee-llm E37 own RL at 12 frames",
+      "url": "https://github.com/mateo19182/melee-llm/blob/b905644c2770c343d8b46801e06836c497eca3cd/docs/experiments/E37-own-rl-12.md"
+    }
+  ]
+}

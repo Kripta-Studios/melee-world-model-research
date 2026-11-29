@@ -1,0 +1,20 @@
+{
+  "schema": "own-fox-rl-paired-eval-v1",
+  "frozen_before_execution": true,
+  "candidate": "run_s37003_u2048_clean/rl_last.pt",
+  "candidate_sha256": "33941430f36a57f5b1547f6a3def30da3ed42ade8c68535c1e2bdae909e05131",
+  "baseline": "../train/weights/step1000.pt",
+  "baseline_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "seeds": [38100, 38101, 38102, 38103, 38104, 38105, 38106, 38107, 38108, 38109, 38110, 38111, 38112, 38113, 38114, 38115],
+  "pairing": "same simulator RNG and stage; candidate/BC ports reversed",
+  "stages": "six legal stages cycled by pair",
+  "character": "FOX versus FOX",
+  "max_frame": 1200,
+  "policy_seed": 38199,
+  "temperature": 1.0,
+  "device": "Mac CPU, two PyTorch threads",
+  "primary_descriptive_metrics": ["paired win score", "stock margin", "damage dealt minus taken"],
+  "diagnostics": ["input trajectory SHA-256", "unique trajectories", "non-neutral input rate", "input change rate"],
+  "selection": "none; candidate fixed before evaluation",
+  "claim_boundary": "short simulator diagnostic only; no strength or Dolphin claim"
+}

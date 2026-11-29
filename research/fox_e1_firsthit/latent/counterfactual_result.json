@@ -1,0 +1,118 @@
+{
+  "action_sensitivity": {
+    "mean_abs_p_random": 0.02575840947751285,
+    "mean_abs_p_zero": 0.016788359486313832
+  },
+  "candidate_metrics": {
+    "root_plus_action_no_dynamics": {
+      "accuracy_0.5": 0.5058430717863105,
+      "auc": 0.5559901193906958,
+      "brier": 0.47143406453016246,
+      "n": 599,
+      "positive_rate": 0.42070116861435725
+    },
+    "w1l_dynamic": {
+      "accuracy_0.5": 0.5325542570951586,
+      "auc": 0.5880677919582818,
+      "brier": 0.43229897024479164,
+      "n": 599,
+      "positive_rate": 0.42070116861435725
+    },
+    "w1l_random_action": {
+      "accuracy_0.5": 0.5358931552587646,
+      "auc": 0.5883479712730433,
+      "brier": 0.4321701717318837,
+      "n": 599,
+      "positive_rate": 0.42070116861435725
+    },
+    "w1l_zero_action": {
+      "accuracy_0.5": 0.5442404006677797,
+      "auc": 0.588205022643063,
+      "brier": 0.4292718003424118,
+      "n": 599,
+      "positive_rate": 0.42070116861435725
+    }
+  },
+  "data": {
+    "candidate_rows": 2048,
+    "decisive_eval": 599,
+    "decisive_fit": 490,
+    "eligible_eval_roots": 173,
+    "identity_failures": 0,
+    "roots": 512
+  },
+  "decision": "NO-GO",
+  "decision_rule": "GO only if W1-L beats both prior and no-dynamics on identical eligible roots.",
+  "paired_deltas": {
+    "dynamic_minus_no_dynamics": -0.05780346820809251,
+    "dynamic_minus_no_dynamics_ci95": [
+      -0.10404624277456648,
+      -0.017341040462427744
+    ],
+    "dynamic_minus_prior": 0.023121387283236983,
+    "dynamic_minus_prior_ci95": [
+      -0.023121387283236993,
+      0.06936416184971098
+    ]
+  },
+  "release": {
+    "archive_sha256": "4dd90b2d06ab43c346111049b9acad93a4b2b22051030913b201b0476045eeff",
+    "checkpoint_steps": 2000,
+    "model_id": "encoder_w1l_source_s0"
+  },
+  "rival_imputation": "persist frame-one rival root action; later branch-reactive controls excluded",
+  "runtime": {
+    "device": "cpu",
+    "threads": 2,
+    "torch": "2.10.0+cu128"
+  },
+  "schema": "fox_e1_firsthit_w1l_counterfactual.v1",
+  "selection": {
+    "prior": {
+      "selected_outcomes": {
+        "no_event": 23,
+        "own_first": 60,
+        "received_first": 88,
+        "tie": 2
+      },
+      "success": 0.3468208092485549
+    },
+    "root_plus_action_no_dynamics": {
+      "selected_outcomes": {
+        "no_event": 12,
+        "own_first": 74,
+        "received_first": 85,
+        "tie": 2
+      },
+      "success": 0.4277456647398844
+    },
+    "w1l_dynamic": {
+      "selected_outcomes": {
+        "no_event": 22,
+        "own_first": 64,
+        "received_first": 85,
+        "tie": 2
+      },
+      "success": 0.3699421965317919
+    },
+    "w1l_random_action": {
+      "selected_outcomes": {
+        "no_event": 22,
+        "own_first": 62,
+        "received_first": 86,
+        "tie": 3
+      },
+      "success": 0.3583815028901734
+    },
+    "w1l_zero_action": {
+      "selected_outcomes": {
+        "no_event": 23,
+        "own_first": 60,
+        "received_first": 88,
+        "tie": 2
+      },
+      "success": 0.3468208092485549
+    }
+  },
+  "status": "PASS"
+}

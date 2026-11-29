@@ -1,0 +1,37 @@
+{
+  "schema": "fox_e1_firsthit_v2_history_protocol.v1",
+  "frozen_at_local_mtime_is_authoritative": true,
+  "status": "post-confirmatory registered bridge dataset; does not reopen v1 Dolphin gate",
+  "purpose": "export valid 16-frame natural pre-root histories plus exact same-root counterfactual first-hit branches for the released W1-L bridge",
+  "root_policy": "frozen own-Fox step25300 BC mirror, naturally rolled from match start; no state construction or teleport",
+  "root_filter_causal": {
+    "warmup_frames": 120,
+    "distance_range": [2.0, 30.0],
+    "both_alive": true,
+    "both_hitlag_zero": true,
+    "both_hitstun_zero": true,
+    "history_frames": 16,
+    "cooldown_frames": 12,
+    "roots_per_seed": 64
+  },
+  "splits": {
+    "fit_seeds": [652611201, 652611202, 652611203, 652611204],
+    "evaluation_seeds": [652611301, 652611302, 652611303, 652611304],
+    "stages_alternate": [31, 32]
+  },
+  "candidates": "deterministic four autoregressive BC beams; preserve all four, including native duplicates, because candidate_id/logp remain distinct",
+  "branch": {
+    "candidate_commit_frames": 4,
+    "horizon_frames": 90,
+    "opponent": "frozen deterministic reactive script at every hypothetical frame: approach outside 5 position units, otherwise jab",
+    "continuation": "same reactive script for own Fox after four candidate frames",
+    "same_root": "native checkpoint once; rollback+observe before every candidate; root slot bytes and checkpoint digest verified"
+  },
+  "outcomes": ["own_first", "received_first", "tie", "no_event"],
+  "artifacts": {
+    "dataset_npz": "history_slots [N,16,2] native structured; history_actions [N,16,2] native 7-field structured; candidate_plans [N,4,4,2] native structured; stage/root metadata arrays",
+    "rows_jsonl": "one row per root/candidate with split, seed, stage, frame, digest, outcome/events, horizon and bc_logp",
+    "field_rule": "export exact native fields only; never synthesize or repeat missing history"
+  },
+  "integrity": "fit/evaluation seeds disjoint; no sealed test; Mac CPU <=2 threads; result records code/protocol/checkpoint/checkout hashes and coverage"
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "fox_e1_firsthit_v2_history_protocol_amendment_3.v1",
+  "timing": "Written after schema verification of the accepted histories and before the final mechanical rerun.",
+  "issue": "rows.jsonl root_index restarted at zero inside every seed although dataset.npz concatenates seeds globally.",
+  "change": "Add the already-collected global root offset to each seed-local root_index before serialization.",
+  "scientific_effect": "None: root selection, histories, branches, outcomes, seeds and ordering are unchanged; only the foreign-key index is corrected. Final deterministic rerun must reproduce the same dataset.npz SHA-256."
+}

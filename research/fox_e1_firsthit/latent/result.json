@@ -1,0 +1,86 @@
+{
+  "counts": {
+    "decisive_eval": 266,
+    "decisive_fit": 556,
+    "outcomes": {
+      "eval": {
+        "no_event": 130,
+        "own_first": 120,
+        "received_first": 146,
+        "tie": 4
+      },
+      "fit": {
+        "no_event": 235,
+        "own_first": 276,
+        "received_first": 280,
+        "tie": 9
+      }
+    },
+    "rows": 1200
+  },
+  "design": {
+    "claim_boundary": "retrospective diagnostic, not counterfactual selection",
+    "eval_seed": 7226112901,
+    "fit_seed": 7126112901,
+    "future_leakage_guard": "features computed before outcome(); no future state/control input",
+    "split": "game-disjoint SHA-256 before outcomes"
+  },
+  "limitations": [
+    "Zero/random have no counterfactual labels; their scores are sensitivity diagnostics.",
+    "Replay cache lacks bc_logp and native seven-field action bytes; ctrl14 is retained.",
+    "Both heads use 256 inputs and identical fitting; no-dynamics pads controls while W1-L uses its released predictor."
+  ],
+  "metrics": {
+    "dynamic_minus_no_dynamics_auc": -0.03561643835616435,
+    "mean_abs_prediction_change_random": 0.03673899764061553,
+    "mean_abs_prediction_change_zero": 0.018404411804374958,
+    "prior": {
+      "accuracy_0.5": 0.5488721804511278,
+      "auc": 0.5,
+      "brier": 0.24966134086834504,
+      "n": 266,
+      "positive_rate": 0.45112781954887216
+    },
+    "root_plus_action_no_dynamics": {
+      "accuracy_0.5": 0.5375939849624061,
+      "auc": 0.5656392694063926,
+      "brier": 0.32626972657744924,
+      "n": 266,
+      "positive_rate": 0.45112781954887216
+    },
+    "w1l_dynamic": {
+      "accuracy_0.5": 0.5225563909774437,
+      "auc": 0.5300228310502283,
+      "brier": 0.37434254161632063,
+      "n": 266,
+      "positive_rate": 0.45112781954887216
+    },
+    "w1l_random_action": {
+      "accuracy_0.5": 0.5225563909774437,
+      "auc": 0.5357305936073059,
+      "brier": 0.3664528461884,
+      "n": 266,
+      "positive_rate": 0.45112781954887216
+    },
+    "w1l_zero_action": {
+      "accuracy_0.5": 0.5225563909774437,
+      "auc": 0.5269406392694064,
+      "brier": 0.3736801943968494,
+      "n": 266,
+      "positive_rate": 0.45112781954887216
+    }
+  },
+  "release": {
+    "archive_sha256": "4dd90b2d06ab43c346111049b9acad93a4b2b22051030913b201b0476045eeff",
+    "checkpoint_steps": 2000,
+    "enc_kind": "prereg",
+    "model_id": "encoder_w1l_source_s0"
+  },
+  "runtime": {
+    "device": "cpu",
+    "threads": 2,
+    "torch": "2.10.0+cu128"
+  },
+  "schema": "fox_e1_firsthit_latent_retro.v1",
+  "status": "PASS"
+}

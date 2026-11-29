@@ -1,0 +1,7 @@
+{
+  "schema": "fox_e1_firsthit_v2_history_protocol_amendment.v1",
+  "timing": "Written after the first generator attempt returned no roots and before any v2 branch outcome existed or was inspected.",
+  "observed_preoutcome_blocker": "The symmetric frozen BC mirror never satisfied the registered 2..30 natural-distance filter; generator stopped before branching with no output dataset.",
+  "single_change": "Use the already frozen deterministic reactive approach/jab policy for the real pre-root trajectory as well as branch continuation. Positions are reached by native frame-by-frame simulation from match start; there is still no teleport, state construction, repeated history or imputation.",
+  "unchanged": ["seeds", "stages", "2..30 distance filter", "16 history frames", "64 roots per seed target", "candidate generator", "four-frame commitment", "90-frame outcomes", "same-root identity checks", "fit/evaluation split"]
+}

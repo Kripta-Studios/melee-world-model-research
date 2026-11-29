@@ -1,0 +1,4 @@
+<staging>/firsthit/run.py:102: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally in PyTorch autograd.)
+  final_loss = float(opt.step(closure))
+{"coverage": 0.0125, "eligible": 6, "gate": false, "success": {"heuristic": 0.0, "model": 0.0, "oracle": 0.0, "prior": 0.0}}

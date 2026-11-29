@@ -1,0 +1,97 @@
+{
+  "candidate_rows": 2048,
+  "checkout": {
+    "melee_llm": {
+      "head": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+      "status_porcelain": "?? local_overrides/"
+    }
+  },
+  "coverage_roots_per_seed": {
+    "652611201": 64,
+    "652611202": 64,
+    "652611203": 64,
+    "652611204": 64,
+    "652611301": 64,
+    "652611302": 64,
+    "652611303": 64,
+    "652611304": 64
+  },
+  "fields": {
+    "history_actions": [
+      "buttons",
+      "main_x",
+      "main_y",
+      "c_x",
+      "c_y",
+      "l",
+      "r"
+    ],
+    "history_slots": [
+      "present",
+      "source_player",
+      "team_relation",
+      "team_id",
+      "pos_x",
+      "pos_y",
+      "speed_air_x_self",
+      "speed_ground_x_self",
+      "speed_y_self",
+      "speed_x_attack",
+      "speed_y_attack",
+      "percent",
+      "shield_hp",
+      "action_id",
+      "action_frame",
+      "hitlag",
+      "hitstun",
+      "char_id",
+      "stocks",
+      "facing",
+      "on_ground",
+      "jumps_left",
+      "hurtbox_state",
+      "invulnerable",
+      "_pad0"
+    ]
+  },
+  "finished_epoch": 1795961619.1084821,
+  "hashes": {
+    "checkpoint": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+    "code": "0b97f95ab1796bbdf1b5292fdf9c4a47fa6b129d35045a8d9c63dc23d5dbbb5c",
+    "protocol": "7e3f54f8a36c12f2aa7f34be628a20934b788c4cfa8b36786972cd2346682466",
+    "protocol_amendment": "f8238a0c2968ff355ec185c253e26af74cdb38b6a3fc49bfd0b84ba93bb71955"
+  },
+  "identity_failures": 0,
+  "outcomes": {
+    "no_event": 1564,
+    "own_first": 164,
+    "received_first": 320
+  },
+  "roots": 512,
+  "runtime": {
+    "device": "cpu",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "threads": 2,
+    "torch": "2.15.0"
+  },
+  "schema": "fox_e1_firsthit_v2_history_result.v1",
+  "shapes": {
+    "candidate_plans": [
+      512,
+      4,
+      4,
+      2
+    ],
+    "history_actions": [
+      512,
+      16,
+      2
+    ],
+    "history_slots": [
+      512,
+      16,
+      2
+    ]
+  },
+  "started_epoch": 1795961599.83375
+}

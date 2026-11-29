@@ -1,0 +1,9 @@
+{
+  "schema": "fox_e1_firsthit_v2_history_protocol_amendment_2.v1",
+  "timing": "Written after the first v2 dataset completed and before its replacement was generated.",
+  "invalidating_check": "Only 83 of 512 16-frame history byte strings were unique; deterministic pre-root scripts made histories repeat across fit/evaluation seeds. This invalidates representation evaluation despite native root RNG digests differing.",
+  "disposition": "Preserve that cohort under invalid_duplicate_history_v1 and exclude it from the W1-L bridge.",
+  "single_change": "Pre-root approach remains native/frame-by-frame but adds deterministic seed-local controller exploration (vertical approach variation and occasional jump/shield choices) to create distinct histories.",
+  "acceptance": ["512 roots target", "zero native restoration failures", "zero exact history-byte overlap between fit and evaluation", "at least 128 unique histories in each split"],
+  "not_a_tuning_target": "No outcome count, AUC, selector score or event rate is used to accept the replacement."
+}

@@ -1,0 +1,313 @@
+{
+  "collection": {
+    "coverage": 0.0125,
+    "eligible_evaluation_roots": 6,
+    "evaluation_outcomes": {
+      "no_event": 1914,
+      "received_first": 6
+    },
+    "identity_failures": 0,
+    "roots": {
+      "evaluation": 480,
+      "fit": 480
+    }
+  },
+  "finished_epoch": 1795960644.620024,
+  "fit": {
+    "beta": [
+      -20.874477481320554,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -8.935584764605699e-24,
+      0.0,
+      0.0,
+      0.0,
+      -8.935584764605699e-24
+    ],
+    "feature_names": [
+      "dx",
+      "dy",
+      "distance",
+      "own_y",
+      "opp_y",
+      "own_percent_100",
+      "opp_percent_100",
+      "own_vx",
+      "own_vy",
+      "opp_vx",
+      "opp_vy",
+      "own_on_ground",
+      "opp_on_ground",
+      "own_facing_right",
+      "opp_facing_right",
+      "head_shoulder",
+      "head_cstick",
+      "head_stick",
+      "head_buttons",
+      "bc_logp",
+      "dx_x_head_stick",
+      "dy_x_head_cstick",
+      "distance_x_head_buttons",
+      "bc_logp_x_distance"
+    ],
+    "loss": 0.6931471805599453,
+    "mean": [
+      77.5999984741211,
+      0.0,
+      77.5999984741211,
+      27.20009994506836,
+      27.20009994506836,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      10.0,
+      0.0,
+      -3.7086331485188566,
+      775.9999847412109,
+      0.0,
+      0.0,
+      -287.7899266661382
+    ],
+    "n_decisive": 6,
+    "n_roots": 6,
+    "scale": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      3.9288421685917967e-07,
+      1.0,
+      1.0,
+      1.0,
+      3.0487814628778603e-05
+    ]
+  },
+  "gate": {
+    "dolphin": "NO-GO",
+    "pass": false
+  },
+  "hashes": {
+    "amendment": "98193142052cf9253d0ca7c7c50c37b8f117ccbf85adfd4516611d9bd18969af",
+    "checkpoint": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+    "code": "6c0cc376cf2a890e91099171c5b35f95f52d3437ad23ed46dc113ac5775f5b9d",
+    "planner": "befad44c68f9b92d7dd26a917bbf207d2ea2707c95fe8288501a2a0df10921a0",
+    "prereg": "84762daacf141db890c701685dd30ebb608be668dc24650138f81db22d37dacf",
+    "timestamp_errata": "01c164430d5f8a98138ed5d63f234612e969b0d75939812af214edcad5e9a3f0"
+  },
+  "limitations": [
+    "Primary branches hold both root actions after the three-frame candidate commitment; this is a fixed 90-frame intervention, not reactive policy continuation.",
+    "The fitted model is a tabular causal-root/action predictor without learned dynamics and is not attributable to historical E1 representation learning."
+  ],
+  "metrics": {
+    "candidate_auc": null,
+    "candidate_brier": 7.390251763603556e-19,
+    "model_minus_heuristic": 0.0,
+    "model_minus_heuristic_ci95": [
+      0.0,
+      0.0
+    ],
+    "model_minus_prior": 0.0,
+    "model_minus_prior_ci95": [
+      0.0,
+      0.0
+    ],
+    "selected_outcomes": {
+      "heuristic": {
+        "no_event": 6
+      },
+      "model": {
+        "no_event": 6
+      },
+      "oracle": {
+        "no_event": 6
+      },
+      "prior": {
+        "no_event": 6
+      }
+    },
+    "selection_success": {
+      "heuristic": 0.0,
+      "model": 0.0,
+      "oracle": 0.0,
+      "prior": 0.0
+    }
+  },
+  "runtime": {
+    "device": "cpu",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "threads": 2,
+    "torch": "2.15.0"
+  },
+  "schema": "fox_e1_firsthit_result.v1",
+  "selection_detail": [
+    {
+      "root_id": "6226112901:31:462",
+      "selected": {
+        "heuristic": {
+          "candidate": 2,
+          "outcome": "no_event"
+        },
+        "model": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "oracle": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "prior": {
+          "candidate": 0,
+          "outcome": "no_event"
+        }
+      }
+    },
+    {
+      "root_id": "6226112901:31:822",
+      "selected": {
+        "heuristic": {
+          "candidate": 2,
+          "outcome": "no_event"
+        },
+        "model": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "oracle": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "prior": {
+          "candidate": 0,
+          "outcome": "no_event"
+        }
+      }
+    },
+    {
+      "root_id": "6226112901:31:1182",
+      "selected": {
+        "heuristic": {
+          "candidate": 2,
+          "outcome": "no_event"
+        },
+        "model": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "oracle": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "prior": {
+          "candidate": 0,
+          "outcome": "no_event"
+        }
+      }
+    },
+    {
+      "root_id": "6226112903:31:462",
+      "selected": {
+        "heuristic": {
+          "candidate": 2,
+          "outcome": "no_event"
+        },
+        "model": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "oracle": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "prior": {
+          "candidate": 0,
+          "outcome": "no_event"
+        }
+      }
+    },
+    {
+      "root_id": "6226112903:31:822",
+      "selected": {
+        "heuristic": {
+          "candidate": 2,
+          "outcome": "no_event"
+        },
+        "model": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "oracle": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "prior": {
+          "candidate": 0,
+          "outcome": "no_event"
+        }
+      }
+    },
+    {
+      "root_id": "6226112903:31:1182",
+      "selected": {
+        "heuristic": {
+          "candidate": 2,
+          "outcome": "no_event"
+        },
+        "model": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "oracle": {
+          "candidate": 0,
+          "outcome": "no_event"
+        },
+        "prior": {
+          "candidate": 0,
+          "outcome": "no_event"
+        }
+      }
+    }
+  ],
+  "started_epoch": 1795960621.156667
+}

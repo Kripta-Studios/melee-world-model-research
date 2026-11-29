@@ -1,0 +1,75 @@
+{
+  "external_release": {
+    "archive_sha256": "4dd90b2d06ab43c346111049b9acad93a4b2b22051030913b201b0476045eeff",
+    "model_id": "encoder_w1l_source_s0",
+    "note": "Archive is external to Git; pass --archive to the verifier for optional hash checking."
+  },
+  "files": [
+    {
+      "bytes": 3581,
+      "path": "research/fox_e1_firsthit/latent/README.md",
+      "sha256": "50a9d30c61af146ed6acf6a1b59a45a1cd18db5096b8b2cbca181c2837074759"
+    },
+    {
+      "bytes": 2010,
+      "path": "research/fox_e1_firsthit/latent/COUNTERFACTUAL_PROTOCOL.md",
+      "sha256": "f064150b43669665b8a95e96e80da0a636b9b67db62957a63b7ae0bb47d0a36b"
+    },
+    {
+      "bytes": 2115,
+      "path": "research/fox_e1_firsthit/latent/build_counterfactual_manifest.py",
+      "sha256": "3cac15a717ddc5b419e95444962bda41e6e07de368c027b69a50a9fb7216a965"
+    },
+    {
+      "bytes": 2695,
+      "path": "research/fox_e1_firsthit/latent/verify_counterfactual.py",
+      "sha256": "c379e063184fb03691141b7b6679b5be43d156d92bff57a71a8460bcbae4242d"
+    },
+    {
+      "bytes": 6758,
+      "path": "research/fox_e1_firsthit/latent/run_counterfactual.py",
+      "sha256": "6099a31e9a2cce757653343a0429974ac7dc070a968bcb0a609f897ce256945b"
+    },
+    {
+      "bytes": 3185,
+      "path": "research/fox_e1_firsthit/latent/counterfactual_result.json",
+      "sha256": "f7758eff22c491640b546ce1be2bc8c432b43529462de2f4c7be7ba6d5180b6f"
+    },
+    {
+      "bytes": 3399512,
+      "path": "research/fox_e1_firsthit/latent/counterfactual_features.npz",
+      "sha256": "69ab9da87a8e0139cf1257bf2f5b32cc7fb14a6a79bc34c688fe9a80cb722798"
+    },
+    {
+      "bytes": 2145,
+      "path": "research/fox_e1_firsthit/v2/protocol.json",
+      "sha256": "7e3f54f8a36c12f2aa7f34be628a20934b788c4cfa8b36786972cd2346682466"
+    },
+    {
+      "bytes": 930,
+      "path": "research/fox_e1_firsthit/v2/protocol_amendment.json",
+      "sha256": "f8238a0c2968ff355ec185c253e26af74cdb38b6a3fc49bfd0b84ba93bb71955"
+    },
+    {
+      "bytes": 1057,
+      "path": "research/fox_e1_firsthit/v2/protocol_amendment_2.json",
+      "sha256": "03965fb2d1ad991cc9daa824a48a6bc7ea5c50867c06eed446c950d90572dc0b"
+    },
+    {
+      "bytes": 177650,
+      "path": "research/fox_e1_firsthit/v2/dataset.npz",
+      "sha256": "681630a839620d27b37e24051a08d099e1b1a469035e533e678aa553c17709e0"
+    },
+    {
+      "bytes": 875782,
+      "path": "research/fox_e1_firsthit/v2/rows.jsonl",
+      "sha256": "aac2dacb1ac63ef9c8a1cfc7efaab859448b83c120c588c5d535d02ba3461572"
+    },
+    {
+      "bytes": 2219,
+      "path": "research/fox_e1_firsthit/v2/result.json",
+      "sha256": "c68159e55daa1b31fe220d4a8c961bcf7cc4e4d931a7530bd0a5c71f9857ec89"
+    }
+  ],
+  "schema": "fox_e1_firsthit_counterfactual_manifest.v1"
+}

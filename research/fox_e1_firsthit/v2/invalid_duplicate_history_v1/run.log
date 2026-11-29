@@ -1,0 +1,1 @@
+{"candidate_rows": 2048, "coverage_roots_per_seed": {"652611201": 64, "652611202": 64, "652611203": 64, "652611204": 64, "652611301": 64, "652611302": 64, "652611303": 64, "652611304": 64}, "identity_failures": 0, "outcomes": {"no_event": 1564, "own_first": 164, "received_first": 320}, "roots": 512}

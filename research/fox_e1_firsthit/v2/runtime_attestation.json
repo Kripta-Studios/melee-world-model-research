@@ -1,0 +1,16 @@
+{
+  "schema": "fox_e1_firsthit_v2_runtime_attestation.v1",
+  "host": "user Mac mini arm64; private paths omitted",
+  "melee_llm": {
+    "head": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "model_py_sha256": "41a683c0d9c1d06d85dd88d81500ea121e5b9f1f5b61cfa16b5b8aff22217e02",
+    "rl_env_py_sha256": "cb447b58a315e9039c9dbcfc3584e7fb3cba26c42526db64c633fba5f27eedbb",
+    "rl_policy_py_sha256": "8e0867f91d6201772ff0b1dab5c8c06933a6d10d75dfe0af83ab93b1bdecbef6",
+    "tracked_tree": "clean",
+    "untracked_note": "local_overrides/ existed but was not on the explicit train sys.path and contains unrelated Faynt scripts; no file from it was imported"
+  },
+  "native_core_sha256": "3a7292124e7537699759d65e1d055ce7a3814f73fcfba1638f4bd61122dde050",
+  "planner_sha256": "befad44c68f9b92d7dd26a917bbf207d2ea2707c95fe8288501a2a0df10921a0",
+  "own_fox_checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "compute": "Mac CPU, two threads; no cloud, Dolphin or sealed test data"
+}

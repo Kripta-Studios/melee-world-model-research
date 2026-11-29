@@ -1,0 +1,452 @@
+{
+  "schema": "own-fox-e1-aux-ablation-v1",
+  "device": "cpu",
+  "torch": "2.10.0+cu128",
+  "elapsed_seconds": 11.19723629951477,
+  "parameters": {
+    "steps": 160,
+    "batch": 256,
+    "lr": 0.0003,
+    "threads": 2,
+    "train_games": 8,
+    "val_games": 2,
+    "stride": 4,
+    "val_limit": 4096,
+    "cache_id": "e1_v1_trval"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "aux_weight": 0.25,
+  "code": {
+    "script": "research/own_fox/dynamics/run_ablation.py",
+    "script_sha256": "4c763a43343cd141ea1a0a7ed1c658df3113d6485808c93c82871c8e620db3d3",
+    "prereg": "research/own_fox/dynamics/PREREG.md",
+    "prereg_sha256": "a5b5c3750448bda518c135007e0e2046388eda2db62b7325e6d26e14e0c9f59f"
+  },
+  "data": {
+    "cache_id": "e1_v1_trval",
+    "index": "index.json",
+    "index_sha256": "9100d56521b025772fe658bbf3982e58ab223b96d05998dc356948774be17de6",
+    "contains_test": false,
+    "stride": 4,
+    "train_samples": 38662,
+    "val_samples": 4096,
+    "train_games": [
+      {
+        "sha1": "0033f510aa139742de656677ee4ca86a4bdd62e1",
+        "start": 0,
+        "n": 10118
+      },
+      {
+        "sha1": "006ea114e5502c5ef188ee0b9b70ff0bc26e53e4",
+        "start": 10118,
+        "n": 6751
+      },
+      {
+        "sha1": "0099d2a0e80f2376fa3b005ef1a1cdfb0e308101",
+        "start": 16869,
+        "n": 11511
+      },
+      {
+        "sha1": "009d522819207020b6513caef1b31ce0697b156c",
+        "start": 28380,
+        "n": 8959
+      },
+      {
+        "sha1": "00dd5aaceae3769310934cb5f9bba4a685c98a02",
+        "start": 37339,
+        "n": 10400
+      },
+      {
+        "sha1": "00ef79f3b0fd8ed937c7a78a657f55b75f465dfd",
+        "start": 47739,
+        "n": 7684
+      },
+      {
+        "sha1": "00f942169e46d0f9c5104e19ed1cf3c4a08c788c",
+        "start": 55423,
+        "n": 12121
+      },
+      {
+        "sha1": "0103cd1b1b8d83893197f85201d6e33ec8215767",
+        "start": 67544,
+        "n": 9774
+      }
+    ],
+    "val_games": [
+      {
+        "sha1": "00e4223851539c47b8022b05c7780328a7860e83",
+        "start": 21514870,
+        "n": 8817
+      },
+      {
+        "sha1": "00f4392b0293478c0be79d37f53fbf7a885dfd22",
+        "start": 21523687,
+        "n": 7990
+      }
+    ],
+    "input_dim": 54,
+    "policy_dim": 18,
+    "dynamics_dim": 12,
+    "future_values_are_loss_targets_only": true
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "shared_init_sha256": "a3e97779f882b98d50ea3693af49e0197c1d8102a50d17a96342ee8357eb309f",
+      "shared_initialization_equal": true,
+      "shared_minibatch_indices_sha256": "98795f1a4cad1c84f1a8830581c776de07cb48b0b78cd2bd855be94933fefe09",
+      "shared_minibatch_sequence_equal": true,
+      "bc": {
+        "curve": [
+          {
+            "step": 1,
+            "total": 0.7542425394058228,
+            "bc": 0.7542425394058228,
+            "analog": 0.05598026141524315,
+            "buttons": 0.6982622742652893,
+            "dynamics": null
+          },
+          {
+            "step": 40,
+            "total": 0.6627680659294128,
+            "bc": 0.6627680659294128,
+            "analog": 0.03972481191158295,
+            "buttons": 0.6230432391166687,
+            "dynamics": null
+          },
+          {
+            "step": 80,
+            "total": 0.462988942861557,
+            "bc": 0.462988942861557,
+            "analog": 0.026501184329390526,
+            "buttons": 0.43648776412010193,
+            "dynamics": null
+          },
+          {
+            "step": 120,
+            "total": 0.22343839704990387,
+            "bc": 0.22343839704990387,
+            "analog": 0.02558004856109619,
+            "buttons": 0.19785834848880768,
+            "dynamics": null
+          },
+          {
+            "step": 160,
+            "total": 0.13563670217990875,
+            "bc": 0.13563670217990875,
+            "analog": 0.0179702527821064,
+            "buttons": 0.11766645312309265,
+            "dynamics": null
+          }
+        ],
+        "validation": {
+          "bc_loss": 0.1248142197728157,
+          "analog_mse": 0.016834648326039314,
+          "button_bce": 0.10797957330942154,
+          "analog_mae": 0.0827254056930542,
+          "button_bit_accuracy": 0.9747314453125,
+          "dynamics_mse": null
+        }
+      },
+      "bc_aux": {
+        "curve": [
+          {
+            "step": 1,
+            "total": 0.8888394236564636,
+            "bc": 0.7542425394058228,
+            "analog": 0.05598026141524315,
+            "buttons": 0.6982622742652893,
+            "dynamics": 0.5383874773979187
+          },
+          {
+            "step": 40,
+            "total": 0.900725245475769,
+            "bc": 0.6628907322883606,
+            "analog": 0.039778392761945724,
+            "buttons": 0.6231123208999634,
+            "dynamics": 0.951337993144989
+          },
+          {
+            "step": 80,
+            "total": 0.5442620515823364,
+            "bc": 0.46404939889907837,
+            "analog": 0.02658686600625515,
+            "buttons": 0.43746253848075867,
+            "dynamics": 0.3208506405353546
+          },
+          {
+            "step": 120,
+            "total": 0.837003231048584,
+            "bc": 0.2245616316795349,
+            "analog": 0.025682158768177032,
+            "buttons": 0.19887948036193848,
+            "dynamics": 2.4497663974761963
+          },
+          {
+            "step": 160,
+            "total": 0.2823031544685364,
+            "bc": 0.13618822395801544,
+            "analog": 0.018091954290866852,
+            "buttons": 0.11809626966714859,
+            "dynamics": 0.5844597816467285
+          }
+        ],
+        "validation": {
+          "bc_loss": 0.1253480464220047,
+          "analog_mse": 0.017004622146487236,
+          "button_bce": 0.10834342241287231,
+          "analog_mae": 0.0832490622997284,
+          "button_bit_accuracy": 0.9747314453125,
+          "dynamics_mse": 0.9219521880149841
+        }
+      },
+      "paired_bc_loss_delta_aux_minus_bc": 0.0005338266491889954
+    },
+    {
+      "seed": 1,
+      "shared_init_sha256": "f54e8beb7965135da0fa658a1caeeebfb360c3068d0c2a75e0cc2827e9abd600",
+      "shared_initialization_equal": true,
+      "shared_minibatch_indices_sha256": "9bb3340b8f9a0f09d2818364e83d629257a9219e5599eeb2d28dc9f84693aa89",
+      "shared_minibatch_sequence_equal": true,
+      "bc": {
+        "curve": [
+          {
+            "step": 1,
+            "total": 0.7413708567619324,
+            "bc": 0.7413708567619324,
+            "analog": 0.055469632148742676,
+            "buttons": 0.6859012246131897,
+            "dynamics": null
+          },
+          {
+            "step": 40,
+            "total": 0.6485151648521423,
+            "bc": 0.6485151648521423,
+            "analog": 0.036039844155311584,
+            "buttons": 0.6124753355979919,
+            "dynamics": null
+          },
+          {
+            "step": 80,
+            "total": 0.4630580246448517,
+            "bc": 0.4630580246448517,
+            "analog": 0.02877555973827839,
+            "buttons": 0.43428245186805725,
+            "dynamics": null
+          },
+          {
+            "step": 120,
+            "total": 0.22636033594608307,
+            "bc": 0.22636033594608307,
+            "analog": 0.02567964233458042,
+            "buttons": 0.2006806880235672,
+            "dynamics": null
+          },
+          {
+            "step": 160,
+            "total": 0.14639125764369965,
+            "bc": 0.14639125764369965,
+            "analog": 0.01696792058646679,
+            "buttons": 0.1294233351945877,
+            "dynamics": null
+          }
+        ],
+        "validation": {
+          "bc_loss": 0.13085560500621796,
+          "analog_mse": 0.017171507701277733,
+          "button_bce": 0.11368409544229507,
+          "analog_mae": 0.08314806967973709,
+          "button_bit_accuracy": 0.9747314453125,
+          "dynamics_mse": null
+        }
+      },
+      "bc_aux": {
+        "curve": [
+          {
+            "step": 1,
+            "total": 0.858832597732544,
+            "bc": 0.7413708567619324,
+            "analog": 0.055469632148742676,
+            "buttons": 0.6859012246131897,
+            "dynamics": 0.4698468744754791
+          },
+          {
+            "step": 40,
+            "total": 1.0775728225708008,
+            "bc": 0.6487107872962952,
+            "analog": 0.03605150803923607,
+            "buttons": 0.6126592755317688,
+            "dynamics": 1.7154479026794434
+          },
+          {
+            "step": 80,
+            "total": 0.7048165202140808,
+            "bc": 0.4643859267234802,
+            "analog": 0.028797702863812447,
+            "buttons": 0.43558821082115173,
+            "dynamics": 0.9617223739624023
+          },
+          {
+            "step": 120,
+            "total": 0.35634663701057434,
+            "bc": 0.22796699404716492,
+            "analog": 0.025706255808472633,
+            "buttons": 0.20226073265075684,
+            "dynamics": 0.5135185718536377
+          },
+          {
+            "step": 160,
+            "total": 0.6556434631347656,
+            "bc": 0.14686720073223114,
+            "analog": 0.01699032448232174,
+            "buttons": 0.12987688183784485,
+            "dynamics": 2.035104990005493
+          }
+        ],
+        "validation": {
+          "bc_loss": 0.13138484954833984,
+          "analog_mse": 0.017194101586937904,
+          "button_bce": 0.11419074982404709,
+          "analog_mae": 0.08323664963245392,
+          "button_bit_accuracy": 0.9747314453125,
+          "dynamics_mse": 0.923124372959137
+        }
+      },
+      "paired_bc_loss_delta_aux_minus_bc": 0.0005292445421218872
+    },
+    {
+      "seed": 2,
+      "shared_init_sha256": "2f6fa092c890b088268fe717e18f1c38f7700fd8f7ad5feea695d12712ba1d05",
+      "shared_initialization_equal": true,
+      "shared_minibatch_indices_sha256": "d488fec6e5b5f138690d0891e6dbf904287debd899ecde3f382e59f1f3526acb",
+      "shared_minibatch_sequence_equal": true,
+      "bc": {
+        "curve": [
+          {
+            "step": 1,
+            "total": 0.7490786910057068,
+            "bc": 0.7490786910057068,
+            "analog": 0.05845485255122185,
+            "buttons": 0.6906238198280334,
+            "dynamics": null
+          },
+          {
+            "step": 40,
+            "total": 0.6632675528526306,
+            "bc": 0.6632675528526306,
+            "analog": 0.03540395200252533,
+            "buttons": 0.6278635859489441,
+            "dynamics": null
+          },
+          {
+            "step": 80,
+            "total": 0.4875127077102661,
+            "bc": 0.4875127077102661,
+            "analog": 0.02624523639678955,
+            "buttons": 0.46126747131347656,
+            "dynamics": null
+          },
+          {
+            "step": 120,
+            "total": 0.2322559803724289,
+            "bc": 0.2322559803724289,
+            "analog": 0.02306646667420864,
+            "buttons": 0.2091895192861557,
+            "dynamics": null
+          },
+          {
+            "step": 160,
+            "total": 0.14467652142047882,
+            "bc": 0.14467652142047882,
+            "analog": 0.01814069226384163,
+            "buttons": 0.1265358328819275,
+            "dynamics": null
+          }
+        ],
+        "validation": {
+          "bc_loss": 0.13023127615451813,
+          "analog_mse": 0.017037024721503258,
+          "button_bce": 0.11319425702095032,
+          "analog_mae": 0.08399978280067444,
+          "button_bit_accuracy": 0.9747314453125,
+          "dynamics_mse": null
+        }
+      },
+      "bc_aux": {
+        "curve": [
+          {
+            "step": 1,
+            "total": 0.8358461260795593,
+            "bc": 0.7490786910057068,
+            "analog": 0.05845485255122185,
+            "buttons": 0.6906238198280334,
+            "dynamics": 0.347069650888443
+          },
+          {
+            "step": 40,
+            "total": 0.8458864092826843,
+            "bc": 0.6635462641716003,
+            "analog": 0.035475194454193115,
+            "buttons": 0.6280710697174072,
+            "dynamics": 0.7293605208396912
+          },
+          {
+            "step": 80,
+            "total": 0.735197126865387,
+            "bc": 0.48860496282577515,
+            "analog": 0.026204438880085945,
+            "buttons": 0.46240052580833435,
+            "dynamics": 0.9863686561584473
+          },
+          {
+            "step": 120,
+            "total": 1.2671140432357788,
+            "bc": 0.23370718955993652,
+            "analog": 0.02306491695344448,
+            "buttons": 0.2106422781944275,
+            "dynamics": 4.133627414703369
+          },
+          {
+            "step": 160,
+            "total": 0.4021688401699066,
+            "bc": 0.14509767293930054,
+            "analog": 0.01813138835132122,
+            "buttons": 0.12696628272533417,
+            "dynamics": 1.0282846689224243
+          }
+        ],
+        "validation": {
+          "bc_loss": 0.13069453835487366,
+          "analog_mse": 0.017115777358412743,
+          "button_bce": 0.11357875913381577,
+          "analog_mae": 0.08408733457326889,
+          "button_bit_accuracy": 0.9747314453125,
+          "dynamics_mse": 0.9206817746162415
+        }
+      },
+      "paired_bc_loss_delta_aux_minus_bc": 0.0004632622003555298
+    }
+  ],
+  "summary": {
+    "mean_bc_loss": 0.12863370031118393,
+    "mean_bc_aux_loss": 0.12914247810840607,
+    "relative_change_aux_vs_bc": 0.003955244978503414,
+    "improved_seeds": 0,
+    "mean_components": {
+      "bc": {
+        "analog_mse": 0.0170143935829401,
+        "button_bce": 0.11161930859088898
+      },
+      "bc_aux": {
+        "analog_mse": 0.017104833697279293,
+        "button_bce": 0.11203764379024506
+      }
+    },
+    "preregistered_expand_rule_passed": false,
+    "interpretation_scope": "offline train/validation diagnostic only; no gameplay claim"
+  }
+}

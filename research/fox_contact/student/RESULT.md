@@ -33,3 +33,9 @@ añade get-up de cornisa y contacto shine/up-smash. El estudiante resultante
 está en `winner_tree_v5/winner_tree.npz` (SHA-256 `1b7c4738…`): 98,30 % de
 fidelidad en replays val, 99,34 % en cornisa y 97,31 % en shine. Aún no se le
 atribuye un resultado Dolphin; su promoción espera una lane asignada.
+
+La promoción del modelo ganador `d774…` se detuvo en el gate siguiente: perdió
+0–4 contra Faynt 10M-Base en 3.939 frames (27,70 % frente a 74,63 %). El
+manifiesto congelado tiene SHA-256 `0593ef36…`, el replay `aafb760e…`, y no se
+abrió el gate contra Faynt Arena. Esto acota la victoria: el estudiante puede
+ganar CPU9, pero no demostró nivel Base.

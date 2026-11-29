@@ -1,0 +1,2537 @@
+{
+  "design": {
+    "full_games": true,
+    "note": "Separate batches reset Faynt RNG; unlike the exploratory same-batch report, matching roots occupy matching lane indices.",
+    "ports_balanced": true,
+    "roots": [
+      [
+        907000,
+        "BATTLEFIELD",
+        1
+      ],
+      [
+        907001,
+        "BATTLEFIELD",
+        2
+      ],
+      [
+        907002,
+        "BATTLEFIELD",
+        1
+      ],
+      [
+        907003,
+        "BATTLEFIELD",
+        2
+      ],
+      [
+        907004,
+        "BATTLEFIELD",
+        1
+      ],
+      [
+        907005,
+        "BATTLEFIELD",
+        2
+      ],
+      [
+        907006,
+        "BATTLEFIELD",
+        1
+      ],
+      [
+        907007,
+        "BATTLEFIELD",
+        2
+      ]
+    ],
+    "same_faynt_seed_per_arm": 940001,
+    "sequential_arms": true
+  },
+  "groups": {
+    "learned_ledge": [
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 12234,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907000,
+          "stock_margin": -1,
+          "stocks_candidate": 0,
+          "stocks_opponent": 1,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 10294,
+          "macro_busy": 938,
+          "movement_actionable": 1002
+        },
+        "metrics": {
+          "damage_dealt": 348.7200164794922,
+          "damage_taken": 567.4326400756836,
+          "frames": 12234,
+          "stocks_lost": 4,
+          "stocks_taken": 3
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 9029,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907001,
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 7481,
+          "macro_busy": 658,
+          "movement_actionable": 890
+        },
+        "metrics": {
+          "damage_dealt": 162.8899917602539,
+          "damage_taken": 521.8199768066406,
+          "frames": 9029,
+          "stocks_lost": 4,
+          "stocks_taken": 2
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 9197,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907002,
+          "stock_margin": -1,
+          "stocks_candidate": 0,
+          "stocks_opponent": 1,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 7587,
+          "macro_busy": 876,
+          "movement_actionable": 734
+        },
+        "metrics": {
+          "damage_dealt": 256.1700038909912,
+          "damage_taken": 332.04088401794434,
+          "frames": 9197,
+          "stocks_lost": 4,
+          "stocks_taken": 3
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 7018,
+          "port": 2,
+          "score": 1.0,
+          "seed": 907003,
+          "stock_margin": 1,
+          "stocks_candidate": 1,
+          "stocks_opponent": 0,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5951,
+          "macro_busy": 558,
+          "movement_actionable": 509
+        },
+        "metrics": {
+          "damage_dealt": 165.740008354187,
+          "damage_taken": 332.7799758911133,
+          "frames": 7018,
+          "stocks_lost": 3,
+          "stocks_taken": 4
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 7493,
+          "port": 1,
+          "score": 1.0,
+          "seed": 907004,
+          "stock_margin": 1,
+          "stocks_candidate": 1,
+          "stocks_opponent": 0,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 6010,
+          "macro_busy": 787,
+          "movement_actionable": 696
+        },
+        "metrics": {
+          "damage_dealt": 124.2599983215332,
+          "damage_taken": 327.4699935913086,
+          "frames": 7493,
+          "stocks_lost": 3,
+          "stocks_taken": 4
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 6786,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907005,
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5676,
+          "macro_busy": 489,
+          "movement_actionable": 621
+        },
+        "metrics": {
+          "damage_dealt": 116.29999923706055,
+          "damage_taken": 349.50000762939453,
+          "frames": 6786,
+          "stocks_lost": 4,
+          "stocks_taken": 2
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 4796,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907006,
+          "stock_margin": -4,
+          "stocks_candidate": 0,
+          "stocks_opponent": 4,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 4078,
+          "macro_busy": 340,
+          "movement_actionable": 378
+        },
+        "metrics": {
+          "damage_dealt": 69.17999267578125,
+          "damage_taken": 211.31998825073242,
+          "frames": 4796,
+          "stocks_lost": 4,
+          "stocks_taken": 0
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": false,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 8250,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907007,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 7083,
+          "macro_busy": 636,
+          "movement_actionable": 531
+        },
+        "metrics": {
+          "damage_dealt": 195.39999389648438,
+          "damage_taken": 365.01000213623047,
+          "frames": 8250,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      }
+    ],
+    "learned_ledge_fixed": [
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 9387,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907000,
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 7997,
+          "macro_busy": 785,
+          "movement_actionable": 605
+        },
+        "metrics": {
+          "damage_dealt": 255.21998596191406,
+          "damage_taken": 371.27001762390137,
+          "frames": 9387,
+          "stocks_lost": 4,
+          "stocks_taken": 2
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 10096,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907001,
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 8806,
+          "macro_busy": 732,
+          "movement_actionable": 558
+        },
+        "metrics": {
+          "damage_dealt": 203.8499927520752,
+          "damage_taken": 508.1817626953125,
+          "frames": 10096,
+          "stocks_lost": 4,
+          "stocks_taken": 2
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 6161,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907002,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5042,
+          "macro_busy": 505,
+          "movement_actionable": 614
+        },
+        "metrics": {
+          "damage_dealt": 114.89999771118164,
+          "damage_taken": 327.8999938964844,
+          "frames": 6161,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 7894,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907003,
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 6641,
+          "macro_busy": 681,
+          "movement_actionable": 572
+        },
+        "metrics": {
+          "damage_dealt": 212.4699935913086,
+          "damage_taken": 407.2000045776367,
+          "frames": 7894,
+          "stocks_lost": 4,
+          "stocks_taken": 2
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 6022,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907004,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5012,
+          "macro_busy": 474,
+          "movement_actionable": 536
+        },
+        "metrics": {
+          "damage_dealt": 163.62999725341797,
+          "damage_taken": 263.75999450683594,
+          "frames": 6022,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 8032,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907005,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 6673,
+          "macro_busy": 590,
+          "movement_actionable": 769
+        },
+        "metrics": {
+          "damage_dealt": 183.56999969482422,
+          "damage_taken": 330.5399899482727,
+          "frames": 8032,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 6672,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907006,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5573,
+          "macro_busy": 540,
+          "movement_actionable": 559
+        },
+        "metrics": {
+          "damage_dealt": 129.5099983215332,
+          "damage_taken": 293.4400053024292,
+          "frames": 6672,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "parent",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 8645,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907007,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 7500,
+          "macro_busy": 616,
+          "movement_actionable": 529
+        },
+        "metrics": {
+          "damage_dealt": 183.81999969482422,
+          "damage_taken": 437.22998809814453,
+          "frames": 8645,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      }
+    ],
+    "offline_ranker": [
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 9387,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907000,
+          "stock_margin": -2,
+          "stocks_candidate": 0,
+          "stocks_opponent": 2,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 7997,
+          "macro_busy": 785,
+          "movement_actionable": 605
+        },
+        "metrics": {
+          "damage_dealt": 255.21998596191406,
+          "damage_taken": 371.27001762390137,
+          "frames": 9387,
+          "stocks_lost": 4,
+          "stocks_taken": 2
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.6028615134102958,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.5076383863176618,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.5584220886230469,
+              1.0,
+              0.4007155100511587,
+              1.0,
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.2353135245186942,
+              1.0,
+              0.7360487620042837,
+              0.5522193908691406,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.22677655901227678,
+              1.0,
+              0.7433821360277212,
+              0.4358695983886719,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.22076481410435267,
+              1.0,
+              0.7480487823493358,
+              0.3170045852661133,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.21727818080357142,
+              1.0,
+              0.750048828125703,
+              0.19562416076660155,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.21574532645089287,
+              1.0,
+              0.750048828125703,
+              0.07172842025756836,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.21445181710379466,
+              1.0,
+              0.750048828125703,
+              -0.05468263626098633,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.9570714678083148,
+              0.21339776175362724,
+              0.9990128835049348,
+              0.750048828125703,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.988499995640346,
+              0.4575730460030692,
+              0.846414820353893,
+              0.312579600016979,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5149285452706474,
+              0.988499995640346,
+              0.4067159380231585,
+              0.846414820353893,
+              0.37191289266020816,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.555785642351423,
+              0.6039285387311663,
+              0.8637128012520926,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.555785642351423,
+              0.6039285387311663,
+              0.14599846431187222,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.555785642351423,
+              0.6039285387311663,
+              0.6577158246721541,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.560211181640625,
+              -0.06399993896414079,
+              0.5895797729499217,
+              -0.7200049877166748,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.573068346296038,
+              -0.06399993896414079,
+              0.6045797983812368,
+              -0.7200049877166748,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.3958042689732143,
+              0.3038096110033071,
+              0.7655812581387238,
+              -1.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.09809003557477679,
+              0.8675612131761586,
+              0.7531228383389191,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.11741136823381697,
+              1.0,
+              1.0,
+              0.7460000514984131,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.1319399152483259,
+              1.0,
+              1.0,
+              0.6175000667572021,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.1487541743687221,
+              1.0,
+              1.0,
+              0.47750005722045896,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.1678542000906808,
+              1.0,
+              1.0,
+              0.33750004768371583,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5629284994942801,
+              0.7252142769949776,
+              0.18923993791852678,
+              1.0,
+              1.0,
+              0.19750006198883058,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "game": {
+          "frames": 11175,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907001,
+          "stock_margin": -1,
+          "stocks_candidate": 0,
+          "stocks_opponent": 1,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 24,
+          "impossible": 9417,
+          "macro_busy": 969,
+          "movement_actionable": 789
+        },
+        "metrics": {
+          "damage_dealt": 297.4399814605713,
+          "damage_taken": 471.20999908447266,
+          "frames": 11175,
+          "stocks_lost": 4,
+          "stocks_taken": 3
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 6161,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907002,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5042,
+          "macro_busy": 505,
+          "movement_actionable": 614
+        },
+        "metrics": {
+          "damage_dealt": 114.89999771118164,
+          "damage_taken": 327.8999938964844,
+          "frames": 6161,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5545714242117745,
+              0.6351428440638951,
+              0.4349242891584124,
+              1.0,
+              1.0,
+              0.07751100659370422,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5545714242117745,
+              0.6351428440638951,
+              0.388146482195173,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5545714242117745,
+              0.6351428440638951,
+              0.3480753762381417,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5545714242117745,
+              0.7914999825613839,
+              0.4265577043805804,
+              0.8175008138027863,
+              0.3198501586921092,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5545714242117745,
+              0.7914999825613839,
+              0.7466777801513672,
+              1.0,
+              0.8775170644131378,
+              0.13049989938735962,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5545714242117745,
+              0.7914999825613839,
+              0.6394172123500279,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.6222856794084821,
+              0.7914999825613839,
+              0.4669962201799665,
+              1.0,
+              1.0,
+              0.8707199096679688,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6222856794084821,
+              0.7914999825613839,
+              0.6891056060791015,
+              0.566013209025768,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6895713806152344,
+              0.891499982561384,
+              0.2822554452078683,
+              1.0,
+              1.0,
+              -1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.6895713806152344,
+              0.891499982561384,
+              0.2823481968470982,
+              1.0,
+              1.0,
+              -1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.6827857971191407,
+              0.6418571472167969,
+              0.4961456298828125,
+              0.8471326192227082,
+              0.2682960510260936,
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6827857971191407,
+              0.6418571472167969,
+              0.4641566685267857,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "game": {
+          "frames": 10658,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907003,
+          "stock_margin": -1,
+          "stocks_candidate": 0,
+          "stocks_opponent": 1,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 12,
+          "impossible": 9280,
+          "macro_busy": 772,
+          "movement_actionable": 606
+        },
+        "metrics": {
+          "damage_dealt": 278.1100082397461,
+          "damage_taken": 537.4599838256836,
+          "frames": 10658,
+          "stocks_lost": 4,
+          "stocks_taken": 3
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 6022,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907004,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5012,
+          "macro_busy": 474,
+          "movement_actionable": 536
+        },
+        "metrics": {
+          "damage_dealt": 163.62999725341797,
+          "damage_taken": 263.75999450683594,
+          "frames": 6022,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5056428636823381,
+              0.6425713675362723,
+              0.5439345223563058,
+              0.3263240814216014,
+              0.9609143575039581,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5056428636823381,
+              0.6425713675362723,
+              0.2900986807686942,
+              1.0,
+              0.900722885132539,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5056428636823381,
+              0.6945713588169643,
+              0.24871880667550222,
+              0.9601712544766144,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.6252142769949777,
+              0.8472142355782645,
+              0.8792384556361608,
+              1.0,
+              0.7741256713874217,
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.6252142769949777,
+              0.8472142355782645,
+              0.48603134155273436,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6252142769949777,
+              0.8472142355782645,
+              0.9010456085205079,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6252142769949777,
+              0.8472142355782645,
+              0.9087247576032366,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6252142769949777,
+              0.8472142355782645,
+              0.9118697030203683,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6252142769949777,
+              0.8472142355782645,
+              0.6634888785226004,
+              0.4961243947354035,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6252142769949777,
+              0.8472142355782645,
+              0.2674888610839844,
+              0.6087909698493358,
+              0.9208613077806509,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5418571472167969,
+              0.5862142835344587,
+              0.3319927760532924,
+              0.07833353678455714,
+              0.46565844218006497,
+              0.2804999828338623,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5418571472167969,
+              0.6212142944335938,
+              0.6751595088413783,
+              1.0,
+              0.8538127899176952,
+              -0.037500190734863284,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5418571472167969,
+              0.6212142944335938,
+              0.8177964346749442,
+              1.0,
+              1.0,
+              0.7709997177124024,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5418571472167969,
+              0.7069285801478795,
+              0.5243664332798549,
+              1.0,
+              0.41896273295154934,
+              0.10499999523162842,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5418571472167969,
+              0.7069285801478795,
+              0.49197747366768974,
+              1.0,
+              0.4869627634691274,
+              0.19849998950958253,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5418571472167969,
+              0.7069285801478795,
+              0.45958851405552453,
+              1.0,
+              0.5522960662848827,
+              0.2804999828338623,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.7317143031529018,
+              0.7937143053327288,
+              0.6261419023786272,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.7317143031529018,
+              0.7937143053327288,
+              0.36240370614188055,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.20045138767787388,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.34236392974853513,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3756768362862723,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3915696825299944,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.4106375285557338,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.43199108668736047,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.4510268075125558,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.4694910866873605,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.48738392421177457,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5047053745814732,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5214553833007812,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5376339503696986,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5532410757882255,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5707268306187221,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5888089861188616,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5355446951729911,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.505437523978097,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.4782946450369699,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.4534375326974051,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.43086607796805243,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.4105803898402623,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3925804138183594,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.37686612265450614,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3634375708443778,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3522947311401367,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.34343760354178293,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.33629474639892576,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3308662142072405,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3271519524710519,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.32515198843819754,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.32486626761300225,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3262948717389788,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.32943774632045203,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3359020233154297,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3469377245221819,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3609377179827009,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.37722347804478235,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.39579495021275113,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.41665213448660715,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.43979503086635047,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.46350936889648436,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.4872237069266183,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5109380449567522,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5346523829868861,
+              0.9780321757005728,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.5583667210170201,
+              0.9503654479987499,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.582081059047154,
+              0.9226987202969269,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3069382803780692,
+              0.7726984659837759,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.35454815455845423,
+              1.0,
+              1.0,
+              0.9849996566772461,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.37114813668387275,
+              1.0,
+              1.0,
+              0.8149996757507324,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.7388571602957589,
+              0.7937143053327288,
+              0.3897338322230748,
+              1.0,
+              1.0,
+              0.644999647140503,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.8535000392368861,
+              0.7937143053327288,
+              0.6628316061837333,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "game": {
+          "frames": 12100,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907005,
+          "stock_margin": -1,
+          "stocks_candidate": 0,
+          "stocks_opponent": 1,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 69,
+          "impossible": 9888,
+          "macro_busy": 897,
+          "movement_actionable": 1315
+        },
+        "metrics": {
+          "damage_dealt": 304.69000244140625,
+          "damage_taken": 389.4999966621399,
+          "frames": 12100,
+          "stocks_lost": 4,
+          "stocks_taken": 3
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [],
+        "game": {
+          "frames": 6672,
+          "port": 1,
+          "score": 0.0,
+          "seed": 907006,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 0,
+          "impossible": 5573,
+          "macro_busy": 540,
+          "movement_actionable": 559
+        },
+        "metrics": {
+          "damage_dealt": 129.5099983215332,
+          "damage_taken": 293.4400053024292,
+          "frames": 6672,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      },
+      {
+        "config": {
+          "coef": null,
+          "fixed": true,
+          "mode": "learned",
+          "seed": 0
+        },
+        "decisions": [
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5097856794084822,
+              0.5991428375244141,
+              0.0885857173374721,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.5097856794084822,
+              0.6634285518101284,
+              0.5151318141392299,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5097856794084822,
+              0.691999980381557,
+              0.6756624494280133,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5644285474504743,
+              0.691999980381557,
+              0.8904385157993862,
+              1.0,
+              1.0,
+              0.10056639909744262,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 0,
+            "x": [
+              1.0,
+              0.5644285474504743,
+              0.691999980381557,
+              0.6558449881417411,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "action": 1,
+            "x": [
+              1.0,
+              0.6145713806152344,
+              0.691999980381557,
+              0.3669116428920201,
+              0.5145268758145051,
+              0.9425904591885285,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "game": {
+          "frames": 8433,
+          "port": 2,
+          "score": 0.0,
+          "seed": 907007,
+          "stock_margin": -3,
+          "stocks_candidate": 0,
+          "stocks_opponent": 3,
+          "timeout": false
+        },
+        "gate_counts": {
+          "eligible": 6,
+          "impossible": 7286,
+          "macro_busy": 622,
+          "movement_actionable": 525
+        },
+        "metrics": {
+          "damage_dealt": 178.56999969482422,
+          "damage_taken": 414.22998809814453,
+          "frames": 8433,
+          "stocks_lost": 4,
+          "stocks_taken": 1
+        }
+      }
+    ]
+  },
+  "schema": "fox_contact_offline_conversion.paired_eval.v1",
+  "summaries": {
+    "learned_ledge": {
+      "damage_dealt": 1438.6600046157837,
+      "damage_taken": 3007.373468399048,
+      "eligible": 0,
+      "games": 8,
+      "stock_margin": -11,
+      "stocks_lost": 30,
+      "stocks_taken": 19,
+      "timeouts": 0,
+      "wins": 2
+    },
+    "learned_ledge_fixed": {
+      "damage_dealt": 1446.969964981079,
+      "damage_taken": 2939.5217566490173,
+      "eligible": 0,
+      "games": 8,
+      "stock_margin": -21,
+      "stocks_lost": 32,
+      "stocks_taken": 11,
+      "timeouts": 0,
+      "wins": 0
+    },
+    "offline_ranker": {
+      "damage_dealt": 1722.0699710845947,
+      "damage_taken": 3068.7699790000916,
+      "eligible": 111,
+      "games": 8,
+      "stock_margin": -17,
+      "stocks_lost": 32,
+      "stocks_taken": 15,
+      "timeouts": 0,
+      "wins": 0
+    }
+  },
+  "wall_seconds": {
+    "learned_ledge": 42.08820724487305,
+    "learned_ledge_fixed": 36.094590187072754,
+    "offline_ranker": 42.03130602836609
+  }
+}

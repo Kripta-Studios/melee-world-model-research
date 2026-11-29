@@ -1,0 +1,94 @@
+[
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__learned_ledge",
+    "episodes": [
+      {
+        "frame": 3786,
+        "stocks": [
+          2,
+          3
+        ],
+        "high_frames": 657,
+        "grounded_within_32_frames": 280,
+        "candidate_stock_lost": false,
+        "rival_stock_lost": true
+      }
+    ]
+  },
+  {
+    "game": "macro_curriculum_ledge_replica_20261129__bf_p2_s895505",
+    "episodes": [
+      {
+        "frame": 2113,
+        "stocks": [
+          4,
+          4
+        ],
+        "high_frames": 699,
+        "grounded_within_32_frames": 150,
+        "candidate_stock_lost": true,
+        "rival_stock_lost": false
+      },
+      {
+        "frame": 6156,
+        "stocks": [
+          3,
+          3
+        ],
+        "high_frames": 226,
+        "grounded_within_32_frames": 0,
+        "candidate_stock_lost": false,
+        "rival_stock_lost": true
+      },
+      {
+        "frame": 8934,
+        "stocks": [
+          2,
+          2
+        ],
+        "high_frames": 224,
+        "grounded_within_32_frames": 37,
+        "candidate_stock_lost": false,
+        "rival_stock_lost": true
+      },
+      {
+        "frame": 12361,
+        "stocks": [
+          1,
+          1
+        ],
+        "high_frames": 453,
+        "grounded_within_32_frames": 160,
+        "candidate_stock_lost": true,
+        "rival_stock_lost": false
+      }
+    ]
+  },
+  {
+    "game": "macro_curriculum_ledge_replica_20261129__fd_p1_s895507",
+    "episodes": [
+      {
+        "frame": 2918,
+        "stocks": [
+          3,
+          4
+        ],
+        "high_frames": 679,
+        "grounded_within_32_frames": 133,
+        "candidate_stock_lost": false,
+        "rival_stock_lost": true
+      },
+      {
+        "frame": 7969,
+        "stocks": [
+          1,
+          2
+        ],
+        "high_frames": 796,
+        "grounded_within_32_frames": 51,
+        "candidate_stock_lost": true,
+        "rival_stock_lost": false
+      }
+    ]
+  }
+]

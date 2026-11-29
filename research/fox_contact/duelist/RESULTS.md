@@ -122,5 +122,5 @@ PYTHONPATH="$HOME/melee-data/neutral2_dolphin4/runtime:$REPO" \
   --candidate-port 2 --seed 5101 --slippi-port 52631 --out "$OUT"
 ```
 
-No cloud compute was used and no repository was pushed.
+The Dolphin games in this report ran locally. The verified Base replay is available in [the public archive](../game/replays/duelist_v6_base/).
 

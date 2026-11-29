@@ -13,3 +13,9 @@ python research/fox_contact/game/closeouts.py research/fox_contact/game/replays/
 ```
 
 [Eventos por stock, porcentajes y posición](closeouts.json) · [Definición de apertura y castigo](../../fox_exchanges/REPORT.md)
+
+En dos partidas adicionales del árbol congelado en Final Destination se repitió el 1–1 con desenlaces distintos. Desde el puerto 2 empezó con 127,93 % propio frente a 226,67 % rival, añadió nueve puntos y recibió 38,13. Desde el puerto 1 empezó con 29,91 % frente a 158,28 %, añadió 108,36 puntos y perdió igualmente. Acumular daño ofrece una medida incompleta de la capacidad de rematar. [Dos replays y desglose del último stock](replays/student_v3_fd/)
+
+## Primera prueba de la corrección de cornisa
+
+Duelist V4 añadió una orden de salida al agarrar la cornisa y cambió también sus decisiones de ataque. En una partida de desarrollo en Battlefield desde el puerto 1 ganó a CPU 9 y conservó un stock al 9,41 %. La orden se activó seis veces. El estado de cornisa se despejó en nueve frames en cinco casos y en diez en el restante. Este resultado verifica que el cambio se ejecutó. Para atribuirle la victoria hace falta comparar la misma política con esa única orden encendida y apagada. La corrección pertenece al controlador táctico propio. [Replay, manifiesto y seis activaciones](replays/duelist_v4_bf/)

@@ -1,0 +1,48 @@
+{
+  "source_sha256": "94c23fb7e08525a83240b03d913c5b5b4494de4ce3859854000b525abfbefc90",
+  "activations": 6,
+  "events": [
+    {
+      "detected_frame": 1410,
+      "next_frame": 1411,
+      "cleared_frame": 1419,
+      "detected_action": "EDGE_CATCHING",
+      "next_action": "EDGE_CATCHING"
+    },
+    {
+      "detected_frame": 3836,
+      "next_frame": 3837,
+      "cleared_frame": 3845,
+      "detected_action": "EDGE_CATCHING",
+      "next_action": "EDGE_CATCHING"
+    },
+    {
+      "detected_frame": 4677,
+      "next_frame": 4678,
+      "cleared_frame": 4686,
+      "detected_action": "EDGE_CATCHING",
+      "next_action": "EDGE_CATCHING"
+    },
+    {
+      "detected_frame": 5556,
+      "next_frame": 5557,
+      "cleared_frame": 5566,
+      "detected_action": "EDGE_CATCHING",
+      "next_action": "EDGE_CATCHING"
+    },
+    {
+      "detected_frame": 5847,
+      "next_frame": 5848,
+      "cleared_frame": 5856,
+      "detected_action": "EDGE_CATCHING",
+      "next_action": "EDGE_CATCHING"
+    },
+    {
+      "detected_frame": 7757,
+      "next_frame": 7758,
+      "cleared_frame": 7766,
+      "detected_action": "EDGE_CATCHING",
+      "next_action": "EDGE_CATCHING"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "artifacts": [
+    {
+      "bytes": 8533,
+      "path": "research/fox_contact/game/run_game.py",
+      "sha256": "ad87dc92f4796bcdea381263f2fb06b428f21b6ed5afc67bf46142010181e7cc"
+    },
+    {
+      "bytes": 5332,
+      "path": "research/fox_contact/selector/dolphin_adapter.py",
+      "sha256": "4d817724f77056e124f278ba8909a16e58378d11d801fe4306bd24388ae715fb"
+    },
+    {
+      "bytes": 1923,
+      "path": "research/fox_contact/selector/policy.py",
+      "sha256": "51d50fbf2e004d6b370736daf0de945adcbb4c4d24b401e1ba9949d85ecb58ef"
+    },
+    {
+      "bytes": 5930,
+      "path": "research/fox_contact/selector/features.py",
+      "sha256": "4897c0a07c763dcda257faf1963fea9f040487018f5153edd773b8e2b8f6b97c"
+    },
+    {
+      "bytes": 220351,
+      "path": "research/fox_contact/selector/selector.joblib",
+      "sha256": "8e2a4612394607354416a87d61af161847fd4b64ca69d520e696be4f3f2236b0"
+    },
+    {
+      "bytes": 4135605,
+      "path": "research/own_fox/train/weights/step25300.pt",
+      "sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88"
+    }
+  ],
+  "created_at": "2026-11-29T15:32:19.643023+00:00",
+  "label": "selector_dev_v3_final_portable",
+  "path_policy": "repo-relative; source execution manifest may retain absolute paths only outside Git",
+  "schema": "fox_contact_freeze.v1"
+}

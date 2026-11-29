@@ -68,6 +68,25 @@ lineage. In a relocated/WSL checkout the adapter falls back to the repo-relative
 `research/own_fox/train/weights/step25300.pt` and verifies its SHA-256 before
 loading; it never accepts a different checkpoint silently.
 
+`dolphin_adapter_v4.py` is a post-dev variant for future launches only. The
+completed BF/P1 game used the frozen v3 adapter. V4 changes one behaviour: when
+the rival has at least 60%, is within 12 units, vulnerable, and our Fox is
+grounded/actionable, it pulses C-up for one frame followed by one neutral
+release frame (24-frame cooldown). It exposes `telemetry()` and uses the
+output-identical one-thread selector. Reranking is additionally gated to frames
+where neither player is in hitstun/hitlag, preserving candidate-zero timing in
+forced defensive/exchange states. `dolphin_adapter_v4_prior.py` is the matched
+executor control: same approach, recovery, finisher, commit and telemetry, but
+always chooses candidate zero.
+
+`dolphin_adapter_v5.py` expands the matched finisher after v4 produced only
+five pulses: at 55% and within 18 units it selects ground up-smash, edgeward
+forward-smash, jump/up-air, or airborne up-air from current relative height,
+groundedness and stage position. Every sequence has explicit button release,
+aborts if Fox enters hitstun, and reports per-type trigger/completion counters.
+`dolphin_adapter_v5_prior.py` shares the entire executor and differs only by
+always selecting BC candidate zero.
+
 ## Reproduction
 
 ```powershell

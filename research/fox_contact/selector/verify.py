@@ -4,9 +4,10 @@ from __future__ import annotations
 import hashlib,json,sys
 from pathlib import Path
 import joblib,numpy as np
+from threadpoolctl import threadpool_limits
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
-from features import v2_feature
+from features import v2_feature_matrix
 
 def sha(p):
  h=hashlib.sha256()
@@ -35,8 +36,9 @@ def main():
  # this exact artifact on the pinned v2 root/candidate.
  v2=HERE.parents[1]/"fox_e1_firsthit"/"v2";z=np.load(v2/"dataset.npz")
  meta=[json.loads(x) for x in (v2/"rows.jsonl").read_text().splitlines()]
- for q in rows:
-  i=q["root_index"];x=np.stack([v2_feature(z["history_slots"][i],z["history_actions"][i],z["candidate_plans"][i,j],z["stage"][i],meta[i*4+j]["bc_logp"]) for j in range(4)])
-  np.testing.assert_allclose(p["model"].predict(x),q["selector_scores"],rtol=0,atol=1e-12)
+ roots=np.asarray([q["root_index"] for q in rows]);logp=np.asarray([[meta[i*4+j]["bc_logp"] for j in range(4)] for i in roots])
+ x=v2_feature_matrix(z["history_slots"][roots],z["history_actions"][roots],z["candidate_plans"][roots],z["stage"][roots],logp)
+ with threadpool_limits(limits=1): scores=p["model"].predict(x).reshape(len(rows),4)
+ np.testing.assert_allclose(scores,np.asarray([q["selector_scores"] for q in rows]),rtol=0,atol=1e-12)
  print(json.dumps({"status":"PASS","selector_sha256":sha(a),"paired_delta":ls-ps,"better":better,"worse":worse,"prediction_rows":len(rows)}))
 if __name__=="__main__":main()

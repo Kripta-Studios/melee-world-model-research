@@ -1,0 +1,33 @@
+{
+  "artifacts": [
+    {
+      "bytes": 9049,
+      "path": "research/fox_contact/game/run_game.py",
+      "sha256": "cf394e7b2e7357629b4eab3ff771635961e673a11d75b69ca1e6f5e067ddebcc"
+    },
+    {
+      "bytes": 6962,
+      "path": "research/fox_contact/human/dolphin_adapter.py",
+      "sha256": "e21dc2072c19263e3550b9b94fb6e3fc6c04a33d73f17df766ecc3d7ab9dc7e4"
+    },
+    {
+      "bytes": 3510,
+      "path": "research/fox_contact/human/contact_policy.py",
+      "sha256": "88e16ac8dbbc6677b5aef46497cab0ba390c3fe3d07583297f954ab126df56f7"
+    },
+    {
+      "bytes": 66790,
+      "path": "research/fox_contact/human/weights/contact_policy.ts",
+      "sha256": "eb68760bf1fc9c1949d6928eb84e6d377f5953052ea755a25b6ad7e3bbb87e4c"
+    },
+    {
+      "bytes": 1906,
+      "path": "research/fox_contact/human/weights/abi.json",
+      "sha256": "e95d6377e823e9e83c421e5b41dc93aa3207d1e055ea0f2f65f401c0e0d6a19b"
+    }
+  ],
+  "created_at": "2026-11-29T15:38:25.841546+00:00",
+  "label": "human_dev_v1_sanitized",
+  "path_policy": "repo-relative; source execution manifest may retain absolute paths only outside Git",
+  "schema": "fox_contact_freeze.v1"
+}

@@ -15,7 +15,7 @@ import numpy as np
 from sklearn.ensemble import ExtraTreesRegressor
 import sklearn
 
-from features import FEATURE_VERSION, v2_feature
+from features import FEATURE_VERSION, v2_feature_matrix
 
 HERE = Path(__file__).resolve().parent
 
@@ -55,9 +55,7 @@ def main():
     split=np.array([rows[i*c]["split"] for i in range(n)]); seeds=z["seed"]
     outcomes=np.array([[rows[i*c+j]["outcome"] for j in range(c)] for i in range(n)])
     logp=np.array([[rows[i*c+j]["bc_logp"] for j in range(c)] for i in range(n)])
-    X=np.stack([v2_feature(z["history_slots"][i],z["history_actions"][i],
-                           z["candidate_plans"][i,j],z["stage"][i],logp[i,j])
-                for i in range(n) for j in range(c)])
+    X=v2_feature_matrix(z["history_slots"],z["history_actions"],z["candidate_plans"],z["stage"],logp)
     flat=outcomes.reshape(-1); y=np.select([flat=="own_first",flat=="received_first",flat=="tie"],
                                            [1.,-1.,-.25],default=0.).astype(float)
     fit=np.flatnonzero(split=="fit"); eva=np.flatnonzero(split=="evaluation")

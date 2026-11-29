@@ -109,6 +109,46 @@ def v2_feature(history_slots, history_actions, candidate_plan, stage: int,
                       dtype=np.float32)
 
 
+def _v2_players_array(p):
+    """Vectorised exact equivalent of `_v2_player` for verifier/training batches."""
+    inv=p["hurtbox_state"].astype(np.int16)
+    values=[p["pos_x"],p["pos_y"],p["speed_air_x_self"],p["speed_ground_x_self"],p["speed_y_self"],
+            p["speed_x_attack"],p["speed_y_attack"],p["percent"],p["shield_hp"],
+            np.minimum(p["action_frame"],200),p["hitstun"],p["hitlag"],p["stocks"],p["jumps_left"],
+            np.where(p["facing"]!=0,1.,-1.),1-p["on_ground"],inv==0,inv==1,inv>=2,
+            np.minimum(p["action_id"],511)]
+    return np.nan_to_num(np.stack(values,-1).astype(np.float32),nan=0.,posinf=0.,neginf=0.)
+
+
+def _v2_pads_array(p):
+    b=p["buttons"].astype(np.uint16)
+    values=[p["main_x"]/np.float32(80),p["main_y"]/np.float32(80),p["c_x"]/np.float32(80),p["c_y"]/np.float32(80),
+            p["l"]/np.float32(140),p["r"]/np.float32(140),*[((b&q)!=0) for q in BUTTON_MASKS]]
+    return np.nan_to_num(np.stack(values,-1).astype(np.float32),nan=0.,posinf=0.,neginf=0.)
+
+
+def v2_feature_matrix(history_slots,history_actions,candidate_plans,stages,logp):
+    """All roots × candidates in the same row order as repeated `v2_feature`."""
+    n,c=candidate_plans.shape[:2];chunks=[]
+    for off in OFFSETS:
+        i=max(0,history_slots.shape[1]+off);p=_v2_players_array(history_slots[:,i])
+        chunks.extend((p[:,0],p[:,1],np.stack((p[:,1,0]-p[:,0,0],p[:,1,1]-p[:,0,1],
+                       np.abs(p[:,1,0]-p[:,0,0]),p[:,1,7]-p[:,0,7],p[:,1,8]-p[:,0,8],p[:,1,10]-p[:,0,10]),-1)))
+    now=_v2_players_array(history_slots[:,-1]);old=_v2_players_array(history_slots[:,max(0,history_slots.shape[1]-4)])
+    pads=_v2_pads_array(history_actions)
+    for side in (0,1):
+        chunks.extend(((now[:,side]-old[:,side])[:,(0,1,7,9)],pads[:,-1,side],pads[:,-2,side]))
+    chunks.append(np.stack((np.asarray(stages)==31,np.asarray(stages)==32),-1).astype(np.float32))
+    state=np.concatenate(chunks,-1)
+    own=_v2_pads_array(candidate_plans[...,0]);rival=pads[:,-1,1][:,None,None,:]
+    rival=np.broadcast_to(rival,(n,c,4,rival.shape[-1]))
+    sequence=np.stack((own,rival),-2).reshape(n,c,-1)
+    b=candidate_plans[:,:,0,0]["buttons"].astype(np.uint16)
+    bits=np.stack([((b&q)!=0) for q in BUTTON_MASKS],-1).astype(np.float32)
+    action=np.concatenate((sequence,bits,np.asarray(logp,dtype=np.float32)[...,None]),-1)
+    return np.concatenate((np.repeat(state[:,None,:],c,axis=1),action),-1).reshape(n*c,-1).astype(np.float32)
+
+
 def live_feature(history, candidate_seq, stage: int, logp: float) -> np.ndarray:
     players = [[f["me"], f["opp"]] for f in history]
     pads = [[f["me_pad"], f["opp_pad"]] for f in history]

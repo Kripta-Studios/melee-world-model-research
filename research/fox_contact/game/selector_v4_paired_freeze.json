@@ -1,0 +1,58 @@
+{
+  "artifacts": [
+    {
+      "bytes": 9400,
+      "path": "research/fox_contact/game/run_game.py",
+      "sha256": "a574c02882c1d5cf76862901853db43c14275666a6f579fb57b71cee55476d2f"
+    },
+    {
+      "bytes": 5332,
+      "path": "research/fox_contact/selector/dolphin_adapter.py",
+      "sha256": "4d817724f77056e124f278ba8909a16e58378d11d801fe4306bd24388ae715fb"
+    },
+    {
+      "bytes": 714,
+      "path": "research/fox_contact/selector/dolphin_adapter_optimized.py",
+      "sha256": "1399834a9f2aed681dfd7218b46266052755fd816dd0c704da85d9adc040abf8"
+    },
+    {
+      "bytes": 2974,
+      "path": "research/fox_contact/selector/dolphin_adapter_v4.py",
+      "sha256": "442470f8f5334926b13d12d95f04763d195b22ba13cc15781f71c0c1a397040b"
+    },
+    {
+      "bytes": 960,
+      "path": "research/fox_contact/selector/dolphin_adapter_v4_prior.py",
+      "sha256": "f5a4a260b6fc2cc8b1e8ddabe11d687a8de516d4e96ae84a4e784796351a7b61"
+    },
+    {
+      "bytes": 1923,
+      "path": "research/fox_contact/selector/policy.py",
+      "sha256": "51d50fbf2e004d6b370736daf0de945adcbb4c4d24b401e1ba9949d85ecb58ef"
+    },
+    {
+      "bytes": 1710,
+      "path": "research/fox_contact/selector/policy_optimized.py",
+      "sha256": "cbaebc49f3de98d4afe8ceb3b2de59936088d72c9fa314ec68b952cf7ca96181"
+    },
+    {
+      "bytes": 8407,
+      "path": "research/fox_contact/selector/features.py",
+      "sha256": "09b18e09e63d2dd3955bb9e36aac975fd457b06410e09ddfe88d3ae839fbc6cf"
+    },
+    {
+      "bytes": 220351,
+      "path": "research/fox_contact/selector/selector.joblib",
+      "sha256": "8e2a4612394607354416a87d61af161847fd4b64ca69d520e696be4f3f2236b0"
+    },
+    {
+      "bytes": 4135605,
+      "path": "research/own_fox/train/weights/step25300.pt",
+      "sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88"
+    }
+  ],
+  "created_at": "2026-11-29T15:51:04.689863+00:00",
+  "label": "selector_v4_paired_dev",
+  "path_policy": "repo-relative; source execution manifest may retain absolute paths only outside Git",
+  "schema": "fox_contact_freeze.v1"
+}

@@ -13,7 +13,7 @@
       "damage_dealt": 352.8999900817871,
       "damage_received": 12.0,
       "recorded_controls": 224,
-      "control_changes": 705
+      "control_changes": 713
     },
     {
       "game": "bf_p2",
@@ -25,7 +25,7 @@
       "damage_dealt": 510.82000732421875,
       "damage_received": 45.019996643066406,
       "recorded_controls": 237,
-      "control_changes": 1062
+      "control_changes": 1071
     },
     {
       "game": "fd_p1",
@@ -33,11 +33,11 @@
       "arm": null,
       "sha256": "8d017e1d4b1e43ae34f053b6d8a15561fdfec8678f60726e235e1a2792fb8841",
       "opening": "own_first",
-      "opening_frame": 29,
-      "damage_dealt": 423.2900085449219,
+      "opening_frame": -11,
+      "damage_dealt": 426.2900085449219,
       "damage_received": 11.0,
-      "recorded_controls": 200,
-      "control_changes": 725
+      "recorded_controls": 203,
+      "control_changes": 740
     },
     {
       "game": "fd_p2",
@@ -45,11 +45,11 @@
       "arm": null,
       "sha256": "357b226bde5c877210fee02eeddfa48780ed0a7f2380072f952746303896c01c",
       "opening": "own_first",
-      "opening_frame": 86,
-      "damage_dealt": 271.34000396728516,
+      "opening_frame": -11,
+      "damage_dealt": 274.34000396728516,
       "damage_received": 41.40999984741211,
-      "recorded_controls": 169,
-      "control_changes": 564
+      "recorded_controls": 170,
+      "control_changes": 574
     }
   ]
 }

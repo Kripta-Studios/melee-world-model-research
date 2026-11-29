@@ -21,10 +21,10 @@ def measure(path, candidate_port):
     own = list(meta["ports"]).index(candidate_port - 1)
     rival = 1 - own
     frame_ids = data["frame_id"]
-    valid = frame_ids >= 0
-    frame_ids = frame_ids[valid]
-    stocks = data["stocks"][valid]
-    percents = data["percent"][valid].astype(float)
+    # Headless Dolphin can accept input and deal damage before Slippi frame
+    # zero. Use every recorded frame, including the negative opening frames.
+    stocks = data["stocks"]
+    percents = data["percent"].astype(float)
     stock_losses = np.diff(stocks.astype(int), axis=0) < 0
     increments = np.maximum(np.diff(percents, axis=0), 0)
     increments[stock_losses] = 0
@@ -43,7 +43,7 @@ def measure(path, candidate_port):
             opening = "trade"
         else:
             opening = "own_first" if damage[i, rival] else "received_first"
-    controls = np.column_stack([data[k][valid, own] for k in (
+    controls = np.column_stack([data[k][:, own] for k in (
         "buttons_phys", "joy_x", "joy_y", "cstick_x", "cstick_y", "trig_l_phys", "trig_r_phys")])
     return {
         "opening": opening, "opening_frame": first_frame,

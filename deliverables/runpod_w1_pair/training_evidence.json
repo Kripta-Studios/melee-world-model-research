@@ -35,8 +35,8 @@
   },
   "release_zip": {
     "path": "D:\\melee-data\\neutral2-release-assets\\w1-action-ablation-20261129.zip",
-    "bytes": 16221711,
-    "sha256": "0895bbd951e00683577fb3969e20fccb0aa404c91631644555cc366676e9c76a",
+    "bytes": 15914032,
+    "sha256": "f512099ea7bb351fd05cf4acbcbf511a092c696c41697679332bb14bdcfe9c01",
     "verified": true
   }
 }

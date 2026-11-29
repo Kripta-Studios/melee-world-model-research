@@ -46,8 +46,8 @@ Final checkpoint SHA-256 values:
 - Zero actions: `30425864016be93702a4dab4452ccab28e359383c67454a8cfd31a00885c76e8`
 
 The release-ready ZIP is
-`D:\melee-data\neutral2-release-assets\w1-action-ablation-20261129.zip`, 16,221,711 bytes,
-SHA-256 `0895bbd951e00683577fb3969e20fccb0aa404c91631644555cc366676e9c76a`.
+`D:\melee-data\neutral2-release-assets\w1-action-ablation-20261129.zip`, 15,914,032 bytes,
+SHA-256 `f512099ea7bb351fd05cf4acbcbf511a092c696c41697679332bb14bdcfe9c01`.
 It contains two full safetensors state dicts, sanitized configs, hashes, fixed-panel results and the
 portable source archive. ZIP extraction, every inner hash and both 149-tensor safetensors files were
 verified. The root operator, not this worker, owns any release upload.

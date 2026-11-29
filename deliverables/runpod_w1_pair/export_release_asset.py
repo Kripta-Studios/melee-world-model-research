@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 import shutil
+import tarfile
 import tempfile
 import zipfile
 from pathlib import Path
@@ -30,13 +31,35 @@ def clean_config(config: dict) -> dict:
     return c
 
 
+SOURCE_FILES = (
+    "pilot/portable.py", "pilot/e0/a6io.py", "pilot/e0/predictability.py", "pilot/e0/splits.py",
+    "pilot/e0/models/common.py", "pilot/e0/models/floors.py", "pilot/e0/models/metrics.py",
+    "pilot/e1/data.py", "pilot/e1/e1common.py", "pilot/e1/evaluate.py", "pilot/e1/models.py",
+    "pilot/e1/train.py", "pilot/e1/probes.py", "pilot/e1/lewm_module.py", "pilot/e1/predictability_e1.py",
+    "pilot/e1/configs/w1l_reduced.json",
+)
+
+
+def build_source_archive(repo: Path, output: Path) -> None:
+    with tempfile.TemporaryDirectory() as td:
+        stage = Path(td) / "source"
+        for rel in SOURCE_FILES:
+            src, dst = repo / rel, stage / rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            text = src.read_text(encoding="utf-8")
+            text = text.replace("D:/melee-data/cache/e1_v1_trval", "/path/to/e1_w1_pair_subset")
+            dst.write_text(text, encoding="utf-8", newline="\n")
+        with tarfile.open(output, "w:gz", compresslevel=6) as tf:
+            tf.add(stage, arcname="source")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--actions", type=Path, required=True)
     ap.add_argument("--zero-actions", type=Path, required=True)
     ap.add_argument("--panel", type=Path, required=True)
     ap.add_argument("--panel-script", type=Path, required=True)
-    ap.add_argument("--code-archive", type=Path, required=True)
+    ap.add_argument("--repo", type=Path, default=Path(__file__).resolve().parents[2])
     ap.add_argument("--output", type=Path, required=True)
     args = ap.parse_args()
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -66,7 +89,7 @@ def main() -> None:
             if k not in ignored and configs["actions"].get(k) != configs["zero_actions"].get(k)}
         shutil.copy2(args.panel, root / "fixed_panel.json")
         shutil.copy2(args.panel_script, root / "w1_pair_panel.py")
-        shutil.copy2(args.code_archive, root / "code.tar.gz")
+        build_source_archive(args.repo.resolve(), root / "code.tar.gz")
         readme = """# W1-L seed-1 paired action ablation
 
 Both safetensors files contain the complete W1-L state dict (parameters and buffers).

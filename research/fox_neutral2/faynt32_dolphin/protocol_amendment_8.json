@@ -1,0 +1,31 @@
+{
+  "schema": "fox_neutral2_faynt32_protocol_amendment.v1",
+  "written_before_serial_resume": "2026-11-29T04:12:14.0308659+01:00",
+  "authority": "resume only after host contention ended and an outcome-independent pre-gameplay control recovered",
+  "benchmark": {
+    "path": "research/fox_neutral2/faynt32_dolphin/benchmark_faynt_cpu.py",
+    "sha256": "f5ef043b207c69bf6efaf5ff181e01107d2b3a737bb60e1f211dffda9822fcd8",
+    "scope": "frozen Faynt 10M Arena CPU step plus neutral2 greedy proposal, threads=1, cores8-11, nice15, warmup2, steps10"
+  },
+  "degraded_control": {
+    "sha256": "b498de377d5b6d1a7cf80c7aa8344e54385e1c63ea08039cf5be8a7ec8040bd6",
+    "median_ms": 62.98379050008407,
+    "p95_ms": 64.19415099981052,
+    "host_condition": "E1 CUDA training active"
+  },
+  "healthy_control": {
+    "sha256": "35fa82d394730019747311d423e52d21cbffeb13408dd7d77615087fd26d6fde",
+    "median_ms": 5.5017465000002375,
+    "p95_ms": 5.8706570000008895,
+    "speedup_vs_degraded_median": 11.447963,
+    "host_condition": "E1 and zero-action control complete; no successor; host CPU load 7%; GPU 0%, 10016 MiB free"
+  },
+  "resume": {
+    "max_parallel": 1,
+    "eligible_complete_before_resume": 10,
+    "terminal_failures_before_resume": 3,
+    "remaining_unlaunched": 19,
+    "competitive_outcomes_used_for_decision": false
+  },
+  "unchanged": "policy, assigned schedule, game order, ports, outcome rules, no-reroll rule and strict N32 gate"
+}

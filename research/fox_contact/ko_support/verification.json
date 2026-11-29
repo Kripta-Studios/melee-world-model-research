@@ -1,0 +1,9 @@
+{
+  "code_sha256": {
+    "analyze.py": "3fc6236ad6bc35f01a6635e260c6cb69fb57030e0e8614a28ca25393f3c68abe",
+    "run.py": "9140ebdea1516907f164e23287466fea25061ac2d587be8bb9bfc671551bf23e"
+  },
+  "result_sha256": "c2c80f4647581057069b4696a152bcd1a1cda86b04766ea7c00473ae3323454b",
+  "schema": "fox_contact_ko_support_verify.v1",
+  "status": "PASS"
+}

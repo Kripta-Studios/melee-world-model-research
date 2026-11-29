@@ -1,0 +1,112 @@
+{
+  "by_variant": {
+    "10M-Arena": {
+      "fraction_ko_possible_240": 0.0,
+      "ko_possible_180": 0,
+      "ko_possible_240": 0,
+      "roots": 3
+    },
+    "10M-Base": {
+      "fraction_ko_possible_240": 0.3333333333333333,
+      "ko_possible_180": 0,
+      "ko_possible_240": 1,
+      "roots": 3
+    }
+  },
+  "cells": {
+    "10M-Arena:backbone": {
+      "counter_damage_240": 94.109375,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Arena:bair": {
+      "counter_damage_240": 61.546875,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Arena:edge_bair": {
+      "counter_damage_240": 49.84375,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Arena:shine": {
+      "counter_damage_240": 105.34375,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Arena:uair": {
+      "counter_damage_240": 84.40625,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Arena:usmash": {
+      "counter_damage_240": 22.9375,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Base:backbone": {
+      "counter_damage_240": 41.78125,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Base:bair": {
+      "counter_damage_240": 10.25,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Base:edge_bair": {
+      "counter_damage_240": 26.46875,
+      "damage_dealt_240": 0.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Base:shine": {
+      "counter_damage_240": 21.640625,
+      "damage_dealt_240": 22.984375,
+      "ko_by_180": 0,
+      "ko_by_240": 1,
+      "roots": 3
+    },
+    "10M-Base:uair": {
+      "counter_damage_240": 35.640625,
+      "damage_dealt_240": 36.0,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    },
+    "10M-Base:usmash": {
+      "counter_damage_240": 32.640625,
+      "damage_dealt_240": 52.375,
+      "ko_by_180": 0,
+      "ko_by_240": 0,
+      "roots": 3
+    }
+  },
+  "finding": "One Base root supports a hit-confirmed shine KO by 240f; no Arena root and no root by 180f supports a KO.",
+  "schema": "fox_contact_ko_support_report.v1",
+  "support": {
+    "fraction_ko_possible_240": 0.16666666666666666,
+    "hit_confirmed_ko_roots_240": 1,
+    "ko_possible_180": 0,
+    "ko_possible_240": 1,
+    "natural_roots": 6,
+    "requested_roots": 6
+  }
+}

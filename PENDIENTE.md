@@ -1,5 +1,7 @@
 # PENDIENTE — cómo continuar en otra máquina (PC con GPU)
 
+La comparación de modelos que predicen uno u ocho mandos y la prueba contrafactual de E1 ya terminaron. Para retomar el modelo propio, el problema medido es conseguir el primer golpe y evitar repetir un único mando durante la partida. [Campaña de aperturas, planificación y E1](research/fox_chunks/CAMPANA.md)
+
 Para un agente que acaba de hacer `git pull`. Lee antes [`HECHO.md`](HECHO.md).
 El plan completo y sus puertas están en `deliverables/EXPERIMENT_PLAN.md` (§8) y `decision/DECISION.md` (§3).
 

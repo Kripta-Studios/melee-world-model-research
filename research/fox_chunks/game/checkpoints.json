@@ -1,0 +1,19 @@
+{
+  "schema": "fox_chunks_dolphin_checkpoint_lock.v1",
+  "recorded_before_dolphin_smoke": "2026-11-29",
+  "checkpoints": {
+    "next_control": {
+      "path": "../checkpoints/next_control.pt",
+      "sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952"
+    },
+    "chunk_4_8": {
+      "path": "../checkpoints/chunk_4_8.pt",
+      "sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5"
+    }
+  },
+  "code_sha256": {
+    "adapter/adapter.py": "53aff40ead7c8e2e7fe95d46d16eb391b4ced44c880885d100421d5297124f2a",
+    "adapter/dolphin_adapter.py": "1f42a348627242b9f892162755b27e4e0685ca35b9c2963bcbf0f7c1db353dcd",
+    "train/model.py": "5df405b77e420a0206c8bccb406e5d4addb08c32ffe9ecc84134c9c726a8734f"
+  }
+}

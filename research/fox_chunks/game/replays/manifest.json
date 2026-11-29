@@ -1,0 +1,647 @@
+{
+  "archive": {
+    "bytes": 2449198,
+    "file": "fox_chunks_cpu9_smoke_main.zip",
+    "sha256": "8ab4077f8f030df27d3adcb317f33be109927a920a5de82890db7a72c9767fdf"
+  },
+  "code_sha256": {
+    "adapter.py": "53aff40ead7c8e2e7fe95d46d16eb391b4ced44c880885d100421d5297124f2a",
+    "dolphin_adapter.py": "1f42a348627242b9f892162755b27e4e0685ca35b9c2963bcbf0f7c1db353dcd",
+    "model.py": "5df405b77e420a0206c8bccb406e5d4addb08c32ffe9ecc84134c9c726a8734f",
+    "run_game.py": "57286cb5e8c396c9678f17f529b50ac419871fef2b9b0e6af9b463ed69e815c8"
+  },
+  "games": [
+    {
+      "arm": "chunk_4_8",
+      "candidate_port": 1,
+      "cell": "bf_p1",
+      "checkpoint_sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 78.22999572753906,
+        "2": 0.0
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 5304,
+      "game_random_seed_replay": 2545258288,
+      "id": "main/bf_p1/chunk_4_8",
+      "last_frame": 5180,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43200,
+      "replay": {
+        "bytes": 1796168,
+        "member": "fox_chunks/main/bf_p1/chunk_4_8.slp",
+        "sha256": "a0b3f9d4fd0edf748a6dae1f0a50b186b4148983a2de127019bb30c1ba63a047"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "9be50eda90ea6fbcfc30bf8c362fcea0055a124ede25389447a43bd32eb2350e",
+        "result.json": "6b17cd66afef9eb025165871f6935e4d0f96742f97dcbd09c049dcc8a6347709"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "telemetry": {
+        "completed_length_histogram": {
+          "1": 151,
+          "2": 114,
+          "3": 102,
+          "4": 855,
+          "5": 22,
+          "6": 19,
+          "7": 13,
+          "8": 95
+        },
+        "controller_frames": 5181,
+        "event_counts": {
+          "me:action_state_discontinuity": 209,
+          "me:airborne_transition": 135,
+          "me:hitstun_onset": 73,
+          "me:ledge_capture": 2,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 322,
+          "opp:airborne_transition": 60
+        },
+        "interruptions": 444,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 1372
+      },
+      "winner_port": 2
+    },
+    {
+      "arm": "next_control",
+      "candidate_port": 1,
+      "cell": "bf_p1",
+      "checkpoint_sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 42.8599967956543,
+        "2": 0.0
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 3630,
+      "game_random_seed_replay": 1398125296,
+      "id": "main/bf_p1/next_control",
+      "last_frame": 3506,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43200,
+      "replay": {
+        "bytes": 1270154,
+        "member": "fox_chunks/main/bf_p1/next_control.slp",
+        "sha256": "799a792a429771e100eb4b5ff5b9f47dd8fbdd11fd862d756786d6751c2cba96"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "b5c3a9abe41e52f506b4bf8cc89ee60e3871241299235d2a15655282da384efe",
+        "result.json": "578ea9f080262c915504f1ef3db7b934fa074438ce5e502121715a072d0e2ec7"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "telemetry": {
+        "completed_length_histogram": {},
+        "controller_frames": 3507,
+        "event_counts": {
+          "me:action_state_discontinuity": 199,
+          "me:airborne_transition": 117,
+          "me:hitstun_onset": 55,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 256,
+          "opp:airborne_transition": 22
+        },
+        "interruptions": 0,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 3507
+      },
+      "winner_port": 2
+    },
+    {
+      "arm": "chunk_4_8",
+      "candidate_port": 2,
+      "cell": "bf_p2",
+      "checkpoint_sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 0.0,
+        "2": 109.0899887084961
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 3712,
+      "game_random_seed_replay": 1999713200,
+      "id": "main/bf_p2/chunk_4_8",
+      "last_frame": 3588,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43201,
+      "replay": {
+        "bytes": 1284466,
+        "member": "fox_chunks/main/bf_p2/chunk_4_8.slp",
+        "sha256": "651703c75bb4766bd7bfe10b7beeba062ee97c4beac01c3ad153226508316d9d"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "0318be56a577094c761a2ef70ef8ceb7efe79af250dd0d0a4575bdaba59cb1ed",
+        "result.json": "c70ab82cf62b8fe9e8b8a34e1d9183a860a0fc7740eea26f0fe66a7e38ec5d9c"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "telemetry": {
+        "completed_length_histogram": {
+          "1": 69,
+          "2": 138,
+          "3": 67,
+          "4": 472,
+          "5": 17,
+          "6": 15,
+          "7": 29,
+          "8": 97
+        },
+        "controller_frames": 3589,
+        "event_counts": {
+          "me:action_state_discontinuity": 220,
+          "me:airborne_transition": 135,
+          "me:hitstun_onset": 61,
+          "me:ledge_capture": 1,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 186,
+          "opp:airborne_transition": 20
+        },
+        "interruptions": 394,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 905
+      },
+      "winner_port": 1
+    },
+    {
+      "arm": "next_control",
+      "candidate_port": 2,
+      "cell": "bf_p2",
+      "checkpoint_sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 0.0,
+        "2": 54.48999786376953
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 4387,
+      "game_random_seed_replay": 1380568816,
+      "id": "main/bf_p2/next_control",
+      "last_frame": 4263,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43201,
+      "replay": {
+        "bytes": 1502356,
+        "member": "fox_chunks/main/bf_p2/next_control.slp",
+        "sha256": "0b7586b54df2ddffb80232b6f675776bacb83a8fc11eeb1b90a2e723ff68fd82"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "1b2b61d1c9c9f81bf774ef53719656661f9f1d7159c2849691428c4aff355554",
+        "result.json": "d0654a4cb3fa5124aa9dd05bea0ed98188732255d5e21919563bfdf1676cc34d"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "telemetry": {
+        "completed_length_histogram": {},
+        "controller_frames": 4264,
+        "event_counts": {
+          "me:action_state_discontinuity": 307,
+          "me:airborne_transition": 213,
+          "me:hitstun_onset": 97,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 268,
+          "opp:airborne_transition": 30
+        },
+        "interruptions": 0,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 4264
+      },
+      "winner_port": 1
+    },
+    {
+      "arm": "chunk_4_8",
+      "candidate_port": 1,
+      "cell": "fd_p1",
+      "checkpoint_sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 78.1500015258789,
+        "2": 0.0
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 4603,
+      "game_random_seed_replay": 754455952,
+      "id": "main/fd_p1/chunk_4_8",
+      "last_frame": 4479,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43202,
+      "replay": {
+        "bytes": 1582402,
+        "member": "fox_chunks/main/fd_p1/chunk_4_8.slp",
+        "sha256": "5ff93bad3fa58b09e0737d7ce223dbd526651e144ca1f962107ebfb2465fff72"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "b13df44faf8d2d706f294a27764c6282533838f4cb4ddf96d753b3ba5c216e99",
+        "result.json": "a6edb63d694e5124cd02125e89e7ce1669f15afb74c2a4f0b10a2446e2606dee"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "telemetry": {
+        "completed_length_histogram": {
+          "1": 104,
+          "2": 98,
+          "3": 61,
+          "4": 598,
+          "5": 31,
+          "6": 36,
+          "7": 15,
+          "8": 141
+        },
+        "controller_frames": 4480,
+        "event_counts": {
+          "me:action_state_discontinuity": 216,
+          "me:airborne_transition": 119,
+          "me:hitstun_onset": 58,
+          "me:ledge_capture": 3,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 239
+        },
+        "interruptions": 388,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 1085
+      },
+      "winner_port": 2
+    },
+    {
+      "arm": "next_control",
+      "candidate_port": 1,
+      "cell": "fd_p1",
+      "checkpoint_sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 145.80999755859375,
+        "2": 0.0
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 5371,
+      "game_random_seed_replay": 911982576,
+      "id": "main/fd_p1/next_control",
+      "last_frame": 5247,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43202,
+      "replay": {
+        "bytes": 1838215,
+        "member": "fox_chunks/main/fd_p1/next_control.slp",
+        "sha256": "116f4c08410ec464e3cb274cc276f298e1bce71a49b1540b172bb26fb23a3f15"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "14d66dc0579d38eced939631e587d6ddee16b424862b8027fb6a2ba77a3d30b5",
+        "result.json": "0a335d3dae4e9ec933cb52e88bb3f21d0db164f0bbab557b2c2572ddf528074f"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "telemetry": {
+        "completed_length_histogram": {},
+        "controller_frames": 5248,
+        "event_counts": {
+          "me:action_state_discontinuity": 172,
+          "me:airborne_transition": 101,
+          "me:hitstun_onset": 44,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 266,
+          "opp:airborne_transition": 4
+        },
+        "interruptions": 0,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 5248
+      },
+      "winner_port": 2
+    },
+    {
+      "arm": "chunk_4_8",
+      "candidate_port": 2,
+      "cell": "fd_p2",
+      "checkpoint_sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 5.0,
+        "2": 82.53999328613281
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 4911,
+      "game_random_seed_replay": 44671568,
+      "id": "main/fd_p2/chunk_4_8",
+      "last_frame": 4787,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43203,
+      "replay": {
+        "bytes": 1700315,
+        "member": "fox_chunks/main/fd_p2/chunk_4_8.slp",
+        "sha256": "54e77ee2103ea2f042eb37f26947a3ac6ac63c2ec1827e3b906c9cd48c5d5c77"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "9323f94b47e5c5db24781c63313414f1e9a56caa22dd04ea805e38972c757439",
+        "result.json": "62dabc86a2b2544108e3f19db9aa25cac10ff8075c2f563ca20057b86d8a54a9"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "telemetry": {
+        "completed_length_histogram": {
+          "1": 99,
+          "2": 109,
+          "3": 63,
+          "4": 579,
+          "5": 31,
+          "6": 25,
+          "7": 20,
+          "8": 190
+        },
+        "controller_frames": 4788,
+        "event_counts": {
+          "me:action_state_discontinuity": 152,
+          "me:airborne_transition": 93,
+          "me:hitstun_onset": 38,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 272,
+          "opp:airborne_transition": 6,
+          "opp:hitstun_onset": 1
+        },
+        "interruptions": 390,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 1117
+      },
+      "winner_port": 1
+    },
+    {
+      "arm": "next_control",
+      "candidate_port": 2,
+      "cell": "fd_p2",
+      "checkpoint_sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 0.0,
+        "2": 0.0
+      },
+      "final_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "frame_rows": 1960,
+      "game_random_seed_replay": 3199606416,
+      "id": "main/fd_p2/next_control",
+      "last_frame": 1836,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "main",
+      "policy_seed": 43203,
+      "replay": {
+        "bytes": 718624,
+        "member": "fox_chunks/main/fd_p2/next_control.slp",
+        "sha256": "66c324f6240cb8754fff92b6171d5f462b0891ba758f993f40269cd9221a9d6b"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "cfd4a30f21d0c12d2b55d46f5c23519f245e0b8bd65cf6d57fff28ae006ce675",
+        "result.json": "ee2b58286cc50f51ab888251f0d0bc6e228af30404447111209a93288cf2d407"
+      },
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "telemetry": {
+        "completed_length_histogram": {},
+        "controller_frames": 1837,
+        "event_counts": {
+          "me:action_state_discontinuity": 54,
+          "me:airborne_transition": 31,
+          "me:hitstun_onset": 10,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 110,
+          "opp:airborne_transition": 2
+        },
+        "interruptions": 0,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 1837
+      },
+      "winner_port": 1
+    },
+    {
+      "arm": "chunk_4_8",
+      "candidate_port": 1,
+      "cell": "smoke_bf_p1",
+      "checkpoint_sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 22.729999542236328,
+        "2": 0.0
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 3841,
+      "game_random_seed_replay": 665153136,
+      "id": "smoke/smoke_bf_p1/chunk_4_8",
+      "last_frame": 3717,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "smoke",
+      "policy_seed": 43199,
+      "replay": {
+        "bytes": 1334125,
+        "member": "fox_chunks/smoke/smoke_bf_p1/chunk_4_8.slp",
+        "sha256": "0187bfa65d7fa82b20ee8ac486e2c94f0832642fd7643277b055bb907ee1a0c2"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "71a3f90a78cebc48828d5c0f877a204741d29c65d61d3ca522d218a2420cf246",
+        "result.json": "052033f8efa9aa32e0b8c1e2dcfdbd0f423389abde26d7c2d4d18a64e476fdf8"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "telemetry": {
+        "completed_length_histogram": {
+          "1": 94,
+          "2": 128,
+          "3": 67,
+          "4": 508,
+          "5": 24,
+          "6": 17,
+          "7": 16,
+          "8": 100
+        },
+        "controller_frames": 3718,
+        "event_counts": {
+          "me:action_state_discontinuity": 209,
+          "me:airborne_transition": 139,
+          "me:hitstun_onset": 64,
+          "me:ledge_capture": 1,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 223,
+          "opp:airborne_transition": 30
+        },
+        "interruptions": 392,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 955
+      },
+      "winner_port": 2
+    },
+    {
+      "arm": "next_control",
+      "candidate_port": 1,
+      "cell": "smoke_bf_p1",
+      "checkpoint_sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+      "end_method": "GAME",
+      "final_percents": {
+        "1": 86.07999420166016,
+        "2": 0.0
+      },
+      "final_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "frame_rows": 3316,
+      "game_random_seed_replay": 4238832080,
+      "id": "smoke/smoke_bf_p1/next_control",
+      "last_frame": 3192,
+      "lras_initiator": null,
+      "opponent": "cpu9",
+      "phase": "smoke",
+      "policy_seed": 43199,
+      "replay": {
+        "bytes": 1149340,
+        "member": "fox_chunks/smoke/smoke_bf_p1/next_control.slp",
+        "sha256": "f1535f7a80a9aac5339272559aabf2ac08002b0d5ccc3435d31dd55eeebf1773"
+      },
+      "rules": {
+        "starting_stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "score": 0.0,
+      "source_sha256": {
+        "candidate_metrics.json": "418076a8b612c16b585968f45d7a378118adad0764118184978d395230c7ff58",
+        "result.json": "0b5809dfc5aa9ac2c4a6aab5ca1f2df598e5b04b94bbc8444eb6d3d37da2f6fd"
+      },
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "telemetry": {
+        "completed_length_histogram": {},
+        "controller_frames": 3193,
+        "event_counts": {
+          "me:action_state_discontinuity": 197,
+          "me:airborne_transition": 125,
+          "me:hitstun_onset": 61,
+          "me:stock_change": 4,
+          "opp:action_state_discontinuity": 213,
+          "opp:airborne_transition": 27
+        },
+        "interruptions": 0,
+        "none_frames": 123,
+        "nonfinite_values": 0,
+        "out_of_range_values": 0,
+        "replans": 3193
+      },
+      "winner_port": 2
+    }
+  ],
+  "privacy": "PASS: empty replay identity fields; archive contains Slippi files only",
+  "schema": "fox_chunks_dolphin_public_manifest.v1",
+  "scope": "transport smoke plus blocked-by-design CPU9 A/B; descriptive, not a rating or common-RNG counterfactual"
+}

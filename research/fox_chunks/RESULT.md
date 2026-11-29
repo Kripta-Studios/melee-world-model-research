@@ -23,16 +23,16 @@ technical root-check attempts and their already-observed outcomes are retained
 in `simulator/FIRST_ATTEMPT.md`; the accepted rerun enforces byte-identical
 causal player roots before each matched pair.
 
-The result does not support promotion. It estimates the package of future
-chunk targets plus causal commitment against next-control targets plus
-per-frame replanning; it does not isolate those two design choices. Dolphin is
-the remaining game inference and must not select or rewrite these checkpoints.
+The simulator findings motivated a factorial diagnostic crossing the two
+checkpoints with both decoding methods. Against an active opponent, the
+candidate emitted one unique control in 31 of 32 runs. Replanning less often
+saved compute. Damage and first contact matched within each of the eight
+blocks. [Factorial results](ablation/README.md)
 
-Artifacts: `checkpoints/next_control.pt` (SHA-256 `69e40396…a2952`) and
-`checkpoints/chunk_4_8.pt` (`9685ed2b…6fb5`). The deployable
-`DolphinPolicyAdapter` is a prepared live wrapper that consumes raw libmelee
-`GameState` causally through the upstream raw-Slippi translator; at this point
-its import and causal core are tested, but an end-to-end Dolphin action smoke is
-still pending. `verification.json` records the independent E1 CPU
-parity/hash/metric verification.
+Both checkpoints passed the end-to-end Dolphin smoke. Each then lost all four
+main CPU 9 games by four stocks, with zero stock-margin difference in every
+paired cell. This stopped the evaluation before Faynt Base or Arena.
+[Game results and public replay verifier](game/README.md)
 
+The checkpoints are `checkpoints/next_control.pt` and `checkpoints/chunk_4_8.pt`.
+`verification.json` records hashes and parity checks for the training run.

@@ -1,0 +1,8 @@
+{"arm": "control", "candidate_port": 1, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43200, "stage": "BATTLEFIELD", "won": false}
+{"arm": "candidate", "candidate_port": 1, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43200, "stage": "BATTLEFIELD", "won": false}
+{"arm": "control", "candidate_port": 2, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43201, "stage": "BATTLEFIELD", "won": false}
+{"arm": "candidate", "candidate_port": 2, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43201, "stage": "BATTLEFIELD", "won": false}
+{"arm": "control", "candidate_port": 1, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43202, "stage": "FINAL_DESTINATION", "won": false}
+{"arm": "candidate", "candidate_port": 1, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43202, "stage": "FINAL_DESTINATION", "won": false}
+{"arm": "control", "candidate_port": 2, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43203, "stage": "FINAL_DESTINATION", "won": false}
+{"arm": "candidate", "candidate_port": 2, "candidate_stocks": 0, "opponent": "cpu9", "opponent_stocks": 4, "phase": "main", "policy_seed": 43203, "stage": "FINAL_DESTINATION", "won": false}

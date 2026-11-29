@@ -1,0 +1,7 @@
+{
+  "schema": "fox_chunks_dolphin_protocol_amendment.v1",
+  "date": "2026-11-29",
+  "timing": "before any chunk checkpoint was launched in Dolphin",
+  "clarification": "The word paired in prereg.json means blocked by the same policy seed, stage and candidate port. This runner cannot fix Dolphin's internal game RNG, so paired stock-margin deltas are descriptive blocked contrasts, not common-random-number counterfactuals.",
+  "outcome_dependence": false
+}

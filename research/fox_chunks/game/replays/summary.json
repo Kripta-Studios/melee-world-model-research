@@ -1,0 +1,25 @@
+{
+  "candidate_stock_margin_mean": -4.0,
+  "candidate_wins": 0,
+  "candidate_wins_by_stage_port": {
+    "BATTLEFIELD/P1": 0,
+    "BATTLEFIELD/P2": 0,
+    "FINAL_DESTINATION/P1": 0,
+    "FINAL_DESTINATION/P2": 0
+  },
+  "control_stock_margin_mean": -4.0,
+  "control_wins": 0,
+  "games_per_arm": 4,
+  "gate": "replica_signal",
+  "gate_pass": false,
+  "opponent": "cpu9",
+  "paired_stock_margin_delta_mean": 0.0,
+  "paired_stock_margin_deltas": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "phase": "main",
+  "schema": "fox_chunks_dolphin_summary.v1"
+}

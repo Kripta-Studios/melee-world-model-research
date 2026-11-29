@@ -75,3 +75,7 @@ mean prediction sensitivity was 0.0184 and 0.0367. This is real E1 reuse and a
 negative representation result. It remains retrospective/non-contrafactual
 because each replay root has one factual future, so it cannot establish causal
 sequence selection or reopen the Dolphin gate.
+
+## Same-root test of released W1-L
+
+On 173 eligible held-out simulator roots, W1-L selected an own-first sequence 64 times. The root-plus-action control succeeded 74 times and the BC prior 60 times. Four evaluation seeds covered a scripted exploration policy. [Dataset](v2/) and [selection, controls and verifier](latent/README.md).

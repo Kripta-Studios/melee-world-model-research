@@ -1,0 +1,43 @@
+{
+  "schema": "E1-sanitized-per-game-release-v1",
+  "status": "EXACT_MATCH_3_OF_3",
+  "contains_holdout": false,
+  "contains_replay_or_dataset_bytes": false,
+  "pseudonym_domain": "Kripta-Studios/E1/public-pair-id/v1\\0",
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261129
+  },
+  "tables": {
+    "windows_500_per_game.csv": {
+      "rows": 432,
+      "paired_games": 24,
+      "sha256": "fb6746437f5b37f656afc91d05be602e67e3158d7a2345b36a711341603b1253"
+    },
+    "mac_500_per_game.csv": {
+      "rows": 432,
+      "paired_games": 24,
+      "sha256": "5d5096f38e90b2d5cf96dbd92e8177b73e8cc68af64ea37ada4f2d7a64738048"
+    },
+    "mac_multiseed_per_game.csv": {
+      "rows": 864,
+      "paired_games": 24,
+      "sha256": "dd451b3b8addc9ac2876408f2111de0afcb1cf066c5d98de155b8a646e895a30"
+    }
+  },
+  "reproduction": {
+    "script_sha256": "7364b87150a7f03068f71ff2e0e8f984502ac3fa9415e8317622ea17a2fd5bc3",
+    "summary_sha256": "f9201ad931114497049651ae30b4c6c7f559a6d375df09adee66def8f49ab041",
+    "reference_result_sha256": {
+      "windows_500": "b6d2b974a1282c4050b317c38810d0fa5c2e91b7d8d940f1c44caaec49b93c88",
+      "mac_500": "c21306df1a30a3cb7e0a07bf5b2a3b6e90df94cdbc0492d50ab0c9b60738d615",
+      "mac_multiseed": "ffce8f83aa9260e8c2dc296bf25c65737e4f8c4303b0a168c1f7c51f2a0c913e"
+    },
+    "comparison": "exact Python equality for all published means, deltas and seeded bootstrap intervals"
+  },
+  "sanitization": {
+    "private_path_or_username_pattern_hits": 0,
+    "raw_internal_game_ids_in_tables": false,
+    "shared_deterministic_pair_ids": true
+  }
+}

@@ -83,24 +83,53 @@ class EntrySelector:
 
 
 class QEntrySelector(EntrySelector):
-    def __init__(self, arms, sides, weights, q_mask, safe_exit_mask=None):
+    def __init__(self, arms, sides, weights, q_mask, safe_exit_mask=None, conversion_arms=None,
+                 conversion_weights=None):
         super().__init__(arms, sides)
         self.weights = {k: np.asarray(v, float) for k, v in weights.items()}
         self.q_mask = np.asarray(q_mask, bool)
         self.safe_exit_mask = np.zeros(len(arms), bool) if safe_exit_mask is None else np.asarray(safe_exit_mask, bool)
         self.exit_remaining = np.zeros(len(arms), np.int64)
+        self.conversion_arms = list(conversion_arms or ["backbone"] * len(arms))
+        self.conversion_current = list(self.conversion_arms)
+        self.conversion_weights = ({k: np.asarray(v,float) for k,v in conversion_weights.items()}
+                                   if conversion_weights else None)
+        self.conversion_remaining = np.zeros(len(arms), np.int64)
+        self.conversion_window = np.zeros(len(arms), np.int64)
+        self.conversion_cooldown = np.zeros(len(arms), np.int64)
+        self.conversion_triggers = np.zeros(len(arms), np.int64)
+        self.conversion_context_sum = np.zeros((len(arms), 4), np.float64)
 
     def trigger_safe_exit(self, lane):
         if self.safe_exit_mask[lane]: self.exit_remaining[lane] = 18
 
     def apply(self, frames, raw, active):
         # Hold each choice for a complete physical macro cycle, then reconsider.
+        self.conversion_window = np.maximum(self.conversion_window - active, 0)
+        self.conversion_cooldown = np.maximum(self.conversion_cooldown - active, 0)
+        for i in np.flatnonzero(active):
+            side = self.sides[i]; me, opp = frames[i, side]["me"], frames[i, side]["opp"]
+            gap = abs(float(opp["pos"][0] - me["pos"][0])); pct = float(opp["percent"])
+            edge = abs(float(opp["pos"][0]))
+            vulnerable = gap <= 20 and (pct >= 55 or edge >= 37) and float(me["pos"][1]) > -4
+            if (self.conversion_arms[i] != "backbone" and vulnerable and
+                    self.conversion_cooldown[i] == 0 and self.conversion_remaining[i] == 0):
+                self.conversion_remaining[i] = 14; self.conversion_window[i] = 90
+                self.conversion_cooldown[i] = 120; self.conversion_triggers[i] += 1
+                self.conversion_context_sum[i] += (1., np.clip((pct-55)/80,-1,1),
+                                                   np.clip((edge-30)/30,-1,1),
+                                                   np.clip(float(opp["pos"][1]-me["pos"][1])/25,-1,1))
+                if self.conversion_arms[i] == "conversion_q":
+                    cx = self.conversion_context_sum[i] / self.conversion_triggers[i]
+                    self.conversion_current[i] = max(self.conversion_weights,
+                        key=lambda a: float(self.conversion_weights[a] @ cx))
+        converting = self.conversion_remaining > 0
         exiting = self.exit_remaining > 0
-        for i in np.flatnonzero(active & self.q_mask & ~exiting):
+        for i in np.flatnonzero(active & self.q_mask & ~exiting & ~converting):
             if self.phase[i] % 16 == 0:
                 x = feature(frames[i], self.sides[i])
                 self.arms[i] = max(self.weights, key=lambda a: float(self.weights[a] @ x))
-        out = super().apply(frames, raw, active & ~exiting)
+        out = super().apply(frames, raw, active & ~exiting & ~converting)
         for i in np.flatnonzero(active & exiting):
             side = self.sides[i]; me, opp = frames[i, side]["me"], frames[i, side]["opp"]
             x = float(me["pos"][0]); gap = abs(float(opp["pos"][0] - x)); r = self.exit_remaining[i]
@@ -111,12 +140,29 @@ class QEntrySelector(EntrySelector):
             else:
                 row["main_x"] = np.int8(-80 if x > 0 else 80); self.counts["safe_exit_centre"] += 1
             self.exit_remaining[i] -= 1
+        for i in np.flatnonzero(active & converting):
+            side = self.sides[i]; me, opp = frames[i, side]["me"], frames[i, side]["opp"]
+            dx = float(opp["pos"][0] - me["pos"][0]); toward = 80 if dx >= 0 else -80
+            p = 14 - int(self.conversion_remaining[i]); arm = self.conversion_current[i]
+            row = out[i]; row["main_x"] = np.int8(toward); row["main_y"] = 0
+            row["c_x"] = row["c_y"] = 0; row["buttons"] = 0; row["l"] = row["r"] = 0
+            if arm == "usmash": row["c_y"] = np.int8(80 if 2 <= p < 6 else 0)
+            elif arm == "shine":
+                row["main_y"] = np.int8(-80 if p < 4 else 0); row["buttons"] = np.uint16(BUTTON_B if p < 4 else (BUTTON_X if p in (5,6) else 0))
+            elif arm == "bair":
+                row["buttons"] = np.uint16(BUTTON_X if p < 2 else 0); row["c_x"] = np.int8(-toward if 4 <= p < 8 else 0)
+            elif arm == "uair":
+                row["buttons"] = np.uint16(BUTTON_X if p < 2 else 0); row["c_y"] = np.int8(80 if 4 <= p < 8 else 0)
+            elif arm == "edge_bair":
+                row["main_x"] = np.int8(toward if p < 5 else -toward); row["buttons"] = np.uint16(BUTTON_X if p in (3,4) else 0)
+                row["c_x"] = np.int8(-toward if 6 <= p < 10 else 0)
+            self.counts[f"convert_{arm}"] += 1; self.conversion_remaining[i] -= 1
         return out
 
 
 def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sides,
                     max_frame: int, policy_seed: int, selector_weights=None, q_mask=None,
-                    safe_exit_mask=None):
+                    safe_exit_mask=None, conversion_arms=None, conversion_weights=None):
     from meleebot.model import load
     from meleebot.rl import env as E
     from meleebot.rl.env import SelfPlay, to_inputs
@@ -152,11 +198,13 @@ def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sid
     previous = np.zeros(n, dtype=env.env.raw_action_view.dtype)
     frames, frame_id = env.frames.copy(), env.frame_id.copy()
     last_done = np.zeros(n, bool); finished = np.zeros(n, bool); has_input = np.zeros(n, bool)
-    selector = (QEntrySelector(arms, sides, selector_weights, q_mask, safe_exit_mask) if selector_weights is not None
+    selector = (QEntrySelector(arms, sides, selector_weights, q_mask, safe_exit_mask, conversion_arms,
+                               conversion_weights) if selector_weights is not None
                 else EntrySelector(arms, sides))
     dealt = np.zeros(n); taken = np.zeros(n); safe = np.zeros(n, np.int64)
     unsafe = np.zeros(n, np.int64); stocks = np.zeros(n, np.int64)
     reply_damage = np.zeros(n); safe_last = np.full(n, -1000, np.int64); elapsed = np.zeros(n, np.int64)
+    conversion_damage_taken = np.zeros(n); conversion_stocks = np.zeros(n, np.int64)
     terminal = [None] * n; started = time.monotonic()
     try:
         while not finished.all():
@@ -188,6 +236,9 @@ def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sid
                 if 0 < elapsed[i] - safe_last[i] <= 90: reply_damage[i] += dt
                 if dt > 0 and dd == 0: unsafe[i] += 1
                 stocks[i] += max(int(old["opp"]["stocks"]) - int(new["opp"]["stocks"]), 0)
+                if hasattr(selector, "conversion_window") and selector.conversion_window[i] > 0:
+                    conversion_damage_taken[i] += dt
+                    conversion_stocks[i] += max(int(old["opp"]["stocks"]) - int(new["opp"]["stocks"]), 0)
             previous["players"][:, :2] = inputs; has_input |= ~finished
             for i in np.flatnonzero(done & ~finished):
                 side = sides[i]; f = frames[i, side]
@@ -208,6 +259,11 @@ def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sid
             "unsafe_hits_taken": int(unsafe[i]), "damage_dealt": float(dealt[i]),
             "damage_taken": float(taken[i]), "stocks_taken": int(stocks[i]),
             "post_contact_reply_damage_90f": float(reply_damage[i]),
+            "conversion_triggers": int(selector.conversion_triggers[i]) if hasattr(selector,"conversion_triggers") else 0,
+            "conversion_context_mean": ((selector.conversion_context_sum[i] / selector.conversion_triggers[i]).tolist()
+                if hasattr(selector,"conversion_triggers") and selector.conversion_triggers[i] else [0.,0.,0.,0.]),
+            "conversion_stocks_90f": int(conversion_stocks[i]),
+            "conversion_counter_damage_90f": float(conversion_damage_taken[i]),
             "return": float(reward), "terminal": terminal[i]})
     return rows, dict(selector.counts), time.monotonic() - started
 

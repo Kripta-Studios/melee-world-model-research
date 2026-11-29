@@ -1,0 +1,15 @@
+{
+  "schema": "fox_contact_conversion_q_policy.v1",
+  "features": ["bias", "opponent_high_percent", "opponent_near_edge", "opponent_vertical"],
+  "arms": ["usmash", "shine", "bair", "uair", "edge_bair"],
+  "weights": {
+    "bair": [-6.50923042694153, 5.066464001501354, -18.809017797922365, 3.623656594173534],
+    "edge_bair": [-11.1284036951016, 7.502136756988953, 1.781042009553174, 0.790309491463638],
+    "shine": [-8.607759266330005, 4.344572777487808, -6.449154863171093, -5.604111509624935],
+    "uair": [-8.698242523105801, 5.572443400135047, -3.2149530158890456, 3.7768703776182324],
+    "usmash": [-11.969114319034228, 6.879956529695246, -4.99707562211486, 0.6013866066181609]
+  },
+  "candidate_checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "frozen_approach_policy_sha256": "41ffaa924ca6db772c47b2f55ba4689adea2c6e89e0b752160590d69ddfb02c3",
+  "training_result_sha256": "4a27287a626718388a7a0855d82de9a3537fefc85c6b3d302cc78f182c822ecd"
+}

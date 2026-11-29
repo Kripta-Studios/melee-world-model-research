@@ -1,0 +1,15 @@
+{
+  "artifact_sha256": {
+    "evaluation.json": "53aa74a6942c51e85ebfb9773eb8985d889da5fb032abf811d95e192b7bb8203",
+    "policy.json": "dc08ced2e6f8ea19f0719619766e05201d3870e327a35a13affcc54a9d67cbde",
+    "result.json": "4a27287a626718388a7a0855d82de9a3537fefc85c6b3d302cc78f182c822ecd"
+  },
+  "code_sha256": {
+    "adapter.py": "7634fd79506f9ae811bc169f4bc8f9d018d4c8ba518963652ade146242c6cb6d",
+    "evaluate.py": "79cb04528f0fc1c2b3b481e3f59d41437c40821231fea1d12c2ab12621192dea",
+    "train.py": "2178f8389828bea3059258f70b1fb0a5876d3e4a25300acf3fb8fd6142297b68"
+  },
+  "decision": "NO-GO",
+  "schema": "fox_contact_conversion_q_verify.v1",
+  "status": "PASS"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "game": "macro_curriculum_ledge_replica_20261129__bf_p2_s895505",
+    "sha256": "551d15ed7ba36e2bd1e640f613a20d0b51d1b71e8d375a2656af64541bc8ad6b",
+    "replay_frames": 12938,
+    "ledge_frames": 45,
+    "holds": 5,
+    "outcomes": {
+      "landed": 5
+    },
+    "events": [
+      {
+        "start_frame": 5030,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 5161,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 11773,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      },
+      {
+        "start_frame": 11871,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      },
+      {
+        "start_frame": 12286,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      }
+    ]
+  }
+]

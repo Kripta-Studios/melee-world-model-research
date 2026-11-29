@@ -99,3 +99,16 @@ def test_orphan_reconciliation_records_startup_without_scoring(tmp_path):
     assert rows[-1]["observed"]["replay_count"] == 0
     assert m.reconcile(tmp_path) == []
 
+
+def test_ingestion_companion_derives_explicit_scores_from_verified_winner():
+    m = load("add_scores")
+    payload = {"games": [
+        {"id": "w", "candidate_port": 1, "winner_port": 1,
+         "candidate_won": True, "winner_verified_from_replay_placement": True},
+        {"id": "l", "candidate_port": 1, "winner_port": 2,
+         "candidate_won": False, "winner_verified_from_replay_placement": True},
+        {"id": "d", "candidate_port": 1, "winner_port": None,
+         "candidate_won": False, "winner_verified_from_replay_placement": True},
+    ]}
+    assert [row["score"] for row in m.add_scores(payload)["games"]] == [1.0, 0.0, 0.5]
+

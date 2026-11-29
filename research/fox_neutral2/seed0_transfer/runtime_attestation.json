@@ -22,6 +22,12 @@
     "run_seed0_neutral2.py": "0f36bfd27221f38e3843a8318f486d1dd3aab762ba8ca080853ea5fe52d04ec2",
     "run_mac.sh": "ba6ab9364d5cff0ebf344279d32b48b6b309fe6a14e3518479ec0ad9fc40efc7"
   },
+  "model_and_core_sha256_after_run": {
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "config.json": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+    "libmelee_core.so": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94"
+  },
+  "native_core_format": "Mach-O 64-bit dynamically linked shared library arm64",
   "shared_runtime": {
     "modified_by_this_run": false,
     "faynt_backend_override.py_sha256_after_run": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc"
@@ -31,6 +37,18 @@
     "bf_p2": "56b7ff501b9abdfd111ec2c5058f95a8b5f44e8521971ccf7ca9d983da211372",
     "fd_p1": "2c022331fcf52b93cfcb34ebd0198578878fb9873099b6c7e807d5545996a4a8",
     "fd_p2": "f2267c9b8bd79948d5ff78b09100f77a0e4ed9534d6cee7f46b053e128703c57"
+  },
+  "raw_selector_metrics_sha256": {
+    "bf_p1": "0528c81e5f386df581ca37573d7d08bd320c8c3f72aa17e542188cc87aac7463",
+    "bf_p2": "f7bd99a7b4ff593f0f4b4e0f23aea8844baa988ddbc3e4023007921d32267063",
+    "fd_p1": "bd5eefa0285fcb725486b029f3614cea018e7c5a72086bc39e27a9710f780196",
+    "fd_p2": "7d1e3ff0da304d861217bdf8c20dd0bbf950067808abca8eff4925ddae885e86"
+  },
+  "run_log_sha256": {
+    "bf_p1": "d6ef1ae8e417a8b890492e61d5deabec14bdd230dd00dc1c4aaed9ecc0b2a07f",
+    "bf_p2": "70baab41b8fb5f29def8d06a4e6a30a023b4869e69b89f72007dbf45f22e3e4a",
+    "fd_p1": "391c2a084e4e6815daacdcd28cc34db6ce26525aec2b1b98f0a03891f00c90c6",
+    "fd_p2": "516443e1b863a584ebb6474e1c4b383b568b8d456d57091cc078d835d101cea7"
   },
   "summary_sha256_before_documentation": "e5582938cd8ac21451d092eea4bb683faf78953e9a836694819bc68a98d309f7",
   "attestation_basis": "remote git rev-parse, shasum -a 256, wc -l, ps process check; local independent analyzer"

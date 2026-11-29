@@ -1,0 +1,18 @@
+{
+  "schema": "fox_neutral2_faynt32_protocol_amendment.v1",
+  "written_during_collection_before_manifest_generation": "2026-11-29T01:18:41.5996640+01:00",
+  "authority": "ingestion contract requires an explicit numeric score per game",
+  "original_prereg_sha256": "5f8f9f6cdf436b41d3f07d574e87663d4addd8ab6967dfb3c5c76ce12472885f",
+  "frozen_validator_restored_sha256": "606d9e1b7411a28f0f0ad8702d901613f601125ebdfe5e5892eb7ef429bc7fbd",
+  "companion": {
+    "path": "research/fox_neutral2/faynt32_dolphin/add_scores.py",
+    "sha256": "1b6770a9029a45856bbb7839d895e6ef950a409e66e2d9859d7f434f5914cc15",
+    "mapping": {
+      "candidate is replay-verified winner": 1.0,
+      "opponent is replay-verified winner": 0.0,
+      "no winner under upstream rule": 0.5
+    },
+    "hard_checks": "winner_verified_from_replay_placement must be true and candidate_won must agree"
+  },
+  "outcome_neutral": "this adds a derived ingestion field after frozen replay validation; it does not change games, exclusions, winners, stopping, or acceptance"
+}

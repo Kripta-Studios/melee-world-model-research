@@ -1,0 +1,13 @@
+{
+  "schema": "own_fox_e2_search_prereg.v1",
+  "frozen_at": "2026-11-29T11:45:33+01:00",
+  "question": "Does deterministic short E2 branching improve paired simulator outcomes over greedy decoding of the identical own-Fox checkpoint?",
+  "data_boundary": "No replay data and none of own_fox/game/prereg.json's Dolphin seeds are used.",
+  "policy": {"checkpoint": "research/own_fox/train/weights/step1000.pt", "decode": "deterministic width-4 autoregressive beam; top-1 is headwise greedy", "k": 4, "temperature": 0, "threads": 2},
+  "search": {"horizon_frames": 8, "commit_frames": 3, "prior_weight": 0.02, "min_margin": 0.0, "opponent_rollout": "repeat current greedy action", "continuation": "repeat own top-1 greedy action"},
+  "simulator": {"characters": ["FOX", "FOX"], "stages": ["BATTLEFIELD", "FINAL_DESTINATION"], "max_frame": 1800, "paired_seeds": [4026112901, 4026112902, 4026112903, 4026112904]},
+  "arms": ["greedy_no_search", "e2_search"],
+  "primary": "paired final simulator reward: stock differential plus 0.01 times damage differential",
+  "secondary": ["search action-change fraction", "branch latency p50/p95", "simulated frames per decision", "paired stocks and percent"],
+  "interpretation": "Pilot is simulator-only and descriptive at n=4. If games do not terminate or no stocks change, metrics are proxies and cannot support a game-strength claim."
+}

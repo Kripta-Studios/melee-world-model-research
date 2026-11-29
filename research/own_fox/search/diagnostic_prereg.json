@@ -1,0 +1,16 @@
+{
+  "schema": "own_fox_e2_search_posthoc_diagnostic.v1",
+  "frozen_at": "2026-11-29T11:50:46+01:00",
+  "trigger": "The preregistered pilot selected top-1 on all 7200 decisions.",
+  "purpose": "Distinguish proxy ties, physically duplicate beam actions, and prior suppression without applying any alternative action.",
+  "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "seed": 5026112901,
+  "stage_id": 31,
+  "actual_frames": 600,
+  "k": 4,
+  "horizon_frames": 8,
+  "commit_frames": 3,
+  "prior_weight": 0.02,
+  "decision_rule": "Always execute greedy top-1; diagnostics cannot affect trajectory.",
+  "interpretation": "Post-hoc mechanism diagnosis only; not an evaluation pair and not evidence of game strength."
+}

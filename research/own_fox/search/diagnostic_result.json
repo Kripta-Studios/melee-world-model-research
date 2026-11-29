@@ -1,0 +1,30 @@
+{
+  "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "conclusion_rule": "No adjusted evaluation unless tactical_prefers_alternative > 0.",
+  "counts": {
+    "all_proxy_tied": 600,
+    "all_raw_actions_identical": 0,
+    "decisions": 600,
+    "prior_blocks_tactical_alternative": 0,
+    "regularized_prefers_alternative": 0,
+    "tactical_prefers_alternative": 0
+  },
+  "fractions": {
+    "all_proxy_tied": 1.0,
+    "all_raw_actions_identical": 0.0,
+    "prior_blocks_tactical_alternative": 0.0,
+    "regularized_prefers_alternative": 0.0,
+    "tactical_prefers_alternative": 0.0
+  },
+  "prereg_sha256": "3bb97ba3bed2b31ff47e1b9bc9a34cabea7200967745e8a2c3dcfe8b3bef8b82",
+  "prior_gap_to_tactical_best": {
+    "max": 0.0,
+    "mean": 0.0
+  },
+  "proxy_range": {
+    "max": 0.0,
+    "mean": 0.0
+  },
+  "schema": "own_fox_e2_search_posthoc_diagnostic_result.v1",
+  "scope": "new-seed post-hoc mechanism diagnosis; greedy trajectory only"
+}

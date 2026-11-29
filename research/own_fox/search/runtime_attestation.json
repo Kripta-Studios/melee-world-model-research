@@ -1,0 +1,27 @@
+{
+  "schema": "own_fox_e2_search_runtime_attestation.v1",
+  "host": "Mac mini arm64; macOS 27.2.1; Python 3.12.16; torch 2.15.0",
+  "compute": "local CPU only; 2 torch threads; no GPU, RunPod or Dolphin",
+  "pilot": {
+    "started_at": "2026-11-29T11:48:25+01:00",
+    "finished_at": "2026-11-29T11:48:50+01:00",
+    "prereg_sha256": "42996d37498d6c62b39ab9fdfa38d4709ff0b500fa794439f00c0e26b5159bf8",
+    "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+    "effective_planner_sha256": "635d592d63b12a13b363849bc70ebe1cef00ac56a28cc40539ac16031418b27f",
+    "effective_pilot_sha256": "7bec90b8cb7276176b114200074a17fe39eb39011df58c24d32b28d5de98ecd8",
+    "raw_result_sha256": "c634a85af563478767e2c74ab84591625b57274b259cd277ca220e2ec4e62f74",
+    "run_log_sha256": "f72d5f37f03e3ebb437bdff6797d35926d5133c697eab2ebb5e03288adbeaeba",
+    "public_result_sha256": "36b1b89379d54f41ee1219396ca4406699f62489af6d6da3617c1df653a56546",
+    "sanitization": "public result replaces one absolute checkpoint path with its repository-relative ID and serializes undefined baseline latency NaN fields as JSON null; metrics are unchanged"
+  },
+  "posthoc_diagnostic": {
+    "started_at": "2026-11-29T11:51:53+01:00",
+    "finished_at": "2026-11-29T11:51:55+01:00",
+    "prereg_sha256": "3bb97ba3bed2b31ff47e1b9bc9a34cabea7200967745e8a2c3dcfe8b3bef8b82",
+    "result_sha256": "21c44a49631c51d816f3680127eadcdec607024c555e2c720051817877cce66b",
+    "run_log_sha256": "b2c28f216507b43d8a5f880f032d6cb76f25faf0e3eeabe06da302ed6d1f7b4b",
+    "seed": 5026112901,
+    "scope": "greedy-only trajectory; no alternative action applied; mechanism diagnosis, not evaluation"
+  },
+  "post_run_code_fixes": "planner percentile now emits None and pilot emits a logical checkpoint ID with allow_nan=False; these output-only fixes were not used to recalculate metrics"
+}

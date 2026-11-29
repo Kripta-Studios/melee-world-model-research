@@ -1,0 +1,275 @@
+{
+  "checkpoint": {
+    "path": "research/own_fox/train/weights/step1000.pt",
+    "sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94"
+  },
+  "code_sha256": {
+    "pilot.py": "7bec90b8cb7276176b114200074a17fe39eb39011df58c24d32b28d5de98ecd8",
+    "planner.py": "635d592d63b12a13b363849bc70ebe1cef00ac56a28cc40539ac16031418b27f"
+  },
+  "limits": [
+    "E2 sees a repeated current opponent action, not a learned opponent rollout.",
+    "The terminal score is an uncalibrated stock/damage/stage-safety proxy.",
+    "Four short simulator pairs cannot establish Dolphin or game strength.",
+    "Search is evaluated only on the checkpoint hash recorded above."
+  ],
+  "pairs": [
+    {
+      "search_minus_greedy_proxy_reward": 0.0,
+      "seed": 4026112901
+    },
+    {
+      "search_minus_greedy_proxy_reward": 0.0,
+      "seed": 4026112902
+    },
+    {
+      "search_minus_greedy_proxy_reward": 0.0,
+      "seed": 4026112903
+    },
+    {
+      "search_minus_greedy_proxy_reward": 0.0,
+      "seed": 4026112904
+    }
+  ],
+  "prereg_sha256": "42996d37498d6c62b39ab9fdfa38d4709ff0b500fa794439f00c0e26b5159bf8",
+  "runs": [
+    {
+      "actual_frames": 1800,
+      "arm": "greedy_no_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": null,
+        "branch_latency_ms_p95": null,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 0,
+        "simulated_frames": 0,
+        "total_overhead_ms_p50": null,
+        "total_overhead_ms_p95": null
+      },
+      "seed": 4026112901,
+      "stage_id": 31,
+      "terminal": true,
+      "wall_seconds": 1.8299943750025705
+    },
+    {
+      "actual_frames": 1800,
+      "arm": "e2_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": 0.46647950000000005,
+        "branch_latency_ms_p95": 0.48425205,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 1800,
+        "simulated_frames": 57600,
+        "total_overhead_ms_p50": 0.767667,
+        "total_overhead_ms_p95": 0.7857541499999999
+      },
+      "seed": 4026112901,
+      "stage_id": 31,
+      "terminal": true,
+      "wall_seconds": 3.121071417001076
+    },
+    {
+      "actual_frames": 1800,
+      "arm": "greedy_no_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": -2.0,
+        "stock_differential": -2,
+        "stocks_me": 2,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": null,
+        "branch_latency_ms_p95": null,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 0,
+        "simulated_frames": 0,
+        "total_overhead_ms_p50": null,
+        "total_overhead_ms_p95": null
+      },
+      "seed": 4026112902,
+      "stage_id": 32,
+      "terminal": true,
+      "wall_seconds": 1.8224357910221443
+    },
+    {
+      "actual_frames": 1800,
+      "arm": "e2_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": -2.0,
+        "stock_differential": -2,
+        "stocks_me": 2,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": 0.4855,
+        "branch_latency_ms_p95": 0.51059965,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 1800,
+        "simulated_frames": 57600,
+        "total_overhead_ms_p50": 0.7863125,
+        "total_overhead_ms_p95": 0.8128023999999999
+      },
+      "seed": 4026112902,
+      "stage_id": 32,
+      "terminal": true,
+      "wall_seconds": 3.1358573750185315
+    },
+    {
+      "actual_frames": 1800,
+      "arm": "greedy_no_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": null,
+        "branch_latency_ms_p95": null,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 0,
+        "simulated_frames": 0,
+        "total_overhead_ms_p50": null,
+        "total_overhead_ms_p95": null
+      },
+      "seed": 4026112903,
+      "stage_id": 31,
+      "terminal": true,
+      "wall_seconds": 1.8194932909973431
+    },
+    {
+      "actual_frames": 1800,
+      "arm": "e2_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": 0.465334,
+        "branch_latency_ms_p95": 0.48271010000000003,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 1800,
+        "simulated_frames": 57600,
+        "total_overhead_ms_p50": 0.766416,
+        "total_overhead_ms_p95": 0.7842521
+      },
+      "seed": 4026112903,
+      "stage_id": 31,
+      "terminal": true,
+      "wall_seconds": 3.0996575410244986
+    },
+    {
+      "actual_frames": 1800,
+      "arm": "greedy_no_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": -2.0,
+        "stock_differential": -2,
+        "stocks_me": 2,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": null,
+        "branch_latency_ms_p95": null,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 0,
+        "simulated_frames": 0,
+        "total_overhead_ms_p50": null,
+        "total_overhead_ms_p95": null
+      },
+      "seed": 4026112904,
+      "stage_id": 32,
+      "terminal": true,
+      "wall_seconds": 1.8224909160053357
+    },
+    {
+      "actual_frames": 1800,
+      "arm": "e2_search",
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": -2.0,
+        "stock_differential": -2,
+        "stocks_me": 2,
+        "stocks_opp": 4
+      },
+      "search": {
+        "branch_latency_ms_p50": 0.486083,
+        "branch_latency_ms_p95": 0.5103380999999999,
+        "change_fraction": 0.0,
+        "changes": 0,
+        "decisions": 1800,
+        "simulated_frames": 57600,
+        "total_overhead_ms_p50": 0.7862914999999999,
+        "total_overhead_ms_p95": 0.8108771
+      },
+      "seed": 4026112904,
+      "stage_id": 32,
+      "terminal": true,
+      "wall_seconds": 3.126006582984701
+    }
+  ],
+  "runtime": {
+    "cuda": false,
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "threads": 2,
+    "torch": "2.15.0"
+  },
+  "schema": "own_fox_e2_search_pilot.v1",
+  "scope": "paired deterministic melee-sim pilot; transparent proxy, not game strength",
+  "summary": {
+    "mean_search_minus_greedy_proxy_reward": 0.0,
+    "median_search_minus_greedy_proxy_reward": 0.0,
+    "n_pairs": 4,
+    "search_better_pairs": 0,
+    "search_equal_pairs": 4
+  },
+  "evidence": {
+    "started_at": "2026-11-29T11:48:25+01:00",
+    "finished_at": "2026-11-29T11:48:50+01:00",
+    "raw_result_sha256": "c634a85af563478767e2c74ab84591625b57274b259cd277ca220e2ec4e62f74",
+    "sanitization": "absolute checkpoint path replaced by repository-relative identifier; non-finite empty-arm latency fields serialized as null"
+  }
+}

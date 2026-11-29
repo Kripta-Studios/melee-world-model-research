@@ -1,0 +1,126 @@
+[
+  {
+    "game": "duelist__reference02_v1_faynt_arena_bf_p1",
+    "thresholds": [
+      {
+        "radius": 12,
+        "alerts": 23,
+        "alerts_before_shine": 4,
+        "all_shines": 12,
+        "distinct_shines_warned": 4,
+        "first_shines": 4,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 0,
+        "first_shines_warned_during_ground_locomotion": 0
+      },
+      {
+        "radius": 18,
+        "alerts": 27,
+        "alerts_before_shine": 7,
+        "all_shines": 12,
+        "distinct_shines_warned": 7,
+        "first_shines": 4,
+        "first_shines_warned": 3,
+        "first_shine_lead_frames": [
+          3,
+          7,
+          5
+        ],
+        "ground_locomotion_alerts": 0,
+        "first_shines_warned_during_ground_locomotion": 0
+      },
+      {
+        "radius": 24,
+        "alerts": 26,
+        "alerts_before_shine": 4,
+        "all_shines": 12,
+        "distinct_shines_warned": 4,
+        "first_shines": 4,
+        "first_shines_warned": 1,
+        "first_shine_lead_frames": [
+          8
+        ],
+        "ground_locomotion_alerts": 2,
+        "first_shines_warned_during_ground_locomotion": 0
+      },
+      {
+        "radius": 32,
+        "alerts": 18,
+        "alerts_before_shine": 3,
+        "all_shines": 12,
+        "distinct_shines_warned": 3,
+        "first_shines": 4,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 0,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ]
+  },
+  {
+    "game": "duelist__freeze02_faynt_arena_bf",
+    "thresholds": [
+      {
+        "radius": 12,
+        "alerts": 27,
+        "alerts_before_shine": 2,
+        "all_shines": 5,
+        "distinct_shines_warned": 2,
+        "first_shines": 3,
+        "first_shines_warned": 1,
+        "first_shine_lead_frames": [
+          2
+        ],
+        "ground_locomotion_alerts": 0,
+        "first_shines_warned_during_ground_locomotion": 0
+      },
+      {
+        "radius": 18,
+        "alerts": 28,
+        "alerts_before_shine": 5,
+        "all_shines": 5,
+        "distinct_shines_warned": 5,
+        "first_shines": 3,
+        "first_shines_warned": 3,
+        "first_shine_lead_frames": [
+          8,
+          2,
+          2
+        ],
+        "ground_locomotion_alerts": 2,
+        "first_shines_warned_during_ground_locomotion": 2
+      },
+      {
+        "radius": 24,
+        "alerts": 25,
+        "alerts_before_shine": 4,
+        "all_shines": 5,
+        "distinct_shines_warned": 4,
+        "first_shines": 3,
+        "first_shines_warned": 2,
+        "first_shine_lead_frames": [
+          4,
+          4
+        ],
+        "ground_locomotion_alerts": 2,
+        "first_shines_warned_during_ground_locomotion": 2
+      },
+      {
+        "radius": 32,
+        "alerts": 18,
+        "alerts_before_shine": 4,
+        "all_shines": 5,
+        "distinct_shines_warned": 4,
+        "first_shines": 3,
+        "first_shines_warned": 2,
+        "first_shine_lead_frames": [
+          6,
+          6
+        ],
+        "ground_locomotion_alerts": 8,
+        "first_shines_warned_during_ground_locomotion": 2
+      }
+    ]
+  }
+]

@@ -119,8 +119,8 @@
           "punishment_after_miss_rate": {
             "human_validation": {
               "ci95": [
-                0.339528,
-                0.412662
+                0.341898,
+                0.411094
               ],
               "events": 1170,
               "mean": 0.374468,
@@ -129,8 +129,8 @@
             },
             "own_all": {
               "ci95": [
-                0.312267,
-                0.521437
+                0.307683,
+                0.530053
               ],
               "events": 189,
               "mean": 0.423637,
@@ -607,8 +607,8 @@
           "continuation_rate": {
             "human_validation": {
               "ci95": [
-                0.510603,
-                0.602104
+                0.512289,
+                0.601705
               ],
               "events": 1145,
               "mean": 0.55687,
@@ -617,8 +617,8 @@
             },
             "own_all": {
               "ci95": [
-                0.623327,
-                0.737995
+                0.623729,
+                0.733269
               ],
               "events": 165,
               "mean": 0.677421,
@@ -979,8 +979,8 @@
           "conversion_damage": {
             "human_validation": {
               "ci95": [
-                12.637265,
-                13.85242
+                12.648467,
+                13.896765
               ],
               "events": 1145,
               "mean": 13.234001,
@@ -989,8 +989,8 @@
             },
             "own_all": {
               "ci95": [
-                10.917469,
-                14.961314
+                10.892565,
+                14.874671
               ],
               "events": 165,
               "mean": 12.703839,
@@ -1351,8 +1351,8 @@
           "first_damage_latency_frames": {
             "human_validation": {
               "ci95": [
-                176.94325,
-                190.398661
+                176.88362,
+                190.388122
               ],
               "events": 1145,
               "mean": 183.602739,
@@ -1361,8 +1361,8 @@
             },
             "own_all": {
               "ci95": [
-                172.572256,
-                207.198365
+                172.418199,
+                206.598815
               ],
               "events": 165,
               "mean": 189.469755,
@@ -1723,8 +1723,8 @@
           "focal_first_damage_share": {
             "human_validation": {
               "ci95": [
-                0.492804,
-                0.504987
+                0.492539,
+                0.505103
               ],
               "events": 1145,
               "mean": 0.498828,
@@ -1733,8 +1733,8 @@
             },
             "own_all": {
               "ci95": [
-                0.074653,
-                0.185832
+                0.074017,
+                0.182877
               ],
               "events": 165,
               "mean": 0.127089,
@@ -2095,8 +2095,8 @@
           "interruption_rate": {
             "human_validation": {
               "ci95": [
-                0.155287,
-                0.233886
+                0.157135,
+                0.233957
               ],
               "events": 1141,
               "mean": 0.197346,
@@ -2105,8 +2105,8 @@
             },
             "own_all": {
               "ci95": [
-                0.128244,
-                0.247215
+                0.127347,
+                0.2445
               ],
               "events": 164,
               "mean": 0.185153,
@@ -2519,8 +2519,8 @@
           "punishment_after_miss_rate": {
             "human_validation": {
               "ci95": [
-                0.280656,
-                0.357699
+                0.279871,
+                0.358603
               ],
               "events": 639,
               "mean": 0.320611,
@@ -2714,8 +2714,8 @@
           "continuation_rate": {
             "human_validation": {
               "ci95": [
-                0.546049,
-                0.646642
+                0.550275,
+                0.647755
               ],
               "events": 485,
               "mean": 0.598923,
@@ -2852,8 +2852,8 @@
           "conversion_damage": {
             "human_validation": {
               "ci95": [
-                12.391053,
-                13.941771
+                12.447029,
+                13.926503
               ],
               "events": 485,
               "mean": 13.174371,
@@ -2990,8 +2990,8 @@
           "first_damage_latency_frames": {
             "human_validation": {
               "ci95": [
-                173.705266,
-                198.931905
+                174.278033,
+                198.988433
               ],
               "events": 485,
               "mean": 185.612529,
@@ -3128,8 +3128,8 @@
           "focal_first_damage_share": {
             "human_validation": {
               "ci95": [
-                0.453142,
-                0.520919
+                0.451942,
+                0.520929
               ],
               "events": 485,
               "mean": 0.48882,
@@ -3139,7 +3139,7 @@
             "own_arena": {
               "ci95": [
                 0.0,
-                0.255952
+                0.22619
               ],
               "events": 22,
               "mean": 0.113095,
@@ -3266,8 +3266,8 @@
           "interruption_rate": {
             "human_validation": {
               "ci95": [
-                0.177569,
-                0.285767
+                0.177083,
+                0.284718
               ],
               "events": 482,
               "mean": 0.231254,
@@ -3452,8 +3452,8 @@
           "punishment_after_miss_rate": {
             "neutral2_arena": {
               "ci95": [
-                0.117385,
-                0.196033
+                0.118542,
+                0.198199
               ],
               "events": 195,
               "mean": 0.156133,
@@ -3634,8 +3634,8 @@
           "continuation_rate": {
             "neutral2_arena": {
               "ci95": [
-                0.532835,
-                0.601641
+                0.531661,
+                0.601833
               ],
               "events": 518,
               "mean": 0.56787,
@@ -3644,7 +3644,7 @@
             },
             "own_arena": {
               "ci95": [
-                0.616071,
+                0.595238,
                 0.775
               ],
               "events": 22,
@@ -3772,8 +3772,8 @@
           "conversion_damage": {
             "neutral2_arena": {
               "ci95": [
-                15.589196,
-                17.395181
+                15.583164,
+                17.371534
               ],
               "events": 518,
               "mean": 16.477608,
@@ -3910,8 +3910,8 @@
           "first_damage_latency_frames": {
             "neutral2_arena": {
               "ci95": [
-                861.367863,
-                1039.724377
+                863.550412,
+                1043.713908
               ],
               "events": 518,
               "mean": 955.230436,
@@ -4048,8 +4048,8 @@
           "focal_first_damage_share": {
             "neutral2_arena": {
               "ci95": [
-                0.664933,
-                0.738713
+                0.665746,
+                0.738674
               ],
               "events": 518,
               "mean": 0.701565,
@@ -4186,8 +4186,8 @@
           "interruption_rate": {
             "neutral2_arena": {
               "ci95": [
-                0.07752,
-                0.142158
+                0.076983,
+                0.141877
               ],
               "events": 518,
               "mean": 0.109693,
@@ -4372,8 +4372,8 @@
           "punishment_after_miss_rate": {
             "neutral2_arena_unique_trajectory": {
               "ci95": [
-                0.103633,
-                0.233524
+                0.105511,
+                0.234843
               ],
               "events": 105,
               "mean": 0.168546,
@@ -4554,8 +4554,8 @@
           "continuation_rate": {
             "neutral2_arena_unique_trajectory": {
               "ci95": [
-                0.547444,
-                0.632721
+                0.547514,
+                0.632285
               ],
               "events": 294,
               "mean": 0.593216,
@@ -4692,8 +4692,8 @@
           "conversion_damage": {
             "neutral2_arena_unique_trajectory": {
               "ci95": [
-                15.015293,
-                16.977971
+                14.977064,
+                16.98381
               ],
               "events": 294,
               "mean": 15.937319,
@@ -4703,7 +4703,7 @@
             "own_arena": {
               "ci95": [
                 10.854375,
-                23.685625
+                23.633929
               ],
               "events": 22,
               "mean": 16.96247,
@@ -4830,8 +4830,8 @@
           "first_damage_latency_frames": {
             "neutral2_arena_unique_trajectory": {
               "ci95": [
-                718.723236,
-                968.350989
+                719.520634,
+                968.828242
               ],
               "events": 294,
               "mean": 841.680435,
@@ -4968,8 +4968,8 @@
           "focal_first_damage_share": {
             "neutral2_arena_unique_trajectory": {
               "ci95": [
-                0.622773,
-                0.719528
+                0.62517,
+                0.721148
               ],
               "events": 294,
               "mean": 0.672908,
@@ -5106,8 +5106,8 @@
           "interruption_rate": {
             "neutral2_arena_unique_trajectory": {
               "ci95": [
-                0.06578,
-                0.127384
+                0.064671,
+                0.125333
               ],
               "events": 294,
               "mean": 0.094259,
@@ -5360,8 +5360,8 @@
           "punishment_after_miss_rate": {
             "human_validation": {
               "ci95": [
-                0.347965,
-                0.417058
+                0.345338,
+                0.414723
               ],
               "events": 1146,
               "mean": 0.379066,
@@ -5370,8 +5370,8 @@
             },
             "own_cpu9": {
               "ci95": [
-                0.347847,
-                0.582439
+                0.345553,
+                0.583733
               ],
               "events": 164,
               "mean": 0.468123,
@@ -5831,8 +5831,8 @@
           "continuation_rate": {
             "human_validation": {
               "ci95": [
-                0.506963,
-                0.599821
+                0.510265,
+                0.597395
               ],
               "events": 1124,
               "mean": 0.553309,
@@ -5841,8 +5841,8 @@
             },
             "own_cpu9": {
               "ci95": [
-                0.600694,
-                0.743231
+                0.600177,
+                0.744498
               ],
               "events": 143,
               "mean": 0.670887,
@@ -6190,8 +6190,8 @@
           "conversion_damage": {
             "human_validation": {
               "ci95": [
-                12.658999,
-                13.90405
+                12.634295,
+                13.899476
               ],
               "events": 1124,
               "mean": 13.247842,
@@ -6200,8 +6200,8 @@
             },
             "own_cpu9": {
               "ci95": [
-                10.258989,
-                12.362244
+                10.233291,
+                12.338903
               ],
               "events": 143,
               "mean": 11.284295,
@@ -6549,8 +6549,8 @@
           "first_damage_latency_frames": {
             "human_validation": {
               "ci95": [
-                175.515646,
-                188.021718
+                175.448757,
+                187.933698
               ],
               "events": 1124,
               "mean": 181.813946,
@@ -6559,8 +6559,8 @@
             },
             "own_cpu9": {
               "ci95": [
-                164.274142,
-                205.810033
+                163.486637,
+                204.9304
               ],
               "events": 143,
               "mean": 182.944198,
@@ -6908,8 +6908,8 @@
           "focal_first_damage_share": {
             "human_validation": {
               "ci95": [
-                0.490939,
-                0.507915
+                0.490811,
+                0.508164
               ],
               "events": 1124,
               "mean": 0.499707,
@@ -6918,8 +6918,8 @@
             },
             "own_cpu9": {
               "ci95": [
-                0.073082,
-                0.196216
+                0.073905,
+                0.201845
               ],
               "events": 143,
               "mean": 0.131754,
@@ -7267,8 +7267,8 @@
           "interruption_rate": {
             "human_validation": {
               "ci95": [
-                0.160188,
-                0.23474
+                0.159859,
+                0.235249
               ],
               "events": 1120,
               "mean": 0.199025,
@@ -7277,8 +7277,8 @@
             },
             "own_cpu9": {
               "ci95": [
-                0.180952,
-                0.282916
+                0.177774,
+                0.287368
               ],
               "events": 142,
               "mean": 0.232982,
@@ -7627,12 +7627,1072 @@
         "warning": "common-support restriction only; stratum distributions are not balanced"
       },
       "own_group": "own_cpu9"
+    },
+    "own_cpu9_vs_neutral2_cpu9": {
+      "comparator_group": "neutral2_cpu9",
+      "misses": {
+        "comparator_event_coverage": 1.0,
+        "comparator_replay_coverage": 0.75,
+        "composition_counts": {
+          "BATTLEFIELD|d=15-30|p=0-30": {
+            "comparator": 1,
+            "own": 14
+          },
+          "BATTLEFIELD|d=50-inf|p=0-30": {
+            "comparator": 3,
+            "own": 10
+          },
+          "BATTLEFIELD|d=50-inf|p=30-60": {
+            "comparator": 1,
+            "own": 5
+          },
+          "FINAL_DESTINATION|d=50-inf|p=0-30": {
+            "comparator": 1,
+            "own": 18
+          }
+        },
+        "own_event_coverage": 0.286585,
+        "own_replay_coverage": 0.916667,
+        "shared_strata": 4,
+        "summaries": {
+          "punishment_after_miss_rate": {
+            "neutral2_cpu9": {
+              "ci95": [
+                0.0,
+                0.25
+              ],
+              "events": 6,
+              "mean": 0.083333,
+              "replays": 3,
+              "sd_across_replays": 0.144338
+            },
+            "own_cpu9": {
+              "ci95": [
+                0.045455,
+                0.287879
+              ],
+              "events": 47,
+              "mean": 0.166667,
+              "replays": 11,
+              "sd_across_replays": 0.210819
+            },
+            "standardized": {
+              "common_weight_denominator": 5,
+              "comparator_replays_any_supported_stratum": 3,
+              "comparator_standardized": 0.2,
+              "estimator": "within-stratum replay mean, then identical weights proportional to min cohort replay support",
+              "interpretation": "descriptive standardization on observed common support; not matching or causal",
+              "own_replays_any_supported_stratum": 11,
+              "own_standardized": 0.164167,
+              "shared_strata": 4,
+              "strata": {
+                "BATTLEFIELD|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 14,
+                    "mean_of_replay_means": 0.4375,
+                    "replays": 4
+                  },
+                  "weight": 0.2
+                },
+                "BATTLEFIELD|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 10,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 6
+                  },
+                  "weight": 0.4
+                },
+                "BATTLEFIELD|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.25,
+                    "replays": 4
+                  },
+                  "weight": 0.2
+                },
+                "FINAL_DESTINATION|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 18,
+                    "mean_of_replay_means": 0.133333,
+                    "replays": 5
+                  },
+                  "weight": 0.2
+                }
+              }
+            }
+          }
+        },
+        "warning": "common-support restriction only; stratum distributions are not balanced"
+      },
+      "openings": {
+        "comparator_event_coverage": 1.0,
+        "comparator_replay_coverage": 1.0,
+        "composition_counts": {
+          "BATTLEFIELD|d=0-15|p=0-30": {
+            "comparator": 12,
+            "own": 15
+          },
+          "BATTLEFIELD|d=0-15|p=30-60": {
+            "comparator": 3,
+            "own": 10
+          },
+          "BATTLEFIELD|d=15-30|p=0-30": {
+            "comparator": 7,
+            "own": 4
+          },
+          "BATTLEFIELD|d=50-inf|p=0-30": {
+            "comparator": 8,
+            "own": 15
+          },
+          "BATTLEFIELD|d=50-inf|p=30-60": {
+            "comparator": 1,
+            "own": 4
+          },
+          "FINAL_DESTINATION|d=0-15|p=0-30": {
+            "comparator": 5,
+            "own": 14
+          },
+          "FINAL_DESTINATION|d=0-15|p=30-60": {
+            "comparator": 4,
+            "own": 13
+          },
+          "FINAL_DESTINATION|d=15-30|p=0-30": {
+            "comparator": 3,
+            "own": 5
+          },
+          "FINAL_DESTINATION|d=30-50|p=0-30": {
+            "comparator": 1,
+            "own": 5
+          },
+          "FINAL_DESTINATION|d=50-inf|p=0-30": {
+            "comparator": 9,
+            "own": 16
+          },
+          "FINAL_DESTINATION|d=50-inf|p=30-60": {
+            "comparator": 1,
+            "own": 4
+          }
+        },
+        "own_event_coverage": 0.734266,
+        "own_replay_coverage": 1.0,
+        "shared_strata": 11,
+        "summaries": {
+          "continuation_rate": {
+            "neutral2_cpu9": {
+              "ci95": [
+                0.564394,
+                0.675439
+              ],
+              "events": 54,
+              "mean": 0.619916,
+              "replays": 4,
+              "sd_across_replays": 0.066338
+            },
+            "own_cpu9": {
+              "ci95": [
+                0.629597,
+                0.78795
+              ],
+              "events": 105,
+              "mean": 0.706651,
+              "replays": 12,
+              "sd_across_replays": 0.148091
+            },
+            "standardized": {
+              "common_weight_denominator": 16,
+              "comparator_replays_any_supported_stratum": 4,
+              "comparator_standardized": 0.607589,
+              "estimator": "within-stratum replay mean, then identical weights proportional to min cohort replay support",
+              "interpretation": "descriptive standardization on observed common support; not matching or causal",
+              "own_replays_any_supported_stratum": 12,
+              "own_standardized": 0.717634,
+              "shared_strata": 11,
+              "strata": {
+                "BATTLEFIELD|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 12,
+                    "mean_of_replay_means": 0.485714,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 0.428571,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 0.666667,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 10,
+                    "mean_of_replay_means": 0.777778,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "BATTLEFIELD|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 7,
+                    "mean_of_replay_means": 0.75,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 2
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 8,
+                    "mean_of_replay_means": 0.875,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 0.777778,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.5,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.25,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 14,
+                    "mean_of_replay_means": 0.75,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.25,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 13,
+                    "mean_of_replay_means": 0.611111,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 0.333333,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.875,
+                    "replays": 4
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=30-50|p=0-30": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.666667,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 9,
+                    "mean_of_replay_means": 0.875,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 16,
+                    "mean_of_replay_means": 0.652778,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.833333,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                }
+              }
+            }
+          },
+          "conversion_damage": {
+            "neutral2_cpu9": {
+              "ci95": [
+                11.884924,
+                17.669386
+              ],
+              "events": 54,
+              "mean": 14.777155,
+              "replays": 4,
+              "sd_across_replays": 3.38984
+            },
+            "own_cpu9": {
+              "ci95": [
+                10.844297,
+                12.939008
+              ],
+              "events": 105,
+              "mean": 11.920942,
+              "replays": 12,
+              "sd_across_replays": 2.000808
+            },
+            "standardized": {
+              "common_weight_denominator": 16,
+              "comparator_replays_any_supported_stratum": 4,
+              "comparator_standardized": 15.021282,
+              "estimator": "within-stratum replay mean, then identical weights proportional to min cohort replay support",
+              "interpretation": "descriptive standardization on observed common support; not matching or causal",
+              "own_replays_any_supported_stratum": 12,
+              "own_standardized": 11.675719,
+              "shared_strata": 11,
+              "strata": {
+                "BATTLEFIELD|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 12,
+                    "mean_of_replay_means": 15.781,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 9.560476,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 13.466667,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 10,
+                    "mean_of_replay_means": 11.145556,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "BATTLEFIELD|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 7,
+                    "mean_of_replay_means": 10.155418,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 12.240001,
+                    "replays": 2
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 8,
+                    "mean_of_replay_means": 27.672501,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 15.302569,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 27.57,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 14.778333,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 5,
+                    "mean_of_replay_means": 6.503752,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 14,
+                    "mean_of_replay_means": 9.006667,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 4,
+                    "mean_of_replay_means": 9.4025,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 13,
+                    "mean_of_replay_means": 11.715417,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 4.550001,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 11.677499,
+                    "replays": 4
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=30-50|p=0-30": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 20.48,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 12.001112,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 9,
+                    "mean_of_replay_means": 17.323,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 16,
+                    "mean_of_replay_means": 10.764583,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 10.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 11.745,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                }
+              }
+            }
+          },
+          "first_damage_latency_frames": {
+            "neutral2_cpu9": {
+              "ci95": [
+                142.819079,
+                160.164773
+              ],
+              "events": 54,
+              "mean": 153.067185,
+              "replays": 4,
+              "sd_across_replays": 10.199931
+            },
+            "own_cpu9": {
+              "ci95": [
+                165.120563,
+                209.899656
+              ],
+              "events": 105,
+              "mean": 185.250613,
+              "replays": 12,
+              "sd_across_replays": 41.695793
+            },
+            "standardized": {
+              "common_weight_denominator": 16,
+              "comparator_replays_any_supported_stratum": 4,
+              "comparator_standardized": 151.866964,
+              "estimator": "within-stratum replay mean, then identical weights proportional to min cohort replay support",
+              "interpretation": "descriptive standardization on observed common support; not matching or causal",
+              "own_replays_any_supported_stratum": 12,
+              "own_standardized": 185.139385,
+              "shared_strata": 11,
+              "strata": {
+                "BATTLEFIELD|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 12,
+                    "mean_of_replay_means": 130.385714,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 166.809524,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 122.666667,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 10,
+                    "mean_of_replay_means": 150.694444,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "BATTLEFIELD|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 7,
+                    "mean_of_replay_means": 132.5,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 107.0,
+                    "replays": 2
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 8,
+                    "mean_of_replay_means": 234.875,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 231.361111,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 164.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 456.166667,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 5,
+                    "mean_of_replay_means": 113.625,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 14,
+                    "mean_of_replay_means": 131.180556,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 4,
+                    "mean_of_replay_means": 107.75,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 13,
+                    "mean_of_replay_means": 110.708333,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 134.333333,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 101.375,
+                    "replays": 4
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=30-50|p=0-30": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 96.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 119.777778,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 9,
+                    "mean_of_replay_means": 179.675,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 16,
+                    "mean_of_replay_means": 241.652778,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 223.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 267.5,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                }
+              }
+            }
+          },
+          "focal_first_damage_share": {
+            "neutral2_cpu9": {
+              "ci95": [
+                0.767045,
+                0.954545
+              ],
+              "events": 54,
+              "mean": 0.852572,
+              "replays": 4,
+              "sd_across_replays": 0.105749
+            },
+            "own_cpu9": {
+              "ci95": [
+                0.085565,
+                0.209192
+              ],
+              "events": 105,
+              "mean": 0.147379,
+              "replays": 12,
+              "sd_across_replays": 0.114692
+            },
+            "standardized": {
+              "common_weight_denominator": 16,
+              "comparator_replays_any_supported_stratum": 4,
+              "comparator_standardized": 0.854464,
+              "estimator": "within-stratum replay mean, then identical weights proportional to min cohort replay support",
+              "interpretation": "descriptive standardization on observed common support; not matching or causal",
+              "own_replays_any_supported_stratum": 12,
+              "own_standardized": 0.167039,
+              "shared_strata": 11,
+              "strata": {
+                "BATTLEFIELD|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 12,
+                    "mean_of_replay_means": 0.785714,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 0.357143,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 10,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "BATTLEFIELD|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 7,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 2
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 8,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 0.138889,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.5,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 5,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 14,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 4,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 13,
+                    "mean_of_replay_means": 0.097222,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 4
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=30-50|p=0-30": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 1.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.555556,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 9,
+                    "mean_of_replay_means": 0.55,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 16,
+                    "mean_of_replay_means": 0.263889,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                }
+              }
+            }
+          },
+          "interruption_rate": {
+            "neutral2_cpu9": {
+              "ci95": [
+                0.045455,
+                0.199561
+              ],
+              "events": 54,
+              "mean": 0.139753,
+              "replays": 4,
+              "sd_across_replays": 0.094927
+            },
+            "own_cpu9": {
+              "ci95": [
+                0.186089,
+                0.329212
+              ],
+              "events": 105,
+              "mean": 0.249484,
+              "replays": 12,
+              "sd_across_replays": 0.1349
+            },
+            "standardized": {
+              "common_weight_denominator": 16,
+              "comparator_replays_any_supported_stratum": 4,
+              "comparator_standardized": 0.105357,
+              "estimator": "within-stratum replay mean, then identical weights proportional to min cohort replay support",
+              "interpretation": "descriptive standardization on observed common support; not matching or causal",
+              "own_replays_any_supported_stratum": 12,
+              "own_standardized": 0.228175,
+              "shared_strata": 11,
+              "strata": {
+                "BATTLEFIELD|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 12,
+                    "mean_of_replay_means": 0.142857,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 0.297619,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 10,
+                    "mean_of_replay_means": 0.083333,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "BATTLEFIELD|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 7,
+                    "mean_of_replay_means": 0.25,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.166667,
+                    "replays": 2
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 8,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 15,
+                    "mean_of_replay_means": 0.277778,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "BATTLEFIELD|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.333333,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=0-15|p=0-30": {
+                  "comparator": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 14,
+                    "mean_of_replay_means": 0.263889,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=0-15|p=30-60": {
+                  "comparator": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 13,
+                    "mean_of_replay_means": 0.041667,
+                    "replays": 6
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=15-30|p=0-30": {
+                  "comparator": {
+                    "events": 3,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.125,
+                    "replays": 4
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=30-50|p=0-30": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 5,
+                    "mean_of_replay_means": 0.111111,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                },
+                "FINAL_DESTINATION|d=50-inf|p=0-30": {
+                  "comparator": {
+                    "events": 9,
+                    "mean_of_replay_means": 0.45,
+                    "replays": 2
+                  },
+                  "own": {
+                    "events": 16,
+                    "mean_of_replay_means": 0.305556,
+                    "replays": 6
+                  },
+                  "weight": 0.125
+                },
+                "FINAL_DESTINATION|d=50-inf|p=30-60": {
+                  "comparator": {
+                    "events": 1,
+                    "mean_of_replay_means": 0.0,
+                    "replays": 1
+                  },
+                  "own": {
+                    "events": 4,
+                    "mean_of_replay_means": 0.333333,
+                    "replays": 3
+                  },
+                  "weight": 0.0625
+                }
+              }
+            }
+          }
+        },
+        "warning": "common-support restriction only; stratum distributions are not balanced"
+      },
+      "own_group": "own_cpu9"
     }
   },
   "counts": {
     "human_validation": 16,
     "neutral2_arena": 33,
     "neutral2_arena_unique_trajectory": 19,
+    "neutral2_cpu9": 4,
     "neutral2_gm": 4,
     "own_all": 16,
     "own_arena": 4,
@@ -22745,6 +23805,725 @@
       "source_sha256": "77b41c6f261b127a93a6d4e5a61dab6c53eece2b1150adb128af60b1a5688bac",
       "stage": "FINAL_DESTINATION",
       "trajectory_id": "999274c74bc428fee65b8c13e43dfb3ca2bd952232273e482c508179d465bac2"
+    },
+    {
+      "checkpoint": "neutral2",
+      "cohort": "neutral2_cpu9",
+      "frames": 3446,
+      "id": "neutral2_cpu9:bf_p1",
+      "opponent": "CPU9",
+      "perspectives": [
+        {
+          "focal": 0,
+          "misses": [
+            {
+              "action_state": 65,
+              "kind": "miss",
+              "punish_latency": null,
+              "punished": 0,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            }
+          ],
+          "openings": [
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 9.549999237060547,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 127,
+              "sequence_frames": 53,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 41.839996337890625,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 265,
+              "sequence_frames": 92,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 13.650001525878906,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 140,
+              "sequence_frames": 1,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 12.449996948242188,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 159,
+              "sequence_frames": 1,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 12.400001525878906,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 179,
+              "sequence_frames": 117,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 11.5,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 115,
+              "sequence_frames": 86,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 2.0,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 105,
+              "sequence_frames": 61,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 39.18000030517578,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 245,
+              "sequence_frames": 94,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 25.75,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 98,
+              "sequence_frames": 55,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 4.75,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 277,
+              "sequence_frames": 1,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 40.76000213623047,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 120,
+              "sequence_frames": 98,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 4.650001525878906,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 109,
+              "sequence_frames": 1,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            }
+          ]
+        }
+      ],
+      "policy_seed": 42100,
+      "replay_id": "neutral2_cpu9:bf_p1",
+      "source_sha256": "af1a8867032bec6564d328de4ddb08be6b68dbf7bcba12fb60e16ee593108589",
+      "stage": "BATTLEFIELD",
+      "trajectory_id": "cpu9:af1a8867032bec6564d328de4ddb08be6b68dbf7bcba12fb60e16ee593108589"
+    },
+    {
+      "checkpoint": "neutral2",
+      "cohort": "neutral2_cpu9",
+      "frames": 5304,
+      "id": "neutral2_cpu9:bf_p2",
+      "opponent": "CPU9",
+      "perspectives": [
+        {
+          "focal": 1,
+          "misses": [
+            {
+              "action_state": 65,
+              "kind": "miss",
+              "punish_latency": null,
+              "punished": 0,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "action_state": 67,
+              "kind": "miss",
+              "punish_latency": 1,
+              "punished": 1,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "action_state": 65,
+              "kind": "miss",
+              "punish_latency": null,
+              "punished": 0,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "action_state": 67,
+              "kind": "miss",
+              "punish_latency": null,
+              "punished": 0,
+              "stratum": "BATTLEFIELD|d=50-inf|p=30-60"
+            }
+          ],
+          "openings": [
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 40.17000198364258,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 165,
+              "sequence_frames": 118,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 4.0,
+              "focal_opened": 0,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 171,
+              "sequence_frames": 21,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 37.36000061035156,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 286,
+              "sequence_frames": 95,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 1.0,
+              "focal_opened": 1,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 92,
+              "sequence_frames": 63,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 15.099998474121094,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 90,
+              "sequence_frames": 110,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 1.0,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 108,
+              "sequence_frames": 1,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 19.3800048828125,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 135,
+              "sequence_frames": 121,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 7.480010986328125,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 98,
+              "sequence_frames": 70,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 29.150001525878906,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 379,
+              "sequence_frames": 113,
+              "stratum": "BATTLEFIELD|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 25.650001525878906,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 167,
+              "sequence_frames": 60,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 5.6399993896484375,
+              "focal_opened": 0,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 141,
+              "sequence_frames": 74,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 4.599999904632568,
+              "focal_opened": 1,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 237,
+              "sequence_frames": 28,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 33.629995822906494,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 101,
+              "sequence_frames": 94,
+              "stratum": "BATTLEFIELD|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 15.0,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 139,
+              "sequence_frames": 1,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 18.37999725341797,
+              "focal_opened": 0,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 133,
+              "sequence_frames": 25,
+              "stratum": "BATTLEFIELD|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 25.800003051757812,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 187,
+              "sequence_frames": 81,
+              "stratum": "BATTLEFIELD|d=0-15|p=30-60"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 13.599998474121094,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 91,
+              "sequence_frames": 92,
+              "stratum": "BATTLEFIELD|d=0-15|p=30-60"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 1.0,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 90,
+              "sequence_frames": 1,
+              "stratum": "BATTLEFIELD|d=0-15|p=30-60"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 27.56999969482422,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 164,
+              "sequence_frames": 68,
+              "stratum": "BATTLEFIELD|d=50-inf|p=30-60"
+            }
+          ]
+        }
+      ],
+      "policy_seed": 42101,
+      "replay_id": "neutral2_cpu9:bf_p2",
+      "source_sha256": "7c9ddecf1c7084939ba87dc566608a8c9e4c77513f3f1df05eb17bcefbb83fa6",
+      "stage": "BATTLEFIELD",
+      "trajectory_id": "cpu9:7c9ddecf1c7084939ba87dc566608a8c9e4c77513f3f1df05eb17bcefbb83fa6"
+    },
+    {
+      "checkpoint": "neutral2",
+      "cohort": "neutral2_cpu9",
+      "frames": 3761,
+      "id": "neutral2_cpu9:fd_p1",
+      "opponent": "CPU9",
+      "perspectives": [
+        {
+          "focal": 0,
+          "misses": [],
+          "openings": [
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 28.459999084472656,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 112,
+              "sequence_frames": 76,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 3.9800033569335938,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 90,
+              "sequence_frames": 61,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 38.65999984741211,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 246,
+              "sequence_frames": 94,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 5.849998474121094,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 100,
+              "sequence_frames": 113,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 1.0,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 111,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 3.0,
+              "focal_opened": 0,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 173,
+              "sequence_frames": 85,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 12.449996948242188,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 169,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 11.550003051757812,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 166,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 11.650001525878906,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 187,
+              "sequence_frames": 107,
+              "stratum": "FINAL_DESTINATION|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 1.0,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 105,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=15-30|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 8.0,
+              "focal_opened": 0,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 256,
+              "sequence_frames": 41,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            }
+          ]
+        }
+      ],
+      "policy_seed": 42102,
+      "replay_id": "neutral2_cpu9:fd_p1",
+      "source_sha256": "8d017e1d4b1e43ae34f053b6d8a15561fdfec8678f60726e235e1a2792fb8841",
+      "stage": "FINAL_DESTINATION",
+      "trajectory_id": "cpu9:8d017e1d4b1e43ae34f053b6d8a15561fdfec8678f60726e235e1a2792fb8841"
+    },
+    {
+      "checkpoint": "neutral2",
+      "cohort": "neutral2_cpu9",
+      "frames": 3179,
+      "id": "neutral2_cpu9:fd_p2",
+      "opponent": "CPU9",
+      "perspectives": [
+        {
+          "focal": 1,
+          "misses": [
+            {
+              "action_state": 63,
+              "kind": "miss",
+              "punish_latency": null,
+              "punished": 0,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            }
+          ],
+          "openings": [
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 10.459999084472656,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 112,
+              "sequence_frames": 110,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 20.479999542236328,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 96,
+              "sequence_frames": 99,
+              "stratum": "FINAL_DESTINATION|d=30-50|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 9.550003051757812,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 195,
+              "sequence_frames": 98,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 4.5500030517578125,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 96,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 5.730000019073486,
+              "focal_opened": 0,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 181,
+              "sequence_frames": 107,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 41.839996337890625,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 95,
+              "sequence_frames": 91,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 8.0,
+              "focal_opened": 0,
+              "interrupted": 1,
+              "kind": "opening",
+              "latency": 230,
+              "sequence_frames": 82,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=0-30"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 14.700000762939453,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 95,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=30-60"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 1.0,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 122,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=30-60"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 10.0,
+              "focal_opened": 0,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 223,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=50-inf|p=30-60"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 1,
+              "conversion_damage": 17.65999984741211,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 122,
+              "sequence_frames": 40,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=30-60"
+            },
+            {
+              "censored_by_trade": false,
+              "continuation": 0,
+              "conversion_damage": 4.25,
+              "focal_opened": 1,
+              "interrupted": 0,
+              "kind": "opening",
+              "latency": 92,
+              "sequence_frames": 1,
+              "stratum": "FINAL_DESTINATION|d=0-15|p=30-60"
+            }
+          ]
+        }
+      ],
+      "policy_seed": 42103,
+      "replay_id": "neutral2_cpu9:fd_p2",
+      "source_sha256": "357b226bde5c877210fee02eeddfa48780ed0a7f2380072f952746303896c01c",
+      "stage": "FINAL_DESTINATION",
+      "trajectory_id": "cpu9:357b226bde5c877210fee02eeddfa48780ed0a7f2380072f952746303896c01c"
     },
     {
       "checkpoint": "human",
@@ -45628,8 +47407,8 @@
     "human_validation": {
       "continuation_rate": {
         "ci95": [
-          0.513605,
-          0.603306
+          0.514552,
+          0.598308
         ],
         "events": 1210,
         "mean": 0.558194,
@@ -45638,8 +47417,8 @@
       },
       "conversion_damage": {
         "ci95": [
-          12.664329,
-          13.851347
+          12.675839,
+          13.836948
         ],
         "events": 1210,
         "mean": 13.231032,
@@ -45648,8 +47427,8 @@
       },
       "first_damage_latency_frames": {
         "ci95": [
-          175.855024,
-          189.806666
+          175.38066,
+          189.632116
         ],
         "events": 1210,
         "mean": 182.822447,
@@ -45668,8 +47447,8 @@
       },
       "interruption_rate": {
         "ci95": [
-          0.159928,
-          0.233479
+          0.16125,
+          0.23508
         ],
         "events": 1206,
         "mean": 0.198409,
@@ -45678,8 +47457,8 @@
       },
       "punishment_after_miss_rate": {
         "ci95": [
-          0.342486,
-          0.417176
+          0.345156,
+          0.414205
         ],
         "events": 1307,
         "mean": 0.379321,
@@ -45752,8 +47531,8 @@
     "neutral2_arena_unique_trajectory": {
       "continuation_rate": {
         "ci95": [
-          0.530148,
-          0.594704
+          0.531153,
+          0.594472
         ],
         "events": 489,
         "mean": 0.563528,
@@ -45762,8 +47541,8 @@
       },
       "conversion_damage": {
         "ci95": [
-          14.936874,
-          16.845046
+          14.903973,
+          16.84444
         ],
         "events": 489,
         "mean": 15.829816,
@@ -45772,8 +47551,8 @@
       },
       "first_damage_latency_frames": {
         "ci95": [
-          609.456294,
-          832.285605
+          606.575952,
+          838.519383
         ],
         "events": 489,
         "mean": 716.632061,
@@ -45782,8 +47561,8 @@
       },
       "focal_first_damage_share": {
         "ci95": [
-          0.611916,
-          0.71651
+          0.61295,
+          0.716772
         ],
         "events": 489,
         "mean": 0.66202,
@@ -45792,8 +47571,8 @@
       },
       "interruption_rate": {
         "ci95": [
-          0.047822,
-          0.103451
+          0.049002,
+          0.103637
         ],
         "events": 489,
         "mean": 0.075258,
@@ -45802,13 +47581,75 @@
       },
       "punishment_after_miss_rate": {
         "ci95": [
-          0.251687,
-          0.374818
+          0.251942,
+          0.374503
         ],
         "events": 134,
         "mean": 0.31416,
         "replays": 19,
         "sd_across_replays": 0.139737
+      }
+    },
+    "neutral2_cpu9": {
+      "continuation_rate": {
+        "ci95": [
+          0.564394,
+          0.675439
+        ],
+        "events": 54,
+        "mean": 0.619916,
+        "replays": 4,
+        "sd_across_replays": 0.066338
+      },
+      "conversion_damage": {
+        "ci95": [
+          11.884924,
+          17.669386
+        ],
+        "events": 54,
+        "mean": 14.777155,
+        "replays": 4,
+        "sd_across_replays": 3.38984
+      },
+      "first_damage_latency_frames": {
+        "ci95": [
+          142.819079,
+          160.16863
+        ],
+        "events": 54,
+        "mean": 153.067185,
+        "replays": 4,
+        "sd_across_replays": 10.199931
+      },
+      "focal_first_damage_share": {
+        "ci95": [
+          0.773026,
+          0.954545
+        ],
+        "events": 54,
+        "mean": 0.852572,
+        "replays": 4,
+        "sd_across_replays": 0.105749
+      },
+      "interruption_rate": {
+        "ci95": [
+          0.045455,
+          0.199561
+        ],
+        "events": 54,
+        "mean": 0.139753,
+        "replays": 4,
+        "sd_across_replays": 0.094927
+      },
+      "punishment_after_miss_rate": {
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "events": 6,
+        "mean": 0.083333,
+        "replays": 3,
+        "sd_across_replays": 0.144338
       }
     },
     "neutral2_gm": {
@@ -46062,8 +47903,8 @@
     "own_step1000": {
       "continuation_rate": {
         "ci95": [
-          0.580357,
-          0.761629
+          0.576771,
+          0.766667
         ],
         "events": 63,
         "mean": 0.669345,
@@ -46072,8 +47913,8 @@
       },
       "conversion_damage": {
         "ci95": [
-          10.82674,
-          18.160801
+          10.735637,
+          17.762901
         ],
         "events": 63,
         "mean": 14.002957,
@@ -46082,8 +47923,8 @@
       },
       "first_damage_latency_frames": {
         "ci95": [
-          173.28528,
-          223.868078
+          173.540712,
+          225.658522
         ],
         "events": 63,
         "mean": 198.466964,
@@ -46092,8 +47933,8 @@
       },
       "focal_first_damage_share": {
         "ci95": [
-          0.059028,
-          0.21131
+          0.056548,
+          0.211322
         ],
         "events": 63,
         "mean": 0.136409,
@@ -46102,8 +47943,8 @@
       },
       "interruption_rate": {
         "ci95": [
-          0.038889,
-          0.193056
+          0.04375,
+          0.1875
         ],
         "events": 63,
         "mean": 0.113194,
@@ -46112,8 +47953,8 @@
       },
       "punishment_after_miss_rate": {
         "ci95": [
-          0.153209,
-          0.412987
+          0.152901,
+          0.414482
         ],
         "events": 74,
         "mean": 0.286118,
@@ -46216,7 +48057,7 @@
       },
       "focal_first_damage_share": {
         "ci95": [
-          0.02381,
+          0.020833,
           0.114583
         ],
         "events": 47,
@@ -46227,7 +48068,7 @@
       "interruption_rate": {
         "ci95": [
           0.158333,
-          0.292187
+          0.291667
         ],
         "events": 46,
         "mean": 0.225,

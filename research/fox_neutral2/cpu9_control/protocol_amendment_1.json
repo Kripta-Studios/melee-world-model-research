@@ -1,0 +1,7 @@
+{
+  "schema": "fox_neutral2_cpu9_protocol_amendment.v1",
+  "date": "2026-11-29",
+  "timing": "after launch; triggered by provenance correction, not an observed outcome rule",
+  "correction": "The frozen preregistration correctly names research/own_fox/league_rl/prereg.json as the source of policy seeds 42100-42103, but calling them main own_fox seeds could imply the earlier Dolphin block. That block used 2026112901-2026112904. The current block retains its actually launched 42100-42103 and is comparable by stage and port only; it is not seed-matched to prior own_fox Dolphin games.",
+  "changes_to_games": false
+}

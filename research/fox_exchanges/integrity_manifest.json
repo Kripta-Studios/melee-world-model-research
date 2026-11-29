@@ -1,7 +1,7 @@
 {
   "schema": "fox-exchanges-integrity-v1",
   "initial_recorded_at": "2026-11-29T15:01:00+01:00",
-  "updated_at": "2026-11-29T15:09:28+01:00",
+  "updated_at": "2026-11-29T15:16:51+01:00",
   "analysis_status": "post-hoc descriptive; original protocol timestamp qualified by ERRATA.md",
   "runtime": {
     "peppi_py": "0.8.6",
@@ -9,8 +9,8 @@
     "parser_rule": "rollback=LAST"
   },
   "sha256": {
-    "result.json": "fa5fd71a655a985d4eebe6c2be557e2f3513e0f1d5e2638fef152f2d6f3cd6f8",
-    "analyze.py": "c72513959381cc93398a0fee4ad8c944f394c6b9dc234b20d5c3c89720ed0fe4",
+    "result.json": "d60276a31e56bd6b6c6efc195e77adfb7c903804c43534384c3d37f87c3993c2",
+    "analyze.py": "bd53f951a77488deece04e667227bd11e99bb7a6d0aefe40771b0f7b5d455bf8",
     "test_analyze.py": "c95c5016e4d1a1d462538c4ea457dab0b68e1299d73f4d427335765055c84822",
     "protocol.json": "700dffaa503d0c3ab32dc83b2be7663971bef7086539bbefa9da7a75f54cca62",
     "protocol_amendment_1.json": "f6b2974bd01e05421609de59f466c4529dac80e720c1ba5e34cf24ace8e271c6",
@@ -19,6 +19,8 @@
     "own_step25300_manifest.json": "4d9c465c0812ca8afd5d7f2f9554a0648df7d82c526b2ac556d70375f0680eda",
     "neutral2_replays_manifest.json": "bd9e821ac3ebf6c5b3809bb5bbbd699a3b80cee9c139fb4dcb1454fc0c536e91",
     "neutral2_n32_rating_manifest.json": "9b5ec90a63877e3208b2f57b8528fc5b6120caa42f3ff3883ff5fbf9d2306313",
+    "neutral2_cpu9_manifest.json": "54093cb68fef11e32544b1e80b004fc1a8327c77c83bf4d66b826cf16b631d9f",
+    "neutral2_cpu9_replays.zip": "3a3b570f8bb647a4dac086e69525e9578eda25409e9e38ed05e02447e9ffab87",
     "human_validation_manifest.jsonl": "42da11f93c15ea73efaf32540ae702a9e6ae65951c7d314640867629c17f05bc"
   },
   "verification": {

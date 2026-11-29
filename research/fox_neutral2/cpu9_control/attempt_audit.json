@@ -1,0 +1,29 @@
+{
+  "schema": "fox_neutral2_cpu9_attempt_audit.v1",
+  "attempts": [
+    {
+      "cell": "bf_p1",
+      "attempt": 1,
+      "status": "technical_startup_failure",
+      "reason": "headless display :98 unavailable; Dolphin terminated before CONNECT",
+      "in_game_frames": 0,
+      "replay": false,
+      "preservation": "the cell directory and log were moved intact from games/bf_p1 to attempts/bf_p1_startup_fail_1 before the valid relaunch; nothing was deleted"
+    },
+    {
+      "cell": "bf_p1",
+      "attempt": 2,
+      "status": "launched_same_frozen_cell",
+      "reason": "headless ExiAI used available WSLg display :0; policy seed/stage/port unchanged"
+    },
+    {
+      "cell": "block_supervisor",
+      "attempt": 1,
+      "status": "postrun_shell_failure",
+      "reason": "the public run_wsl.sh was path-sanitized while the long-lived shell still had it open; after all four result.json files were durably written, Bash reached the changed tail and reported an unmatched quote",
+      "in_game_frames_lost": 0,
+      "replay_impact": false,
+      "rerun": false
+    }
+  ]
+}

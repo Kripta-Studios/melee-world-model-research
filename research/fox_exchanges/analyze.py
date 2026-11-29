@@ -27,6 +27,7 @@ OWN_253_ARCHIVE = ROOT / "research/own_fox/game/replays_step25300/own_fox_step25
 OWN_253_MANIFEST = ROOT / "research/own_fox/game/replays_step25300/manifest.json"
 N2_DIR = ROOT / "research/fox_neutral2/replays"
 N2_RATING_MANIFEST = ROOT / "research/fox_neutral2/rating_plan/faynt32_rating_manifest.json"
+N2_CPU9_DIR = ROOT / "research/fox_neutral2/cpu9_control/replays"
 VAL_MANIFEST = Path(r"D:\melee-data\own_fox\local_corpus_v1\val.jsonl")
 EPS = 1e-4
 ATTACK_MIN, ATTACK_MAX = 44, 69
@@ -230,6 +231,15 @@ def neutral2_specs() -> list[tuple[Path, list[dict]]]:
     return out
 
 
+def neutral2_cpu9_specs() -> tuple[Path, list[dict]]:
+    manifest = json.loads((N2_CPU9_DIR / "manifest.json").read_text(encoding="utf-8"))
+    specs = [{"member": g["replay"]["member"], "sha256": g["replay"]["sha256"],
+              "candidate_port": g["candidate_port"], "id": f"neutral2_cpu9:{g['id']}",
+              "opponent": "CPU9", "checkpoint": "neutral2", "policy_seed": g["policy_seed"],
+              "trajectory_id": f"cpu9:{g['replay']['sha256']}"} for g in manifest["games"]]
+    return N2_CPU9_DIR / manifest["archive"]["file"], specs
+
+
 def select_human(tmp: Path) -> tuple[list[dict], dict]:
     manifest_rows = [json.loads(x) for x in VAL_MANIFEST.read_text(encoding="utf-8").splitlines()]
     sha1s = [r["sha1"] for r in manifest_rows]
@@ -307,6 +317,7 @@ def group_rows(rows: list[dict]) -> dict[str, list[dict]]:
               "own_arena": [r for r in rows if r["cohort"] == "own" and "Arena" in r["opponent"]],
               "neutral2_arena": [r for r in rows if r["cohort"] == "neutral2" and r["opponent"] == "Arena"],
               "neutral2_gm": [r for r in rows if r["cohort"] == "neutral2" and r["opponent"] == "GM"],
+              "neutral2_cpu9": [r for r in rows if r["cohort"] == "neutral2_cpu9"],
               "human_validation": [r for r in rows if r["cohort"] == "human_validation"]}
     for step in ("step1000", "step5300", "step25300"):
         groups[f"own_{step}"] = [r for r in rows if r["cohort"] == "own" and r["checkpoint"] == step]
@@ -383,6 +394,8 @@ def main() -> None:
             rows += load_archive(archive, specs, "own", tmp)
         for archive, specs in neutral2_specs():
             rows += load_archive(archive, specs, "neutral2", tmp)
+        cpu9_archive, cpu9_specs = neutral2_cpu9_specs()
+        rows += load_archive(cpu9_archive, cpu9_specs, "neutral2_cpu9", tmp)
         human, human_audit = select_human(tmp)
         rows += human
     groups = group_rows(rows)
@@ -396,7 +409,8 @@ def main() -> None:
                    ("own_cpu9_vs_human", "own_cpu9", "human_validation"),
                    ("own_arena_vs_human", "own_arena", "human_validation"),
                    ("own_arena_vs_neutral2_arena", "own_arena", "neutral2_arena"),
-                   ("own_arena_vs_neutral2_unique_trajectory", "own_arena", "neutral2_arena_unique_trajectory")]
+                   ("own_arena_vs_neutral2_unique_trajectory", "own_arena", "neutral2_arena_unique_trajectory"),
+                   ("own_cpu9_vs_neutral2_cpu9", "own_cpu9", "neutral2_cpu9")]
     for comparison, own_group, comparator in comparisons:
         matching[comparison] = {"own_group": own_group, "comparator_group": comparator}
         for family in ("openings", "misses"):

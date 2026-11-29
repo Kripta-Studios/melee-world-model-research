@@ -8,7 +8,7 @@ los números de este informe proceden de la repetición corregida.
 ## Alcance y resultado
 
 Se analizaron los 16 replays publicados del Fox propio, 33 de `neutral2`
-contra Faynt Arena y cuatro contra GM. El control humano son 16 partidas
+contra Faynt Arena, cuatro contra GM y un anexo de cuatro contra CPU9. El control humano son 16 partidas
 Fox–Fox de la validación autorizada (`contains_test=false`): las primeras ocho
 Battlefield y ocho Final Destination en orden SHA-1, seleccionadas sólo por
 escenario. Se examinaron 118 filas para cubrir la cuota, se verificaron hashes,
@@ -27,6 +27,7 @@ no golpes, combos, whiffs ni actionability del motor.
 | Fox propio, CPU9 | 12 | 13,2 % | 11,28 | 67,1 % | 23,3 % | 46,8 % |
 | Fox propio, Arena | 4 | 11,3 % | 16,96 | 69,7 % | 4,2 % | 29,0 % |
 | `neutral2`, Arena | 33 | 69,0 % | 16,31 | 56,2 % | 9,2 % | 25,5 % |
+| `neutral2`, CPU9 (anexo) | 4 | 85,3 % | 14,78 | 62,0 % | 14,0 % | 8,3 % |
 | `neutral2`, GM | 4 | 87,6 % | 18,02 | 69,8 % | 8,6 % | 0,0 % |
 | humanos, validación | 16 | — | 13,23 | 55,8 % | 19,8 % | 37,9 % |
 
@@ -51,6 +52,16 @@ descriptiva en soporte común, no matching causal.
 | propio Arena / humano | 8 / 9 | 100/40,1 % · 100/48,9 % | 15,26 / 12,80 | 61,1/59,4 % | 2,8/23,1 % | 36,9/28,0 % |
 | propio Arena / `neutral2` Arena | 8 / 8 | 100/66,3 % · 96,0/85,5 % | 15,26 / 15,19 | 61,1/53,6 % | 2,8/10,2 % | 40,3/13,8 % |
 | propio Arena / `neutral2` trayectoria única | 8 / 8 | 100/60,1 % · 96,0/78,4 % | 15,26 / 14,89 | 61,1/53,2 % | 2,8/9,8 % | 40,3/14,1 % |
+| propio CPU9 / `neutral2` CPU9 | 11 / 4 | 73,4/100 % · 28,7/100 % | 11,68 / 15,02 | 71,8/60,8 % | 22,8/10,5 % | 16,4/20,0 % |
+
+El anexo `neutral2`–CPU9 usa seeds RL 42100–42103, no las seeds del bloque
+Dolphin propio. En posiciones comparables abrió el 85,4 % frente al 16,7 %
+propio y convirtió 15,02 frente a 11,68. La apertura tiene once estratos y
+retiene 12/12 replays propios y 4/4 del anexo. El proxy de fallo es débil:
+sólo seis fallos de `neutral2`, tres de cuatro replays, comparten cuatro
+estratos; retiene 11/12 propios y 3/4 del anexo. Por ello el 16,4/20,0 % de
+castigo estandarizado no es una estimación estable. Es cobertura comparable
+por escenario, puerto, distancia y porcentaje, no una réplica seed-matched.
 
 Todas las comparaciones retienen al menos un evento de cada replay: 16/16 y
 16/16 para propio total–humano; 12/12 y 16/16 para CPU9–humano; 4/4 y 16/16

@@ -1,0 +1,31 @@
+{
+  "schema": "fox_neutral2_cpu9_control_prereg.v1",
+  "frozen_before_play": "2026-11-29",
+  "purpose": "control-positive coverage for a previously proven neutral2 policy against CPU9; descriptive and not a rating",
+  "candidate": "faynt:10M-Arena,neutral2=1,device=cpu,threads=1/FOX",
+  "opponent": "in-game CPU9/FOX",
+  "seed_provenance": "first four main evaluation seeds 42100-42103 from research/own_fox/league_rl/prereg.json",
+  "cells": [
+    {"id": "bf_p1", "stage": "BATTLEFIELD", "candidate_port": 1, "policy_seed": 42100, "slippi_port": 52340},
+    {"id": "bf_p2", "stage": "BATTLEFIELD", "candidate_port": 2, "policy_seed": 42101, "slippi_port": 52341},
+    {"id": "fd_p1", "stage": "FINAL_DESTINATION", "candidate_port": 1, "policy_seed": 42102, "slippi_port": 52342},
+    {"id": "fd_p2", "stage": "FINAL_DESTINATION", "candidate_port": 2, "policy_seed": 42103, "slippi_port": 52343}
+  ],
+  "rules": {"stocks": 4, "timer_minutes": 8, "ucf": true, "mode": "fast", "temperature": 1.0},
+  "resources": {
+    "schedule": "sequential",
+    "taskset": "28-31",
+    "nice": 15,
+    "threads_per_learned_bot": 1,
+    "gpu": false,
+    "external_timeout": null
+  },
+  "acceptance": [
+    "exactly one complete Slippi replay per cell with GAME or TIME and no LRAS",
+    "stage, ports, four stocks, 480-second timer and UCF match the frozen cell",
+    "runner result and final replay PostFrame agree",
+    "selector telemetry exists and has at least one selected frame",
+    "no evaluable completed game is rerolled"
+  ],
+  "interpretation": "control-positive transfer coverage only; game RNG is recorded from each replay but cannot be set by this runner"
+}

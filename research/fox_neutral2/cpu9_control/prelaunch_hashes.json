@@ -1,0 +1,12 @@
+{
+  "schema": "fox_neutral2_cpu9_prelaunch_hashes.v1",
+  "recorded_before_first_launch": "2026-11-29",
+  "sha256": {
+    "prereg.json": "eb1bc811557cb1f8138b2419dab43fd86284d95b553ba5bddadb4bf5d961eb9b",
+    "run_game.py": "7b2729c623f0699b33dc3e248710c818cd28abde5946991bdf9921bef8287187",
+    "faynt_neutral2_override.py": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "installed_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+    "Faynt-10M-Arena/model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2"
+  },
+  "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6"
+}

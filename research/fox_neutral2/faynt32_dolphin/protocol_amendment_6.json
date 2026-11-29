@@ -1,0 +1,30 @@
+{
+  "schema": "fox_neutral2_faynt32_protocol_amendment.v1",
+  "written_during_collection": "2026-11-29T02:14:59.1910829+01:00",
+  "authority": "preserve strict N32 after a technical wall-clock timeout and prevent surviving-child contention",
+  "original_prereg_sha256": "5f8f9f6cdf436b41d3f07d574e87663d4addd8ab6967dfb3c5c76ce12472885f",
+  "technical_failure": {
+    "game_id": "r03_bf_p2",
+    "attempt": 5,
+    "returncode": 124,
+    "accepted": false,
+    "score": null,
+    "retry": false,
+    "observed_wall_seconds": 1423.8108105659485,
+    "reason": "official external process timeout",
+    "denominator_retained": true
+  },
+  "surviving_child_cleanup": {
+    "observed": "AppRun PID 1221, PPID WSL init, start 01:45:47, profile /tmp/libmelee_gcpeanhr/User, affinity 8-11, remained after r03_bf_p2 timeout",
+    "action": "TERM then verified absent; active PIDs 1415 on 12-15 and 1673 on 8-11 were not signalled",
+    "listeners_after_cleanup": "no campaign port listeners were owned by the expired process"
+  },
+  "scheduling_hardening": {
+    "effective_on_next_orchestrator_start": true,
+    "rule": "never launch the next row while its frozen core_set is occupied; each launch gets a private process group; clean the group before freeing its slot",
+    "orchestrate_sha256": "dc97cb758ef8506086a4c606c5d94d9066185d9cff65788e4873a914650d8342"
+  },
+  "current_run_note": "the already-running orchestrator predates this code hash; orphan/process affinity is audited dynamically for the remainder",
+  "gate": "cannot pass unless all 32 scheduled rows are valid; technical failures remain visible and unscored",
+  "unchanged": "policy, game order, stages, ports, outcome rules, and no-reroll rule"
+}

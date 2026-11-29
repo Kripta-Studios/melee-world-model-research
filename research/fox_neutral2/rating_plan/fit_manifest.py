@@ -82,6 +82,25 @@ def validate_new_design(new_rows):
     return counts,cells
 
 
+def assigned_design_rows(payload, default_opponent):
+    """Validate assigned rows separately from eligible scored games."""
+    games=payload.get("games") or []; exclusions=payload.get("exclusions") or []
+    assigned=payload.get("assigned_rows")
+    if not isinstance(assigned,list) or any(not isinstance(x,dict) for x in assigned):
+        raise ValueError("Faynt32 assigned_rows must be a list of objects")
+    assigned_rows=[dict(x) for x in assigned]
+    for row in assigned_rows: row.setdefault("opponent",default_opponent)
+    ids=[r.get("id") for r in assigned_rows]
+    if len(ids)!=32 or any(not x for x in ids) or len(set(ids))!=32:
+        raise ValueError("Faynt32 must contain exactly 32 unique assigned row ids")
+    game_ids=[g.get("id") for g in games]; exclusion_ids=[x.get("id") for x in exclusions]
+    if set(game_ids)&set(exclusion_ids) or set(game_ids)|set(exclusion_ids)!=set(ids):
+        raise ValueError("games and exclusions must partition assigned_rows exactly")
+    if any(x.get("score") is not None for x in exclusions):
+        raise ValueError("excluded assigned rows must have null/absent score")
+    return assigned_rows,exclusions
+
+
 def verify_frozen_inputs(here, prereg, snapshot_path, prior_path):
     certificate=json.loads((here/"snapshot_certificate.json").read_text())
     actual_prior=plan.sha256(prior_path)
@@ -144,6 +163,17 @@ def fit_overlay(base, players, additions, boot=300, boot_sensitivity=1000):
             "local_top5":[{"id":p.replace(plan.NEW,"neutral2"),"elo":v} for p,v in ordered[:5]]}
 
 
+def point_overlay(base,players,additions):
+    rating=plan.ratings(base,players,additions)
+    incumbent=max((p for p in rating if p!=plan.NEW),key=rating.get)
+    ordered=sorted(rating.items(),key=lambda x:-x[1])
+    return {"games_added":len(additions),"neutral2_elo":rating[plan.NEW],
+            "highest_incumbent":incumbent,"highest_incumbent_elo":rating[incumbent],
+            "delta_elo":rating[plan.NEW]-rating[incumbent],
+            "neutral2_rank":next(i for i,x in enumerate(ordered,1) if x[0]==plan.NEW),
+            "point_rank_1":rating[plan.NEW]>rating[incumbent]}
+
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("new_manifests",type=Path,nargs="+"); ap.add_argument("--out",required=True,type=Path)
@@ -154,18 +184,33 @@ def main():
     prior_path=here.parent/"dolphin4"/"manifest.json"; prior=json.loads(prior_path.read_text())
     verify_frozen_inputs(here,prereg,snapshot_path,prior_path)
     prior_rows=[normalized(g,"prior_dolphin4","faynt") for g in prior["games"]]
-    new_rows=[]; new_hashes=[]
+    new_rows=[]; new_hashes=[]; design_rows=[]; assigned_exclusions=[]; faynt_aggregate=None
     for path in args.new_manifests:
         blob=json.loads(path.read_text()); default=default_opponent_for_schema(blob.get("schema"))
         explicit_score="faynt32" in (blob.get("schema") or "").lower()
         rows=[normalized(g,f"new:{path.name}",default,require_explicit_score=explicit_score) for g in blob["games"]]
         require_unique_ids(rows,f"new:{path}")
+        if any(not r["eligible"] for r in rows):
+            raise ValueError(f"{path}: games must be eligible; failures belong in exclusions")
+        if explicit_score:
+            assigned,exclusions=assigned_design_rows(blob,default)
+            design_rows.extend(assigned); faynt_aggregate=blob.get("aggregate") or {}
+            for x in exclusions:
+                assigned_exclusions.append({"id":x.get("id"),"source":f"exclusion:{path.name}",
+                    "opponent":default,"score":None,"stage":x.get("stage"),"candidate_port":x.get("candidate_port"),
+                    "wall_seconds":x.get("wall_seconds",(x.get("attempt") or {}).get("wall_seconds")),
+                    "eligible":False,"exclusion_reasons":[x.get("reason","assigned_technical_exclusion")]})
+        else:
+            design_rows.extend(rows)
         new_rows.extend(rows); new_hashes.append({"path":str(path),"sha256":plan.sha256(path),"schema":blob.get("schema")})
     require_unique_ids(prior_rows,"prior")
-    counts,cells=validate_new_design(new_rows)
+    counts,cells=validate_new_design(design_rows)
     def additions(rows):
         return [(plan.NEW,r["opponent"],r["score"]) for r in rows if r["eligible"]]
     primary=additions(prior_rows+new_rows); sensitivity=additions(new_rows)
+    excluded_faynt=len(assigned_exclusions)
+    identification_losses=primary+[(plan.NEW,"faynt",0.0)]*excluded_faynt
+    identification_wins=primary+[(plan.NEW,"faynt",1.0)]*excluded_faynt
     base_rating=verify_base_exact(snapshot,base,players)
     result={"schema":"fox_neutral2_local_rating_overlay.v1",
       "scope":"LOCAL REPOSITORY OVERLAY ONLY; NOT AN OFFICIAL RATING; PUBLIC BOARD UNCHANGED",
@@ -179,10 +224,18 @@ def main():
                           "balanced_stage_port_exact":True,
                           "draw_scoring":"explicit score=0.5; Faynt32 schema rejects implicit candidate_won=False",
                           "observed_cells":[{"opponent":k[0],"stage":k[1],"candidate_port":k[2],"games":v} for k,v in sorted(cells.items())]},
+      "faynt32_confirmatory_gate":{"eligible_games":32-excluded_faynt,"assigned_games":32,
+          "reported_gate":None if faynt_aggregate is None else faynt_aggregate.get("local_top1_gate"),
+          "must_fail_for_incomplete_n32":excluded_faynt>0,
+          "note":"Confirmatory Faynt32 gate is distinct from the preregistered rating overlay over eligible games."},
       "primary":fit_overlay(base,players,primary), "sensitivity_new_only":fit_overlay(base,players,sensitivity),
-      "records":{"all":prior_rows+new_rows,
+      "assigned_exclusion_identification":{"excluded_assigned_faynt_games":excluded_faynt,
+          "all_exclusions_as_losses":point_overlay(base,players,identification_losses),
+          "all_exclusions_as_wins":point_overlay(base,players,identification_wins),
+          "interpretation":"Identification bounds only; exclusions remain absent from the preregistered primary."},
+      "records":{"all":prior_rows+new_rows+assigned_exclusions,
                  "losses":[r for r in prior_rows+new_rows if r["eligible"] and r["score"]==0],
-                 "excluded":[r for r in prior_rows+new_rows if not r["eligible"]]},
+                  "excluded":[r for r in prior_rows+new_rows+assigned_exclusions if not r["eligible"]]},
       "limitations":["Local Dolphin edges are conditionally overlaid on a public graph from a different execution source.","Bootstrap treats the reconstructed public outcome multiset as the game sample; identities/order are unavailable from the API.","Point rank 1 is not proof that delta > 0; inspect both delta confidence intervals."]}
     args.out.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
     print(json.dumps({"primary":result["primary"],"sensitivity_new_only":result["sensitivity_new_only"],"losses":len(result["records"]["losses"]),"excluded":len(result["records"]["excluded"])},indent=2))

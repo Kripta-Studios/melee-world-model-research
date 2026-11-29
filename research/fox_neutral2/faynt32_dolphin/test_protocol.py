@@ -112,3 +112,13 @@ def test_ingestion_companion_derives_explicit_scores_from_verified_winner():
     ]}
     assert [row["score"] for row in m.add_scores(payload)["games"]] == [1.0, 0.0, 0.5]
 
+
+def test_scheduler_never_launches_two_games_on_same_core_set():
+    m = load("orchestrate")
+    pending = [{"core_set": "8-11"}]
+    assert m.next_core_is_free(pending, {}) is True
+    assert m.next_core_is_free(
+        pending, {1: {"row": {"core_set": "8-11"}}}) is False
+    assert m.next_core_is_free(
+        pending, {1: {"row": {"core_set": "12-15"}}}) is True
+

@@ -1,0 +1,30 @@
+{
+  "schema": "fox_neutral2_faynt32_protocol_amendment.v1",
+  "written_during_collection": "2026-11-29T02:29:30.1244709+01:00",
+  "authority": "reduce from allowed maximum two games to one after two technical wall-clock timeouts under concurrent load",
+  "decision_basis": {
+    "competitive_outcomes_used": false,
+    "single_game_smoke_wall_seconds": 332.72852540016174,
+    "two_worker_valid_wall_seconds_median": 562.46,
+    "two_worker_valid_wall_seconds_max": 980.2,
+    "technical_timeouts": ["r03_bf_p2", "r03_fd_p1"],
+    "resource_observation": "RAM and swap were healthy; concurrent CPU throughput and surviving timeout children were the identified risks"
+  },
+  "transition": {
+    "old_scheduler_stopped_without_signalling_games": true,
+    "already_active_games": ["r03_bf_p1", "r03_fd_p2"],
+    "already_active_games_completed_and_reconciled": true,
+    "new_max_parallel": 1,
+    "order_stages_ports_policy_and_outcomes_unchanged": true
+  },
+  "state_before_serial_resume": {
+    "assigned_rows": 12,
+    "eligible_complete": 10,
+    "terminal_technical_failures": 2,
+    "remaining": 20
+  },
+  "terminal_failure_policy": "returncode 124 rows are marked score null, no retry, remain in denominator N32 and are skipped on resume",
+  "serial_orchestrator_sha256": "5e21a105015be76b4b5b857db1ad73ef23a9a93e8342cd092cfdf349b18566a9",
+  "gate": "local_top1_gate is false unless all 32 assigned rows are eligible",
+  "unchanged": "all preregistered policy, schedule, validation, and no-reroll clauses"
+}

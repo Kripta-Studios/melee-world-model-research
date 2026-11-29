@@ -5,6 +5,7 @@ import argparse
 import json
 import os
 from pathlib import Path
+import signal
 import shutil
 import subprocess
 import time
@@ -41,6 +42,32 @@ def next_attempt_number(game_root: Path, attempts) -> int:
         if suffix.isdigit():
             numbers.add(int(suffix))
     return max(numbers, default=0) + 1
+
+
+def next_core_is_free(pending, running) -> bool:
+    if not pending:
+        return False
+    occupied = {item["row"]["core_set"] for item in running.values()}
+    return pending[0]["core_set"] not in occupied
+
+
+def cleanup_process_group(process_group: int) -> dict:
+    """Remove descendants which survived timeout's direct-child cleanup."""
+    report = {"process_group": process_group, "term_sent": False,
+              "kill_sent": False}
+    try:
+        os.killpg(process_group, signal.SIGTERM)
+        report["term_sent"] = True
+    except ProcessLookupError:
+        return report
+    time.sleep(2)
+    try:
+        os.killpg(process_group, 0)
+    except ProcessLookupError:
+        return report
+    os.killpg(process_group, signal.SIGKILL)
+    report["kill_sent"] = True
+    return report
 
 
 def _write_json(path: Path, value) -> None:
@@ -86,20 +113,26 @@ def main() -> None:
     pending = []
     for row in plan["schedule"]:
         game_root = args.out / "games" / row["id"]
-        if (game_root / "accepted_attempt.json").is_file():
+        if ((game_root / "accepted_attempt.json").is_file()
+                or (game_root / "terminal_failure.json").is_file()):
             continue
         pending.append(row)
     if args.launch_limit is not None:
         if args.launch_limit <= 0:
             raise ValueError("launch limit must be positive")
         pending = pending[:args.launch_limit]
-    target_accepts = len(list((args.out / "games").glob("*/accepted_attempt.json"))) + len(pending)
+    planned_this_run = len(pending)
+    target_processed = (
+        len(list((args.out / "games").glob("*/accepted_attempt.json")))
+        + len(list((args.out / "games").glob("*/terminal_failure.json")))
+        + len(pending)
+    )
 
     running = {}
     failures = []
     while pending or running:
         capacity = 1 if os.getloadavg()[0] >= args.load_threshold else args.max_parallel
-        while pending and len(running) < capacity:
+        while pending and len(running) < capacity and next_core_is_free(pending, running):
             row = pending.pop(0)
             game_root = args.out / "games" / row["id"]
             game_root.mkdir(parents=True, exist_ok=True)
@@ -125,7 +158,8 @@ def main() -> None:
             ]
             log = external_log.open("wb")
             process = subprocess.Popen(command, cwd=args.runtime, env=env,
-                                       stdout=log, stderr=subprocess.STDOUT)
+                                       stdout=log, stderr=subprocess.STDOUT,
+                                       start_new_session=True)
             running[process.pid] = {
                 "process": process, "log": log, "row": row, "attempt": attempt,
                 "external_log": external_log, "started": time.time(),
@@ -140,6 +174,7 @@ def main() -> None:
             if returncode is None:
                 continue
             item["log"].close()
+            cleanup = cleanup_process_group(item["process"].pid)
             attempt = item["attempt"]
             if attempt.is_dir():
                 shutil.move(str(item["external_log"]), str(attempt / "run.log"))
@@ -158,6 +193,7 @@ def main() -> None:
                 "wall_seconds": time.time() - item["started"],
                 "load_at_launch": item["load_at_launch"],
                 "command": item["command"], "log": str(log_path.relative_to(game_root)),
+                "post_exit_cleanup": cleanup,
             }
             attempts.append(record)
             _write_json(attempts_path, attempts)
@@ -171,16 +207,26 @@ def main() -> None:
                 raise RuntimeError(
                     f"startup breaker: {item['row']['id']} failed before output directory")
             else:
+                _write_json(game_root / "terminal_failure.json", {
+                    **record,
+                    "reason": "external_timeout" if returncode == 124
+                              else "incomplete_runtime_failure",
+                    "score": None,
+                    "retry": False,
+                })
                 failures.append(item["row"]["id"])
             del running[pid]
     if failures:
         raise RuntimeError(f"games exhausted retry policy: {sorted(failures)}")
     accepted = len(list((args.out / "games").glob("*/accepted_attempt.json")))
-    if accepted != target_accepts:
-        raise RuntimeError(f"accepted {accepted}/{target_accepts} targeted games")
+    terminal = len(list((args.out / "games").glob("*/terminal_failure.json")))
+    if accepted + terminal != target_processed:
+        raise RuntimeError(
+            f"processed {accepted + terminal}/{target_processed} targeted rows")
     print(json.dumps({"accepted_games_total": accepted,
-                      "accepted_games_this_run": len(pending),
-                      "campaign_complete": accepted == len(plan["schedule"]),
+                      "rows_planned_this_run": planned_this_run,
+                      "terminal_failures_total": terminal,
+                      "campaign_complete": accepted + terminal == len(plan["schedule"]),
                       "failures": failures}, sort_keys=True))
 
 

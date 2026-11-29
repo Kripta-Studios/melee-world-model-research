@@ -22,19 +22,19 @@ def require(condition: bool, message: str) -> None:
         raise ValueError(message)
 
 
-def verify_bytes(manifest: dict) -> dict[tuple[str, str], bytes]:
+def verify_bytes(manifest: dict, base_dir: Path = HERE) -> dict[tuple[str, str], bytes]:
     payloads: dict[tuple[str, str], bytes] = {}
     declared_games = {game["id"] for game in manifest["games"]}
     require(len(declared_games) == len(manifest["games"]), "duplicate game ids")
     member_games: set[str] = set()
     for archive in manifest["archives"]:
-        archive_path = HERE / archive["file"]
+        archive_path = base_dir / archive["file"]
         raw = archive_path.read_bytes()
         require(len(raw) == archive["bytes"], f"{archive_path}: byte count differs")
         require(sha256(raw) == archive["sha256"], f"{archive_path}: SHA-256 differs")
         source = archive.get("source_manifest")
-        if source:
-            source_path = HERE / source["path"]
+        if source and source.get("path"):
+            source_path = base_dir / source["path"]
             require(sha256(source_path.read_bytes()) == source["sha256"],
                     f"{source_path}: source manifest SHA-256 differs")
         expected = {member["path"]: member for member in archive["members"]}
@@ -65,6 +65,25 @@ def final_stocks(game) -> dict[str, int]:
             for port, data in enumerate(game.frames.ports, start=1)}
 
 
+def final_percents(game) -> dict[str, float]:
+    return {str(port): float(data.leader.post.percent[-1])
+            for port, data in enumerate(game.frames.ports, start=1)}
+
+
+def placement_winner(game) -> int | None:
+    winners = [int(player.port) + 1 for player in game.end.players
+               if player.placement == 0]
+    return winners[0] if len(winners) == 1 else None
+
+
+def postframe_winner(stocks: dict[str, int], percents: dict[str, float]) -> int | None:
+    best_stocks = max(stocks.values())
+    ports = [port for port, value in stocks.items() if value == best_stocks]
+    best_percent = min(percents[port] for port in ports)
+    ports = [port for port in ports if percents[port] == best_percent]
+    return int(ports[0]) if len(ports) == 1 else None
+
+
 def verify_semantics(manifest: dict, payloads: dict[tuple[str, str], bytes]) -> None:
     try:
         import peppi_py
@@ -76,6 +95,7 @@ def verify_semantics(manifest: dict, payloads: dict[tuple[str, str], bytes]) -> 
         for expected in manifest["games"]:
             data = payloads[(expected["archive"], expected["member"])]
             replay_path = tmp_root / expected["member"]
+            replay_path.parent.mkdir(parents=True, exist_ok=True)
             replay_path.write_bytes(data)
             game = peppi_py.read_slippi(str(replay_path))
 
@@ -94,6 +114,17 @@ def verify_semantics(manifest: dict, payloads: dict[tuple[str, str], bytes]) -> 
                     f"{expected['id']}: last frame differs")
             require(final_stocks(game) == expected["final_stocks"],
                     f"{expected['id']}: final stocks differ")
+            if "final_percents" in expected:
+                actual_percents = final_percents(game)
+                require(all(abs(actual_percents[port] - float(value)) <= 1e-6
+                            for port, value in expected["final_percents"].items()),
+                        f"{expected['id']}: final percents differ")
+            if "winner_port" in expected:
+                require(placement_winner(game) == expected["winner_port"],
+                        f"{expected['id']}: replay placement winner differs")
+                require(postframe_winner(final_stocks(game), final_percents(game))
+                        == expected["winner_port"],
+                        f"{expected['id']}: post-frame winner/draw differs")
 
             players = game.start.players
             require(len(players) == 2, f"{expected['id']}: expected two players")
@@ -115,8 +146,15 @@ def verify_semantics(manifest: dict, payloads: dict[tuple[str, str], bytes]) -> 
             stocks = expected["final_stocks"]
             candidate = stocks[str(expected["candidate_port"])]
             opponent = stocks[str(3 - expected["candidate_port"])]
-            require((candidate > opponent) == expected["candidate_won"],
-                    f"{expected['id']}: candidate outcome differs")
+            if "score" in expected:
+                winner = expected.get("winner_port")
+                derived = (0.5 if winner is None else
+                           1.0 if winner == expected["candidate_port"] else 0.0)
+                require(float(expected["score"]) == derived,
+                        f"{expected['id']}: candidate score differs")
+            else:
+                require((candidate > opponent) == expected["candidate_won"],
+                        f"{expected['id']}: candidate outcome differs")
 
 
 def main() -> None:
@@ -126,7 +164,7 @@ def main() -> None:
                         help="also parse each replay with peppi-py")
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
-    payloads = verify_bytes(manifest)
+    payloads = verify_bytes(manifest, args.manifest.resolve().parent)
     if args.semantic:
         verify_semantics(manifest, payloads)
     print(json.dumps({

@@ -56,6 +56,13 @@ the bootstrap with 1,000 replicates without changing the preregistered
 every completed game: 0, 0.5, or 1; an implicit false win flag can never turn a
 draw into a loss. Every loss and exclusion is retained in the report.
 
+The Faynt32 confirmatory gate and the rating overlay are deliberately separate.
+The former fails when fewer than all 32 assigned rows are valid. The frozen
+rating overlay estimates from eligible games and preserves technical failures
+as unscored exclusions. It additionally reports identification bounds obtained
+by assigning every excluded Faynt row a loss versus assigning every one a win;
+these bounds are descriptive sensitivities and never replace the primary fit.
+
 After the new manifest exists:
 
 ```powershell

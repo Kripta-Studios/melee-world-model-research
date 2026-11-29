@@ -41,3 +41,26 @@ python research/fox_neutral2/replays/verify.py --semantic
 
 The second command extracts members only into an automatically removed system
 temporary directory. No source replay path is required.
+
+## Final Faynt N32 bundle
+
+Once the final scored campaign manifest accounts for all 32 assigned rows,
+create the public bundle with:
+
+```sh
+python research/fox_neutral2/replays/package_faynt32.py \
+  --campaign-root /home/alvaro/melee-data/neutral2_faynt32_dolphin/campaign \
+  --campaign-manifest /home/alvaro/melee-data/neutral2_faynt32_dolphin/campaign/manifest.next.json
+```
+
+The packager requires an exhaustive, non-overlapping partition of those rows.
+Only complete, eligible replays enter the ZIP; technical failures remain listed
+as exclusions with a null score and hashes for any partial replay artifacts.
+Before writing, it checks empty player identity fields and recomputes stage,
+rules, Game End, frames, stocks, percentages, placement winner and draw-safe
+score for every eligible replay. It writes members in a fixed order with fixed
+ZIP metadata, records archive/member hashes in this directory's manifest, and
+then runs the same portable byte and semantic verification used above.
+Re-running it over identical inputs produces an identical ZIP. The public
+manifest records the external final campaign manifest's SHA-256 without
+publishing its local path.

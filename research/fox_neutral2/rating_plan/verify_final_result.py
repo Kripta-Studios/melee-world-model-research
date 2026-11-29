@@ -18,6 +18,8 @@ def main():
     for path in args.manifests:
         blob=json.loads(path.read_text()); default=ingest.default_opponent_for_schema(blob.get("schema"))
         explicit="faynt32" in (blob.get("schema") or "").lower()
+        if explicit:
+            ingest.assigned_design_rows(blob,default)
         rows += [ingest.normalized(g,path.name,default,explicit) for g in blob["games"]]
     additions=[(plan.NEW,r["opponent"],r["score"]) for r in rows if r["eligible"]]
     rating=plan.ratings(base,players,additions); incumbent=max((p for p in rating if p!=plan.NEW),key=rating.get)

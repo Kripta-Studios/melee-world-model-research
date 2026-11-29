@@ -82,6 +82,27 @@ def test_unique_ids_and_exact_balanced_cells_are_mandatory():
         manifest.validate_new_design(unbalanced)
 
 
+def test_assigned_rows_partition_and_unscored_exclusions():
+    assigned=[]; games=[]
+    for stage in ("BATTLEFIELD","FINAL_DESTINATION"):
+        for port in (1,2):
+            for i in range(8):
+                row={"id":f"{stage}-{port}-{i}","stage":stage,"candidate_port":port,
+                     "opponent":"faynt","status":"eligible_complete"}
+                assigned.append(row); games.append({**row,"score":1.0})
+    excluded=games.pop(); excluded={**excluded,"score":None,"reason":"technical_failure"}
+    assigned[-1]["status"]="technical_failure"; assigned[-1]["score"]=None
+    payload={"assigned_rows":assigned,"games":games,"exclusions":[excluded]}
+    rows,exclusions=manifest.assigned_design_rows(payload,"faynt")
+    assert len(rows)==32 and len(exclusions)==1 and exclusions[0]["score"] is None
+    bad=json.loads(json.dumps(payload)); bad["exclusions"][0]["score"]=0.5
+    with pytest.raises(ValueError,match="null/absent"):
+        manifest.assigned_design_rows(bad,"faynt")
+    bad=json.loads(json.dumps(payload)); bad["games"].append(dict(bad["exclusions"][0]))
+    with pytest.raises(ValueError,match="partition"):
+        manifest.assigned_design_rows(bad,"faynt")
+
+
 def test_frozen_hashes_and_base_are_hard_failures(tmp_path):
     here=Path(__file__).parent
     snapshot_path=plan.PUBLIC_SNAPSHOT_PATH; prior_path=here.parent/"dolphin4"/"manifest.json"

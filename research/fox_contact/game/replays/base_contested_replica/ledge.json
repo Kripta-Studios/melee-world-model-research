@@ -1,0 +1,35 @@
+[
+  {
+    "game": "fox_contact_game_20261129__base_replica_fd_p2_895503__teacher_v1",
+    "sha256": "b70896184efc61495aa3eb72a82fe6dd9d100c83f49bcade72812be8ce740702",
+    "replay_frames": 7051,
+    "ledge_frames": 503,
+    "holds": 2,
+    "outcomes": {
+      "window_elapsed": 2
+    },
+    "events": [
+      {
+        "start_frame": 3124,
+        "hold_frames": 416,
+        "after_release": "window_elapsed",
+        "frames_after_release": null
+      },
+      {
+        "start_frame": 3689,
+        "hold_frames": 87,
+        "after_release": "window_elapsed",
+        "frames_after_release": null
+      }
+    ]
+  },
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__contested_ledge",
+    "sha256": "6c2232df40ce41100b232ec43dd86068988a8c240cdbcb3e586e75f5c0959ca6",
+    "replay_frames": 7065,
+    "ledge_frames": 0,
+    "holds": 0,
+    "outcomes": {},
+    "events": []
+  }
+]

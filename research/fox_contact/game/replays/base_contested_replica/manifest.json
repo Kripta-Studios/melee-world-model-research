@@ -1,0 +1,107 @@
+{
+  "schema": "fox_contact_games.v1",
+  "games": [
+    {
+      "id": "fox_contact_game_20261129__base_replica_fd_p2_895503__teacher_v1",
+      "arm": "duelist_v1",
+      "candidate_port": 2,
+      "opponent": "faynt_base",
+      "policy_seed": 895504,
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1,
+      "final_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "final_percents": {
+        "1": 100.00000762939453,
+        "2": 111.12001037597656
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 6927,
+      "frame_rows": 7051,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "8aea4549404fedbe7526250e13f8ad58d22405f683002bb66802e9354ab4fb2b",
+      "replay": {
+        "member": "fox_contact_game_20261129__base_replica_fd_p2_895503__teacher_v1.slp",
+        "bytes": 2430355,
+        "sha256": "b70896184efc61495aa3eb72a82fe6dd9d100c83f49bcade72812be8ce740702"
+      },
+      "measured": {
+        "opening": "own_first",
+        "opening_frame": -11,
+        "damage_dealt": 196.54000854492188,
+        "damage_received": 320.6800003051758,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 167,
+        "control_changes": 874
+      },
+      "code_sha256": {
+        "policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "run_game.py": "6fb3fdb52c9620a8881306e16e1cd068c206112d2c211c5d83ec87ab97d01889"
+      }
+    },
+    {
+      "id": "macro_curriculum_base_ab_895500_retry1__contested_ledge",
+      "arm": "macro_curriculum_contested_ledge",
+      "candidate_port": 1,
+      "opponent": "faynt:10M-Base",
+      "policy_seed": 895500,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2,
+      "final_stocks": {
+        "1": 0,
+        "2": 2
+      },
+      "final_percents": {
+        "1": 75.54000091552734,
+        "2": 38.21999740600586
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 6941,
+      "frame_rows": 7065,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "1971a1e85b0567458b208c57cb62c78a2db6a9a566842b6fb97fbecc9cd42d09",
+      "replay": {
+        "member": "macro_curriculum_base_ab_895500_retry1__contested_ledge.slp",
+        "bytes": 2404544,
+        "sha256": "6c2232df40ce41100b232ec43dd86068988a8c240cdbcb3e586e75f5c0959ca6"
+      },
+      "measured": {
+        "opening": "received_first",
+        "opening_frame": 11,
+        "damage_dealt": 100.13999557495117,
+        "damage_received": 392.75000762939453,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 108,
+        "control_changes": 653
+      },
+      "code_sha256": {
+        "duelist/policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "macro_curriculum/arena_adapter.py": "ee6ec93c56066384dae4a6a9e6fc090015e1842da61cad1e6458b74468c105d7",
+        "macro_curriculum/ledge_policy.py": "46f761e7b8462a98c3a8ebf1b3977e7ec5111618d380c63ad432720298a69810",
+        "macro_curriculum/policy.py": "acd703d10e3a6e68004ddf7df94a0115b75a8479818ec494ff03dc8643da6b86",
+        "macro_curriculum/result.json": "1b738ba76b022a0af72ce7f8c092d2ea320139f117d24d13d07437d6951d8998",
+        "macro_curriculum/run_game.py": "b16af24917357c142dc62f903581ebf924723ecf0bdacb2c02244113470ddc5d"
+      },
+      "opponent_seed": 895501
+    }
+  ],
+  "archive": {
+    "file": "games.zip",
+    "sha256": "c513f20a663ae262786f19719049049f0aa20948a138d3043d16a676b3113347",
+    "bytes": 996961
+  }
+}

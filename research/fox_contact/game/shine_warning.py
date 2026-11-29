@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 from research.fox_contact.arena_exchanges.analyze import candidate_damage_events, parse_game
 
 
-def measure(data, own):
+def measure(data, own, radii=(12, 18, 24, 32)):
     rival = 1 - own
     events = candidate_damage_events(data, rival)
     def shine(e):
@@ -28,7 +28,7 @@ def measure(data, own):
                    data["pos_y"][:, own] - data["pos_y"][:, rival])
     alive = (data["action"] > 13).all(axis=1)
     rows = []
-    for radius in (12, 18, 24, 32):
+    for radius in radii:
         # Trigger only on a geometric crossing with living players on both frames.
         alerts = np.flatnonzero(alive[:-1] & alive[1:] &
                                 (gap[:-1] > radius) & (gap[1:] <= radius)) + 1
@@ -66,22 +66,35 @@ def measure(data, own):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifests", nargs="+", type=Path)
+    parser.add_argument("--transfer", action="store_true",
+                        help="Apply the fixed 18-unit rule to other Faynt games.")
+    args = parser.parse_args()
     rows = []
+    seen = set()
     with TemporaryDirectory() as tmp:
         p = Path(tmp) / "match.slp"
-        for manifest in parser.parse_args().manifests:
+        for manifest in args.manifests:
             batch = json.loads(manifest.read_bytes())
             with ZipFile(manifest.parent / batch["archive"]["file"]) as z:
                 for game in batch["games"]:
-                    if game["arm"] not in ("duelist", "duelist_v1") or game["opponent"] != "faynt_arena":
+                    original = game["arm"] in ("duelist", "duelist_v1") and game["opponent"] == "faynt_arena"
+                    faynt = "faynt" in game["opponent"].lower()
+                    if (args.transfer and (original or not faynt)) or (not args.transfer and not original):
                         continue
+                    key = (game["replay"]["sha256"], game["candidate_port"])
+                    if key in seen:
+                        continue
+                    seen.add(key)
                     raw = z.read(game["replay"]["member"])
                     if sha256(raw).hexdigest() != game["replay"]["sha256"]:
                         raise ValueError(game["id"])
                     p.write_bytes(raw)
                     data, meta = parse_game(str(p))
                     own = list(meta["ports"]).index(game["candidate_port"] - 1)
-                    rows.append({"game": game["id"], "thresholds": measure(data, own)})
+                    row = {"game": game["id"], "thresholds": measure(data, own, (18,) if args.transfer else (12,18,24,32))}
+                    if args.transfer:
+                        row.update(opponent=game["opponent"], arm=game["arm"], replay_sha256=key[0])
+                    rows.append(row)
     print(json.dumps(rows, indent=2))
 
 

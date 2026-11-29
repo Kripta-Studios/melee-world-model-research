@@ -1,0 +1,164 @@
+[
+  {
+    "game": "duelist__promote01_v4_faynt_base_bf_p1",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 50,
+        "alerts_before_shine": 1,
+        "all_shines": 4,
+        "distinct_shines_warned": 1,
+        "first_shines": 0,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 10,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt_base",
+    "arm": "duelist_v4",
+    "replay_sha256": "b42302a226a1fed15dc0d5ea61dd8ee3bab868ac17b8e0b219e6c9de1757207f"
+  },
+  {
+    "game": "duelist__reference01_v1_faynt_base_bf_p2",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 41,
+        "alerts_before_shine": 1,
+        "all_shines": 8,
+        "distinct_shines_warned": 1,
+        "first_shines": 1,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 6,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt_base",
+    "arm": "duelist_v1",
+    "replay_sha256": "8bb3699e36dca9187382f74381bebf8a8207f782cc0eaa59568f6d494fe695e5"
+  },
+  {
+    "game": "arena_exchanges__v3_arena_bf_p2_s3191",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 51,
+        "alerts_before_shine": 3,
+        "all_shines": 9,
+        "distinct_shines_warned": 3,
+        "first_shines": 3,
+        "first_shines_warned": 1,
+        "first_shine_lead_frames": [
+          3
+        ],
+        "ground_locomotion_alerts": 29,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt:10M-Arena",
+    "arm": "arena_exchange_v3",
+    "replay_sha256": "df451c094bc3754e88b20a7e3c8fe3043f67b96af768468380486ddf91d0cc33"
+  },
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__control",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 74,
+        "alerts_before_shine": 0,
+        "all_shines": 4,
+        "distinct_shines_warned": 0,
+        "first_shines": 0,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 7,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt:10M-Base",
+    "arm": "macro_curriculum_control",
+    "replay_sha256": "7d4c49402d4a26658486e17a178984ede2c11a0b35f37827deb5e0b1711104ab"
+  },
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__learned_ledge",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 78,
+        "alerts_before_shine": 1,
+        "all_shines": 4,
+        "distinct_shines_warned": 1,
+        "first_shines": 1,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 16,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt:10M-Base",
+    "arm": "macro_curriculum_learned_ledge",
+    "replay_sha256": "a9d09f81be29381497910d58e081a023498fb028e3d5103fa30a104c55b60f4e"
+  },
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__learned",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 62,
+        "alerts_before_shine": 0,
+        "all_shines": 6,
+        "distinct_shines_warned": 0,
+        "first_shines": 0,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 10,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt:10M-Base",
+    "arm": "macro_curriculum_learned",
+    "replay_sha256": "9fa44f9966ded4a81eea212c3d6cf0c1b30c2088c10e97d888f14b3d19189bfb"
+  },
+  {
+    "game": "student__promotion_base_bf_p1_seed20261149",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 29,
+        "alerts_before_shine": 0,
+        "all_shines": 3,
+        "distinct_shines_warned": 0,
+        "first_shines": 1,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 5,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt_base",
+    "arm": "winner_student",
+    "replay_sha256": "aafb760e18a37af3278097c85f45d4774a8ceeac6ed5542ae20ec0e164eec6f3"
+  },
+  {
+    "game": "student__promotion_v5_base_bf_p1_seed20261151_retry1",
+    "thresholds": [
+      {
+        "radius": 18,
+        "alerts": 90,
+        "alerts_before_shine": 0,
+        "all_shines": 5,
+        "distinct_shines_warned": 0,
+        "first_shines": 0,
+        "first_shines_warned": 0,
+        "first_shine_lead_frames": [],
+        "ground_locomotion_alerts": 13,
+        "first_shines_warned_during_ground_locomotion": 0
+      }
+    ],
+    "opponent": "faynt_base",
+    "arm": "winner_student",
+    "replay_sha256": "81d84fdc645155d95a132618a5d645e58b8f3485e8ce7183d0baedafdc9ec49b"
+  }
+]

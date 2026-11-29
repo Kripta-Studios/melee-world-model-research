@@ -1,7 +1,13 @@
 {
   "code_sha256": {
     "analyze.py": "3fc6236ad6bc35f01a6635e260c6cb69fb57030e0e8614a28ca25393f3c68abe",
-    "run.py": "9140ebdea1516907f164e23287466fea25061ac2d587be8bb9bfc671551bf23e"
+    "arena_high.py": "bb42986e1d3156bdadc37db614bccc3d44fed0b7a1c7ca72a87c097c72592c06",
+    "macro_arena_high.py": "160e5ec1c4a10ff4c17f30deb804403ce8f816417c827318442181b2e121f1e6",
+    "run.py": "f1a30bb0c735e3cccd866b47140d38d1c09cfb13af3e6b168b388b8463922fa3"
+  },
+  "extension_sha256": {
+    "arena_high.json": "0b4d7b8d23ed722eabb2e76b0605c1b6dab95a26387cc89ece513233c2f9255b",
+    "macro_arena_high.json": "7f8046c2a1e916b63b06995e25b7582f6a1a04479f738607f4a3239469f48fa4"
   },
   "result_sha256": "c2c80f4647581057069b4696a152bcd1a1cda86b04766ea7c00473ae3323454b",
   "schema": "fox_contact_ko_support_verify.v1",

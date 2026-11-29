@@ -11,6 +11,16 @@ BUTTON_B,BUTTON_X=0x0200,0x0400
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 
 def branch_action(row,arm,p,dx):
+    if arm=="wait_bair":
+        if p<12:
+            out=row.copy(); out["main_x"]=out["main_y"]=out["c_x"]=out["c_y"]=0; out["buttons"]=0; out["l"]=out["r"]=0; return out
+        return branch_action(row,"bair",p-12,dx)
+    if arm=="wait_shine":
+        if p<12:
+            out=row.copy(); out["main_x"]=out["main_y"]=out["c_x"]=out["c_y"]=0; out["buttons"]=0; out["l"]=out["r"]=0; return out
+        return branch_action(row,"shine",p-12,dx)
+    if arm=="shine_bair": return branch_action(row,"shine" if p<14 else "bair",p if p<14 else p-14,dx)
+    if arm=="bair_shine": return branch_action(row,"bair" if p<14 else "shine",p if p<14 else p-14,dx)
     out=row.copy(); toward=80 if dx>=0 else -80
     out["main_x"],out["main_y"]=np.int8(toward),np.int8(0); out["c_x"]=out["c_y"]=0
     out["buttons"]=0; out["l"]=out["r"]=0; q=p%14
@@ -26,7 +36,8 @@ def branch_action(row,arm,p,dx):
         out["c_x"]=np.int8(-toward if 6<=q<10 else 0)
     return out
 
-def run_one(source, checkpoint, approach_weights, variant, seed, side, arm, root_target, max_prefix=3600, horizon=240):
+def run_one(source, checkpoint, approach_weights, variant, seed, side, arm, root_target, max_prefix=3600, horizon=240,
+            root_mode="edge_or_high"):
     from meleebot.model import load
     from meleebot.rl import env as E
     from meleebot.rl.env import SelfPlay,to_inputs
@@ -64,9 +75,11 @@ def run_one(source, checkpoint, approach_weights, variant, seed, side, arm, root
             own=to_inputs(choice,actor.centers,np.zeros(1,dtype=inputs.dtype))
             selected=selector.apply(frames,own,active)
             me,opp=frames[0,side]["me"],frames[0,side]["opp"]
-            gap=abs(float(opp["pos"][0]-me["pos"][0])); opportunity=(float(me["pos"][1])>-4 and (
-                (gap<=20 and float(opp["percent"])>=55) or
-                (gap<=22 and abs(float(opp["pos"][0]))>=50 and float(opp["pos"][1])<15)))
+            gap=abs(float(opp["pos"][0]-me["pos"][0])); edge_or_high=(float(me["pos"][1])>-4 and (
+                (gap<=20 and float(opp["percent"])>=55) or (gap<=22 and abs(float(opp["pos"][0]))>=50 and float(opp["pos"][1])<15)))
+            high_edge=(float(me["pos"][1])>-4 and gap<=25 and float(opp["percent"])>=45 and
+                       abs(float(opp["pos"][0]))>=40 and float(opp["pos"][1])<30)
+            opportunity=high_edge if root_mode=="high_edge" else edge_or_high
             if root is None and opportunity and (root_target is None or int(frame_id[0])==root_target):
                 root={"frame":int(frame_id[0]),"candidate_percent":float(me["percent"]),"opponent_percent":float(opp["percent"]),
                       "candidate_stocks":int(me["stocks"]),"opponent_stocks":int(opp["stocks"]),"gap":gap,

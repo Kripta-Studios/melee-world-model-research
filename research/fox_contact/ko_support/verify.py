@@ -12,6 +12,10 @@ def main():
  assert all(counts[k]==6 for k in groups)
  for k,g in groups.items(): assert all(x["prefix_sha256"]==g["prefix_sha256"] for x in r["rows"] if (x["variant"],x["seed"])==k)
  hit=[x for x in r["rows"] if x["ko_by_240"]]; assert len(hit)==1 and hit[0]["arm"]=="shine" and hit[0]["damage_dealt_240"]>0
+ a1=json.loads((a.root/"arena_high.json").read_text()); a2=json.loads((a.root/"macro_arena_high.json").read_text())
+ assert a1["summary"]["attempted_games"]==a2["summary"]["attempted_games"]==6
+ assert a1["summary"]["roots_found"]==a2["summary"]["roots_found"]==0
+ assert len(a1["arms"])==len(a2["arms"])==9 and a1["equal_arm_coverage_required"] and a2["equal_arm_coverage_required"]
  forbidden={"opponent_action","faynt_action","opponent_buttons","target_action"}
  def walk(x):
   if isinstance(x,dict):
@@ -21,6 +25,7 @@ def main():
    for v in x: walk(v)
  walk(r)
  out={"schema":"fox_contact_ko_support_verify.v1","status":"PASS","result_sha256":sha(a.root/"result.json"),
-      "code_sha256":{n:sha(a.root/n) for n in ("run.py","analyze.py")}}
+      "extension_sha256":{"arena_high.json":sha(a.root/"arena_high.json"),"macro_arena_high.json":sha(a.root/"macro_arena_high.json")},
+      "code_sha256":{n:sha(a.root/n) for n in ("run.py","arena_high.py","macro_arena_high.py","analyze.py")}}
  a.out.write_text(json.dumps(out,indent=2,sort_keys=True)+"\n"); print(json.dumps(out,sort_keys=True))
 if __name__=="__main__": main()

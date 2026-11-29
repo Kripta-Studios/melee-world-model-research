@@ -1,0 +1,76 @@
+{
+  "arms": [
+    "backbone",
+    "usmash",
+    "shine",
+    "bair",
+    "edge_bair",
+    "wait_bair",
+    "wait_shine",
+    "shine_bair",
+    "bair_shine"
+  ],
+  "equal_arm_coverage_required": true,
+  "exactness": "full deterministic prefix replay; SHA equal across all arms",
+  "groups": [
+    {
+      "candidate_port": 1,
+      "reason": "no_natural_high_edge_opportunity",
+      "root_found": false,
+      "seed": 91267200
+    },
+    {
+      "candidate_port": 2,
+      "reason": "no_natural_high_edge_opportunity",
+      "root_found": false,
+      "seed": 91267201
+    },
+    {
+      "candidate_port": 1,
+      "reason": "no_natural_high_edge_opportunity",
+      "root_found": false,
+      "seed": 91267202
+    },
+    {
+      "candidate_port": 2,
+      "reason": "no_natural_high_edge_opportunity",
+      "root_found": false,
+      "seed": 91267203
+    },
+    {
+      "candidate_port": 1,
+      "reason": "no_natural_high_edge_opportunity",
+      "root_found": false,
+      "seed": 91267204
+    },
+    {
+      "candidate_port": 2,
+      "reason": "no_natural_high_edge_opportunity",
+      "root_found": false,
+      "seed": 91267205
+    }
+  ],
+  "natural_seed_attempts": [
+    91267200,
+    91267201,
+    91267202,
+    91267203,
+    91267204,
+    91267205
+  ],
+  "opponent": "10M-Arena",
+  "prefix_policy": "own macro_curriculum prior_weights frozen",
+  "prefix_policy_sha256": "49a56db5ba3690ec74703f5949920f6e80135bc4b0452f688ce1994847c9cde1",
+  "root_definition": "gap<=25, opponent_percent>=45, abs(opponent_x)>=40, opponent_y<30, candidate_y>-4",
+  "rows": [],
+  "schema": "fox_contact_ko_support_arena_high_macro_prior.v1",
+  "seconds": 40.32021533299121,
+  "summary": {
+    "attempted_games": 6,
+    "hit_confirmed_ko_roots_240": 0,
+    "ko_possible_180": 0,
+    "ko_possible_240": 0,
+    "roots_found": 0,
+    "roots_with_all_arms": 0
+  }
+}

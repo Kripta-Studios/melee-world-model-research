@@ -1,0 +1,78 @@
+{
+  "fit": {
+    "all": {
+      "roots": 256,
+      "any_decisive": 155,
+      "all_own_first": 62,
+      "some_but_not_all_own_first": 35,
+      "never_own_first": 159,
+      "oracle_own_first": 97,
+      "prior_own_first": 72
+    },
+    "distance_0_to_under_8": {
+      "roots": 126,
+      "any_decisive": 101,
+      "all_own_first": 55,
+      "some_but_not_all_own_first": 14,
+      "never_own_first": 57,
+      "oracle_own_first": 69,
+      "prior_own_first": 61
+    },
+    "distance_8_to_under_16": {
+      "roots": 59,
+      "any_decisive": 23,
+      "all_own_first": 3,
+      "some_but_not_all_own_first": 8,
+      "never_own_first": 48,
+      "oracle_own_first": 11,
+      "prior_own_first": 6
+    },
+    "distance_16_to_under_31": {
+      "roots": 71,
+      "any_decisive": 31,
+      "all_own_first": 4,
+      "some_but_not_all_own_first": 13,
+      "never_own_first": 54,
+      "oracle_own_first": 17,
+      "prior_own_first": 5
+    }
+  },
+  "evaluation": {
+    "all": {
+      "roots": 256,
+      "any_decisive": 173,
+      "all_own_first": 50,
+      "some_but_not_all_own_first": 34,
+      "never_own_first": 172,
+      "oracle_own_first": 84,
+      "prior_own_first": 60
+    },
+    "distance_0_to_under_8": {
+      "roots": 156,
+      "any_decisive": 129,
+      "all_own_first": 46,
+      "some_but_not_all_own_first": 21,
+      "never_own_first": 89,
+      "oracle_own_first": 67,
+      "prior_own_first": 51
+    },
+    "distance_8_to_under_16": {
+      "roots": 45,
+      "any_decisive": 22,
+      "all_own_first": 2,
+      "some_but_not_all_own_first": 4,
+      "never_own_first": 39,
+      "oracle_own_first": 6,
+      "prior_own_first": 3
+    },
+    "distance_16_to_under_31": {
+      "roots": 55,
+      "any_decisive": 22,
+      "all_own_first": 2,
+      "some_but_not_all_own_first": 9,
+      "never_own_first": 44,
+      "oracle_own_first": 11,
+      "prior_own_first": 6
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "openings_main": {
+    "received_first": 8
+  },
+  "games": [
+    {
+      "game": "main/bf_p1/chunk_4_8",
+      "phase": "main",
+      "arm": "chunk_4_8",
+      "sha256": "a0b3f9d4fd0edf748a6dae1f0a50b186b4148983a2de127019bb30c1ba63a047",
+      "opening": "received_first",
+      "opening_frame": 2,
+      "damage_dealt": 0.0,
+      "damage_received": 361.2299995422363,
+      "recorded_controls": 2,
+      "control_changes": 2
+    },
+    {
+      "game": "main/bf_p1/next_control",
+      "phase": "main",
+      "arm": "next_control",
+      "sha256": "799a792a429771e100eb4b5ff5b9f47dd8fbdd11fd862d756786d6751c2cba96",
+      "opening": "received_first",
+      "opening_frame": 114,
+      "damage_dealt": 0.0,
+      "damage_received": 218.81998825073242,
+      "recorded_controls": 9,
+      "control_changes": 8
+    },
+    {
+      "game": "main/bf_p2/chunk_4_8",
+      "phase": "main",
+      "arm": "chunk_4_8",
+      "sha256": "651703c75bb4766bd7bfe10b7beeba062ee97c4beac01c3ad153226508316d9d",
+      "opening": "received_first",
+      "opening_frame": 6,
+      "damage_dealt": 0.0,
+      "damage_received": 209.76999187469482,
+      "recorded_controls": 4,
+      "control_changes": 14
+    },
+    {
+      "game": "main/bf_p2/next_control",
+      "phase": "main",
+      "arm": "next_control",
+      "sha256": "0b7586b54df2ddffb80232b6f675776bacb83a8fc11eeb1b90a2e723ff68fd82",
+      "opening": "received_first",
+      "opening_frame": 2,
+      "damage_dealt": 0.0,
+      "damage_received": 333.37999725341797,
+      "recorded_controls": 4,
+      "control_changes": 5
+    },
+    {
+      "game": "main/fd_p1/chunk_4_8",
+      "phase": "main",
+      "arm": "chunk_4_8",
+      "sha256": "5ff93bad3fa58b09e0737d7ce223dbd526651e144ca1f962107ebfb2465fff72",
+      "opening": "received_first",
+      "opening_frame": 128,
+      "damage_dealt": 0.0,
+      "damage_received": 284.87001037597656,
+      "recorded_controls": 6,
+      "control_changes": 21
+    },
+    {
+      "game": "main/fd_p1/next_control",
+      "phase": "main",
+      "arm": "next_control",
+      "sha256": "116f4c08410ec464e3cb274cc276f298e1bce71a49b1540b172bb26fb23a3f15",
+      "opening": "received_first",
+      "opening_frame": 91,
+      "damage_dealt": 0.0,
+      "damage_received": 340.13999938964844,
+      "recorded_controls": 6,
+      "control_changes": 5
+    },
+    {
+      "game": "main/fd_p2/chunk_4_8",
+      "phase": "main",
+      "arm": "chunk_4_8",
+      "sha256": "54e77ee2103ea2f042eb37f26947a3ac6ac63c2ec1827e3b906c9cd48c5d5c77",
+      "opening": "received_first",
+      "opening_frame": 7,
+      "damage_dealt": 5.0,
+      "damage_received": 277.5500030517578,
+      "recorded_controls": 5,
+      "control_changes": 12
+    },
+    {
+      "game": "main/fd_p2/next_control",
+      "phase": "main",
+      "arm": "next_control",
+      "sha256": "66c324f6240cb8754fff92b6171d5f462b0891ba758f993f40269cd9221a9d6b",
+      "opening": "received_first",
+      "opening_frame": 6,
+      "damage_dealt": 0.0,
+      "damage_received": 87.2400131225586,
+      "recorded_controls": 5,
+      "control_changes": 4
+    },
+    {
+      "game": "smoke/smoke_bf_p1/chunk_4_8",
+      "phase": "smoke",
+      "arm": "chunk_4_8",
+      "sha256": "0187bfa65d7fa82b20ee8ac486e2c94f0832642fd7643277b055bb907ee1a0c2",
+      "opening": "received_first",
+      "opening_frame": 117,
+      "damage_dealt": 0.0,
+      "damage_received": 261.1499934196472,
+      "recorded_controls": 5,
+      "control_changes": 30
+    },
+    {
+      "game": "smoke/smoke_bf_p1/next_control",
+      "phase": "smoke",
+      "arm": "next_control",
+      "sha256": "f1535f7a80a9aac5339272559aabf2ac08002b0d5ccc3435d31dd55eeebf1773",
+      "opening": "received_first",
+      "opening_frame": 130,
+      "damage_dealt": 0.0,
+      "damage_received": 247.88999557495117,
+      "recorded_controls": 4,
+      "control_changes": 5
+    }
+  ]
+}

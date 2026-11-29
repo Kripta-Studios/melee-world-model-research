@@ -23,10 +23,15 @@ The public rating input and sensitivity analysis are:
 - [trajectory sensitivity](../rating_plan/trajectory_sensitivity.json) — SHA-256
   `78a8771a19460ed73f663aa371ac9055592cb79147bad42d1d1d3438fe3e4434`
 
+The eligible-game overlay gives point rank 1 at Elo 3427.9 (delta +175.4), but it does not override the failed
+strict-N32 gate. The post-hoc trajectory-weighted overlay also has point rank 1 at Elo 3359.2 (delta +101.7), while
+its conservative 95% delta interval crosses zero (−69.4 to +264.1). The rating result SHA-256 is
+`d1414e1c440767b43208c343f975b3531724523fb4e61262fd2a8c47e8e64173`.
+
 ## Replays and attempt audit
 
 - [public replay manifest](../replays/manifest.json) — SHA-256
-  `bd9e821ac3ebf6c5b3809bb5bbbd699a3b80cee9c139fb4dc4b1454fc0c536e91`
+  `bd9e821ac3ebf6c5b3809bb5bbbd699a3b80cee9c139fb4dcb1454fc0c536e91`
 - [29 complete Slippi replays](../replays/neutral2_vs_faynt_n32_dolphin.zip) — SHA-256
   `f6a92f3c6960aa6cbbbba218b8e6377822b5268cb3bff5a2a6e8c39c1ffc46cb`
 - [portable 137-attempt audit](attempts_portable.json) — SHA-256

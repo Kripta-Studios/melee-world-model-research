@@ -1,0 +1,102 @@
+[
+  {
+    "game": "duelist__dev07_v4_cpu9_bf_p1",
+    "sha256": "2fe01a6ac23813ba06008fea5eea384ae99646fcc5af1185ff53b501cfc87795",
+    "arm": "duelist_v4",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 1366,
+        "outcome": "landed"
+      },
+      {
+        "frame": 1532,
+        "outcome": "landed"
+      },
+      {
+        "frame": 4632,
+        "outcome": "landed"
+      },
+      {
+        "frame": 6143,
+        "outcome": "lost"
+      },
+      {
+        "frame": 7009,
+        "outcome": "landed"
+      },
+      {
+        "frame": 7215,
+        "outcome": "lost"
+      }
+    ],
+    "counts": {
+      "landed": 4,
+      "lost": 2
+    }
+  },
+  {
+    "game": "duelist__dev08_v5_cpu9_bf_p1",
+    "sha256": "06d8901b663f0a8f81be8fce01f9ea55e8b20d3a5ad517deefd8143354132719",
+    "arm": "duelist_v5",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 4901,
+        "outcome": "landed"
+      },
+      {
+        "frame": 5766,
+        "outcome": "lost"
+      },
+      {
+        "frame": 7021,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8337,
+        "outcome": "landed"
+      },
+      {
+        "frame": 8507,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 4,
+      "lost": 1
+    }
+  },
+  {
+    "game": "duelist__dev09_v6_cpu9_bf_p1",
+    "sha256": "8cd91186b657dbe1345e3ce296887a114e9ec838b9a4f2da4238efe5e80011ee",
+    "arm": "duelist_v6",
+    "opponent": "cpu9",
+    "cases": [
+      {
+        "frame": 2183,
+        "outcome": "landed"
+      },
+      {
+        "frame": 4444,
+        "outcome": "landed"
+      },
+      {
+        "frame": 6033,
+        "outcome": "lost"
+      },
+      {
+        "frame": 6790,
+        "outcome": "landed"
+      },
+      {
+        "frame": 7391,
+        "outcome": "landed"
+      }
+    ],
+    "counts": {
+      "landed": 4,
+      "lost": 1
+    }
+  }
+]

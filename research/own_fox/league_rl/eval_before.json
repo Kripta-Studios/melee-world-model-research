@@ -1,0 +1,882 @@
+{
+  "schema": "own-fox-rl-paired-eval-v1",
+  "baseline_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+  "candidate_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "pairs": 16,
+  "games": 32,
+  "candidate_score": 5.0,
+  "mean_stock_margin": -1.59375,
+  "mean_damage_margin": 2.073974609375,
+  "unique_trajectories": 32,
+  "mean_candidate_nonneutral": 0.9547451421451281,
+  "mean_baseline_nonneutral": 0.7669846311336853,
+  "mean_candidate_change": 0.32036986945308904,
+  "mean_baseline_change": 0.444678482613049,
+  "games_detail": [
+    {
+      "pair": 0,
+      "seed": 42100,
+      "stage": 2,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 21.65625,
+      "candidate_damage_taken": 1.0,
+      "trajectory_sha256": "09e95ae8722a679d27f97f3d88610ef74d56c0ca8c75b5e54dbd941a40346e64",
+      "terminal": {
+        "stocks": [
+          0,
+          2
+        ],
+        "percents": [
+          0.0,
+          5.0
+        ],
+        "winner_side": 1,
+        "frames": 2046
+      },
+      "candidate_nonneutral_rate": 0.967741935483871,
+      "baseline_nonneutral_rate": 0.8110599078341014,
+      "candidate_change_rate": 0.35207373271889403,
+      "baseline_change_rate": 0.4119815668202765
+    },
+    {
+      "pair": 0,
+      "seed": 42100,
+      "stage": 2,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 0.0,
+      "candidate_damage_taken": 2.0,
+      "trajectory_sha256": "2e5dc1c6a3dacc392c24bd2436b25d545f986bee8851ff58a3b5166a0676c706",
+      "terminal": {
+        "stocks": [
+          2,
+          0
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 2084
+      },
+      "candidate_nonneutral_rate": 0.9723731884057971,
+      "baseline_nonneutral_rate": 0.7934782608695652,
+      "candidate_change_rate": 0.3242753623188406,
+      "baseline_change_rate": 0.46875
+    },
+    {
+      "pair": 1,
+      "seed": 42101,
+      "stage": 3,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 16.0,
+      "candidate_damage_taken": 17.0,
+      "trajectory_sha256": "ccac1c9d8fc241424c0928e45d1d7c8f264478506e66c692675be83ef3357f64",
+      "terminal": {
+        "stocks": [
+          1,
+          4
+        ],
+        "percents": [
+          0.0,
+          16.0
+        ],
+        "winner_side": 1,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9595719381688466,
+      "baseline_nonneutral_rate": 0.8097502972651606,
+      "candidate_change_rate": 0.2964724534284582,
+      "baseline_change_rate": 0.458581054300436
+    },
+    {
+      "pair": 1,
+      "seed": 42101,
+      "stage": 3,
+      "candidate_side": 1,
+      "candidate_win": 0.5,
+      "candidate_stock_margin": 0,
+      "candidate_damage_dealt": 9.0,
+      "candidate_damage_taken": 1.0,
+      "trajectory_sha256": "1624b29102430e5958b8777a684b50ff938d4bb342cde999f931abcdc5c03ee7",
+      "terminal": {
+        "stocks": [
+          1,
+          1
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": -1,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9892984542211652,
+      "baseline_nonneutral_rate": 0.726119698771304,
+      "candidate_change_rate": 0.35354736424891003,
+      "baseline_change_rate": 0.4351961950059453
+    },
+    {
+      "pair": 2,
+      "seed": 42102,
+      "stage": 8,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 19.0,
+      "candidate_damage_taken": 5.73046875,
+      "trajectory_sha256": "98c100f68c7a87dc6195ff2d2fbd199da553b4586ba773fd400a8dec8c2306a6",
+      "terminal": {
+        "stocks": [
+          0,
+          2
+        ],
+        "percents": [
+          0.0,
+          10.0
+        ],
+        "winner_side": 1,
+        "frames": 2121
+      },
+      "candidate_nonneutral_rate": 0.9933184855233853,
+      "baseline_nonneutral_rate": 0.7621380846325168,
+      "candidate_change_rate": 0.36971046770601335,
+      "baseline_change_rate": 0.4610244988864143
+    },
+    {
+      "pair": 2,
+      "seed": 42102,
+      "stage": 8,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 0.0,
+      "candidate_damage_taken": 8.0,
+      "trajectory_sha256": "b66953aaacc81029e44de0430035527fa9147cae7a6d5b08615264211a13358e",
+      "terminal": {
+        "stocks": [
+          3,
+          0
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 1248
+      },
+      "candidate_nonneutral_rate": 0.8724489795918368,
+      "baseline_nonneutral_rate": 0.8301749271137027,
+      "candidate_change_rate": 0.3236151603498542,
+      "baseline_change_rate": 0.47667638483965014
+    },
+    {
+      "pair": 3,
+      "seed": 42103,
+      "stage": 28,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 5.0,
+      "candidate_damage_taken": 8.4609375,
+      "trajectory_sha256": "8082e4f9d3f13f929c307149b7ed862471885944d93aea6445f38f56daf10cdd",
+      "terminal": {
+        "stocks": [
+          0,
+          3
+        ],
+        "percents": [
+          0.0,
+          5.0
+        ],
+        "winner_side": 1,
+        "frames": 2074
+      },
+      "candidate_nonneutral_rate": 0.9472247497725205,
+      "baseline_nonneutral_rate": 0.7697907188353048,
+      "candidate_change_rate": 0.2816196542311192,
+      "baseline_change_rate": 0.4895359417652411
+    },
+    {
+      "pair": 3,
+      "seed": 42103,
+      "stage": 28,
+      "candidate_side": 1,
+      "candidate_win": 1.0,
+      "candidate_stock_margin": 1,
+      "candidate_damage_dealt": 0.0,
+      "candidate_damage_taken": 0.0,
+      "trajectory_sha256": "5dee0396f00f8526b04d36203dabba1fb03d7541c2cd99037b81ebc3f360e4dc",
+      "terminal": {
+        "stocks": [
+          2,
+          3
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9785969084423306,
+      "baseline_nonneutral_rate": 0.7586206896551724,
+      "candidate_change_rate": 0.38287752675386444,
+      "baseline_change_rate": 0.4344034879112168
+    },
+    {
+      "pair": 4,
+      "seed": 42104,
+      "stage": 31,
+      "candidate_side": 0,
+      "candidate_win": 0.5,
+      "candidate_stock_margin": 0,
+      "candidate_damage_dealt": 23.0,
+      "candidate_damage_taken": 8.0,
+      "trajectory_sha256": "536c7b1a96fce8f0488dcc2a60d3db7a682eb34bf08f7a17b48e51914541d7a5",
+      "terminal": {
+        "stocks": [
+          1,
+          1
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": -1,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9770114942528736,
+      "baseline_nonneutral_rate": 0.7982560443915973,
+      "candidate_change_rate": 0.33174791914387636,
+      "baseline_change_rate": 0.48474038842647643
+    },
+    {
+      "pair": 4,
+      "seed": 42104,
+      "stage": 31,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -1,
+      "candidate_damage_dealt": 10.0,
+      "candidate_damage_taken": 5.0,
+      "trajectory_sha256": "17b3700e0ad96b8c5c128cea8b0037088ac02359e60290d7c857e7e8012628ef",
+      "terminal": {
+        "stocks": [
+          2,
+          1
+        ],
+        "percents": [
+          5.0,
+          4.0
+        ],
+        "winner_side": 0,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9698771304003171,
+      "baseline_nonneutral_rate": 0.7090764962346413,
+      "candidate_change_rate": 0.3559254855330955,
+      "baseline_change_rate": 0.43202536662703134
+    },
+    {
+      "pair": 5,
+      "seed": 42105,
+      "stage": 32,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -1,
+      "candidate_damage_dealt": 21.0,
+      "candidate_damage_taken": 5.0,
+      "trajectory_sha256": "700a0bf4f227bc420221f3cde0a64fef99705cfb42a4a2294ff5e4bd57d79e25",
+      "terminal": {
+        "stocks": [
+          0,
+          1
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 2278
+      },
+      "candidate_nonneutral_rate": 0.8834304746044963,
+      "baseline_nonneutral_rate": 0.7218984179850125,
+      "candidate_change_rate": 0.3301415487094088,
+      "baseline_change_rate": 0.4208992506244796
+    },
+    {
+      "pair": 5,
+      "seed": 42105,
+      "stage": 32,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -4,
+      "candidate_damage_dealt": 5.0,
+      "candidate_damage_taken": 0.0,
+      "trajectory_sha256": "0b72781f289fe4a2673c31860005acba40471eecb0384bed225994cd01f57d16",
+      "terminal": {
+        "stocks": [
+          4,
+          0
+        ],
+        "percents": [
+          5.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 1437
+      },
+      "candidate_nonneutral_rate": 0.9948750800768738,
+      "baseline_nonneutral_rate": 0.7591287636130686,
+      "candidate_change_rate": 0.31069827033952596,
+      "baseline_change_rate": 0.452914798206278
+    },
+    {
+      "pair": 6,
+      "seed": 42106,
+      "stage": 2,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -1,
+      "candidate_damage_dealt": 24.453125,
+      "candidate_damage_taken": 1.0,
+      "trajectory_sha256": "2bffad264572747b4afa4ffa29d737761ceaef811c3c0d5dc22c22a7b999e673",
+      "terminal": {
+        "stocks": [
+          0,
+          1
+        ],
+        "percents": [
+          0.0,
+          7.0
+        ],
+        "winner_side": 1,
+        "frames": 2357
+      },
+      "candidate_nonneutral_rate": 0.9532446594115276,
+      "baseline_nonneutral_rate": 0.7767029423619508,
+      "candidate_change_rate": 0.2962515114873035,
+      "baseline_change_rate": 0.43611446997178555
+    },
+    {
+      "pair": 6,
+      "seed": 42106,
+      "stage": 2,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 12.0,
+      "candidate_damage_taken": 21.0,
+      "trajectory_sha256": "e4eaf209663e902ec6f29314584151a09cee9ae1e40d0272542ecc5f21958f95",
+      "terminal": {
+        "stocks": [
+          3,
+          0
+        ],
+        "percents": [
+          6.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 2177
+      },
+      "candidate_nonneutral_rate": 0.9083007388092134,
+      "baseline_nonneutral_rate": 0.74793568013907,
+      "candidate_change_rate": 0.26032159930465015,
+      "baseline_change_rate": 0.44111255975662755
+    },
+    {
+      "pair": 7,
+      "seed": 42107,
+      "stage": 3,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 5.0,
+      "candidate_damage_taken": 9.0,
+      "trajectory_sha256": "8812d8c4adf665d85a53afe416268c15fd9aef1105767e27e5e7a5108abdcca7",
+      "terminal": {
+        "stocks": [
+          0,
+          2
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 2315
+      },
+      "candidate_nonneutral_rate": 0.9438294382943829,
+      "baseline_nonneutral_rate": 0.7949979499794998,
+      "candidate_change_rate": 0.3636736367363674,
+      "baseline_change_rate": 0.44608446084460845
+    },
+    {
+      "pair": 7,
+      "seed": 42107,
+      "stage": 3,
+      "candidate_side": 1,
+      "candidate_win": 1.0,
+      "candidate_stock_margin": 3,
+      "candidate_damage_dealt": 5.0,
+      "candidate_damage_taken": 5.73046875,
+      "trajectory_sha256": "ab6a9177d7fc132e4d9a6e68ad8d172ca7390087280c7afad53b2c7efef5204b",
+      "terminal": {
+        "stocks": [
+          0,
+          3
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 2072
+      },
+      "candidate_nonneutral_rate": 0.9731329690346083,
+      "baseline_nonneutral_rate": 0.7194899817850637,
+      "candidate_change_rate": 0.401183970856102,
+      "baseline_change_rate": 0.4257741347905282
+    },
+    {
+      "pair": 8,
+      "seed": 42108,
+      "stage": 8,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 8.8203125,
+      "candidate_damage_taken": 1.0,
+      "trajectory_sha256": "6434fa84a9892fc13115f77c91c5a1e885bcd4f13a21332144d0e776571b0561",
+      "terminal": {
+        "stocks": [
+          0,
+          2
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 1866
+      },
+      "candidate_nonneutral_rate": 0.9869346733668342,
+      "baseline_nonneutral_rate": 0.7638190954773869,
+      "candidate_change_rate": 0.2994974874371859,
+      "baseline_change_rate": 0.4271356783919598
+    },
+    {
+      "pair": 8,
+      "seed": 42108,
+      "stage": 8,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -1,
+      "candidate_damage_dealt": 0.0,
+      "candidate_damage_taken": 10.640625,
+      "trajectory_sha256": "39f0c28f3279c3d99de2c2a115dd71681d2084cd9707a9e3dd55cd967c2ca6ed",
+      "terminal": {
+        "stocks": [
+          1,
+          0
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 2004
+      },
+      "candidate_nonneutral_rate": 0.9116541353383458,
+      "baseline_nonneutral_rate": 0.7283834586466166,
+      "candidate_change_rate": 0.29699248120300753,
+      "baseline_change_rate": 0.4281015037593985
+    },
+    {
+      "pair": 9,
+      "seed": 42109,
+      "stage": 28,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 12.0,
+      "candidate_damage_taken": 0.0,
+      "trajectory_sha256": "f7c454d99fbac814a90f4dc36c7763ae9e29177e72192c6e33e2dd03e5a4f0ec",
+      "terminal": {
+        "stocks": [
+          0,
+          3
+        ],
+        "percents": [
+          0.0,
+          12.0
+        ],
+        "winner_side": 1,
+        "frames": 2271
+      },
+      "candidate_nonneutral_rate": 0.9908141962421712,
+      "baseline_nonneutral_rate": 0.8263048016701461,
+      "candidate_change_rate": 0.31691022964509397,
+      "baseline_change_rate": 0.45762004175365345
+    },
+    {
+      "pair": 9,
+      "seed": 42109,
+      "stage": 28,
+      "candidate_side": 1,
+      "candidate_win": 0.5,
+      "candidate_stock_margin": 0,
+      "candidate_damage_dealt": 12.0,
+      "candidate_damage_taken": 0.0,
+      "trajectory_sha256": "c929ae4d9fe6a55f3070f84bde19a6fd0f1b64a3bb9990d3efaa8d545cadb997",
+      "terminal": {
+        "stocks": [
+          2,
+          2
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": -1,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9706698374950455,
+      "baseline_nonneutral_rate": 0.6983749504558066,
+      "candidate_change_rate": 0.3218390804597701,
+      "baseline_change_rate": 0.39635354736424894
+    },
+    {
+      "pair": 10,
+      "seed": 42110,
+      "stage": 31,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 11.7265625,
+      "candidate_damage_taken": 16.0,
+      "trajectory_sha256": "4460e0d5c22d80c47a20fe7b48663b0b0023e8b9b7291ce7f520951fff58a4d3",
+      "terminal": {
+        "stocks": [
+          0,
+          3
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9528339278636544,
+      "baseline_nonneutral_rate": 0.7237415774871185,
+      "candidate_change_rate": 0.2635751089972255,
+      "baseline_change_rate": 0.4367816091954023
+    },
+    {
+      "pair": 10,
+      "seed": 42110,
+      "stage": 31,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -1,
+      "candidate_damage_dealt": 6.0,
+      "candidate_damage_taken": 20.1875,
+      "trajectory_sha256": "53e7dc43cd6eb7148dd07092c7d28e5429a4be8e9564246cd59e10eb542318cc",
+      "terminal": {
+        "stocks": [
+          2,
+          1
+        ],
+        "percents": [
+          0.0,
+          5.0
+        ],
+        "winner_side": 0,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9698771304003171,
+      "baseline_nonneutral_rate": 0.716607213634562,
+      "candidate_change_rate": 0.30122869599682917,
+      "baseline_change_rate": 0.44867221561632975
+    },
+    {
+      "pair": 11,
+      "seed": 42111,
+      "stage": 32,
+      "candidate_side": 0,
+      "candidate_win": 1.0,
+      "candidate_stock_margin": 2,
+      "candidate_damage_dealt": 5.0,
+      "candidate_damage_taken": 10.0,
+      "trajectory_sha256": "2bc811aa15087e826ff4fb115f7215f6dff8c2b3d70a8603408fd06d56c81fff",
+      "terminal": {
+        "stocks": [
+          2,
+          0
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 2132
+      },
+      "candidate_nonneutral_rate": 0.9352836879432624,
+      "baseline_nonneutral_rate": 0.7659574468085106,
+      "candidate_change_rate": 0.3129432624113475,
+      "baseline_change_rate": 0.44193262411347517
+    },
+    {
+      "pair": 11,
+      "seed": 42111,
+      "stage": 32,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 1.0,
+      "candidate_damage_taken": 2.0,
+      "trajectory_sha256": "a75e3b05b9da8637ba32986d0a91bf5a8a515f7b760dd0459d8e8ec278c31fd8",
+      "terminal": {
+        "stocks": [
+          2,
+          0
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 1507
+      },
+      "candidate_nonneutral_rate": 0.9092581238503985,
+      "baseline_nonneutral_rate": 0.7191906805640711,
+      "candidate_change_rate": 0.2875536480686695,
+      "baseline_change_rate": 0.42182709993868794
+    },
+    {
+      "pair": 12,
+      "seed": 42112,
+      "stage": 2,
+      "candidate_side": 0,
+      "candidate_win": 0.5,
+      "candidate_stock_margin": 0,
+      "candidate_damage_dealt": 7.4609375,
+      "candidate_damage_taken": 24.0,
+      "trajectory_sha256": "e68e42bdcf44d5b55ca4c1a98c118716c376dceb22070c4331c844fd364218a4",
+      "terminal": {
+        "stocks": [
+          1,
+          1
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": -1,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.920332936979786,
+      "baseline_nonneutral_rate": 0.7863654379706698,
+      "candidate_change_rate": 0.3313515655965121,
+      "baseline_change_rate": 0.41973840665873957
+    },
+    {
+      "pair": 12,
+      "seed": 42112,
+      "stage": 2,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 5.0,
+      "candidate_damage_taken": 0.0,
+      "trajectory_sha256": "5e5d8f63240e151500130ef7d9f23155ea19832ad94ba12aae0ef32848a5e7b3",
+      "terminal": {
+        "stocks": [
+          3,
+          0
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 1780
+      },
+      "candidate_nonneutral_rate": 0.9742647058823529,
+      "baseline_nonneutral_rate": 0.7510504201680672,
+      "candidate_change_rate": 0.30409663865546216,
+      "baseline_change_rate": 0.4275210084033613
+    },
+    {
+      "pair": 13,
+      "seed": 42113,
+      "stage": 3,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -4,
+      "candidate_damage_dealt": 14.0,
+      "candidate_damage_taken": 5.0,
+      "trajectory_sha256": "01ef2a904fe0d4bbcee040cd18e0e1723056367dc133effe64275bd5095bb11f",
+      "terminal": {
+        "stocks": [
+          0,
+          4
+        ],
+        "percents": [
+          0.0,
+          14.0
+        ],
+        "winner_side": 1,
+        "frames": 1509
+      },
+      "candidate_nonneutral_rate": 0.9350887936313533,
+      "baseline_nonneutral_rate": 0.8799755052051439,
+      "candidate_change_rate": 0.33986527862829147,
+      "baseline_change_rate": 0.4874464176362523
+    },
+    {
+      "pair": 13,
+      "seed": 42113,
+      "stage": 3,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 5.0,
+      "candidate_damage_taken": 19.0,
+      "trajectory_sha256": "99cec9f41097ed6b128b02f9c839e34fc0d78eefbc64d143413c82159e6adcdc",
+      "terminal": {
+        "stocks": [
+          3,
+          1
+        ],
+        "percents": [
+          0.0,
+          4.0
+        ],
+        "winner_side": 0,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9647245342845818,
+      "baseline_nonneutral_rate": 0.8113357114546175,
+      "candidate_change_rate": 0.3281807372175981,
+      "baseline_change_rate": 0.46056282203725724
+    },
+    {
+      "pair": 14,
+      "seed": 42114,
+      "stage": 8,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -2,
+      "candidate_damage_dealt": 0.0,
+      "candidate_damage_taken": 0.0,
+      "trajectory_sha256": "0ddc7a3a0f45f0fd8ea54afb4ae453c02a19e7552eac836a5a5caed654052255",
+      "terminal": {
+        "stocks": [
+          0,
+          2
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 1938
+      },
+      "candidate_nonneutral_rate": 0.9859359844810863,
+      "baseline_nonneutral_rate": 0.7764306498545102,
+      "candidate_change_rate": 0.3501454898157129,
+      "baseline_change_rate": 0.47963142580019397
+    },
+    {
+      "pair": 14,
+      "seed": 42114,
+      "stage": 8,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 11.0,
+      "candidate_damage_taken": 19.0,
+      "trajectory_sha256": "63b448b64bc10fa6abde77828408e75875f5d4bba0c332c9edfaed6bea940f93",
+      "terminal": {
+        "stocks": [
+          3,
+          0
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9631391200951248,
+      "baseline_nonneutral_rate": 0.760998810939358,
+      "candidate_change_rate": 0.35037653586999606,
+      "baseline_change_rate": 0.460166468489893
+    },
+    {
+      "pair": 15,
+      "seed": 42115,
+      "stage": 28,
+      "candidate_side": 0,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -3,
+      "candidate_damage_dealt": 0.0,
+      "candidate_damage_taken": 10.0,
+      "trajectory_sha256": "a5e64550c187045da893eadf33ec46cd8b9f6c696d6f58c1052520a9f92a7314",
+      "terminal": {
+        "stocks": [
+          0,
+          3
+        ],
+        "percents": [
+          0.0,
+          0.0
+        ],
+        "winner_side": 1,
+        "frames": 2069
+      },
+      "candidate_nonneutral_rate": 0.9197446420428637,
+      "baseline_nonneutral_rate": 0.761969904240766,
+      "candidate_change_rate": 0.20200638394892842,
+      "baseline_change_rate": 0.4327405380756954
+    },
+    {
+      "pair": 15,
+      "seed": 42115,
+      "stage": 28,
+      "candidate_side": 1,
+      "candidate_win": 0.0,
+      "candidate_stock_margin": -1,
+      "candidate_damage_dealt": 31.0,
+      "candidate_damage_taken": 5.0,
+      "trajectory_sha256": "e81fede5b80be3ad2958163d4f511867f855bde9df714949a29d6bc7fcfb45e0",
+      "terminal": {
+        "stocks": [
+          3,
+          2
+        ],
+        "percents": [
+          17.0,
+          0.0
+        ],
+        "winner_side": 0,
+        "frames": 2399
+      },
+      "candidate_nonneutral_rate": 0.9770114942528736,
+      "baseline_nonneutral_rate": 0.7843836702338486,
+      "candidate_change_rate": 0.3111375346809354,
+      "baseline_change_rate": 0.4276654776060246
+    }
+  ],
+  "interpretation": "Short paired simulator diagnostic; not a strength claim"
+}

@@ -1,0 +1,33 @@
+{
+  "execution_status": "PASS",
+  "promotion": false,
+  "outcome": "no_improvement",
+  "iterations": 32,
+  "attempts": 28,
+  "accepted": 28,
+  "rollbacks": 0,
+  "stop_reason": "max_iterations",
+  "init_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "opponent_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+  "init_state_sha256": "5bc31d073022f7b48ce56d6dffaaaa19b62820f518f767f4c105292df5dcd942",
+  "output_state_sha256": "1f96f692e7e87046a9cefa6de3c1922300a178209241d1a216b5632f0dc5786e",
+  "output_sha256": "1aea036aa3670e69e6a98ec9a44b07543edebd3d94b292f9cc1026f306ab3611",
+  "evaluation": {
+    "before_sha256": "c4bda419336d8a0d1fd43f234375a9c04189bf137e4c8c3de1565709cc3ac645",
+    "after_sha256": "f7474568f7ebfd1c8112b800fe4f7ab46cb88ec133ad1f1d48ef1b9d02429ac2",
+    "same_protocol_rows": true,
+    "seeds": [42100, 42101, 42102, 42103, 42104, 42105, 42106, 42107, 42108, 42109, 42110, 42111, 42112, 42113, 42114, 42115],
+    "candidate_sides_per_seed": [0, 1],
+    "unique_trajectories_before": 32,
+    "unique_trajectories_after": 32,
+    "score_before": 5.0,
+    "score_after": 3.5,
+    "score_delta": -1.5,
+    "mean_stock_margin_before": -1.59375,
+    "mean_stock_margin_after": -2.03125,
+    "mean_stock_margin_delta": -0.4375,
+    "mean_damage_margin_before": 2.073974609375,
+    "mean_damage_margin_after": 0.2705078125,
+    "mean_damage_margin_delta": -1.803466796875
+  }
+}

@@ -78,6 +78,24 @@
     },
     "wall_seconds": 121.17124462500215,
     "verdict": "NO-GO: direct value hint, but learned-prior target quality tied or trailed uniform on fresh roots"
+  },
+  "v4": {
+    "sources": {
+      "pilot_v4.py": "fd21fcd19da3ca55e9a88e3daaa18d014a8bc9d587df81bca2bc39546a53c870",
+      "test_v4.py": "f6039876768446074d282f8f91f8e5e8f86e2917af7de475b63c40369ac94834"
+    },
+    "artifacts": {
+      "v4/result.json": "505848c8967d12629aa58f05c53897b5c2cadafa93aee376b86d5c829500a030",
+      "v4/snapshot_initial.pt": "cc8450ef85be052b1ccde2ebdbc8390f111571a62307c0d9fc21cb4909c58efe",
+      "v4/snapshot_cycle1.pt": "d1400bff965cab50d2eea808b601179fffbc91d4eaf1ce759772562c86277db2",
+      "v4/snapshot_cycle2.pt": "3e5b23df9d5259fb4841153c643eb36fb46e74355e1313cbfb7b8abba9a3c367",
+      "v4/snapshot_cycle3.pt": "000dc5aeedb7e5f622e35479f636d2165fcd1fc6bed77141bf0c660c9323ea21",
+      "v4_initial/result.json": "91fcddd3642234d29aa38fa010ef6abc77c521ead54c89e588e2a6a6b3f21a39",
+      "v4_initial/snapshot_cycle3.pt": "d0ab1dc45d18cb21d60e486dcbe9f7065b8603c65d657cda101631e52dbf2a7f"
+    },
+    "runtime_seconds": 135.41138133298955,
+    "opponent": "frozen own-policy native self-play; not Faynt Base/Arena",
+    "verdict": "NO-GO: small oracle ceiling, no direct improvement on unfiltered natural roots"
   }
 }
 

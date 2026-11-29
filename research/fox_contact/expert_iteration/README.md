@@ -126,6 +126,50 @@ artefact. Learned target entropy also stayed near the eight-action maximum
 better options under a compute-matched control. Larger v3 is a **NO-GO** for
 Dolphin despite the direct-policy value hint.
 
+## v4 actionable-root successive halving
+
+V4 first measures whether a natural root can distinguish actions. Its local
+oracle evaluates all eight actions with eight shared opponent-response branches
+to 120 frames (7,680 native steps per root). A root is actionable when the
+best-minus-worst mean return is at least 0.05. Search spends exactly 3,648
+native steps in both arms: 8 actions at 36 frames, 4 at 72, and 2 at 120, using
+common opponent quantiles. The guided prior is 75% learned / 25% uniform.
+
+The first run is retained in `v4_initial/` but is exploratory only: exact ties
+favoured low action IDs and stage was correlated with candidate side. The
+corrected run uses fresh seeds, a common random tie order per root/level for
+both arms, and four balanced strata (BF/P0, BF/P1, FD/P0, FD/P1). Ten percent of
+each training target follows accumulated allocation; 90% is divided between
+the final two actions by return relative to pooled standard error.
+The jitter and opponent quantiles are common, but the actual rankings need not
+match: `mean return + 0.02 * prior` is the intended prior treatment. This target
+is synthetic and return-weighted, not a PUCT visit distribution. Since the two
+finalists were themselves selected using that prior, tied early returns can
+still self-reinforce it; this is a declared departure from visit imitation.
+
+Corrected development generated 32 roots per cycle. Eligible/trained counts
+were 12/12, 11/11 and 11/11; the other 20, 21 and 21 roots were below the
+support threshold. The reserved pool generated 48 roots, of which 15 were
+eligible and all 15 formed the conditioned holdout. Search there was guided 4
+better / 9 tied / 2 worse than uniform, mean delta +0.00257 (exact sign
+p=0.6875). Mean oracle ceiling over uniform action choice was +0.0749.
+Across the complete 48-root pool, before support conditioning, guided search
+was 4 better / 38 tied / 6 worse with essentially zero mean delta (-0.00002).
+Eligible roots by stratum were BF/P0 3, BF/P1 3, FD/P0 4 and FD/P1 5.
+
+The external natural block is separate and unfiltered: 32 roots, exactly eight
+per stage/side stratum. Only 8/32 were actionable. Mean oracle ceiling was
++0.0257, while direct learned first-action choice was better on 2, tied on 25
+and worse on 5 versus the frozen initial selector (mean delta -0.00422, exact
+sign p=0.453). V4 demonstrates a small support ceiling but not useful learning
+on the natural distribution. Verdict: **NO-GO**, no Dolphin.
+The negative result is concentrated where action choice can matter: among the
+8 actionable natural roots, direct learning was 1 better / 2 tied / 5 worse
+(mean -0.0173); among 24 low-support roots it was 1 / 23 / 0 (mean +0.00016).
+
+This lane uses native self-play against a frozen own-policy opponent. It is not
+a Faynt Base/Arena benchmark and must not be relabelled as one.
+
 ## Reproduction and provenance
 
 The v1 Mac command was:

@@ -1,0 +1,1681 @@
+{
+  "delay": 0,
+  "evaluation": {
+    "10M-Arena": {
+      "argmax": {
+        "control": {
+          "damage_dealt": 120.80999374389648,
+          "damage_taken": 1164.1100025177002,
+          "games": 4,
+          "stocks_lost": 12,
+          "stocks_taken": 0
+        },
+        "control_games": [
+          {
+            "damage_dealt": 23.0,
+            "damage_taken": 296.35997581481934,
+            "frames": 3357,
+            "port": 1,
+            "seed": 96274300,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 4,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 43.54999542236328,
+            "damage_taken": 457.6199951171875,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274301,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 15.0,
+            "damage_taken": 245.00000762939453,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274302,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 39.2599983215332,
+            "damage_taken": 165.13002395629883,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274303,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 2,
+            "stocks_taken": 0
+          }
+        ],
+        "delay": 0,
+        "max_frame": 3600,
+        "ppo": {
+          "damage_dealt": 127.00999450683594,
+          "damage_taken": 1344.6900005340576,
+          "games": 4,
+          "stocks_lost": 13,
+          "stocks_taken": 0
+        },
+        "ppo_games": [
+          {
+            "damage_dealt": 23.0,
+            "damage_taken": 296.35997581481934,
+            "frames": 3357,
+            "port": 1,
+            "seed": 96274300,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 4,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 43.54999542236328,
+            "damage_taken": 457.6199951171875,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274301,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 15.0,
+            "damage_taken": 245.00000762939453,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274302,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 45.459999084472656,
+            "damage_taken": 345.71002197265625,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274303,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          }
+        ]
+      },
+      "sampled": {
+        "control": {
+          "damage_dealt": 63.64999771118164,
+          "damage_taken": 1195.2999906539917,
+          "games": 4,
+          "stocks_lost": 13,
+          "stocks_taken": 0
+        },
+        "control_games": [
+          {
+            "damage_dealt": 0.0,
+            "damage_taken": 197.09999561309814,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274300,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 12.0,
+            "damage_taken": 349.1900005340576,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274301,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 31.459999084472656,
+            "damage_taken": 261.90000915527344,
+            "frames": 3300,
+            "port": 1,
+            "seed": 96274302,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 4,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 20.189998626708984,
+            "damage_taken": 387.1099853515625,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274303,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 3,
+            "stocks_taken": 0
+          }
+        ],
+        "delay": 0,
+        "max_frame": 3600,
+        "ppo": {
+          "damage_dealt": 30.22000026702881,
+          "damage_taken": 1059.909972190857,
+          "games": 4,
+          "stocks_lost": 11,
+          "stocks_taken": 0
+        },
+        "ppo_games": [
+          {
+            "damage_dealt": 0.0,
+            "damage_taken": 114.68000030517578,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274300,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 3.0,
+            "damage_taken": 419.44998931884766,
+            "frames": 3698,
+            "port": 2,
+            "seed": 96274301,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 4,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 19.0,
+            "damage_taken": 297.2699851989746,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274302,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 4,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 8.220000267028809,
+            "damage_taken": 228.5099973678589,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274303,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 2,
+            "stocks_taken": 0
+          }
+        ]
+      }
+    },
+    "10M-Base": {
+      "argmax": {
+        "control": {
+          "damage_dealt": 220.27000045776367,
+          "damage_taken": 468.8550262451172,
+          "games": 4,
+          "stocks_lost": 3,
+          "stocks_taken": 0
+        },
+        "control_games": [
+          {
+            "damage_dealt": 12.639999389648438,
+            "damage_taken": 127.33000183105469,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274200,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 94.43000030517578,
+            "damage_taken": 96.66000366210938,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274201,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 78.37999725341797,
+            "damage_taken": 92.22000122070312,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274202,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 34.820003509521484,
+            "damage_taken": 152.64501953125,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274203,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          }
+        ],
+        "delay": 0,
+        "max_frame": 3600,
+        "ppo": {
+          "damage_dealt": 118.85000038146973,
+          "damage_taken": 645.1850166320801,
+          "games": 4,
+          "stocks_lost": 3,
+          "stocks_taken": 1
+        },
+        "ppo_games": [
+          {
+            "damage_dealt": 7.460000038146973,
+            "damage_taken": 135.7899932861328,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274200,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 39.54999923706055,
+            "damage_taken": 98.49000549316406,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274201,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 34.73999881744385,
+            "damage_taken": 228.88999938964844,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274202,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 2,
+            "stocks_taken": 1
+          },
+          {
+            "damage_dealt": 37.10000228881836,
+            "damage_taken": 182.01501846313477,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274203,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          }
+        ]
+      },
+      "sampled": {
+        "control": {
+          "damage_dealt": 254.28999614715576,
+          "damage_taken": 709.4017753601074,
+          "games": 4,
+          "stocks_lost": 5,
+          "stocks_taken": 2
+        },
+        "control_games": [
+          {
+            "damage_dealt": 63.159996032714844,
+            "damage_taken": 161.6117706298828,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274200,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 71.35999774932861,
+            "damage_taken": 171.0500030517578,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274201,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 1,
+            "stocks_taken": 2
+          },
+          {
+            "damage_dealt": 90.33000183105469,
+            "damage_taken": 165.42000198364258,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274202,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 2,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 29.440000534057617,
+            "damage_taken": 211.31999969482422,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274203,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          }
+        ],
+        "delay": 0,
+        "max_frame": 3600,
+        "ppo": {
+          "damage_dealt": 264.7799873352051,
+          "damage_taken": 459.30002212524414,
+          "games": 4,
+          "stocks_lost": 2,
+          "stocks_taken": 2
+        },
+        "ppo_games": [
+          {
+            "damage_dealt": 107.4699935913086,
+            "damage_taken": 117.87000274658203,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274200,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 1,
+            "stocks_taken": 1
+          },
+          {
+            "damage_dealt": 75.19999694824219,
+            "damage_taken": 170.58001708984375,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274201,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 1
+          },
+          {
+            "damage_dealt": 55.37999725341797,
+            "damage_taken": 122.20999908447266,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274202,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 1,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 26.729999542236328,
+            "damage_taken": 48.6400032043457,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274203,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          }
+        ]
+      }
+    },
+    "own_parent": {
+      "argmax": {
+        "control": {
+          "damage_dealt": 590.7000732421875,
+          "damage_taken": 594.0000610351562,
+          "games": 4,
+          "stocks_lost": 0,
+          "stocks_taken": 0
+        },
+        "control_games": [
+          {
+            "damage_dealt": 148.50001525878906,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274100,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 146.8500213623047,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274101,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 148.50001525878906,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274102,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 146.8500213623047,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274103,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          }
+        ],
+        "delay": 0,
+        "max_frame": 3600,
+        "ppo": {
+          "damage_dealt": 590.7000732421875,
+          "damage_taken": 594.0000610351562,
+          "games": 4,
+          "stocks_lost": 0,
+          "stocks_taken": 0
+        },
+        "ppo_games": [
+          {
+            "damage_dealt": 148.50001525878906,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274100,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 146.8500213623047,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274101,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 148.50001525878906,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274102,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 146.8500213623047,
+            "damage_taken": 148.50001525878906,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274103,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          }
+        ]
+      },
+      "sampled": {
+        "control": {
+          "damage_dealt": 319.56000900268555,
+          "damage_taken": 523.5500259399414,
+          "games": 4,
+          "stocks_lost": 1,
+          "stocks_taken": 1
+        },
+        "control_games": [
+          {
+            "damage_dealt": 134.5900115966797,
+            "damage_taken": 135.0400390625,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274100,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 104.12000274658203,
+            "damage_taken": 222.89998626708984,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274101,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 1,
+            "stocks_taken": 1
+          },
+          {
+            "damage_dealt": 40.82999801635742,
+            "damage_taken": 77.79000091552734,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274102,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 40.019996643066406,
+            "damage_taken": 87.81999969482422,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274103,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          }
+        ],
+        "delay": 0,
+        "max_frame": 3600,
+        "ppo": {
+          "damage_dealt": 290.0699920654297,
+          "damage_taken": 365.8500061035156,
+          "games": 4,
+          "stocks_lost": 0,
+          "stocks_taken": 1
+        },
+        "ppo_games": [
+          {
+            "damage_dealt": 33.650001525878906,
+            "damage_taken": 83.52999877929688,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274100,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 104.42999267578125,
+            "damage_taken": 98.25000762939453,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274101,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 1
+          },
+          {
+            "damage_dealt": 68.27000427246094,
+            "damage_taken": 68.83999633789062,
+            "frames": 3723,
+            "port": 1,
+            "seed": 96274102,
+            "stage": "BATTLEFIELD",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          },
+          {
+            "damage_dealt": 83.7199935913086,
+            "damage_taken": 115.2300033569336,
+            "frames": 3723,
+            "port": 2,
+            "seed": 96274103,
+            "stage": "FINAL_DESTINATION",
+            "stocks_lost": 0,
+            "stocks_taken": 0
+          }
+        ]
+      }
+    }
+  },
+  "final_behavior": {
+    "argmax_changed": 0,
+    "argmax_changed_fraction": 0.0,
+    "coupled_sample_changed": 20,
+    "coupled_sample_changed_fraction": 0.06060606241226196,
+    "initial_gap_mean": 0.06727273762226105,
+    "initial_gap_median": 0.05000000447034836,
+    "kl_max": 0.01438671350479126,
+    "kl_mean": 0.010629748925566673,
+    "states": 330
+  },
+  "final_state_sha256": "38691d8c740a57035f417ced39fffc5a7601c204fa28acbe146f7dfa2b6b2e5c",
+  "initial_argmax_preserved_by_positive_scaling": true,
+  "initial_behavior": {
+    "argmax_changed": 0,
+    "argmax_changed_fraction": 0.0,
+    "coupled_sample_changed": 0,
+    "coupled_sample_changed_fraction": 0.0,
+    "initial_gap_mean": 0.06727273762226105,
+    "initial_gap_median": 0.05000000447034836,
+    "kl_max": 0.0,
+    "kl_mean": 0.0,
+    "states": 330
+  },
+  "kl_target": 0.02,
+  "no_opponent_actions_as_labels": true,
+  "prior_scale": 0.05,
+  "schema": "fox_contact_ppo_behavior_pilot.v1",
+  "seconds": 180.43777020799462,
+  "trace": [
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 1,
+        "coupled_sample_changed_fraction": 0.0030303029343485832,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 6.146053783595562e-05,
+        "kl_mean": 4.347238063928671e-05,
+        "states": 330
+      },
+      "iteration": 0,
+      "opponent": "own_prior",
+      "ppo": {
+        "entropy": 2.0785717964172363,
+        "policy_loss": 0.11237030476331711,
+        "transitions": 437,
+        "value_loss": 0.522907018661499
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 222.25,
+        "damage_taken": 366.60999298095703,
+        "games": 4,
+        "stocks_lost": 1,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 2,
+        "coupled_sample_changed_fraction": 0.0060606058686971664,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.00029611121863126755,
+        "kl_mean": 0.0002128429478034377,
+        "states": 330
+      },
+      "iteration": 1,
+      "opponent": "own_parent",
+      "ppo": {
+        "entropy": 2.0782928466796875,
+        "policy_loss": 0.08159152418375015,
+        "transitions": 415,
+        "value_loss": 0.31200847029685974
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 212.66999053955078,
+        "damage_taken": 243.3900146484375,
+        "games": 4,
+        "stocks_lost": 1,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 4,
+        "coupled_sample_changed_fraction": 0.012121211737394333,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.0007034989539533854,
+        "kl_mean": 0.0005096737877465785,
+        "states": 330
+      },
+      "iteration": 2,
+      "opponent": "10M-Base",
+      "ppo": {
+        "entropy": 2.077932119369507,
+        "policy_loss": 0.10371272265911102,
+        "transitions": 305,
+        "value_loss": 0.6180980205535889
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 115.7299976348877,
+        "damage_taken": 442.38999938964844,
+        "games": 4,
+        "stocks_lost": 2,
+        "stocks_taken": 1
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 7,
+        "coupled_sample_changed_fraction": 0.021212121471762657,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.0012963148765265942,
+        "kl_mean": 0.0009465381735935807,
+        "states": 330
+      },
+      "iteration": 3,
+      "opponent": "own_prior",
+      "ppo": {
+        "entropy": 2.0774269104003906,
+        "policy_loss": 0.10715731233358383,
+        "transitions": 484,
+        "value_loss": 0.07039447128772736
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 230.92999172210693,
+        "damage_taken": 397.37001037597656,
+        "games": 4,
+        "stocks_lost": 0,
+        "stocks_taken": 1
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 11,
+        "coupled_sample_changed_fraction": 0.03333333507180214,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.0019939790945500135,
+        "kl_mean": 0.0014570043422281742,
+        "states": 330
+      },
+      "iteration": 4,
+      "opponent": "own_parent",
+      "ppo": {
+        "entropy": 2.0771358013153076,
+        "policy_loss": 0.1784411370754242,
+        "transitions": 755,
+        "value_loss": 0.06367143243551254
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 370.39000701904297,
+        "damage_taken": 324.5199966430664,
+        "games": 4,
+        "stocks_lost": 2,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 12,
+        "coupled_sample_changed_fraction": 0.036363635212183,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.0028808102943003178,
+        "kl_mean": 0.002105034189298749,
+        "states": 330
+      },
+      "iteration": 5,
+      "opponent": "10M-Base",
+      "ppo": {
+        "entropy": 2.076063871383667,
+        "policy_loss": 0.16225741803646088,
+        "transitions": 464,
+        "value_loss": 0.5208907127380371
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 101.680006980896,
+        "damage_taken": 323.32498931884766,
+        "games": 4,
+        "stocks_lost": 4,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 14,
+        "coupled_sample_changed_fraction": 0.042424242943525314,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.00392028596252203,
+        "kl_mean": 0.0028632546309381723,
+        "states": 330
+      },
+      "iteration": 6,
+      "opponent": "own_prior",
+      "ppo": {
+        "entropy": 2.076139450073242,
+        "policy_loss": 0.17112207412719727,
+        "transitions": 838,
+        "value_loss": 0.1925967037677765
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 212.95999908447266,
+        "damage_taken": 398.010009765625,
+        "games": 4,
+        "stocks_lost": 2,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 14,
+        "coupled_sample_changed_fraction": 0.042424242943525314,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.004867532290518284,
+        "kl_mean": 0.0035525355488061905,
+        "states": 330
+      },
+      "iteration": 7,
+      "opponent": "own_parent",
+      "ppo": {
+        "entropy": 2.0753173828125,
+        "policy_loss": 0.08657864481210709,
+        "transitions": 396,
+        "value_loss": 0.024455204606056213
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 251.6500015258789,
+        "damage_taken": 325.6699905395508,
+        "games": 4,
+        "stocks_lost": 0,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 15,
+        "coupled_sample_changed_fraction": 0.04545454680919647,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.006034644320607185,
+        "kl_mean": 0.004411565605551004,
+        "states": 330
+      },
+      "iteration": 8,
+      "opponent": "10M-Base",
+      "ppo": {
+        "entropy": 2.0745251178741455,
+        "policy_loss": 0.08638802170753479,
+        "transitions": 309,
+        "value_loss": 0.12348954379558563
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 102.24999618530273,
+        "damage_taken": 320.1800079345703,
+        "games": 4,
+        "stocks_lost": 1,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 15,
+        "coupled_sample_changed_fraction": 0.04545454680919647,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.007581585552543402,
+        "kl_mean": 0.005556371528655291,
+        "states": 330
+      },
+      "iteration": 9,
+      "opponent": "own_prior",
+      "ppo": {
+        "entropy": 2.0744242668151855,
+        "policy_loss": 0.11933311820030212,
+        "transitions": 716,
+        "value_loss": 0.09306446462869644
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 160.4999885559082,
+        "damage_taken": 219.00001525878906,
+        "games": 4,
+        "stocks_lost": 1,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 17,
+        "coupled_sample_changed_fraction": 0.05151515081524849,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.00918137189000845,
+        "kl_mean": 0.006748165003955364,
+        "states": 330
+      },
+      "iteration": 10,
+      "opponent": "own_parent",
+      "ppo": {
+        "entropy": 2.0734200477600098,
+        "policy_loss": 0.0901484340429306,
+        "transitions": 420,
+        "value_loss": 0.1377885341644287
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 163.42001342773438,
+        "damage_taken": 328.17000579833984,
+        "games": 4,
+        "stocks_lost": 0,
+        "stocks_taken": 1
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 20,
+        "coupled_sample_changed_fraction": 0.06060606241226196,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.010358046740293503,
+        "kl_mean": 0.0076229688711464405,
+        "states": 330
+      },
+      "iteration": 11,
+      "opponent": "10M-Base",
+      "ppo": {
+        "entropy": 2.0716121196746826,
+        "policy_loss": 0.09910312294960022,
+        "transitions": 228,
+        "value_loss": 0.28712746500968933
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 93.66000175476074,
+        "damage_taken": 316.82999420166016,
+        "games": 4,
+        "stocks_lost": 0,
+        "stocks_taken": 2
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 20,
+        "coupled_sample_changed_fraction": 0.06060606241226196,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.011315431445837021,
+        "kl_mean": 0.008328914642333984,
+        "states": 330
+      },
+      "iteration": 12,
+      "opponent": "own_prior",
+      "ppo": {
+        "entropy": 2.071347713470459,
+        "policy_loss": 0.1063399687409401,
+        "transitions": 470,
+        "value_loss": 0.06814749538898468
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 319.1899871826172,
+        "damage_taken": 319.56999588012695,
+        "games": 4,
+        "stocks_lost": 0,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 20,
+        "coupled_sample_changed_fraction": 0.06060606241226196,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.012830549851059914,
+        "kl_mean": 0.009457929991185665,
+        "states": 330
+      },
+      "iteration": 13,
+      "opponent": "own_parent",
+      "ppo": {
+        "entropy": 2.069467544555664,
+        "policy_loss": 0.1641300767660141,
+        "transitions": 591,
+        "value_loss": 0.030780857428908348
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 97.7599983215332,
+        "damage_taken": 334.1599922180176,
+        "games": 4,
+        "stocks_lost": 0,
+        "stocks_taken": 0
+      },
+      "temperature": 1.5
+    },
+    {
+      "actor_lr": 0.001,
+      "behavior": {
+        "argmax_changed": 0,
+        "argmax_changed_fraction": 0.0,
+        "coupled_sample_changed": 20,
+        "coupled_sample_changed_fraction": 0.06060606241226196,
+        "initial_gap_mean": 0.06727273762226105,
+        "initial_gap_median": 0.05000000447034836,
+        "kl_max": 0.01438671350479126,
+        "kl_mean": 0.010629748925566673,
+        "states": 330
+      },
+      "iteration": 14,
+      "opponent": "10M-Base",
+      "ppo": {
+        "entropy": 2.068174362182617,
+        "policy_loss": 0.08726589381694794,
+        "transitions": 184,
+        "value_loss": 0.16198377311229706
+      },
+      "rollback": false,
+      "rollout": {
+        "damage_dealt": 124.85999774932861,
+        "damage_taken": 295.71785736083984,
+        "games": 4,
+        "stocks_lost": 0,
+        "stocks_taken": 1
+      },
+      "temperature": 1.5
+    }
+  ],
+  "training_temperature": 1.5,
+  "weights": {
+    "actor": [
+      [
+        0.21039900183677673,
+        0.06148584559559822,
+        0.04334821552038193,
+        0.02090209163725376,
+        0.036290932446718216,
+        0.044882211834192276,
+        0.034463945776224136,
+        0.06007032468914986,
+        -0.030207833275198936,
+        0.0587037168443203
+      ],
+      [
+        0.06135899946093559,
+        0.05767417326569557,
+        0.046256668865680695,
+        0.026959707960486412,
+        0.032895419746637344,
+        0.02800934948027134,
+        0.03404747322201729,
+        0.060888297855854034,
+        -0.04930496588349342,
+        0.05531822517514229
+      ],
+      [
+        -0.05994867533445358,
+        -0.05660640820860863,
+        -0.04264943301677704,
+        -0.03157973662018776,
+        -0.02183208055794239,
+        -0.009672986343502998,
+        -0.003916294779628515,
+        -0.0585651695728302,
+        0.04278869926929474,
+        -0.05575307086110115
+      ],
+      [
+        -0.06402432918548584,
+        -0.058479003608226776,
+        0.04472549632191658,
+        -0.048093948513269424,
+        -0.030802534893155098,
+        0.10568884015083313,
+        -0.01881767064332962,
+        -0.06417006999254227,
+        0.02531202882528305,
+        -0.059527669101953506
+      ],
+      [
+        -0.061076272279024124,
+        -0.057463809847831726,
+        0.05016125366091728,
+        -0.014531038701534271,
+        -0.037362027913331985,
+        -0.046043816953897476,
+        0.0751945897936821,
+        -0.06055343523621559,
+        0.028359176591038704,
+        -0.059229880571365356
+      ],
+      [
+        -0.048997052013874054,
+        -0.015496551990509033,
+        -0.038587525486946106,
+        -0.04423007741570473,
+        -0.02024867758154869,
+        -0.03970541059970856,
+        -0.01738462969660759,
+        -0.046594299376010895,
+        0.03791717439889908,
+        -0.03332138806581497
+      ],
+      [
+        0.029169846326112747,
+        0.031079597771167755,
+        0.015194996260106564,
+        0.10401220619678497,
+        0.023131148889660835,
+        0.034643981605768204,
+        -0.01702788844704628,
+        0.12107803672552109,
+        0.009363073855638504,
+        0.038403451442718506
+      ],
+      [
+        0.002173950895667076,
+        0.0293881818652153,
+        -0.011407083831727505,
+        -0.00688319094479084,
+        -0.02968812920153141,
+        0.0007932602893561125,
+        0.02031024917960167,
+        0.010979264043271542,
+        0.052495285868644714,
+        0.014504635706543922
+      ]
+    ],
+    "critic": {
+      "0.bias": [
+        -0.1912669688463211,
+        0.2913056015968323,
+        -0.2077353149652481,
+        0.2872317135334015,
+        0.20395582914352417,
+        0.2872300148010254,
+        -0.19050051271915436,
+        -0.2104012817144394,
+        -0.2187454104423523,
+        0.1890859752893448,
+        -0.10406193882226944,
+        -0.07931587845087051,
+        -0.042514294385910034,
+        -0.19198380410671234,
+        -0.012570993043482304,
+        -0.2579513490200043,
+        0.19542299211025238,
+        -0.02147228829562664,
+        0.03980964794754982,
+        0.016550978645682335,
+        0.12380246818065643,
+        0.2207932025194168,
+        0.21545927226543427,
+        -0.16607952117919922,
+        0.17726454138755798,
+        0.3033638298511505,
+        0.10796082764863968,
+        -0.20854711532592773,
+        -0.004559013526886702,
+        0.11248808354139328,
+        0.07598615437746048,
+        -0.07187332212924957
+      ],
+      "0.weight": [
+        [
+          -0.20217633247375488,
+          -0.15862531960010529,
+          0.27200719714164734,
+          0.04188889265060425,
+          0.2588624060153961,
+          0.22738906741142273,
+          -0.07124838978052139,
+          -0.2774026691913605,
+          0.26924368739128113,
+          0.25787657499313354
+        ],
+        [
+          -0.03370106592774391,
+          0.1089550033211708,
+          -0.17868895828723907,
+          0.0983516052365303,
+          0.3135606348514557,
+          -0.11740734428167343,
+          0.2608242928981781,
+          0.1336212009191513,
+          0.030334964394569397,
+          -0.033825650811195374
+        ],
+        [
+          -0.14961473643779755,
+          -0.004000403918325901,
+          -0.30499324202537537,
+          0.1998770534992218,
+          0.03210797533392906,
+          -0.09925565868616104,
+          -0.23863106966018677,
+          -0.229716494679451,
+          -0.18396954238414764,
+          -0.022513460367918015
+        ],
+        [
+          -0.2153491973876953,
+          0.2832091450691223,
+          -0.17637395858764648,
+          0.14491160213947296,
+          -0.02666962333023548,
+          0.061959389597177505,
+          -0.08482255786657333,
+          0.043688975274562836,
+          -0.053171828389167786,
+          0.25647029280662537
+        ],
+        [
+          0.14358094334602356,
+          -0.09510428458452225,
+          0.0901632085442543,
+          -0.10129545629024506,
+          0.18091526627540588,
+          0.03853417560458183,
+          0.2082928866147995,
+          -0.026098772883415222,
+          0.13429979979991913,
+          -0.02998976781964302
+        ],
+        [
+          -0.3060496747493744,
+          0.2673066556453705,
+          0.13711978495121002,
+          -0.06766869872808456,
+          0.12403221428394318,
+          0.2902052700519562,
+          0.1162499412894249,
+          0.061348848044872284,
+          -0.2166789323091507,
+          -0.23127183318138123
+        ],
+        [
+          -0.08565777540206909,
+          0.032189205288887024,
+          -0.22607626020908356,
+          0.23009034991264343,
+          0.04137766361236572,
+          -0.12202775478363037,
+          -0.08779141306877136,
+          -0.2730179727077484,
+          -0.13870057463645935,
+          -0.0017123300349339843
+        ],
+        [
+          -0.17890220880508423,
+          -0.03153169900178909,
+          0.10473225265741348,
+          0.24791181087493896,
+          0.2049497365951538,
+          0.21422535181045532,
+          0.021992042660713196,
+          -0.04802651330828667,
+          0.26955458521842957,
+          -0.1563699096441269
+        ],
+        [
+          0.18029695749282837,
+          -0.013666851446032524,
+          -0.10556355863809586,
+          0.3374300003051758,
+          0.2934568524360657,
+          -0.20332223176956177,
+          -0.26627418398857117,
+          -0.08466114848852158,
+          0.04291509464383125,
+          -0.01237011794000864
+        ],
+        [
+          0.10950902849435806,
+          -0.10167890042066574,
+          0.08523251861333847,
+          0.15287388861179352,
+          0.1636926531791687,
+          -0.1586931347846985,
+          0.09147174656391144,
+          0.10105279088020325,
+          0.21614262461662292,
+          -0.2704157829284668
+        ],
+        [
+          -0.24632248282432556,
+          -0.20065711438655853,
+          -0.10679996758699417,
+          0.08948417007923126,
+          -0.12550699710845947,
+          0.31996962428092957,
+          0.19548535346984863,
+          -0.27251726388931274,
+          -0.08349083364009857,
+          0.25472065806388855
+        ],
+        [
+          0.26583361625671387,
+          -0.16717857122421265,
+          -0.10296814143657684,
+          -0.10363315045833588,
+          0.057266876101493835,
+          0.19200433790683746,
+          0.07081969827413559,
+          0.20801030099391937,
+          0.06832680851221085,
+          0.23172178864479065
+        ],
+        [
+          0.0643591359257698,
+          -0.1859726458787918,
+          0.014513742178678513,
+          -0.10798054188489914,
+          -0.12613734602928162,
+          -0.07059726864099503,
+          -0.18900370597839355,
+          0.15712346136569977,
+          -0.1008002832531929,
+          -0.0883510410785675
+        ],
+        [
+          0.033263079822063446,
+          0.06617903709411621,
+          -0.03449835255742073,
+          -0.20942261815071106,
+          -0.1616065800189972,
+          -0.21403133869171143,
+          0.2898155450820923,
+          0.0639435276389122,
+          0.1391013115644455,
+          0.23793932795524597
+        ],
+        [
+          0.29655975103378296,
+          0.16729357838630676,
+          -0.28053122758865356,
+          -0.22759579122066498,
+          -0.09497399628162384,
+          -0.25350743532180786,
+          0.27732229232788086,
+          0.2533910274505615,
+          -0.08042240887880325,
+          -0.16926376521587372
+        ],
+        [
+          0.3222962021827698,
+          0.16024652123451233,
+          0.2795732319355011,
+          -0.2185155749320984,
+          -0.04448166862130165,
+          -0.14342254400253296,
+          0.3295883536338806,
+          -0.2764397859573364,
+          0.01587524078786373,
+          0.022626787424087524
+        ],
+        [
+          -0.25005218386650085,
+          0.025445913895964622,
+          -0.31109556555747986,
+          -0.31352499127388,
+          -0.1447010040283203,
+          -0.27222976088523865,
+          0.16292349994182587,
+          -0.1478137969970703,
+          0.07446727156639099,
+          0.15421447157859802
+        ],
+        [
+          -0.18523338437080383,
+          0.12264169007539749,
+          -0.09274078905582428,
+          0.2444428950548172,
+          0.2124616801738739,
+          0.2278202474117279,
+          0.2054726779460907,
+          -0.3043781518936157,
+          -0.2969626784324646,
+          -0.07713934779167175
+        ],
+        [
+          -0.1341877579689026,
+          -0.2325998842716217,
+          0.01410192996263504,
+          -0.285722017288208,
+          0.01538639236241579,
+          0.30758005380630493,
+          0.03858611732721329,
+          0.3274698257446289,
+          -0.26381415128707886,
+          0.3373829126358032
+        ],
+        [
+          0.05767887458205223,
+          0.20965318381786346,
+          -0.09414989501237869,
+          0.04969519376754761,
+          0.044954072684049606,
+          -0.2892586290836334,
+          -0.13286833465099335,
+          -0.11537732183933258,
+          0.24306470155715942,
+          -0.25797879695892334
+        ],
+        [
+          -0.20942412316799164,
+          -0.28560584783554077,
+          0.10787507891654968,
+          0.11777884513139725,
+          -0.27322569489479065,
+          0.10063865780830383,
+          0.23951208591461182,
+          0.0032966574653983116,
+          0.04503532499074936,
+          -0.27269482612609863
+        ],
+        [
+          0.1402089148759842,
+          0.18024036288261414,
+          0.21348080039024353,
+          0.20655979216098785,
+          -0.2758557200431824,
+          0.0061215683817863464,
+          -0.2630382776260376,
+          -0.2654951512813568,
+          -0.12188275903463364,
+          0.288520485162735
+        ],
+        [
+          0.13852471113204956,
+          -0.0884740874171257,
+          0.2984822690486908,
+          -0.2821927070617676,
+          0.14364363253116608,
+          -0.0878014788031578,
+          0.2135622650384903,
+          0.29052799940109253,
+          -0.01897367462515831,
+          0.19981427490711212
+        ],
+        [
+          0.1583852767944336,
+          -0.22147557139396667,
+          -0.19875094294548035,
+          -0.06047927960753441,
+          0.3248564600944519,
+          0.30357542634010315,
+          0.3363116681575775,
+          -0.13202838599681854,
+          -0.2876036763191223,
+          -0.28536638617515564
+        ],
+        [
+          0.15723642706871033,
+          -0.21438735723495483,
+          0.27009305357933044,
+          -0.16039298474788666,
+          -0.17079010605812073,
+          0.32287317514419556,
+          -0.29443538188934326,
+          -0.2514333724975586,
+          -0.11011224240064621,
+          0.21577878296375275
+        ],
+        [
+          0.06842201203107834,
+          -0.06550564616918564,
+          -0.28058478236198425,
+          0.09442856162786484,
+          0.20428426563739777,
+          -0.24523743987083435,
+          0.17108787596225739,
+          -0.04015016183257103,
+          0.27923285961151123,
+          -0.20131193101406097
+        ],
+        [
+          -0.1897040456533432,
+          0.22995318472385406,
+          -0.11658664047718048,
+          -0.19757400453090668,
+          0.1167503148317337,
+          0.17940671741962433,
+          0.18391084671020508,
+          -0.2763623893260956,
+          0.07441509515047073,
+          0.20537169277668
+        ],
+        [
+          0.07685872167348862,
+          0.022707534953951836,
+          -0.031030934303998947,
+          0.1063106432557106,
+          -0.19119763374328613,
+          0.025456907227635384,
+          -0.09510285407304764,
+          0.08295188099145889,
+          0.32402119040489197,
+          0.14022456109523773
+        ],
+        [
+          0.09680473059415817,
+          0.21653588116168976,
+          0.10999452322721481,
+          0.14365322887897491,
+          0.126267671585083,
+          0.1432817280292511,
+          -0.1003580242395401,
+          0.10085921734571457,
+          -0.01587476208806038,
+          0.2799113988876343
+        ],
+        [
+          -0.0014296525623649359,
+          0.2779325246810913,
+          -0.33731645345687866,
+          -0.20221750438213348,
+          0.1267094910144806,
+          -0.1593080461025238,
+          -0.02886088378727436,
+          0.12383785098791122,
+          -0.16500715911388397,
+          0.13076622784137726
+        ],
+        [
+          -0.14987535774707794,
+          -0.2667372524738312,
+          0.05614147707819939,
+          -0.015785178169608116,
+          0.28091856837272644,
+          0.29339513182640076,
+          -0.09565633535385132,
+          -0.23808103799819946,
+          0.02324613556265831,
+          -0.2528620958328247
+        ],
+        [
+          0.13346163928508759,
+          -0.09280669689178467,
+          0.013075579889118671,
+          0.020980803295969963,
+          -0.2111513763666153,
+          0.2532093822956085,
+          -0.1280859112739563,
+          -0.20709215104579926,
+          0.23224176466464996,
+          -0.2904176414012909
+        ]
+      ],
+      "2.bias": [
+        0.11005247384309769
+      ],
+      "2.weight": [
+        [
+          0.001958955777809024,
+          -0.1588810682296753,
+          0.06652095168828964,
+          -0.0997057631611824,
+          0.06144891306757927,
+          -0.004401063080877066,
+          0.13255758583545685,
+          -0.025475740432739258,
+          -0.09456941485404968,
+          0.12280303984880447,
+          -0.1017289087176323,
+          0.11795874685049057,
+          -0.03877665847539902,
+          0.018505411222577095,
+          -0.02788381837308407,
+          -0.09225865453481674,
+          0.031775303184986115,
+          0.09024211019277573,
+          -0.18709398806095123,
+          -0.029303070157766342,
+          0.048981472849845886,
+          0.11912144720554352,
+          -0.14647755026817322,
+          -0.09309510886669159,
+          -0.05598970875144005,
+          -0.06884527206420898,
+          0.02098899707198143,
+          -0.1351427137851715,
+          -0.12445087730884552,
+          -0.018031049519777298,
+          0.027983158826828003,
+          -0.13581761717796326
+        ]
+      ]
+    }
+  }
+}

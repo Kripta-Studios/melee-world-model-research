@@ -1,0 +1,13 @@
+{
+  "artifact_sha256": {
+    "policy.json": "0563b962f3b939db4cf12f311e0167512f4b51036b681c5cc442331be5aa9a5d",
+    "result.json": "9920e7b49c6325db827a4b51c5c5dfdd3eb126db83d16fbfb24356f7592468be"
+  },
+  "code_sha256": {
+    "export.py": "b5fe14da96470c7729d474c7c138f6537186cd2a87e5773986695e9586b63848",
+    "train.py": "6eb5c62c548f34c3060730ad855426bb44f2cdf57d30393bf4d77033b8b754eb"
+  },
+  "decision": "NO-PROMOTION_MIXED",
+  "schema": "fox_contact_ppo_behavior_verify.v1",
+  "status": "PASS"
+}

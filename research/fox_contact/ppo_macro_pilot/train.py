@@ -37,18 +37,18 @@ def action_of(tactic):
   "shield":{"action":"shield","frames":12},"dash_dance":{"action":"dash_dance","frames":10}})[tactic]
 
 class PPOPolicy(ContextMacroPolicy):
- def __init__(self,port,opport,net,callback,deterministic=False):
-  super().__init__(port,opport,np.zeros((len(TACTICS),10)));self.net=net;self.callback=callback;self.deterministic=deterministic
+ def __init__(self,port,opport,net,callback,deterministic=False,temperature=1.):
+  super().__init__(port,opport,np.zeros((len(TACTICS),10)));self.net=net;self.callback=callback;self.deterministic=deterministic;self.temperature=temperature
  def decide(self,gs):
   me=gs.players[self.port]
   if me.off_stage or not actionable(me):return super().decide(gs)
   f,valid=features(gs,self.port,self.opponent_port);x=torch.as_tensor(f);logits,value=self.net(x);logits=logits.masked_fill(~torch.as_tensor(valid),-1e9)
-  dist=torch.distributions.Categorical(logits=logits);a=torch.argmax(logits) if self.deterministic else dist.sample()
-  if self.executor is None or self.executor.idle or self.executor.interruptible:self.callback(f,int(a),float(dist.log_prob(a).detach()),float(value.detach()))
+  dist=torch.distributions.Categorical(logits=logits/self.temperature);a=torch.argmax(logits) if self.deterministic else dist.sample()
+  if self.executor is None or self.executor.idle or self.executor.interruptible:self.callback(f,valid,int(a),float(dist.log_prob(a).detach()),float(value.detach()))
   tactic=TACTICS[int(a)];return super().decide(gs) if tactic=="duelist" else action_of(tactic)
 
 class LearnerBrain:
- def __init__(self,seats,net,deterministic=False):
+ def __init__(self,seats,net,deterministic=False,temperature=1.):
   from farm.common import Brain
   outer=self
   class Impl(Brain):
@@ -58,8 +58,8 @@ class LearnerBrain:
      if lane not in states:continue
      if frame.fresh[lane] or i not in s.policies:
       s.transitions[lane]=[];s.prev[i]=None;s.metrics[lane]={"damage_dealt":0.,"damage_taken":0.,"stocks_taken":0,"stocks_lost":0,"frames":0}
-      def cb(f,a,lp,v,lane=lane):s.transitions[lane].append({"feature":f.tolist(),"action":a,"old_logp":lp,"old_value":v,"reward":0.})
-      p=PPOPolicy(port,3-port,net,cb,deterministic);p.setup(s.controllers[i]);s.policies[i]=p
+      def cb(f,valid,a,lp,v,lane=lane):s.transitions[lane].append({"feature":f.tolist(),"valid":valid.tolist(),"action":a,"old_logp":lp,"old_value":v,"reward":0.})
+      p=PPOPolicy(port,3-port,net,cb,deterministic,temperature);p.setup(s.controllers[i]);s.policies[i]=p
      gs=states[lane];me,op=gs.players[port],gs.players[3-port];old=s.prev[i];m=s.metrics[lane]
      if old is not None:
       dd=max(float(op.percent)-old[1],0.);dt=max(float(me.percent)-old[0],0.);st=max(old[3]-int(op.stock),0);sl=max(old[2]-int(me.stock),0)
@@ -73,7 +73,7 @@ class LearnerBrain:
  def report(self):return self.impl.metrics,self.impl.transitions
 
 def roots(base,n):return [(base+i,STAGES[i%2],1+i%2) for i in range(n)]
-def play(net,opponent,roots0,seed,repo,deterministic=False,max_frame=1800):
+def play(net,opponent,roots0,seed,repo,deterministic=False,max_frame=1800,temperature=1.):
  import melee,melee_sim as msl
  from farm.common import Frame
  from farm.faynt import FayntBrain
@@ -82,7 +82,7 @@ def play(net,opponent,roots0,seed,repo,deterministic=False,max_frame=1800):
  from research.fox_contact.macro_curriculum.train import CandidateBrain
  n=len(roots0);ports=np.asarray([x[2] for x in roots0]);env=msl.EnvBatch(batch_size=n,length=RING,action_format="raw",data_dir=str(DATA));cfg=[]
  for root_seed,stage_name,_ in roots0:cfg.append(msl.MatchConfig(stage=SIM_STAGE[melee.Stage[stage_name]],seed=root_seed,max_frame=max_frame,players=tuple(msl.PlayerConfig(melee.Character.FOX.value,controller_port=i) for i in (0,1))))
- env.configure_matches(cfg,env_ids=np.arange(n));env.reset_all();learner=LearnerBrain([(i,int(ports[i])) for i in range(n)],net,deterministic)
+ env.configure_matches(cfg,env_ids=np.arange(n));env.reset_all();learner=LearnerBrain([(i,int(ports[i])) for i in range(n)],net,deterministic,temperature)
  if isinstance(opponent,str):rival=FayntBrain(f"faynt:{opponent},temperature=1",[(i,3-int(ports[i])) for i in range(n)],seed=seed,check=False,graph=False)
  else:rival=CandidateBrain([(i,3-int(ports[i])) for i in range(n)],np.zeros(n,int),[opponent])
  active=np.ones(n,bool);fresh=np.ones(n,bool);has=np.zeros(n,bool);inputs=np.zeros(n,dtype=env.raw_action_view.dtype)
@@ -99,7 +99,7 @@ def play(net,opponent,roots0,seed,repo,deterministic=False,max_frame=1800):
  for i in range(n):games.append({"seed":roots0[i][0],"stage":roots0[i][1],"port":roots0[i][2],**metrics[i]})
  return games,trans
 
-def ppo_update(net,opt,vopt,trans):
+def ppo_update(net,opt,vopt,trans,temperature=1.):
  feats=[];acts=[];oldlp=[];adv=[];rets=[]
  for lane,q in trans.items():
   if not q:continue
@@ -108,7 +108,7 @@ def ppo_update(net,opt,vopt,trans):
  x=torch.tensor(feats);a=torch.tensor(acts);o=torch.tensor(oldlp);A=torch.tensor(adv);R=torch.tensor(rets);A=(A-A.mean())/A.std().clamp_min(1e-6)
  stats={}
  for _ in range(4):
-  logits,v=net(x);dist=torch.distributions.Categorical(logits=logits);lp=dist.log_prob(a);ratio=(lp-o).exp();pg=-torch.min(ratio*A,ratio.clamp(.8,1.2)*A).mean();vf=F.mse_loss(v,R);ent=dist.entropy().mean();loss=pg+.5*vf-.01*ent
+  logits,v=net(x);dist=torch.distributions.Categorical(logits=logits/temperature);lp=dist.log_prob(a);ratio=(lp-o).exp();pg=-torch.min(ratio*A,ratio.clamp(.8,1.2)*A).mean();vf=F.mse_loss(v,R);ent=dist.entropy().mean();loss=pg+.5*vf-.01*ent
   opt.zero_grad();vopt.zero_grad();loss.backward();torch.nn.utils.clip_grad_norm_(net.parameters(),1.);opt.step();vopt.step();stats={"policy_loss":float(pg.detach()),"value_loss":float(vf.detach()),"entropy":float(ent.detach()),"transitions":len(feats)}
  return stats
 

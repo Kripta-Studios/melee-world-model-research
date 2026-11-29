@@ -16,9 +16,9 @@
       "sha256": "f064150b43669665b8a95e96e80da0a636b9b67db62957a63b7ae0bb47d0a36b"
     },
     {
-      "bytes": 2115,
+      "bytes": 2176,
       "path": "research/fox_e1_firsthit/latent/build_counterfactual_manifest.py",
-      "sha256": "3cac15a717ddc5b419e95444962bda41e6e07de368c027b69a50a9fb7216a965"
+      "sha256": "e1871d529bdaa8f24bb2f06c57190d966d64d1b5ec4a02e55549d66220c66db5"
     },
     {
       "bytes": 2695,
@@ -54,6 +54,11 @@
       "bytes": 1057,
       "path": "research/fox_e1_firsthit/v2/protocol_amendment_2.json",
       "sha256": "03965fb2d1ad991cc9daa824a48a6bc7ea5c50867c06eed446c950d90572dc0b"
+    },
+    {
+      "bytes": 642,
+      "path": "research/fox_e1_firsthit/v2/protocol_amendment_3.json",
+      "sha256": "5077b1680321073c3cd78d8557d7cb9d60968b85f43dea31c6e447cbf9fce443"
     },
     {
       "bytes": 177650,

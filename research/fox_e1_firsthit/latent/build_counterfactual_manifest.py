@@ -19,6 +19,7 @@ FILES = (
     "research/fox_e1_firsthit/v2/protocol.json",
     "research/fox_e1_firsthit/v2/protocol_amendment.json",
     "research/fox_e1_firsthit/v2/protocol_amendment_2.json",
+    "research/fox_e1_firsthit/v2/protocol_amendment_3.json",
     "research/fox_e1_firsthit/v2/dataset.npz",
     "research/fox_e1_firsthit/v2/rows.jsonl",
     "research/fox_e1_firsthit/v2/result.json",

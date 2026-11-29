@@ -1,0 +1,26 @@
+{
+  "schema": "fox_chunks_prereg_v1",
+  "frozen_before_training": true,
+  "scope": "train/validation plus paired closed-loop simulator; no sealed test",
+  "arms": {
+    "next_control": {"targets": "controller(t+1) repeated in 8 matched output slots", "deployment": "replan_every_frame_slot1"},
+    "chunk_4_8": {"targets": "controller(t+h), h=1..8", "deployment": "causal_committed_blocks"}
+  },
+  "data": {
+    "id": "own-fox-full-train-pilot24-view-v1",
+    "contains_test": false,
+    "train_perspectives": 4398,
+    "validation_perspectives": 48,
+    "sha256": {
+      "meta.json": "1d81dc5a21810e671a38bfb8940cb92b296fb073b27b42d94fcbb3703ae2692d",
+      "games.npz": "daee08e85798db8379091bde8c0d432d1ccba7808b51f79fea884cf50c357c69",
+      "frames.bin": "1183b9d8ce5a78ead9334801823ec12da453d75a796c493990551f5499d151d3"
+    }
+  },
+  "budget": {"seed": 20261129, "steps": 1000, "batch": 32, "context": 128, "horizons": 8, "precision": "fp32", "device": "mps", "optimizer": "AdamW", "lr": 0.0005, "betas": [0.9, 0.95], "weight_decay": 0.05, "grad_norm": 1.0, "schedule": "cosine_to_0.1", "early_stopping": false},
+  "model": {"layers": 4, "width": 128, "attention_heads": 4, "position": "rope", "dropout": 0.1, "stick_classes": 40, "matched_parameter_count_required": true, "identical_initial_state_required": true},
+  "validation": {"fixed_batches": 8, "seed_base": 52000, "primary": "exact_controller_accuracy_h1", "chunk_diagnostic": "mean_exact_controller_accuracy_h4_h8", "report_all": true},
+  "simulator": {"seeds": [42600,42601,42602,42603,42604,42605,42606,42607], "stages": [31,32], "max_active_frames": 1800, "paired": true, "side_swap": true, "opponent": "frozen greedy next_control"},
+  "causal_interruptions": ["stock_change", "hitstun_onset", "airborne_transition", "ledge_capture", "action_state_discontinuity"],
+  "forbidden": ["sealed_test", "RunPod", "future_state_interrupt", "Dolphin_checkpoint_selection", "git_push", "pull_request"]
+}

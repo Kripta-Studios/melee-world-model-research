@@ -1,0 +1,33 @@
+{
+  "schema": "fox_e1_firsthit_protocol_amendment.v1",
+  "frozen_at": "2026-11-29T15:18:00+01:00",
+  "timing": "Written before generation or inspection of any first-hit labels; narrows underspecified implementation details in prereg.json without changing seeds, outcomes, primary metrics, comparisons, or gate direction.",
+  "model_fit": {
+    "features": "finite causal root slot fields, four categorical head indices, BC joint log-probability, and preregistered pairwise interactions; train means/scales only",
+    "solver": "deterministic full-batch L-BFGS implemented in torch float64",
+    "l2": 1.0,
+    "max_iter": 200,
+    "tolerance_grad": 1e-9,
+    "tolerance_change": 1e-12,
+    "tuning": "none; no hyperparameter or feature selection uses evaluation labels",
+    "weighting": "each fit root has total weight one across its decisive candidates; roots without decisive candidates contribute zero"
+  },
+  "candidate_contract": {
+    "deduplication": "deduplicate exact decoded native controller actions, preserving highest-prior occurrence",
+    "minimum_candidates": 2,
+    "rank_tie_break": "highest score, then highest BC prior, then lexicographically smallest four-head tuple",
+    "same_roots": "prior, heuristic and model are scored on the identical ordered set of eligible evaluation roots and candidates",
+    "eligible_root": "at least two unique decoded candidates and at least one decisive exact-branch outcome",
+    "bootstrap": "paired resampling of that identical eligible-root vector for all rankers"
+  },
+  "coverage_definition": "informative-root coverage = eligible roots divided by all collected evaluation roots; the preregistered >=20% clause refers to this outcome coverage, not whether a ranker returns an argmax",
+  "identity_evidence": "for every root, record a digest of the native checkpoint before branching, verify the public slot bytes after every rollback, and record final-root digest/equality after all candidates; any mismatch invalidates the run",
+  "sequence_scope": "Primary alternatives are three-frame committed native controller sequences followed by held root actions. Claims are limited to this fixed 90-frame intervention, not policy continuation.",
+  "reactive_transfer": {
+    "status": "secondary implementation-feasibility diagnostic, not part of primary gate",
+    "design": "on disjoint diagnostic seeds, repeat selected alternatives with cloned frozen-policy causal state and re-decode both players after the three-frame commitment under common RNG/root",
+    "required_invariants": ["policy caches cloned per branch", "same root and RNG", "root restoration", "no fit or gate decisions from transfer labels"],
+    "fallback": "if the upstream Actor/cache ABI cannot be cloned independently of native rollback, document exact blocker and do not substitute a non-reactive run as reactive evidence"
+  },
+  "integrity": "result records SHA-256 of prereg, amendment, executed code, frozen own-Fox checkpoint and any E1 release artifact inspected"
+}

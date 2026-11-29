@@ -1,0 +1,18 @@
+{
+  "schema": "fox-exchanges-protocol-amendment-v1",
+  "recorded_at": "2026-11-29T14:53:30+01:00",
+  "status": "post-hoc-to-invalid-run; frozen-before-clean-rerun",
+  "supersedes_for_reporting": "protocol.json where inconsistent",
+  "invalid_run": {
+    "result_sha256": "cfb0c10165d8917bfa6bc302d5de0f3226428e607d74e16b45b89c4582069ee2",
+    "protocol_sha256": "700dffaa503d0c3ab32dc83b2be7663971bef7086539bbefa9da7a75f54cca62",
+    "code_sha256": "4bfce6e3bef50f70b19f6c139b7aa1657827caf80d9d661021f82d05d06b8191"
+  },
+  "corrections": {
+    "stock_reset": "a stock transition after the prior damage cluster is a reset; anchor is first frame after the latest transition",
+    "simultaneous_trade": "exclude an opening when both players take damage on its first frame; a later same-frame trade censors the conversion without counting an interruption",
+    "human_validation": "verify manifest is strictly SHA-1 sorted, every selected replay is Fox/Fox and both selected players are human",
+    "support": "exact common-support restriction is not balanced matching; report per-stratum composition and coverage, with no causal or equivalence interpretation"
+  },
+  "unchanged": ["replay inference unit", "90/120/60-frame horizons", "8 BF plus 8 FD human selection by stage only", "no test", "separate CPU9, Arena and GM"]
+}

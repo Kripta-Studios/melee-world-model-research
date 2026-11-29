@@ -1,0 +1,34 @@
+{
+  "schema": "fox-exchanges-protocol-v1",
+  "frozen_at": "2026-11-29T13:24:00+01:00",
+  "status": "frozen_before_first_analysis_run",
+  "question": "Observational replay-unit comparison of exchange mechanics; not a strength or causal claim.",
+  "cohorts": {
+    "own": "all 16 published own-Fox replays; split by checkpoint and opponent",
+    "neutral2": "all 33 published complete Arena replays and 4 published GM replays",
+    "human_validation": "first 8 Battlefield and first 8 Final Destination games encountered in sorted authorized val manifest; selection uses stage only; both Fox perspectives averaged within replay; no test"
+  },
+  "unit": "replay; player perspectives and events are averaged inside replay before cohort summaries",
+  "proxies": {
+    "damage_cluster": "start of one or more consecutive frames with a positive percent delta, without crossing stock loss",
+    "neutral_reset": "damage-cluster start preceded by at least 90 frames with no positive percent delta to either player; includes stock starts",
+    "first_damage": "next damage cluster after a neutral reset; latency is frames from reset anchor; focal share identifies which perspective dealt it",
+    "conversion": "damage by the opener from the opening cluster until first reply damage, stock change, or 120 frames; continuation means a second opener cluster",
+    "interruption": "reply damage occurs before the 120-frame conversion horizon ends",
+    "miss": "contiguous normal-attack action-state episode (44..69) causing no opponent percent increase through 10 frames after episode end",
+    "punishment_after_miss": "actor receives positive percent delta within 60 frames after a miss, before its stock changes"
+  },
+  "matching": {
+    "scenario": "stage",
+    "distance_bins": [0, 15, 30, 50, "inf"],
+    "percent_bins": [0, 30, 60, 100, "inf"],
+    "rule": "exact-support restriction to stage x distance-bin x focal-percent-bin strata present in both cohorts; no nearest-neighbor pairing, caliper, replacement or weighting; report event and replay attrition before matched summaries",
+    "fallback": "if exact shared support is sparse, retain unmatched estimates and coverage; do not pool comparators, widen bins post hoc or claim equivalence"
+  },
+  "reporting": {
+    "primary": ["first_damage_latency_frames", "conversion_damage", "continuation_rate", "interruption_rate", "punishment_after_miss_rate"],
+    "uncertainty": "percentile bootstrap of replay means, 2000 draws, seed 20261129",
+    "separations": ["own CPU9 vs Arena", "own checkpoint", "neutral2 Arena vs GM"],
+    "limitations": ["observational proxies; no causal effect or equivalence claim", "action-state miss proxy excludes specials and cannot prove intent", "small and unbalanced replay cohorts", "exact-trajectory duplicates remain separate replay units but are disclosed", "this diagnostic trains no model, so paired loss/optimizer/compute controls do not apply"]
+  }
+}

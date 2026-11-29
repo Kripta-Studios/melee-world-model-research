@@ -1,0 +1,61 @@
+{
+  "schema": "fox_e1_firsthit_prereg.v1",
+  "frozen_at": "2026-11-29T15:06:00+01:00",
+  "question": "Can a causal, no-dynamics predictor rank own-Fox action sequences by probability of landing the first hit before receiving one, when every alternative is evaluated by exact simulator branching from the identical root?",
+  "boundary": {
+    "compute": "user Mac mini CPU only; at most 2 torch/BLAS threads and serialized after any active MPS training chunk",
+    "forbidden": ["cloud", "RunPod", "push", "sealed independent test data"],
+    "checkpoint": "research/own_fox/train/weights/step25300.pt",
+    "checkpoint_role": "frozen causal action prior and candidate generator; never updated",
+    "historical_e1": "reuse only if a locally available checkpoint has a compatible causal root+candidate ABI and a calibrated first-hit head; otherwise record unavailable/incompatible without substituting an unregistered objective"
+  },
+  "simulator": {
+    "revision": "melee-brute 090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "characters": ["FOX", "FOX"],
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "root_generation": "roll frozen greedy BC mirror; retain playable roots at fixed stride after warmup",
+    "candidate_generation": "deterministic autoregressive top-4 joint BC actions; each is committed for 3 frames, then own greedy root action is held",
+    "opponent_rollout": "the identical opponent greedy root action is held for every candidate",
+    "horizon_frames": 90,
+    "event_detection": "first frame whose opponent or own percent increases, or whose stock decreases; epsilon=1e-4",
+    "root_identity": "checkpoint once, rollback+observe before every candidate, hash/serialized slot equality after final rollback"
+  },
+  "outcomes": {
+    "own_first": "opponent damage/stock event strictly before own event",
+    "received_first": "own damage/stock event strictly before opponent event",
+    "tie": "both first events occur on the same simulator frame",
+    "no_event": "neither event occurs within horizon",
+    "overlap_policy": "ties are never credited as success; primary binary target is defined only on decisive own_first/received_first rows",
+    "no_event_policy": "no_event is never relabeled negative; excluded from decisive accuracy and reported separately"
+  },
+  "splits": {
+    "fit_seeds": [6126112901, 6126112902, 6126112903, 6126112904],
+    "evaluation_seeds": [6226112901, 6226112902, 6226112903, 6226112904],
+    "roots_per_seed": 120,
+    "root_stride": 9,
+    "warmup_frames": 120,
+    "disjointness": "no root, seed, branch label, or fitted parameter crosses from evaluation into fit"
+  },
+  "rankers": {
+    "prior": "BC joint log probability",
+    "heuristic": "fixed root/action features: facing-adjusted stick toward opponent, attack-button indicator, distance and height gap; no simulated endpoint",
+    "model": "L2 logistic regression trained only on fit roots using standardized causal root/action/prior features; root-group-balanced loss; deterministic optimization",
+    "oracle": "exact branch outcome, analysis upper bound only and never deployable"
+  },
+  "primary": {
+    "unit": "evaluation root with at least one decisive candidate",
+    "metric": "selection success: selected candidate is own_first; roots where selected candidate is tie/no_event count as failure",
+    "comparisons": ["model-minus-prior", "model-minus-heuristic"],
+    "uncertainty": "paired root bootstrap, 10000 deterministic resamples, percentile 95% CI",
+    "gate": "both point deltas > 0, both 95% CI lower bounds > 0, at least 80 informative evaluation roots, and model selection has >=20% coverage over all evaluation roots"
+  },
+  "secondary": [
+    "candidate-level ROC AUC and Brier on decisive candidates",
+    "tie/no-event rates and selected tie/no-event rates",
+    "action-change fraction versus top-1 prior",
+    "exact replay/root restoration failures (must be zero)",
+    "branch and predictor latency"
+  ],
+  "dolphin_gate": "Only if the primary gate passes on evaluation seeds may the selector be handed to a new-position Dolphin A/B. Otherwise emit NO-GO; simulator branches themselves cannot run inside Dolphin.",
+  "interpretation": "This identifies selection quality under the frozen simulator/opponent-rollout intervention. It does not identify general game strength or human-opponent effects."
+}

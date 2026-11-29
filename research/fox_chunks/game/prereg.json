@@ -1,0 +1,78 @@
+{
+  "schema": "fox_chunks_dolphin_prereg.v1",
+  "frozen_before_any_chunk_dolphin_outcome": "2026-11-29",
+  "question": "Does causal 4-8 frame commitment outperform an otherwise matched next-control BC policy in real Dolphin play?",
+  "arms": {
+    "control": "next_control random-init checkpoint",
+    "candidate": "chunk_4_8 random-init checkpoint; commit 4, extend at most to 8",
+    "matching": "same initialization seed, data, context, optimizer, training steps and device"
+  },
+  "online_contract": {
+    "entrypoint": "adapter.py:PolicyAdapter(checkpoint, device='cpu').act(observation)->controller",
+    "causality": "history through the current frame and the adapter's own last output only; no future state",
+    "priority": [
+      "observed causal event invalidates committed block",
+      "consumed block replans",
+      "otherwise emit the already committed element"
+    ],
+    "interruptions": [
+      "stock or respawn",
+      "hitstun onset",
+      "grounded-airborne transition",
+      "ledge capture",
+      "action-state discontinuity"
+    ]
+  },
+  "opponent_ladder": [
+    "cpu:9/FOX",
+    "faynt:10M-Base,device=cpu,threads=1/FOX",
+    "faynt:10M-Arena,device=cpu,threads=1/FOX"
+  ],
+  "design_per_opponent": {
+    "smoke": "one BF/P1 seed per arm; functional only and excluded from effect estimates",
+    "main": "BF/FD x candidate P1/P2 x both arms; four paired cells",
+    "replica": "same four cells with new policy seeds, run only after the frozen signal gate",
+    "order": "alternate which arm runs first within successive cells",
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "stocks": 4,
+    "timer_minutes": 8,
+    "ucf": true,
+    "mode": "fast"
+  },
+  "policy_seeds": {
+    "cpu9": {"smoke": 43199, "main": [43200, 43201, 43202, 43203], "replica": [43204, 43205, 43206, 43207]},
+    "faynt_base": {"smoke": 43299, "main": [43300, 43301, 43302, 43303], "replica": [43304, 43305, 43306, 43307]},
+    "faynt_arena": {"smoke": 43399, "main": [43400, 43401, 43402, 43403], "replica": [43404, 43405, 43406, 43407]}
+  },
+  "gates": {
+    "smoke": "both arms complete with a valid replay, finite controls, correct port and nonempty adapter telemetry",
+    "replica_signal": "candidate wins at least 3/4 main games, has positive paired stock-margin delta versus control, and no technical exclusion",
+    "stable_win": "over main+replica, candidate wins at least 6/8, wins at least one of the two games in every stage x port cell, has positive paired stock-margin delta versus control, and no technical exclusion",
+    "ladder": "stable CPU9 win opens Base; stable Base win opens Arena; otherwise stop",
+    "e1_firsthit": "not launched unless its separately preregistered new-root offline gate passes and supplies an exact checkpoint, ABI and selector"
+  },
+  "faynt_identity": {
+    "base_required_model": "Faynt-10M-Base",
+    "base_training_stage": "base",
+    "base_checkpoint_step": 122064,
+    "base_hf_revision": "c2842c6622212d4c6f5bb0bd8d1f1bdb05d2c5ee",
+    "arena_required_model": "Faynt-10M-Arena",
+    "arena_training_stage": "arena",
+    "arena_checkpoint_step": 632,
+    "assertion": "read back model identity and training stage before accepting any Faynt game"
+  },
+  "resources": {
+    "schedule": "sequential",
+    "taskset": "28-31",
+    "nice": 15,
+    "torch_threads_per_learned_bot": 1,
+    "gpu": false,
+    "no_cloud": true
+  },
+  "evidence": {
+    "raw": "outside Git with result, telemetry, logs and Slippi per attempt",
+    "public": "sanitized deterministic replay bundle plus manifest with hashes and no local paths or player identifiers",
+    "no_reroll": "completed evaluable games are never rerun; startup failures before an in-game frame are retained in the attempt audit"
+  },
+  "interpretation": "small sequential diagnostic A/B; not a rating and not evidence of human-level strength"
+}

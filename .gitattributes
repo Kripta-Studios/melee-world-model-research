@@ -33,6 +33,9 @@ ops/wsl/*.py text eol=lf
 # Protocolos, manifiestos y replays se verifican contra los bytes de ejecución.
 research/fox_neutral2/** -text -eol
 research/own_fox/** -text -eol
+research/fox_chunks/** -text -eol
+research/fox_e1_firsthit/** -text -eol
+research/fox_exchanges/** -text -eol
 research/fox_bench/** -text -eol
 ops/mac/** -text -eol
 deliverables/neutral2_upstream/*.patch -text -eol

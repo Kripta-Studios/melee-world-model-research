@@ -1,0 +1,260 @@
+[
+  {
+    "id": "duelist__fixed_nair_ab_a_bf_p1",
+    "sha256": "0e483801c831a28cbe76d44dac3c6adebe129db373b6161d6b77ecb17305a167",
+    "attacks": [
+      {
+        "starting_action": 63,
+        "sequences": 11,
+        "missed": 8,
+        "damage_received_within_60f_after_miss": 5
+      },
+      {
+        "starting_action": 66,
+        "sequences": 6,
+        "missed": 6,
+        "damage_received_within_60f_after_miss": 3
+      },
+      {
+        "starting_action": 67,
+        "sequences": 8,
+        "missed": 4,
+        "damage_received_within_60f_after_miss": 2
+      },
+      {
+        "starting_action": 68,
+        "sequences": 4,
+        "missed": 4,
+        "damage_received_within_60f_after_miss": 1
+      }
+    ],
+    "fair_inputs": [
+      {
+        "frame": 1270,
+        "pressed_a": true,
+        "facing_relative_stick_x": 1.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 19.98,
+        "rival_y_above_before": -5.71,
+        "damage_matching_fair_id": 0.0
+      },
+      {
+        "frame": 1849,
+        "pressed_a": true,
+        "facing_relative_stick_x": 1.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 23.96,
+        "rival_y_above_before": -2.1,
+        "damage_matching_fair_id": 0.0
+      },
+      {
+        "frame": 2025,
+        "pressed_a": true,
+        "facing_relative_stick_x": 1.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 18.53,
+        "rival_y_above_before": -2.1,
+        "damage_matching_fair_id": 0.0
+      },
+      {
+        "frame": 2707,
+        "pressed_a": true,
+        "facing_relative_stick_x": 1.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 13.12,
+        "rival_y_above_before": -2.1,
+        "damage_matching_fair_id": 0.0
+      },
+      {
+        "frame": 3774,
+        "pressed_a": true,
+        "facing_relative_stick_x": 1.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 27.34,
+        "rival_y_above_before": -2.1,
+        "damage_matching_fair_id": 0.0
+      },
+      {
+        "frame": 4104,
+        "pressed_a": true,
+        "facing_relative_stick_x": 1.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 19.39,
+        "rival_y_above_before": -2.1,
+        "damage_matching_fair_id": 0.0
+      }
+    ],
+    "nair_inputs": []
+  },
+  {
+    "id": "duelist__fixed_nair_ab_b_bf_p1",
+    "sha256": "cc5a5570dc12b1d674161a52406fcdfc3f8e244cda2998b640f3847c4231d9c6",
+    "attacks": [
+      {
+        "starting_action": 63,
+        "sequences": 7,
+        "missed": 4,
+        "damage_received_within_60f_after_miss": 4
+      },
+      {
+        "starting_action": 65,
+        "sequences": 16,
+        "missed": 10,
+        "damage_received_within_60f_after_miss": 0
+      },
+      {
+        "starting_action": 68,
+        "sequences": 1,
+        "missed": 1,
+        "damage_received_within_60f_after_miss": 1
+      }
+    ],
+    "fair_inputs": [],
+    "nair_inputs": [
+      {
+        "frame": 1225,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": -6.87,
+        "rival_y_above_before": -7.13,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 1235,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": -22.88,
+        "rival_y_above_before": 1.98,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 1303,
+        "pressed_a": true,
+        "facing_relative_stick_x": 0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 15.02,
+        "rival_y_above_before": 16.82,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 1339,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 14.07,
+        "rival_y_above_before": 1.02,
+        "damage_matching_nair_id": 9.0
+      },
+      {
+        "frame": 1411,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 19.22,
+        "rival_y_above_before": 4.96,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 1518,
+        "pressed_a": true,
+        "facing_relative_stick_x": 0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 13.34,
+        "rival_y_above_before": -2.1,
+        "damage_matching_nair_id": 11.16
+      },
+      {
+        "frame": 2086,
+        "pressed_a": true,
+        "facing_relative_stick_x": 0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 12.96,
+        "rival_y_above_before": -2.85,
+        "damage_matching_nair_id": 10.44
+      },
+      {
+        "frame": 2172,
+        "pressed_a": true,
+        "facing_relative_stick_x": 0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 26.57,
+        "rival_y_above_before": -2.1,
+        "damage_matching_nair_id": 7.2
+      },
+      {
+        "frame": 2659,
+        "pressed_a": true,
+        "facing_relative_stick_x": 0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 25.01,
+        "rival_y_above_before": -21.4,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 3942,
+        "pressed_a": true,
+        "facing_relative_stick_x": 0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": -0.3,
+        "rival_y_above_before": -5.44,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 3974,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 7.97,
+        "rival_y_above_before": 4.57,
+        "damage_matching_nair_id": 12.0
+      },
+      {
+        "frame": 5142,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 9.81,
+        "rival_y_above_before": 8.26,
+        "damage_matching_nair_id": 11.4
+      },
+      {
+        "frame": 5685,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": 0.17,
+        "rival_y_above_before": -11.19,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 5764,
+        "pressed_a": true,
+        "facing_relative_stick_x": 0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": -16.67,
+        "rival_y_above_before": -2.1,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 6547,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": -24.07,
+        "rival_y_above_before": -2.1,
+        "damage_matching_nair_id": 0.0
+      },
+      {
+        "frame": 7289,
+        "pressed_a": true,
+        "facing_relative_stick_x": -0.0,
+        "cstick_x": 0.0,
+        "rival_x_in_front_before": -2.83,
+        "rival_y_above_before": -9.26,
+        "damage_matching_nair_id": 0.0
+      }
+    ]
+  }
+]

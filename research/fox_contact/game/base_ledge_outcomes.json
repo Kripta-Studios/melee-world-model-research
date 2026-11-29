@@ -1,0 +1,184 @@
+[
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__learned",
+    "sha256": "9fa44f9966ded4a81eea212c3d6cf0c1b30c2088c10e97d888f14b3d19189bfb",
+    "replay_frames": 7988,
+    "ledge_frames": 2267,
+    "holds": 5,
+    "outcomes": {
+      "landed": 1,
+      "regrabbed": 1,
+      "window_elapsed": 3
+    },
+    "events": [
+      {
+        "start_frame": 3850,
+        "hold_frames": 619,
+        "after_release": "landed",
+        "frames_after_release": 29
+      },
+      {
+        "start_frame": 5403,
+        "hold_frames": 487,
+        "after_release": "regrabbed",
+        "frames_after_release": 29
+      },
+      {
+        "start_frame": 5919,
+        "hold_frames": 487,
+        "after_release": "window_elapsed",
+        "frames_after_release": null
+      },
+      {
+        "start_frame": 6585,
+        "hold_frames": 370,
+        "after_release": "window_elapsed",
+        "frames_after_release": null
+      },
+      {
+        "start_frame": 7407,
+        "hold_frames": 304,
+        "after_release": "window_elapsed",
+        "frames_after_release": null
+      }
+    ]
+  },
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__control",
+    "sha256": "7d4c49402d4a26658486e17a178984ede2c11a0b35f37827deb5e0b1711104ab",
+    "replay_frames": 8172,
+    "ledge_frames": 1561,
+    "holds": 5,
+    "outcomes": {
+      "regrabbed": 2,
+      "stock_loss": 1,
+      "landed": 1,
+      "replay_ended": 1
+    },
+    "events": [
+      {
+        "start_frame": 4265,
+        "hold_frames": 487,
+        "after_release": "regrabbed",
+        "frames_after_release": 29
+      },
+      {
+        "start_frame": 4781,
+        "hold_frames": 186,
+        "after_release": "stock_loss",
+        "frames_after_release": 40
+      },
+      {
+        "start_frame": 6507,
+        "hold_frames": 530,
+        "after_release": "landed",
+        "frames_after_release": 105
+      },
+      {
+        "start_frame": 7572,
+        "hold_frames": 99,
+        "after_release": "regrabbed",
+        "frames_after_release": 119
+      },
+      {
+        "start_frame": 7790,
+        "hold_frames": 259,
+        "after_release": "replay_ended",
+        "frames_after_release": null
+      }
+    ]
+  },
+  {
+    "game": "student__promotion_base_bf_p1_seed20261149",
+    "sha256": "aafb760e18a37af3278097c85f45d4774a8ceeac6ed5542ae20ec0e164eec6f3",
+    "replay_frames": 3939,
+    "ledge_frames": 1171,
+    "holds": 3,
+    "outcomes": {
+      "stock_loss": 2,
+      "window_elapsed": 1
+    },
+    "events": [
+      {
+        "start_frame": 1636,
+        "hold_frames": 403,
+        "after_release": "stock_loss",
+        "frames_after_release": 35
+      },
+      {
+        "start_frame": 2359,
+        "hold_frames": 121,
+        "after_release": "window_elapsed",
+        "frames_after_release": null
+      },
+      {
+        "start_frame": 3062,
+        "hold_frames": 647,
+        "after_release": "stock_loss",
+        "frames_after_release": 106
+      }
+    ]
+  },
+  {
+    "game": "duelist__promote01_v4_faynt_base_bf_p1",
+    "sha256": "b42302a226a1fed15dc0d5ea61dd8ee3bab868ac17b8e0b219e6c9de1757207f",
+    "replay_frames": 5367,
+    "ledge_frames": 9,
+    "holds": 1,
+    "outcomes": {
+      "landed": 1
+    },
+    "events": [
+      {
+        "start_frame": 2832,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      }
+    ]
+  },
+  {
+    "game": "duelist__reference01_v1_faynt_base_bf_p2",
+    "sha256": "8bb3699e36dca9187382f74381bebf8a8207f782cc0eaa59568f6d494fe695e5",
+    "replay_frames": 6270,
+    "ledge_frames": 2389,
+    "holds": 5,
+    "outcomes": {
+      "regrabbed": 3,
+      "stock_loss": 1,
+      "window_elapsed": 1
+    },
+    "events": [
+      {
+        "start_frame": 1905,
+        "hold_frames": 647,
+        "after_release": "regrabbed",
+        "frames_after_release": 29
+      },
+      {
+        "start_frame": 2581,
+        "hold_frames": 213,
+        "after_release": "stock_loss",
+        "frames_after_release": 35
+      },
+      {
+        "start_frame": 4406,
+        "hold_frames": 647,
+        "after_release": "regrabbed",
+        "frames_after_release": 29
+      },
+      {
+        "start_frame": 5082,
+        "hold_frames": 647,
+        "after_release": "regrabbed",
+        "frames_after_release": 29
+      },
+      {
+        "start_frame": 5758,
+        "hold_frames": 235,
+        "after_release": "window_elapsed",
+        "frames_after_release": null
+      }
+    ]
+  }
+]

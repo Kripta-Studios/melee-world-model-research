@@ -1,0 +1,41 @@
+{
+  "schema": "fox_contact_duelist_v6_base_receipt.v1",
+  "cell": {
+    "variant": "v6",
+    "opponent": "faynt:10M-Base",
+    "stage": "BATTLEFIELD",
+    "candidate_port": 1,
+    "seed": 8201,
+    "frames": 8803,
+    "winner_port": 2,
+    "final_stocks": {"candidate": 0, "opponent": 1},
+    "final_percent": {"candidate": 145.5500030517578, "opponent": 85.79000091552734},
+    "first_hit": "opponent"
+  },
+  "stock_audit": {
+    "candidate_losses": 4,
+    "candidate_falls_without_damage": 0,
+    "opponent_losses": 3,
+    "opponent_falls_without_damage": 1,
+    "opponent_losses_after_damage": 2,
+    "opponent_loss_max_percent": [25.93, 0.0, 130.3],
+    "candidate_loss_max_percent": [92.43, 16.46, 82.58, 145.55]
+  },
+  "recovery_audit": {
+    "reserved_jump_returned": 2,
+    "returned_offstage_segments": 7,
+    "lost_offstage_segments": 3,
+    "lost_with_jump_at_entry": 2,
+    "ledge_guard_activations": 1
+  },
+  "sha256": {
+    "result": "ef96d6837d70d4ebfad0af8b65fd14112777e0162ee8c661cdd1cd07c0c1b692",
+    "candidate_metrics": "be1bdfa81ba06d18ebdc977bdfee7a6ec5eea961aee78864deafc054927bc782",
+    "replay": "5dbce0928bf60f5cd4630d2f90f3508930ff49a4aed8f1ce6e0d7d78701ef2f6",
+    "policy_v6.py": "99a79903a4e3b50d8fd7507167b4696deb2b2d3b70dfc90a317dc28271682709"
+  },
+  "notes": [
+    "The opponent's zero-percent fall is recorded separately from the two stocks lost after damage.",
+    "No private replay or output path is stored in this receipt."
+  ]
+}

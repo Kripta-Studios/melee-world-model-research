@@ -23,10 +23,12 @@ class Candidate(Agent):
             from research.fox_contact.macro_curriculum.arena_adapter import MacroCurriculumAgent
             wrapped=MacroCurriculumAgent(HERE/"result.json"); wrapped.setup(controller,port,opponent_port)
             self.policy=wrapped.policy
-        elif self.arm in ("learned_ledge", "contested_ledge"):
+        elif self.arm in ("learned_ledge", "contested_ledge", "learned_ledge_fixed"):
             from research.fox_contact.macro_curriculum.ledge_policy import ContestedLedgePolicy, LedgeContextPolicy
+            from research.fox_contact.macro_curriculum.learned_ledge_fixed import FixedNairLedgePolicy
             weights = json.loads((HERE / "result.json").read_bytes())["incumbent_weights"]
-            policy = LedgeContextPolicy if self.arm == "learned_ledge" else ContestedLedgePolicy
+            policy = {"learned_ledge": LedgeContextPolicy, "contested_ledge": ContestedLedgePolicy,
+                      "learned_ledge_fixed": FixedNairLedgePolicy}[self.arm]
             self.policy = policy(port, opponent_port, weights, style=self.arm)
             self.policy.setup(controller)
         else:
@@ -36,7 +38,7 @@ class Candidate(Agent):
     def on_game_end(self,gs): self.metrics.write_text(json.dumps(self.policy.telemetry(),indent=2,sort_keys=True)+"\n")
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--iso",required=True); ap.add_argument("--arm",choices=("control","learned","learned_ledge","contested_ledge"),required=True)
+    ap=argparse.ArgumentParser(); ap.add_argument("--iso",required=True); ap.add_argument("--arm",choices=("control","learned","learned_ledge","contested_ledge","learned_ledge_fixed"),required=True)
     ap.add_argument("--stage",choices=("BATTLEFIELD","FINAL_DESTINATION"),required=True); ap.add_argument("--candidate-port",type=int,choices=(1,2),required=True)
     ap.add_argument("--candidate-seed",type=int,required=True); ap.add_argument("--opponent-seed",type=int,required=True)
     ap.add_argument("--slippi-port",type=int,required=True); ap.add_argument("--out",type=Path,required=True); a=ap.parse_args()
@@ -46,8 +48,10 @@ def main():
     opponent=make(spec,"FOX",log_dir=a.out/f"p{opp}_logs")
     paths = [HERE / "run_game.py", HERE / "policy.py", HERE / "arena_adapter.py",
              HERE / "result.json", HERE.parent / "duelist" / "policy.py"]
-    if a.arm in ("learned_ledge", "contested_ledge"):
+    if a.arm in ("learned_ledge", "contested_ledge", "learned_ledge_fixed"):
         paths.append(HERE / "ledge_policy.py")
+    if a.arm == "learned_ledge_fixed":
+        paths.append(HERE / "learned_ledge_fixed.py")
     hashes = {p.relative_to(HERE.parent).as_posix(): sha(p) for p in paths}
     exit_on_term(); results=play({a.candidate_port:candidate,opp:opponent},a.iso,melee.Stage[a.stage],mode="fast",games=1,
       replay_dir=a.out/"replays",slippi_port=a.slippi_port,meta={"source":"macro_curriculum_base_ab","arm":a.arm,

@@ -75,6 +75,16 @@ CPU9 plan would transfer directly to Arena.
   policy lost CPU9 BF/P1 0-2 (`dev09_v6_cpu9_bf_p1`), so it too was not
   promoted.  [base_v4_recovery_digest.json](base_v4_recovery_digest.json)
   contains sampled action/input/x/y trajectories and only a replay hash.
+- The ordered v6 promotion cell against exact Faynt-10M-Base completed on
+  Battlefield/P1 with the same seed 8201 used for the v4 comparison.  V6 lost
+  **0-1** after taking three stocks (Base ended at 85.79%).  Replay audit
+  separates two Base stocks lost after damage from one zero-percent fall; all
+  four v6 stock losses followed recorded damage.  The reserved-jump branch
+  returned twice, seven offstage segments returned, and three ended in a stock
+  loss.  Hashes and the path-free summary are in
+  [v6_base_receipt.json](v6_base_receipt.json).  This is the best Base stock
+  margin among Duelist variants here, but it is still a loss and does not
+  establish a Faynt win.
 
 ## Frozen ledge-guard A/B
 

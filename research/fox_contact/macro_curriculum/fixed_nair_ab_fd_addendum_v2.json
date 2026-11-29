@@ -1,0 +1,34 @@
+{
+  "schema": "fox_contact_fixed_nair_ab_addendum.v2",
+  "supersedes": {
+    "file": "fixed_nair_ab_fd_addendum.json",
+    "sha256": "ef2b08304d4ec8a98d327c6d6e0de14379a7f46dc13b26feb72b97d95a01d87c",
+    "reason": "CPUs 12 and 13 are SMT siblings of one physical core; the second pair uses distinct physical cores while keeping both arms paired."
+  },
+  "parent_freeze": "fixed_nair_ab_freeze.json",
+  "second_pair": {
+    "order": ["learned_ledge", "learned_ledge_fixed"],
+    "opponent": "faynt:10M-Base,device=cpu,threads=1,seed=895523",
+    "stage": "FINAL_DESTINATION",
+    "candidate_port": 2,
+    "candidate_seed": 895522,
+    "opponent_seed": 895523,
+    "sequential": true,
+    "cores": [12, 14],
+    "performance_fields_required": ["wall_seconds", "game_frames", "wall_seconds_per_game_frame"]
+  },
+  "launch_gate": {
+    "launch_if": "Battlefield treatment produces real nair hitboxes and either wins or improves final stock margin over its paired control.",
+    "do_not_launch_if": "Battlefield treatment loses with a worse final stock margin than its paired control.",
+    "otherwise": "Hold for coordinator decision; do not infer that replacing every fair is beneficial."
+  },
+  "parity_note": "The live Battlefield pair remains on CPUs 12 and 13; its affinity is not changed mid-pair. If the Battlefield treatment runs, it retains 12 and 13 to preserve that pair's parity.",
+  "sha256": {
+    "learned_ledge_fixed.py": "4db8c4e7784ab6bcb02a012312f624f9cbfea5887e11cb807b0d40afe30ca6f7",
+    "run_game.py": "f0e0e1577f74faa06c4baf2a0d87f8f2c8cce43a20049f5dc017c35143486adb",
+    "policy.py": "acd703d10e3a6e68004ddf7df94a0115b75a8479818ec494ff03dc8643da6b86",
+    "ledge_policy.py": "46f761e7b8462a98c3a8ebf1b3977e7ec5111618d380c63ad432720298a69810",
+    "result.json": "1b738ba76b022a0af72ce7f8c092d2ea320139f117d24d13d07437d6951d8998",
+    "runtime/melee_llm/actions.py": "330e48ab5f423b81392f38f9d21e307cf51650d1cb7f947e56fc1c5835f4ad2f"
+  }
+}

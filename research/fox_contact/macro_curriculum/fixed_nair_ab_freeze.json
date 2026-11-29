@@ -1,0 +1,36 @@
+{
+  "schema": "fox_contact_fixed_nair_ab.v1",
+  "hypothesis": "Neutralizing the main stick only on the named-nair A frame converts the unintended fair to nair without changing selector decisions or surrounding drift.",
+  "design": {
+    "order": ["learned_ledge", "learned_ledge_fixed"],
+    "opponent": "faynt:10M-Base,device=cpu,threads=1,seed=895521",
+    "stage": "BATTLEFIELD",
+    "candidate_port": 1,
+    "candidate_seed": 895520,
+    "opponent_seed": 895521,
+    "sequential": true,
+    "cores": [12, 13],
+    "slippi_ports": [52631, 52632]
+  },
+  "intervention": {
+    "changed_frame": "named nair A press",
+    "control": "main stick retains toward drift",
+    "treatment": "main stick neutral for A press",
+    "unchanged": ["selector", "jump", "pre-attack drift", "post-attack drift", "fastfall", "l-cancel", "ledge getup"]
+  },
+  "verification": {
+    "wsl_tests_passed": 6,
+    "selector_identity_test": true,
+    "generator_single_frame_diff_test": true
+  },
+  "sha256": {
+    "learned_ledge_fixed.py": "4db8c4e7784ab6bcb02a012312f624f9cbfea5887e11cb807b0d40afe30ca6f7",
+    "run_game.py": "f0e0e1577f74faa06c4baf2a0d87f8f2c8cce43a20049f5dc017c35143486adb",
+    "policy.py": "acd703d10e3a6e68004ddf7df94a0115b75a8479818ec494ff03dc8643da6b86",
+    "ledge_policy.py": "46f761e7b8462a98c3a8ebf1b3977e7ec5111618d380c63ad432720298a69810",
+    "result.json": "1b738ba76b022a0af72ce7f8c092d2ea320139f117d24d13d07437d6951d8998",
+    "test_learned_ledge_fixed.py": "b630eac6a639841edb82c905929409107dd4b942f18ddade2c2f9928a00bab05",
+    "trace_fairs.py": "4a9554cb11aeed0076cd4689a79ec6cfabaabf2cd91c92a13dadf4fa0d8358e6",
+    "runtime/melee_llm/actions.py": "330e48ab5f423b81392f38f9d21e307cf51650d1cb7f947e56fc1c5835f4ad2f"
+  }
+}

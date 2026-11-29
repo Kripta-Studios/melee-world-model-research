@@ -1,0 +1,1251 @@
+{
+  "intervention": "neutral main stick only on the named-nair A frame",
+  "results": [
+    {
+      "candidate_port": 1,
+      "counts": {
+        "fixed_neutral_attack_axis": 16,
+        "named_nair_attribution": 16,
+        "original_command_matches_actual": 16
+      },
+      "events": [
+        {
+          "a_frame": 494,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 494,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 493,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 493
+        },
+        {
+          "a_frame": 953,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 953,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 952,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 952
+        },
+        {
+          "a_frame": 1051,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1051,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1050,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1050
+        },
+        {
+          "a_frame": 1495,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1495,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1494,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1494
+        },
+        {
+          "a_frame": 1602,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1602,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1601,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1601
+        },
+        {
+          "a_frame": 1637,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1637,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1636,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1636
+        },
+        {
+          "a_frame": 1742,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1742,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1741,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1741
+        },
+        {
+          "a_frame": 1854,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1854,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1853,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1853
+        },
+        {
+          "a_frame": 2069,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 2069,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 2068,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 2068
+        },
+        {
+          "a_frame": 2818,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 2818,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 2817,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 2817
+        },
+        {
+          "a_frame": 4720,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 4720,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 4719,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 4719
+        },
+        {
+          "a_frame": 4757,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 4757,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 4756,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 4756
+        },
+        {
+          "a_frame": 6762,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 6762,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 6761,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 6761
+        },
+        {
+          "a_frame": 7694,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 7694,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 7693,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 7693
+        },
+        {
+          "a_frame": 7921,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 7921,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 7920,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 7920
+        },
+        {
+          "a_frame": 7975,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 7975,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 7974,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 7974
+        }
+      ],
+      "fair_starts": 16,
+      "id": "macro_curriculum_base_ab_895500_retry1__learned_ledge",
+      "replay_sha256": "a9d09f81be29381497910d58e081a023498fb028e3d5103fa30a104c55b60f4e"
+    },
+    {
+      "candidate_port": 2,
+      "counts": {
+        "fixed_neutral_attack_axis": 18,
+        "named_nair_attribution": 18,
+        "original_command_matches_actual": 18
+      },
+      "events": [
+        {
+          "a_frame": 921,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 921,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 920,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 920
+        },
+        {
+          "a_frame": 1220,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1220,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1219,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1219
+        },
+        {
+          "a_frame": 1338,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1338,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1337,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1337
+        },
+        {
+          "a_frame": 1373,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1373,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1372,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1372
+        },
+        {
+          "a_frame": 4575,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 4575,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 4574,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 4574
+        },
+        {
+          "a_frame": 5690,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 5690,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 5689,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 5689
+        },
+        {
+          "a_frame": 5752,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 5752,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 5751,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 5751
+        },
+        {
+          "a_frame": 6561,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 6561,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 6560,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 6560
+        },
+        {
+          "a_frame": 7540,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 7540,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 7539,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 7539
+        },
+        {
+          "a_frame": 7574,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 7574,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 7573,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 7573
+        },
+        {
+          "a_frame": 7609,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 7609,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 7608,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 7608
+        },
+        {
+          "a_frame": 7682,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 7682,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 7681,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 7681
+        },
+        {
+          "a_frame": 8218,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 8218,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 8217,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 8217
+        },
+        {
+          "a_frame": 8253,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 8253,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 8252,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 8252
+        },
+        {
+          "a_frame": 9307,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 9307,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 9306,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 9306
+        },
+        {
+          "a_frame": 10040,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 10040,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 10039,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 10039
+        },
+        {
+          "a_frame": 11665,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 11665,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 11664,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 11664
+        },
+        {
+          "a_frame": 12111,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 12111,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 12110,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 12110
+        }
+      ],
+      "fair_starts": 18,
+      "id": "macro_curriculum_ledge_replica_20261129__bf_p2_s895505",
+      "replay_sha256": "551d15ed7ba36e2bd1e640f613a20d0b51d1b71e8d375a2656af64541bc8ad6b"
+    },
+    {
+      "candidate_port": 1,
+      "counts": {
+        "fixed_neutral_attack_axis": 6,
+        "named_nair_attribution": 6,
+        "original_command_matches_actual": 6
+      },
+      "events": [
+        {
+          "a_frame": 92,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 92,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 91,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 91
+        },
+        {
+          "a_frame": 453,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 453,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 452,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 452
+        },
+        {
+          "a_frame": 1108,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": 1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1108,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1107,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 1.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1107
+        },
+        {
+          "a_frame": 1712,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 1712,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 1711,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 1711
+        },
+        {
+          "a_frame": 5047,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 5047,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 5046,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "approach",
+            "macro_after": "nair",
+            "macro_before": "nair",
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 5046
+        },
+        {
+          "a_frame": 6724,
+          "actual_c_x_raw": 0,
+          "actual_forward_axis": 1.0,
+          "actual_main_x": -1.0,
+          "attributed_to_named_nair": true,
+          "fair_frame": 6724,
+          "fixed_neutralizes_only_attack_axis": true,
+          "fixed_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 0.5,
+            "main_y": 0.5
+          },
+          "fixed_shadow_a_frame": 6723,
+          "original_command_matches_actual": true,
+          "original_shadow": {
+            "a": true,
+            "c_x": 0.5,
+            "decision": "nair",
+            "macro_after": "nair",
+            "macro_before": null,
+            "main_x": 0.0,
+            "main_y": 0.5
+          },
+          "original_shadow_a_frame": 6723
+        }
+      ],
+      "fair_starts": 6,
+      "id": "macro_curriculum_ledge_replica_20261129__fd_p1_s895507",
+      "replay_sha256": "c62c67f9ad20d00bd30c854c5e799bfc4bcb8f698771ad7d954951901d0e8771"
+    }
+  ],
+  "schema": "fox_contact_fair_trace.v1",
+  "totals": {
+    "fair_starts": 40,
+    "fixed_neutral_attack_axis": 40,
+    "named_nair_attribution": 40,
+    "original_command_matches_actual": 40
+  }
+}

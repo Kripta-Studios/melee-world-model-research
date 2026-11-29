@@ -1,0 +1,20 @@
+{
+  "schema": "fox_contact_own_opponent_population_design.v1",
+  "status": "not_executed",
+  "source_sha256": "72baae857196a0dfdeca0486434eaad49c6ca14367d290bb4fa129ce0be348fa",
+  "parent_sha256": "345060f1e095e746e4756f17e6874e9b514c56f285e6abb5eded38d7345ca956",
+  "opponents": [
+    "duelist",
+    "learned_ledge",
+    "contested_ledge",
+    "frontier"
+  ],
+  "planned_seeds_unopened": {
+    "probe": [908000, 908001, 908002, 908003, 908004, 908005, 908006, 908007],
+    "train": [908100, 908101, 908102, 908103, 908104, 908105, 908106, 908107],
+    "base_holdout": [911000, 911001, 911002, 911003, 911004, 911005, 911006, 911007, 911008, 911009, 911010, 911011]
+  },
+  "evidence": null,
+  "dolphin_eligible": false
+}
+

@@ -1,0 +1,24 @@
+{
+  "schema": "own_fox_causal_decoding_manifest.v1",
+  "checkpoint": {
+    "path": "research/own_fox/train/weights/step25300.pt",
+    "sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+    "bytes": 4135605
+  },
+  "files": {
+    "README.md": {"sha256": "d21345d4d008d67d6fbcf7d2ba39444651f7c350769704cc5ca8cb2db4f582b0", "bytes": 2548},
+    "decoder.py": {"sha256": "8788f72257d808eb29fb527732704d16dadb53054d013f9c5fe16196d8ac2c0e", "bytes": 4799},
+    "dolphin_adapter.py": {"sha256": "7d78501cfb92e847e3e599c364b06278a5733b540b4f9117df3f267aa2b8ae5a", "bytes": 2707},
+    "result.json": {"sha256": "40084388a75ab0fa1a5e16d6cb1bdc9bc8b106e9c66826206b73d636c3b9b9e2", "bytes": 51210},
+    "run_sim.py": {"sha256": "0490867e5b746aa282f77cfe677d8f9ca48b5af2eb8a9c44ef2018e7f4ea85ea", "bytes": 10714},
+    "test_decoder.py": {"sha256": "a2a207929cf4e8e04b87e93936b3f465930a6c75e4f8f0d91c31ff2797a40bcd", "bytes": 2039},
+    "verify.py": {"sha256": "ea3af3ed931da9a5aad994128780a0f709f4e007ce697ab86db9acb4759d47b3", "bytes": 2362}
+  },
+  "execution": {
+    "host_class": "local Apple Silicon Mac",
+    "network": "SSH on user-controlled LAN; no cloud",
+    "weights": "own random-initialization-derived checkpoint only",
+    "opponent": "active reactive copy of the same own checkpoint",
+    "dolphin_gate": "NO-GO: no candidate exceeded baseline contact"
+  }
+}

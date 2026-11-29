@@ -10,7 +10,7 @@
       "start_frame": 9914,
       "frames": 2108,
       "own_pct_at_start": 29.91,
-      "rival_pct_at_start": 158.28,
+      "rival_pct_at_start": 0.0,
       "damage_dealt": 108.36,
       "damage_received": 83.34
     },
@@ -595,7 +595,7 @@
       "start_frame": 13393,
       "frames": 647,
       "own_pct_at_start": 127.93,
-      "rival_pct_at_start": 226.67,
+      "rival_pct_at_start": 0.0,
       "damage_dealt": 9.0,
       "damage_received": 38.13
     },

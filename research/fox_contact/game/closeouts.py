@@ -45,9 +45,16 @@ def analyze(path, row):
     last_stock = None
     if len(final_duel):
         a, b = int(final_duel[0]), int(final_duel[-1])
+        # The stock counter drops before Slippi clears the dead fighter's
+        # damage. Attribute that displayed percent to its preceding life.
+        start_pct = pct[a].copy()
+        for player in (own, other):
+            decrements = np.flatnonzero(np.diff(stocks[:a + 1, player]) < 0) + 1
+            if len(decrements) and np.all(arr["action"][decrements[-1]:a + 1, player] <= 13):
+                start_pct[player] = 0
         last_stock = {"start_frame": int(arr["frame_id"][a]), "frames": b - a + 1,
-                      "own_pct_at_start": round(float(pct[a, own]), 2),
-                      "rival_pct_at_start": round(float(pct[a, other]), 2),
+                      "own_pct_at_start": round(float(start_pct[own]), 2),
+                      "rival_pct_at_start": round(float(start_pct[other]), 2),
                       "damage_dealt": round(float(damage[a:b, other].sum()), 2),
                       "damage_received": round(float(damage[a:b, own].sum()), 2)}
     return {"game": row["id"], "won": row["won"], "openings": len(opened),

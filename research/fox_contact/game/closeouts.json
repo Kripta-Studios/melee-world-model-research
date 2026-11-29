@@ -1488,7 +1488,7 @@
       "start_frame": 8490,
       "frames": 746,
       "own_pct_at_start": 73.3,
-      "rival_pct_at_start": 94.58,
+      "rival_pct_at_start": 0.0,
       "damage_dealt": 6.02,
       "damage_received": 39.64
     },
@@ -3688,7 +3688,7 @@
       "start_frame": 9230,
       "frames": 636,
       "own_pct_at_start": 0.0,
-      "rival_pct_at_start": 114.92,
+      "rival_pct_at_start": 0.0,
       "damage_dealt": 7.46,
       "damage_received": 16.0
     },
@@ -5530,7 +5530,7 @@
     "one_stock_each": {
       "start_frame": 9943,
       "frames": 1829,
-      "own_pct_at_start": 122.42,
+      "own_pct_at_start": 0.0,
       "rival_pct_at_start": 0.0,
       "damage_dealt": 119.16,
       "damage_received": 87.28
@@ -6323,7 +6323,7 @@
       "start_frame": 13972,
       "frames": 1910,
       "own_pct_at_start": 138.06,
-      "rival_pct_at_start": 140.87,
+      "rival_pct_at_start": 0.0,
       "damage_dealt": 43.51,
       "damage_received": 87.81
     },
@@ -6859,7 +6859,7 @@
       "start_frame": 9504,
       "frames": 2376,
       "own_pct_at_start": 38.56,
-      "rival_pct_at_start": 116.9,
+      "rival_pct_at_start": 0.0,
       "damage_dealt": 84.72,
       "damage_received": 136.36
     },

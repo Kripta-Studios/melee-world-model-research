@@ -3,7 +3,7 @@
 No forma parte de la replicación V3 congelada.
 
 En el primer par, el residual encadenó golpe en 5/8 aperturas. CPU9 castigó 29/37 normales fallados usando un
-proxy de 60 frames. En el intercambio 1–1, el candidato empezó con 73,3 % frente a 94,58 %, causó sólo 6,02 %
+proxy de 60 frames. En el intercambio 1–1, el candidato empezó con 73,3 % frente a 0 %, causó sólo 6,02 %
 durante 746 frames y recibió 39,64 % antes de perder. La telemetría también mostró 343 propuestas residuales,
 pero sólo 102 macros ofensivas realmente iniciadas: contar logits por frame sobreestimaba la intervención.
 

@@ -1,0 +1,200 @@
+{
+  "schema": "fox_contact_games.v1",
+  "games": [
+    {
+      "id": "duelist__guard_ab_01_on_bf",
+      "arm": "duelist_v4",
+      "candidate_port": 1,
+      "opponent": "cpu9",
+      "policy_seed": 10101,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1,
+      "final_stocks": {
+        "1": 1,
+        "2": 0
+      },
+      "final_percents": {
+        "1": 0.0,
+        "2": 129.01998901367188
+      },
+      "won": true,
+      "end_method": "GAME",
+      "last_frame": 9018,
+      "frame_rows": 9142,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "c76a22ce934c27d160edfb283a3a7a5d00aa5ec78456be00b0ec675d7d29fbb8",
+      "replay": {
+        "member": "duelist__guard_ab_01_on_bf.slp",
+        "bytes": 3138526,
+        "sha256": "5517016a80808be78b4a1e3f6300e42315576835047c682d6c25bcf3e34aaab2"
+      },
+      "measured": {
+        "opening": "trade",
+        "opening_frame": -15,
+        "damage_dealt": 360.3199853897095,
+        "damage_received": 385.65997886657715,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 147,
+        "control_changes": 1254
+      },
+      "code_sha256": {
+        "policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "policy_v4.py": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155",
+        "run_game.py": "6fb3fdb52c9620a8881306e16e1cd068c206112d2c211c5d83ec87ab97d01889"
+      }
+    },
+    {
+      "id": "duelist__guard_ab_02_off_bf",
+      "arm": "duelist_v4_off",
+      "candidate_port": 1,
+      "opponent": "cpu9",
+      "policy_seed": 10101,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2,
+      "final_stocks": {
+        "1": 0,
+        "2": 3
+      },
+      "final_percents": {
+        "1": 18.810001373291016,
+        "2": 72.37999725341797
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 4633,
+      "frame_rows": 4757,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "61846082907247b85bdf24ab4012f35399ca10780267fa72860b437a2bd72bbf",
+      "replay": {
+        "member": "duelist__guard_ab_02_off_bf.slp",
+        "bytes": 1648311,
+        "sha256": "aab5f02bdf3d69a39ed31f226a09742fbd048923b989411f8649b50098a15a13"
+      },
+      "measured": {
+        "opening": "own_first",
+        "opening_frame": -17,
+        "damage_dealt": 140.38999938964844,
+        "damage_received": 249.6300163269043,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 167,
+        "control_changes": 615
+      },
+      "code_sha256": {
+        "policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "policy_v4.py": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155",
+        "policy_v4_ab.py": "5c424202751f4dfbeab77ebc04f389480137adb2e4eea1400496f1534e138b7b",
+        "run_game.py": "6fb3fdb52c9620a8881306e16e1cd068c206112d2c211c5d83ec87ab97d01889"
+      }
+    },
+    {
+      "id": "duelist__guard_ab_03_on_fd",
+      "arm": "duelist_v4",
+      "candidate_port": 2,
+      "opponent": "cpu9",
+      "policy_seed": 10102,
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 2,
+      "final_stocks": {
+        "1": 0,
+        "2": 2
+      },
+      "final_percents": {
+        "1": 184.94000244140625,
+        "2": 0.0
+      },
+      "won": true,
+      "end_method": "GAME",
+      "last_frame": 9749,
+      "frame_rows": 9873,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "e8063efe6c984e9429394ea9a99229fa99257826cd5eb98c534f511dbe1b50d4",
+      "replay": {
+        "member": "duelist__guard_ab_03_on_fd.slp",
+        "bytes": 3470567,
+        "sha256": "09bf27c3421b4f8ca6d4d520c341dd640c4463dec2e2311e27f05b6908bedfa3"
+      },
+      "measured": {
+        "opening": "own_first",
+        "opening_frame": -12,
+        "damage_dealt": 509.37001037597656,
+        "damage_received": 298.68003845214844,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 124,
+        "control_changes": 1262
+      },
+      "code_sha256": {
+        "policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "policy_v4.py": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155",
+        "run_game.py": "6fb3fdb52c9620a8881306e16e1cd068c206112d2c211c5d83ec87ab97d01889"
+      }
+    },
+    {
+      "id": "duelist__guard_ab_04_off_fd",
+      "arm": "duelist_v4_off",
+      "candidate_port": 2,
+      "opponent": "cpu9",
+      "policy_seed": 10102,
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1,
+      "final_stocks": {
+        "1": 1,
+        "2": 0
+      },
+      "final_percents": {
+        "1": 89.37000274658203,
+        "2": 109.73998260498047
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 10012,
+      "frame_rows": 10136,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "1c78178f688b7eec22cbf988d7a5b461f95627aa80a15d2afbd408a6b0ff653f",
+      "replay": {
+        "member": "duelist__guard_ab_04_off_fd.slp",
+        "bytes": 3578400,
+        "sha256": "221207d836b270d0ee79c8d1fcb33c46b6eb521fb89eab65a7e662118f4bce88"
+      },
+      "measured": {
+        "opening": "own_first",
+        "opening_frame": -9,
+        "damage_dealt": 424.1700134277344,
+        "damage_received": 467.87001037597656,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 198,
+        "control_changes": 1279
+      },
+      "code_sha256": {
+        "policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "policy_v4.py": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155",
+        "policy_v4_ab.py": "5c424202751f4dfbeab77ebc04f389480137adb2e4eea1400496f1534e138b7b",
+        "run_game.py": "6fb3fdb52c9620a8881306e16e1cd068c206112d2c211c5d83ec87ab97d01889"
+      }
+    }
+  ],
+  "archive": {
+    "file": "games.zip",
+    "sha256": "f0ffe207b27d06bd79fcaf6e088ca91e8725776cecce87feaf4e1bb47642c1d6",
+    "bytes": 2305827
+  }
+}

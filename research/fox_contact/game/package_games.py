@@ -42,6 +42,13 @@ def read_game(directory, label, tmp):
         opponent = "cpu9"
     elif receipt["schema"] == "arena_exchange_counter_v3_freeze.v1":
         arm = "arena_exchange_v3"
+    elif receipt["schema"] == "fox_contact_macro_curriculum_dolphin_game.v1":
+        if receipt["arm"] not in ("learned", "learned_ledge", "control"):
+            raise ValueError(f"{label}: unknown macro curriculum arm")
+        arm = "macro_curriculum_" + receipt["arm"]
+        if (runner["agents"][str(port)] != "fox_contact:" + arm or
+                runner["agents"][str(3 - port)] != opponent):
+            raise ValueError(f"{label}: macro curriculum agents disagree with receipt")
     if opponent == "cpu:9":
         opponent = "cpu9"
     if not arm or port not in (1, 2):
@@ -69,7 +76,7 @@ def read_game(directory, label, tmp):
     member = f"{label}.slp"
     row = {
         "id": label, "arm": arm, "candidate_port": port, "opponent": opponent,
-        "policy_seed": receipt.get("policy_seed", receipt.get("seed")),
+        "policy_seed": receipt.get("policy_seed", receipt.get("candidate_seed", receipt.get("seed"))),
         "stage": stage, "stage_id": stage_id, "winner_port": winning_port,
         "final_stocks": stocks, "final_percents": percents, "won": winning_port == port,
         "end_method": replay.end.method.name, "last_frame": int(replay.frames.id[-1]),
@@ -82,6 +89,8 @@ def read_game(directory, label, tmp):
                 "teacher_sha256", "weights_sha256", "policy_sha256"):
         if receipt.get(key):
             row[key] = receipt[key]
+    if receipt.get("opponent_seed") is not None:
+        row["opponent_seed"] = receipt["opponent_seed"]
     return row, data
 
 

@@ -1,0 +1,119 @@
+[
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__learned",
+    "sha256": "9fa44f9966ded4a81eea212c3d6cf0c1b30c2088c10e97d888f14b3d19189bfb",
+    "stage": "BATTLEFIELD",
+    "candidate_port": 1,
+    "attempts": [
+      {
+        "start_frame": 214,
+        "end_frame": 294,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 64.09,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -2.53
+      },
+      {
+        "start_frame": 625,
+        "end_frame": 738,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 90.19,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -34.78
+      },
+      {
+        "start_frame": 1986,
+        "end_frame": 1987,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 12.46,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -5.17
+      },
+      {
+        "start_frame": 2785,
+        "end_frame": 2786,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 41.7,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -5.73
+      },
+      {
+        "start_frame": 3085,
+        "end_frame": 3200,
+        "outcome": "stock_loss",
+        "percent_at_departure": 69.77,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -110.64
+      },
+      {
+        "start_frame": 3843,
+        "end_frame": 4498,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 43.91,
+        "had_jump_at_departure": true,
+        "caught_ledge": true,
+        "ledge_frames": 619,
+        "longest_ledge_hold_frames": 619,
+        "bumped_ceiling": false,
+        "lowest_y": -14.4
+      },
+      {
+        "start_frame": 4958,
+        "end_frame": 4959,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 84.56,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "ledge_frames": 0,
+        "longest_ledge_hold_frames": 0,
+        "bumped_ceiling": false,
+        "lowest_y": -5.17
+      },
+      {
+        "start_frame": 5245,
+        "end_frame": 7131,
+        "outcome": "stock_loss",
+        "percent_at_departure": 116.55,
+        "had_jump_at_departure": true,
+        "caught_ledge": true,
+        "ledge_frames": 1344,
+        "longest_ledge_hold_frames": 487,
+        "bumped_ceiling": false,
+        "lowest_y": -109.82
+      },
+      {
+        "start_frame": 7368,
+        "end_frame": 7864,
+        "outcome": "stock_loss",
+        "percent_at_departure": 0.0,
+        "had_jump_at_departure": true,
+        "caught_ledge": true,
+        "ledge_frames": 304,
+        "longest_ledge_hold_frames": 304,
+        "bumped_ceiling": false,
+        "lowest_y": -111.53
+      }
+    ],
+    "unfinished_at_end": false
+  }
+]

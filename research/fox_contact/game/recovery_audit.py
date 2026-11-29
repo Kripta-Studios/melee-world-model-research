@@ -34,12 +34,17 @@ def recoveries(data, own, edge):
     for i in np.flatnonzero(standing | outside | lost):
         if start is not None and (lost[i] or standing[i]):
             states = state[start:i + 1]
+            on_ledge = np.isin(states, [252, 253])
+            transitions = np.diff(np.r_[False, on_ledge, False].astype(int))
+            durations = np.flatnonzero(transitions == -1) - np.flatnonzero(transitions == 1)
             attempts.append({
                 "start_frame": int(ids[start]), "end_frame": int(ids[i]),
                 "outcome": "stock_loss" if lost[i] else "back_on_stage",
                 "percent_at_departure": round(float(pct[start]), 2),
                 "had_jump_at_departure": bool(data["jumps_left"][start, own]),
-                "caught_ledge": bool(np.isin(states, [252, 253]).any()),
+                "caught_ledge": bool(on_ledge.any()),
+                "ledge_frames": int(on_ledge.sum()),
+                "longest_ledge_hold_frames": int(durations.max(initial=0)),
                 "bumped_ceiling": bool((states == 250).any()),
                 "lowest_y": round(float(y[start:i + 1].min()), 2),
             })

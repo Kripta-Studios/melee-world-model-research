@@ -37,3 +37,21 @@ La victoria 2–0 del maestro v1 contra Faynt Base se incorporó únicamente com
 desarrollo DAgger de `winner_tree_v6_base_dagger`; nunca se cuenta como
 victoria del modelo. V6 tiene SHA-256 `eef02d37…`, 98,74 % en replays val y no
 dispone aún de evidencia causal que justifique otra promoción.
+
+## v7: corrección dentro del ejecutor aprendido
+
+Los pesos v5 (`1b7c4738…`) se conservan sin cambios. `StudentRecoveryExecutor`
+reemplaza sólo el apuntado de Firefox mientras Fox carga bajo Battlefield:
+usa las velocidades reales de `PlayerState` y obliga a que la recta de salida
+cruce el plano inferior `y=-12` por fuera de la raíz de cornisa nativa de
+libmelee (`|x|=71,30785`). En los 42 frames de carga relevantes de la salida
+3118–3278, el apuntado anterior proyectaba 0/42 cruces libres y v7 proyecta
+42/42. Son **proyecciones geométricas de una sola recuperación**, no 42
+regresos observados ni evidencia causal de partida. La repetición física queda
+congelada con la misma celda BF/P1, seed 20261151 y puerto 52641.
+
+La repetición física v7 perdió 0–4 en 11.183 frames. Registró 28 macros de
+recuperación, 15 segmentos offstage retornados y tres perdidos, pero **cero**
+frames que satisficieran la frontera nueva. Por tanto la partida no contrasta
+causalmente el aim corregido; sí rechaza promocionar la política completa.
+Student queda cerrado sin evaluación Arena y sin ocultar este resultado.

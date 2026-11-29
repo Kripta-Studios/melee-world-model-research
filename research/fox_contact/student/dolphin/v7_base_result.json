@@ -1,0 +1,30 @@
+{
+  "schema": "fox-contact-student-gate-receipt-v1",
+  "development_not_test": true,
+  "negative_result_retained": true,
+  "policy": "winner_student_v5_weights_v7_executor",
+  "opponent": "Faynt 10M-Base",
+  "stage": "BATTLEFIELD",
+  "candidate_port": 1,
+  "seed": 20261151,
+  "slippi_port": 52641,
+  "frames": 11183,
+  "stocks": [0, 4],
+  "percent": [124.6600112915039, 163.46998596191406],
+  "winner": "Faynt Base",
+  "selector_sha256": "1b7c4738a0b33700e8e3ea249ed2a5893f6047668c58e7d5ba1b751da45e2e0f",
+  "freeze_manifest_sha256": "d7e4b4a85562d2df83b11dc6c3774bbe1e130604e5b05ae63ca3250a1eaea150",
+  "result_sha256": "8f26c3f3cb3945ce8a49bb4d97f8d3f6e9efd5e3ebe92a08741b4e0f01bfdf51",
+  "metrics_sha256": "8aea6e3c69ca1967278918256545113fb5bbcd71353b5ae72994bf0636580ed8",
+  "replay_sha256": "bcb2a95a5a5697730ac2da11e6457d47c27a33e72647ab89fe3fb7c880795632",
+  "recovery": {
+    "macro_starts": 28,
+    "corrected_aim_frames": 0,
+    "safe_ground_outcomes": 9,
+    "safe_ledge_outcomes": 9,
+    "up_b_landed_outcomes": 5,
+    "offstage_segments_returned": 15,
+    "offstage_segments_lost": 3
+  },
+  "interpretation": "The gate is a loss and the focal underside condition did not occur. It is not a causal physical test of the corrected aim; it does reject promotion of v7 as a whole policy. No Arena run is authorized."
+}

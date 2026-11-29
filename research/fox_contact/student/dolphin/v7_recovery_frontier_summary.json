@@ -1,0 +1,19 @@
+{
+  "schema": "fox-contact-recovery-frontier-summary-v1",
+  "development_not_test": true,
+  "source_replay_sha256": "81d84fdc645155d95a132618a5d645e58b8f3485e8ce7183d0baedafdc9ec49b",
+  "frame_range": [3118, 3278],
+  "native_ledge_x": 71.3078536987,
+  "underside_plane_y": -12.0,
+  "targeted_aim_frames": 42,
+  "old_projected_clear_rate": 0.0,
+  "new_projected_clear_rate": 1.0,
+  "representative_boundaries": [
+    {"frame": 3166, "xy": [60.1695, -31.9626], "velocity": [-0.604, 0.0], "old_cross_x": 56.7879, "new_cross_x": 75.7999},
+    {"frame": 3174, "xy": [56.0575, -31.9626], "velocity": [-0.444, 0.0], "old_cross_x": 54.7300, "new_cross_x": 74.3138},
+    {"frame": 3182, "xy": [53.2255, -32.1126], "velocity": [-0.284, -0.060], "old_cross_x": 53.2255, "new_cross_x": 72.9677},
+    {"frame": 3190, "xy": [51.6735, -33.1326], "velocity": [-0.124, -0.180], "old_cross_x": 51.6735, "new_cross_x": 71.8824},
+    {"frame": 3198, "xy": [51.3495, -35.1126], "velocity": [0.0, -0.300], "old_cross_x": 51.3495, "new_cross_x": 71.3310}
+  ],
+  "interpretation": "Geometric counterfactual over 42 aim frames from one failed recovery, not 42 observed returns. The later physical gate had zero activations of this condition."
+}

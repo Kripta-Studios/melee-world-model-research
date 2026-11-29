@@ -1,0 +1,62 @@
+{
+  "schema": "fox_contact_games.v1",
+  "games": [
+    {
+      "id": "duelist__fixed_nair_ab_b_bf_p1",
+      "arm": "macro_curriculum_learned_ledge_fixed",
+      "candidate_port": 1,
+      "opponent": "faynt:10M-Base",
+      "policy_seed": 895520,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2,
+      "final_stocks": {
+        "1": 0,
+        "2": 2
+      },
+      "final_percents": {
+        "1": 115.70000457763672,
+        "2": 9.90999984741211
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 7635,
+      "frame_rows": 7759,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "f0ff24abbbfd05133664d9a4ab923071da426af6231a592a51ebe51f7e46f015",
+      "replay": {
+        "member": "duelist__fixed_nair_ab_b_bf_p1.slp",
+        "bytes": 2713768,
+        "sha256": "cc5a5570dc12b1d674161a52406fcdfc3f8e244cda2998b640f3847c4231d9c6"
+      },
+      "measured": {
+        "opening": "received_first",
+        "opening_frame": 131,
+        "damage_dealt": 176.20000076293945,
+        "damage_received": 449.49000549316406,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 172,
+        "control_changes": 824
+      },
+      "code_sha256": {
+        "duelist/policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "macro_curriculum/arena_adapter.py": "ee6ec93c56066384dae4a6a9e6fc090015e1842da61cad1e6458b74468c105d7",
+        "macro_curriculum/learned_ledge_fixed.py": "4db8c4e7784ab6bcb02a012312f624f9cbfea5887e11cb807b0d40afe30ca6f7",
+        "macro_curriculum/ledge_policy.py": "46f761e7b8462a98c3a8ebf1b3977e7ec5111618d380c63ad432720298a69810",
+        "macro_curriculum/policy.py": "acd703d10e3a6e68004ddf7df94a0115b75a8479818ec494ff03dc8643da6b86",
+        "macro_curriculum/result.json": "1b738ba76b022a0af72ce7f8c092d2ea320139f117d24d13d07437d6951d8998",
+        "macro_curriculum/run_game.py": "f0e0e1577f74faa06c4baf2a0d87f8f2c8cce43a20049f5dc017c35143486adb"
+      },
+      "opponent_seed": 895521
+    }
+  ],
+  "archive": {
+    "file": "games.zip",
+    "sha256": "240107fdf1444a61b4d5618bd09afd2264a85912768d2e751ec4301371c7577d",
+    "bytes": 559943
+  }
+}

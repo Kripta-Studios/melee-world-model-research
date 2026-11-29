@@ -10,9 +10,14 @@ next stock loss before our next stock loss. This is disjoint from
 
 ## What is verified
 
-`python -m research.fox_contact.low_opening_distill.audit` checks every replay
-member against its manifest SHA-256 and writes `support_audit.json`. The current
-archive has 64 games (12 wins, 52 losses) and no integrity errors. Outcomes are
+`python -m research.fox_contact.low_opening_distill.audit` reads exactly the 29
+manifests frozen by path and manifest SHA-256 in `audit.py`, checks every replay
+member against its recorded SHA-256, and writes `support_audit.json`. Later
+manifests are intentionally ignored. The frozen inventory has 64 manifest
+entries but 62 distinct replay hashes: two losing Human pair entries are also
+listed by `students_and_contact_02`. Deduplication therefore yields 12 wins and
+50 losses (versus 12 wins and 52 losses by entry), with no conflicting outcome
+labels and no integrity errors. Outcomes are
 not exchangeable:
 
 - CPU9: 44 games / 11 wins.

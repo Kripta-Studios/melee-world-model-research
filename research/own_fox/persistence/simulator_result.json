@@ -1,0 +1,280 @@
+{
+  "adapter_tau": 3.253882884979248,
+  "checkpoint": {
+    "label": "own-fox BC1000 release",
+    "sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+    "state_sha256": "115c8e10190d4fdf71ec446efebef4c398138d058861243e2f7333f328c92e50",
+    "release_verification": "research/own_fox/train/weights/release_verification.json"
+  },
+  "interpretation_limit": "n=4 deterministic simulator pairs; not validation, Dolphin, or game strength",
+  "max_frame": 1800,
+  "pairs": [
+    {
+      "adapter_minus_greedy_damage_differential": 0.0,
+      "adapter_minus_greedy_path_distance": 0.0,
+      "final_position_drift": 0.6999969482421875,
+      "seed": 4026112901
+    },
+    {
+      "adapter_minus_greedy_damage_differential": 0.0,
+      "adapter_minus_greedy_path_distance": -1249.8592730506496,
+      "final_position_drift": 76.0,
+      "seed": 4026112902
+    },
+    {
+      "adapter_minus_greedy_damage_differential": 0.0,
+      "adapter_minus_greedy_path_distance": 0.0,
+      "final_position_drift": 0.6999969482421875,
+      "seed": 4026112903
+    },
+    {
+      "adapter_minus_greedy_damage_differential": 0.0,
+      "adapter_minus_greedy_path_distance": -1249.8592730506496,
+      "final_position_drift": 76.0,
+      "seed": 4026112904
+    }
+  ],
+  "runs": [
+    {
+      "active_frames": 1800,
+      "arm": "greedy",
+      "final_displacement": 0.0,
+      "final_position": [
+        -38.10000228881836,
+        27.20009994506836
+      ],
+      "longest_hold_frames": 1800,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "path_distance": 0.0,
+      "seed": 4026112901,
+      "stage_id": 31,
+      "transition_frequency": 0.0,
+      "transitions": 0,
+      "unique_actions": 1,
+      "wall_seconds": 1.9566862500214484
+    },
+    {
+      "active_frames": 1800,
+      "arm": "adapter",
+      "final_displacement": 0.0,
+      "final_position": [
+        -38.79999923706055,
+        27.20009994506836
+      ],
+      "longest_hold_frames": 1800,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "path_distance": 0.0,
+      "seed": 4026112901,
+      "stage_id": 31,
+      "transition_frequency": 0.0,
+      "transitions": 0,
+      "unique_actions": 1,
+      "wall_seconds": 1.951875457976712
+    },
+    {
+      "active_frames": 1800,
+      "arm": "greedy",
+      "final_displacement": 25.191038131713867,
+      "final_position": [
+        16.0,
+        9.999999747378752e-05
+      ],
+      "longest_hold_frames": 1425,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": -2.0,
+        "stock_differential": -2,
+        "stocks_me": 2,
+        "stocks_opp": 4
+      },
+      "path_distance": 1249.8592730506496,
+      "seed": 4026112902,
+      "stage_id": 32,
+      "transition_frequency": 0.0005555555555555556,
+      "transitions": 1,
+      "unique_actions": 2,
+      "wall_seconds": 1.9477556249767076
+    },
+    {
+      "active_frames": 1800,
+      "arm": "adapter",
+      "final_displacement": 0.0,
+      "final_position": [
+        -60.0,
+        9.999999747378752e-05
+      ],
+      "longest_hold_frames": 1800,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "path_distance": 0.0,
+      "seed": 4026112902,
+      "stage_id": 32,
+      "transition_frequency": 0.0,
+      "transitions": 0,
+      "unique_actions": 1,
+      "wall_seconds": 1.9510364169836976
+    },
+    {
+      "active_frames": 1800,
+      "arm": "greedy",
+      "final_displacement": 0.0,
+      "final_position": [
+        -38.10000228881836,
+        27.20009994506836
+      ],
+      "longest_hold_frames": 1800,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "path_distance": 0.0,
+      "seed": 4026112903,
+      "stage_id": 31,
+      "transition_frequency": 0.0,
+      "transitions": 0,
+      "unique_actions": 1,
+      "wall_seconds": 1.9428301670122892
+    },
+    {
+      "active_frames": 1800,
+      "arm": "adapter",
+      "final_displacement": 0.0,
+      "final_position": [
+        -38.79999923706055,
+        27.20009994506836
+      ],
+      "longest_hold_frames": 1800,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "path_distance": 0.0,
+      "seed": 4026112903,
+      "stage_id": 31,
+      "transition_frequency": 0.0,
+      "transitions": 0,
+      "unique_actions": 1,
+      "wall_seconds": 1.945473708998179
+    },
+    {
+      "active_frames": 1800,
+      "arm": "greedy",
+      "final_displacement": 25.191038131713867,
+      "final_position": [
+        16.0,
+        9.999999747378752e-05
+      ],
+      "longest_hold_frames": 1425,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": -2.0,
+        "stock_differential": -2,
+        "stocks_me": 2,
+        "stocks_opp": 4
+      },
+      "path_distance": 1249.8592730506496,
+      "seed": 4026112904,
+      "stage_id": 32,
+      "transition_frequency": 0.0005555555555555556,
+      "transitions": 1,
+      "unique_actions": 2,
+      "wall_seconds": 1.9529433330171742
+    },
+    {
+      "active_frames": 1800,
+      "arm": "adapter",
+      "final_displacement": 0.0,
+      "final_position": [
+        -60.0,
+        9.999999747378752e-05
+      ],
+      "longest_hold_frames": 1800,
+      "metrics": {
+        "damage_differential": 0.0,
+        "percent_me": 0.0,
+        "percent_opp": 0.0,
+        "proxy_reward": 0.0,
+        "stock_differential": 0,
+        "stocks_me": 4,
+        "stocks_opp": 4
+      },
+      "path_distance": 0.0,
+      "seed": 4026112904,
+      "stage_id": 32,
+      "transition_frequency": 0.0,
+      "transitions": 0,
+      "unique_actions": 1,
+      "wall_seconds": 1.9528304580016993
+    }
+  ],
+  "runtime": {
+    "device": "cpu",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "threads": 2,
+    "torch": "2.15.0"
+  },
+  "schema": "own-fox-persistence-closed-loop-v1",
+  "scope": "descriptive simulator-only loop diagnostic",
+  "seeds": [
+    4026112901,
+    4026112902,
+    4026112903,
+    4026112904
+  ],
+  "summary": {
+    "adapter": {
+      "final_displacement": 0.0,
+      "longest_hold_frames": 1800.0,
+      "mean_damage_differential": 0.0,
+      "path_distance": 0.0,
+      "transition_frequency": 0.0,
+      "unique_actions": 1.0
+    },
+    "greedy": {
+      "final_displacement": 12.595519065856934,
+      "longest_hold_frames": 1612.5,
+      "mean_damage_differential": 0.0,
+      "path_distance": 624.9296365253248,
+      "transition_frequency": 0.0002777777777777778,
+      "unique_actions": 1.5
+    }
+  }
+}

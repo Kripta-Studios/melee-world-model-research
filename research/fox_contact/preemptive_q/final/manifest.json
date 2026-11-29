@@ -1,0 +1,9 @@
+{
+  "schema": "fox_contact_preemptive_q_manifest.v1",
+  "candidate_checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "code_sha256": {"train.py": "19e18084b699fc7668af65eede28d6b2e5f8937bb6993441a47f86b5dbbd213c", "evaluate.py": "e32fdeb6cef8232f184aab8a4e04c5553e9ae4d3671e9a61c61fc77a876e9e73"},
+  "artifact_sha256": {"train.json": "2dcac422278e9bfdcdbd0798230b24909ac6267dd573701691049b09a7594acd", "evaluation.json": "5180a49495c0894fb240a6760539682b6d21be62c8d060f0397bfb502ecf5a6b"},
+  "training_seeds": [98600,98601,98602,98603,98604,98605,98606,98607,98608,98609],
+  "evaluation_seeds": [98900,98901,98902,98903],
+  "opponent": "frozen Faynt-10M-Arena native CPU backend; rival controls used only by simulator and never serialized or used as selector features"
+}

@@ -1,0 +1,3448 @@
+{
+  "arms": [
+    "backbone",
+    "shield",
+    "jump_retreat",
+    "retreat",
+    "shine",
+    "grab"
+  ],
+  "causal_guard": "features use present/past public state only; no opponent controller or opponent action id",
+  "counts": {
+    "backbone": 7,
+    "grab": 8,
+    "jump_retreat": 6,
+    "retreat": 5,
+    "shield": 3,
+    "shine": 6
+  },
+  "features": [
+    "bias",
+    "gap",
+    "closing",
+    "dy",
+    "own_toward_speed",
+    "opp_airborne",
+    "near_edge"
+  ],
+  "rows": [
+    {
+      "arm": "backbone",
+      "context_mean": [
+        1.0,
+        -0.45032501220703125,
+        0.09920247395833333,
+        0.0,
+        0.09920247395833333,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 10.0,
+      "damage_taken": 84.515625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -4.9903125,
+      "seed": 98600,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 150.3125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.00625,
+      "seed": 98600,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 75.046875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -7.5009375,
+      "seed": 98600,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 14.0,
+      "damage_taken": 76.984375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -4.7596875,
+      "seed": 98600,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 106.71875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.134375,
+      "seed": 98600,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 3.0,
+      "damage_taken": 127.125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.9825,
+      "seed": 98600,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 136.375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.7275,
+      "seed": 98600,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 124.25,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.484999999999999,
+      "seed": 98600,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 16.5625,
+      "damage_taken": 128.78125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 3,
+      "return": -2.7443750000000002,
+      "seed": 98600,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        1.0,
+        -0.10191281636555989,
+        0.2799479166666667,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 14.0,
+      "damage_taken": 145.9375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -6.13875,
+      "seed": 98600,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 139.75,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.795,
+      "seed": 98600,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 12.0,
+      "damage_taken": 77.51171875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -6.810234375,
+      "seed": 98600,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        1.0,
+        0.5827732086181641,
+        0.6666666666666666,
+        0.0,
+        0.046549479166666664,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 98.5625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -5.9712499999999995,
+      "seed": 98601,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 108.875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.1775,
+      "seed": 98601,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 154.5625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.0912500000000005,
+      "seed": 98601,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 5.0,
+      "damage_taken": 92.09375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.2418750000000003,
+      "seed": 98601,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        1.0,
+        0.2049884796142578,
+        1.0,
+        0.0,
+        0.7063802083333334,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 107.171875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -8.143437500000001,
+      "seed": 98601,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        0.6394990285237631,
+        0.6471354166666666,
+        0.0,
+        0.5022786458333334,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 105.875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -6.1175,
+      "seed": 98601,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 103.0625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.06125,
+      "seed": 98601,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 153.5,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.07,
+      "seed": 98601,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 8.0,
+      "damage_taken": 101.484375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 2,
+      "return": -4.8696874999999995,
+      "seed": 98601,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        1.0,
+        -1.0,
+        0.092529296875,
+        0.0,
+        0.092529296875,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 90.453125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -3.8090625,
+      "seed": 98601,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 5.0,
+      "damage_taken": 83.0,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.0600000000000005,
+      "seed": 98601,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 124.5390625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.4907812499999995,
+      "seed": 98601,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 36.18359375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.723671875,
+      "seed": 98602,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 3.0,
+      "damage_taken": 79.625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.0325,
+      "seed": 98602,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 99.66796875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -3.993359375,
+      "seed": 98602,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 68.640625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.3728125,
+      "seed": 98602,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 144.4375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.88875,
+      "seed": 98602,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 62.765625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.2553125000000005,
+      "seed": 98602,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 58.7421875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -7.17484375,
+      "seed": 98602,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 67.8125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.35625,
+      "seed": 98602,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 93.625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -3.8725,
+      "seed": 98602,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        1.0,
+        -0.5289382934570312,
+        0.6334635416666666,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 71.78125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -3.435625,
+      "seed": 98602,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        1.0,
+        0.4686034520467122,
+        1.0,
+        0.0,
+        0.6136067708333334,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 113.6875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -8.27375,
+      "seed": 98602,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        0.2955328623453776,
+        1.0,
+        -0.7928094863891602,
+        0.7330729166666666,
+        1.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 136.21875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -6.724375,
+      "seed": 98602,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        1.0,
+        0.3978169759114583,
+        0.724609375,
+        0.0,
+        0.724609375,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 6.0,
+      "damage_taken": 86.0859375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -7.10171875,
+      "seed": 98603,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 127.546875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.5509375,
+      "seed": 98603,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 9.0,
+      "damage_taken": 96.34375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.246875,
+      "seed": 98603,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 69.9375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -3.3987499999999997,
+      "seed": 98603,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        1.0,
+        -0.861968994140625,
+        0.15738932291666666,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 8.0,
+      "damage_taken": 127.3125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -3.88625,
+      "seed": 98603,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 88.015625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -3.7603125,
+      "seed": 98603,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 113.625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.2725,
+      "seed": 98603,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 165.3125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.30625,
+      "seed": 98603,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        1.0,
+        -0.06315867106119792,
+        0.4612630208333333,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 102.0,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -4.04,
+      "seed": 98603,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 94.1875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.88375,
+      "seed": 98603,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        1.0,
+        0.36190954844156903,
+        0.7063802083333334,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 89.1875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -7.7837499999999995,
+      "seed": 98603,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        -0.5635719299316406,
+        0.7330729166666666,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 6.0,
+      "damage_taken": 101.0625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -7.40125,
+      "seed": 98603,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        1.0,
+        0.4310731887817383,
+        0.5397135416666666,
+        0.0,
+        0.5397135416666666,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 154.875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -7.0975,
+      "seed": 98604,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 99.609375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.9921875,
+      "seed": 98604,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 65.1328125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.30265625,
+      "seed": 98604,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        1.0,
+        -1.0,
+        0.1025390625,
+        0.0,
+        0.09920247395833333,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 68.8203125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -5.3764062500000005,
+      "seed": 98604,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 132.625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.6525,
+      "seed": 98604,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        -0.7654342651367188,
+        0.4850260416666667,
+        0.0,
+        -0.16845703125,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 14.0,
+      "damage_taken": 147.9375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -6.17875,
+      "seed": 98604,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        1.0,
+        -0.7138353983561198,
+        0.5732421875,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 113.40625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -6.2681249999999995,
+      "seed": 98604,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 71.90625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.438125,
+      "seed": 98604,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 101.375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.0275,
+      "seed": 98604,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 82.3125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -3.64625,
+      "seed": 98604,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 5.0,
+      "damage_taken": 92.01953125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.240390625,
+      "seed": 98604,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 140.09375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.801875,
+      "seed": 98604,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 152.375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.047499999999999,
+      "seed": 98605,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 2.0,
+      "damage_taken": 111.65625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.693125,
+      "seed": 98605,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 75.3125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.50625,
+      "seed": 98605,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 9.0,
+      "damage_taken": 127.75,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.875,
+      "seed": 98605,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 156.1875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -7.12375,
+      "seed": 98605,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        0.4346294403076172,
+        1.0,
+        0.0,
+        0.5690104166666666,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 175.6875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -7.51375,
+      "seed": 98605,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 125.3125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.50625,
+      "seed": 98605,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        1.0,
+        0.6409819920857748,
+        0.6572265625,
+        0.0,
+        0.6572265625,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 141.375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -4.827500000000001,
+      "seed": 98605,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        1.0,
+        0.2533855438232422,
+        1.0,
+        0.0,
+        0.46484375,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 106.46875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -6.129375,
+      "seed": 98605,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 48.453125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.9690625,
+      "seed": 98605,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 2.0,
+      "damage_taken": 201.1875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.983750000000001,
+      "seed": 98605,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 9.0,
+      "damage_taken": 119.03125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.700625,
+      "seed": 98605,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        1.0,
+        0.07374127705891927,
+        1.0,
+        0.0,
+        0.623046875,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 3.0,
+      "damage_taken": 35.0,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -2.14,
+      "seed": 98606,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 3
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 142.625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.8525,
+      "seed": 98606,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 12.0,
+      "damage_taken": 114.390625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.5478125,
+      "seed": 98606,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 81.3984375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.62796875,
+      "seed": 98606,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        1.0,
+        0.6174192428588867,
+        0.8190104166666666,
+        0.0,
+        0.08585611979166667,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 82.8125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -5.65625,
+      "seed": 98606,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        -0.3278341293334961,
+        0.9231770833333334,
+        0.9510003089904785,
+        0.6868489583333334,
+        1.0,
+        0.0
+      ],
+      "damage_dealt": 9.0,
+      "damage_taken": 98.984375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -5.2996875,
+      "seed": 98606,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 48.2734375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.96546875,
+      "seed": 98606,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 18.0,
+      "damage_taken": 104.25,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.225,
+      "seed": 98606,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 25.59375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.511875,
+      "seed": 98606,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        1.0,
+        -0.3084341684977214,
+        0.6559244791666666,
+        0.0,
+        0.12654622395833334,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 14.0,
+      "damage_taken": 50.0625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 2,
+      "return": -3.72125,
+      "seed": 98606,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        1.0,
+        0.0017770131429036458,
+        0.5631510416666666,
+        0.0,
+        -0.169921875,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 14.640625,
+      "damage_taken": 79.0,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 4,
+      "return": -3.2871875,
+      "seed": 98606,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 12.4609375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.24921875,
+      "seed": 98606,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 11.4609375,
+      "damage_taken": 123.0625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 2,
+      "return": -3.23203125,
+      "seed": 98607,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        1.0,
+        0.3662538528442383,
+        0.8170572916666666,
+        0.0,
+        0.7239583333333334,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 6.0,
+      "damage_taken": 125.265625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 1,
+      "return": -5.8853124999999995,
+      "seed": 98607,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        1.0,
+        0.5999832153320312,
+        0.5807291666666666,
+        0.0,
+        0.5807291666666666,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 77.9375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -5.55875,
+      "seed": 98607,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 3.0,
+      "damage_taken": 85.21875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.144375,
+      "seed": 98607,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 9.0,
+      "damage_taken": 103.0,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.38,
+      "seed": 98607,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 111.9375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.23875,
+      "seed": 98607,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 134.40625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.688124999999999,
+      "seed": 98607,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 45.8515625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.91703125,
+      "seed": 98607,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 109.25,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.1850000000000005,
+      "seed": 98607,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 106.83984375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.136796875,
+      "seed": 98607,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 5.0,
+      "damage_taken": 96.53125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.3306249999999995,
+      "seed": 98607,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 2.0,
+      "damage_taken": 115.5625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -3.77125,
+      "seed": 98607,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 12.0,
+      "damage_taken": 119.6875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.6537500000000005,
+      "seed": 98608,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 75.0625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.50125,
+      "seed": 98608,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 5.0,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.1,
+      "seed": 98608,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 100.9375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -6.01875,
+      "seed": 98608,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 52.181640625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -7.0436328125,
+      "seed": 98608,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 11.4609375,
+      "damage_taken": 99.484375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 2,
+      "return": -2.7604687500000002,
+      "seed": 98608,
+      "side": 0,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 66.71875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.334375,
+      "seed": 98608,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 151.4375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.0287500000000005,
+      "seed": 98608,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 7.0,
+      "damage_taken": 27.59375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.911875,
+      "seed": 98608,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 2.8203125,
+      "damage_taken": 64.84375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 2,
+      "return": -4.24046875,
+      "seed": 98608,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 7.55078125,
+      "damage_taken": 30.6015625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 3,
+      "return": -4.961015625,
+      "seed": 98608,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 1,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        0.3197813034057617,
+        0.20296223958333334,
+        0.0,
+        0.20296223958333334,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 117.9375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -4.358750000000001,
+      "seed": 98608,
+      "side": 1,
+      "stage": 31,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 109.40625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.188124999999999,
+      "seed": 98609,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 6.55078125,
+      "damage_taken": 102.609375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 3,
+      "return": -2.4211718749999998,
+      "seed": 98609,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        1.0,
+        -0.32424693637424046,
+        0.41796875,
+        0.0,
+        0.5155164930555556,
+        0.0,
+        0.3333333333333333
+      ],
+      "damage_dealt": 3.0,
+      "damage_taken": 95.5,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 3,
+      "own_openings": 1,
+      "return": -3.35,
+      "seed": 98609,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 70.46875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.409375,
+      "seed": 98609,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 113.3125,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.266249999999999,
+      "seed": 98609,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 136.109375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -4.7221875,
+      "seed": 98609,
+      "side": 0,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "backbone",
+      "context_mean": [
+        1.0,
+        0.27787144978841144,
+        0.23470052083333334,
+        0.0,
+        -0.060017903645833336,
+        0.0,
+        1.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 108.671875,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -6.1734375,
+      "seed": 98609,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shield",
+      "context_mean": [
+        1.0,
+        -0.3478558858235677,
+        0.049641927083333336,
+        0.06799999475479127,
+        0.2662760416666667,
+        1.0,
+        1.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 89.34375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -3.786875,
+      "seed": 98609,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 3
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "jump_retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 93.84765625,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -3.876953125,
+      "seed": 98609,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "retreat",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 159.5,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 0,
+      "return": -5.1899999999999995,
+      "seed": 98609,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "shine",
+      "context_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 9.0,
+      "damage_taken": 85.75,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 0,
+      "own_openings": 1,
+      "return": -5.035,
+      "seed": 98609,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 2,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 0
+    },
+    {
+      "arm": "grab",
+      "context_mean": [
+        1.0,
+        0.2485834757486979,
+        1.0,
+        0.0,
+        0.7122395833333334,
+        0.0,
+        0.0
+      ],
+      "damage_dealt": 0.0,
+      "damage_taken": 98.59375,
+      "interruption_rate": 0.0,
+      "interruptions": 0,
+      "opportunities": 1,
+      "own_openings": 0,
+      "return": -5.971875,
+      "seed": 98609,
+      "side": 1,
+      "stage": 32,
+      "terminal": {
+        "candidate_stocks": 3,
+        "frame": 1199,
+        "opponent_stocks": 4
+      },
+      "threat_hits": 1
+    }
+  ],
+  "schema": "fox_contact_preemptive_q_train.v1",
+  "seconds": 34.58671591701568,
+  "weights": {
+    "backbone": [
+      -4.6671547490148795,
+      -1.0154423517927857,
+      -0.04012965677434452,
+      0.0,
+      -0.5750634677972415,
+      0.0,
+      -1.4208163597689787
+    ],
+    "grab": [
+      -4.05400178606359,
+      0.6306521588235467,
+      -2.5204008538043277,
+      0.7066716087954632,
+      -0.09181839581708495,
+      0.3880300337519834,
+      -0.7741344875258714
+    ],
+    "jump_retreat": [
+      -2.281478443397124,
+      -0.9345826335233277,
+      -2.1903682548585053,
+      0.0,
+      -0.9450255979419278,
+      0.0,
+      -0.648214772870687
+    ],
+    "retreat": [
+      -3.7139726724907773,
+      0.59974882700025,
+      -0.1583681430004062,
+      0.0,
+      -0.03765802728156805,
+      0.0,
+      0.0
+    ],
+    "shield": [
+      -2.3777305821740504,
+      -0.5763976849472748,
+      -1.5805828258564263,
+      -0.0306676022703775,
+      -1.5082607652413265,
+      -0.45099418582259154,
+      -0.4509941858225916
+    ],
+    "shine": [
+      -3.5685118300016514,
+      -0.4704185472298942,
+      -2.8185710370733754,
+      0.0,
+      -1.8487892898964224,
+      0.0,
+      0.26334407760480216
+    ]
+  }
+}

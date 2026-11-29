@@ -1,0 +1,97 @@
+{
+  "schema": "fox_contact_games.v1",
+  "games": [
+    {
+      "id": "block_a_bf_p1_s61800_retry1__predicate_student",
+      "arm": "predicate_student",
+      "candidate_port": 1,
+      "opponent": "cpu9",
+      "policy_seed": 61800,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1,
+      "final_stocks": {
+        "1": 1,
+        "2": 0
+      },
+      "final_percents": {
+        "1": 156.92001342773438,
+        "2": 31.729999542236328
+      },
+      "won": true,
+      "end_method": "GAME",
+      "last_frame": 9764,
+      "frame_rows": 9888,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "9a699dc915e755dfa4a734d699f4b46eab595c1f6df80ef5644c0da6877244ac",
+      "replay": {
+        "member": "block_a_bf_p1_s61800_retry1__predicate_student.slp",
+        "bytes": 3357062,
+        "sha256": "39a4fd69df47da8066eca1ec9f685210a64eba8c36860c6dde1abfe58e4821ad"
+      },
+      "measured": {
+        "opening": "own_first",
+        "opening_frame": -16,
+        "damage_dealt": 386.9900016784668,
+        "damage_received": 419.6100387573242,
+        "own_stock_losses_without_recorded_damage": 1,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 196,
+        "control_changes": 1506
+      },
+      "selector_sha256": "fd94b138b3a557ad545f269e1494dbb4c45fed23bb65a825895a0c8ceb2da3a5",
+      "freeze_manifest_sha256": "fed66e374629f58f6eddcdd37e44183418290627f39a091812271e018c1829f0"
+    },
+    {
+      "id": "block_a_bf_p1_s61800_retry1__teacher_v4",
+      "arm": "duelist_v4",
+      "candidate_port": 1,
+      "opponent": "cpu9",
+      "policy_seed": 61800,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 1,
+      "final_stocks": {
+        "1": 1,
+        "2": 0
+      },
+      "final_percents": {
+        "1": 31.959999084472656,
+        "2": 142.47998046875
+      },
+      "won": true,
+      "end_method": "GAME",
+      "last_frame": 11295,
+      "frame_rows": 11419,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "9c2a0d4e1f7b627c897c2cad417ef1ca8ae8147ea48b567c274623ada4ca13ed",
+      "replay": {
+        "member": "block_a_bf_p1_s61800_retry1__teacher_v4.slp",
+        "bytes": 3913678,
+        "sha256": "a8ba7513a7410e85c8e365c0b142e599f34c8dbd18badf360cce7e042f7a863e"
+      },
+      "measured": {
+        "opening": "own_first",
+        "opening_frame": -17,
+        "damage_dealt": 433.3199920654297,
+        "damage_received": 476.7699737548828,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 116,
+        "control_changes": 1445
+      },
+      "freeze_manifest_sha256": "fed66e374629f58f6eddcdd37e44183418290627f39a091812271e018c1829f0"
+    }
+  ],
+  "archive": {
+    "file": "games.zip",
+    "sha256": "495820dc269b8416a5b2188f2fa2f628bde398fdec7f41bc1b42d7bd40d7079b",
+    "bytes": 1434143
+  }
+}

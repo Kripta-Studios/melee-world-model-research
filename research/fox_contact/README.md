@@ -16,6 +16,10 @@ python research/fox_contact/replay_metrics.py research/fox_neutral2/cpu9_control
 
 ## Resultados locales en Dolphin
 
+Un segundo modelo propio, un árbol entrenado para elegir acciones a partir de 55 predicados observables del juego, ganó 1–0 contra CPU 9 en Battlefield desde el puerto 1. Su maestro táctico V4 también ganó 1–0 en su partida de referencia. [Pareja de replays](game/replays/predicate_cpu9_bf/)
+
+Como referencia externa, el 29 de noviembre el repositorio de Mateo publicó E37. Su Yoshi con 12 frames de demora ganó 24 de 24 contra CPU 9 en Dolphin y perdió las 32 partidas de granja contra Faynt Arena Fox sin demora. E38 plantea un currículo con los niveles de Phillip. Estas cifras permiten distinguir cuánto progresa el agente frente a oponentes intermedios de cuánto le falta para alcanzar al Fox de Arena. Nuestros resultados aquí son de un Fox propio y se informan por rival. [Resultado de E37 y diseño de E38](https://github.com/mateo19182/melee-llm/commit/b95417a0d7696819e99de75bc5ddc693cc441572)
+
 El controlador táctico Duelist V1 ganó **2–0 contra Faynt 10M-Base** en Battlefield desde el puerto 1. El selector contextual aprendido perdió 0–2 en la misma configuración. Faynt perdió su último stock al 0 % en la victoria de V1. [Partida ganada y secuencia de stocks](game/replays/macro_base_control/) · [Partida del selector](game/replays/macro_base_learned/)
 
 El selector propio Student V4, entrenado por imitación de nuestro controlador táctico, ganó 2–0 en Battlefield desde el puerto 1 contra CPU 9. Con exactamente los mismos pesos perdió 0–1 en Final Destination desde el puerto 2. Causó el primer daño en ambas partidas. [Manifiesto con resultados y hashes](game/replays/student_v4_first_win/manifest.json) · [Ambos replays Slippi](game/replays/student_v4_first_win/games.zip)

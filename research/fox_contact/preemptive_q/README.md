@@ -24,6 +24,6 @@ minimum coverage (10) or improve interruption rate, and it took 95.62 more damag
 not a global shield rule and is not approved for Dolphin/Arena deployment.
 
 As descriptive transfer evidence only, the last stock of the best selector versus Base also began with an
-opponent shine at frame 6829 (own 180%, rival 39%), followed within 198 frames by bair +15, nair +12 and
+opponent shine at frame 6829 (preceding action-state IDs 180 and 39), followed within 198 frames by bair +15, nair +12 and
 smash +15. This supports the shared failure motif, not transfer of the learned gate: the broader Base alert
 audit had zero coverage of its three first shines.

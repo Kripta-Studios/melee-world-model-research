@@ -1,0 +1,13 @@
+{
+  "schema": "fox-contact-hitlag-opportunity-interrupted.v1",
+  "status": "interrupted_without_results",
+  "final_attempt": {"seeds": 4, "seed_base": 764200, "candidate_sides": 2, "arms": 6, "max_frame": 1200, "elapsed_seconds_at_stop": 2827},
+  "result_file_written": false,
+  "partial_metrics_available": false,
+  "opportunity_confirmed": false,
+  "training_started": false,
+  "reason": "Coordinator stopped the single local CPU run to satisfy the requested immediate project close; the program writes metrics atomically only after all arms finish.",
+  "code_sha256": "a05e43f5d2e041eca8a405de0ddd62dbcb11823137d89bd7ca4de67c5132d063",
+  "protocol_sha256": "a2b71702148a36059b699d273b24260dacbb450eecd3ed1395a7edc435198606",
+  "implementation_commit": "24644f9957b43611dab9fe477b0038b8ed40a9a5"
+}

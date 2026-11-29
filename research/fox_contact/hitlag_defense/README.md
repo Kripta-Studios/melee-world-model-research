@@ -29,3 +29,7 @@ python opportunity.py --runtime <faynt-runtime> --brute <melee-brute> \
 No model is trained unless a fixed angle first passes the declared return,
 damage/stock-loss, safety and common-support thresholds. This directory never
 stores rival weights, private runtime paths or opponent controller labels.
+
+The single local cohort was stopped after 2,827 seconds to satisfy the project
+close request. It had not written its atomic result, so no partial arm metrics
+are claimed and the opportunity remains unconfirmed. See `interrupted.json`.

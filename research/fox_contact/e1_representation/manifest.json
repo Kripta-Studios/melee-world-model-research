@@ -1,0 +1,33 @@
+{
+  "schema": "fox_contact_e1_representation_manifest.v1",
+  "artifacts": {
+    "run_pilot_original.py": "9712703731d498312c1b75c58d7a7e373536b03a968eb3f702d86cf23c607cb6",
+    "run.py": "1bdb231eb1a2ea270a40488e35acb4cf45f76b5d1fee26b701c03e865c8a2793",
+    "reanalyze.py": "ac343a026d6f10964af6ec16c6b27ee3425249b5b01cd3d1760735e82e91d5c4",
+    "pilot/result.json": "f58646854d1d026793f13f8d9b1b4497e09efaba7c2f0456f565b986da04c185",
+    "pilot/dynamics.pt": "1ea9b4eab91a1e35476106b12fe60be89093f3e5b3e34544e56e3733ccab30ad",
+    "pilot/no_dynamics.pt": "a9e994cc73703e12e6cb0b8d8b2faeb2acedc7b22b4c9b2dac3fa2a8c5602666",
+    "pilot/reanalysis.json": "edde6a469a7a456efeae480cc8e11b77069708d36424d918e657114770582fd8"
+  },
+  "execution": {
+    "host": "macmini-uni",
+    "wall_seconds": 256.3761431669991,
+    "single_invocation": true,
+    "result_is_merged": false
+  },
+  "smoke_overlap": {
+    "pretrain": 8,
+    "train": 8,
+    "natural": 8,
+    "support_pool": 16,
+    "full_games": 4,
+    "inspected_before_pilot": true
+  },
+  "invalidated_original_fields": [
+    "evaluations.*.top1",
+    "evaluations.*.rank_corr",
+    "full_games"
+  ],
+  "verdict": "EXPLORATORY NO-GO: corrected reanalysis shows dynamics did not beat matched no-dynamics reward"
+}
+

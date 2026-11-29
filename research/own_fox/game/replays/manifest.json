@@ -1,0 +1,213 @@
+{
+  "archive": {
+    "bytes": 2811661,
+    "file": "own_fox_scored_replays.zip",
+    "sha256": "31b554e469204092ac844cb23ce49eb1803d6c184dc44c4ef4d0cc7f3d6ca081"
+  },
+  "games": [
+    {
+      "bytes": 650646,
+      "candidate_port": 1,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:cpu9_bf_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step1000/cpu9_bf_p1.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "48e8c8a48f8cf64706a7f0ba6b7629f5df508abd8b100c4454e803c24f7dba16",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 1201256,
+      "candidate_port": 2,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:cpu9_bf_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step1000/cpu9_bf_p2.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "bf156e2798c56ae1ac6057e46c15bbcfe1a1793d6e44c216215246aa92d271d3",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 1624607,
+      "candidate_port": 1,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:cpu9_fd_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step1000/cpu9_fd_p1.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "8ff867c005f91b7d7a73168d7cea8daba47d04bbb0c7e385d0bb4e05c1089cc8",
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "bytes": 1096133,
+      "candidate_port": 2,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:cpu9_fd_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step1000/cpu9_fd_p2.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "03fed5807d02f2a06319f05988e2093463b724963a755aad723ba65756cb5051",
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "bytes": 857678,
+      "candidate_port": 1,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:faynt_bf_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step1000/faynt_bf_p1.slp",
+      "opponent": "faynt:10M-Arena",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "f044378329d7fb252f82e54f0bde72215d03c1fd152169c734d86585d34ad259",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 666195,
+      "candidate_port": 2,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:faynt_bf_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step1000/faynt_bf_p2.slp",
+      "opponent": "faynt:10M-Arena",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "6c37946d9b4ea156e9907f4841083a54ff079a9c460d5118cf5d898085ec61a9",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 946392,
+      "candidate_port": 1,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:faynt_fd_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step1000/faynt_fd_p1.slp",
+      "opponent": "faynt:10M-Arena",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "f6053a61eb185fc865dba57d84fc7b8c8cb954ce1f3acffdba95e67fcd09320d",
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "bytes": 805485,
+      "candidate_port": 2,
+      "checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+      "id": "step1000:faynt_fd_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step1000/faynt_fd_p2.slp",
+      "opponent": "faynt:10M-Arena",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "2c6a86b6fcaaadf8a02a43518164bc33bbd9df769200708cebf7e2c2e8796438",
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "bytes": 878657,
+      "candidate_port": 1,
+      "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+      "id": "step5300:cpu9_bf_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step5300/cpu9_bf_p1.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "db6c7cce72a5c0f52d09fbbd46450dfccc99756195ae52aae01bb014ef707e61",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 1311307,
+      "candidate_port": 2,
+      "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+      "id": "step5300:cpu9_bf_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step5300/cpu9_bf_p2.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "31cea57394e99724febf2628149918f790a24ab8ac2bd2ad40acef4800bff3e5",
+      "stage": "BATTLEFIELD"
+    },
+    {
+      "bytes": 1494769,
+      "candidate_port": 1,
+      "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+      "id": "step5300:cpu9_fd_p1",
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "member": "step5300/cpu9_fd_p1.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "d9dc984a4536b81bbf8b9dd732a65a512f8ad6ffa2fdac8a9e425638ccbc14bd",
+      "stage": "FINAL_DESTINATION"
+    },
+    {
+      "bytes": 2082203,
+      "candidate_port": 2,
+      "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+      "id": "step5300:cpu9_fd_p2",
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "member": "step5300/cpu9_fd_p2.slp",
+      "opponent": "cpu:9",
+      "privacy_audit": "empty player identity fields",
+      "score": 0.0,
+      "sha256": "5b3e4f464d2fe881751077e0a1c21eedf48a24dad48b99d5380fde621c461209",
+      "stage": "FINAL_DESTINATION"
+    }
+  ],
+  "schema": "own_fox_scored_replays.v1",
+  "scope": "bot-vs-bot/CPU replays only; no ISO, weights, logs or player identifiers",
+  "source_manifests": {
+    "step1000": {
+      "file": "manifest_step1000.json",
+      "sha256": "1d1fa84ff33dd99ea6ca28459f9285cb7bd95b3ee7b6bbe345ed40aa7c1acc4d"
+    },
+    "step5300": {
+      "file": "manifest_step5300_cpu9.json",
+      "sha256": "c19a90f87e87aa55ba6071a516c448648ffb0b697cbabe90e5195791d1240392"
+    }
+  }
+}

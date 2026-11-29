@@ -141,8 +141,8 @@ nube. Esto acredita la actualización PPO con señal de simulador, no fuerza.
 ### Evaluación emparejada separada
 
 `eval_protocol.json` congeló 16 semillas nuevas (`38100..38115`), dos juegos por
-semilla con puertos invertidos, idéntico RNG/stage dentro del par y 1.200 frames
-por juego. El primer intento quedó preservado en
+semilla con puertos invertidos, mismo escenario y semilla del simulador dentro del par y 1.200 frames
+por juego. El protocolo no verificó que cada política consumiera la misma secuencia aleatoria para muestrear mandos al cambiar de puerto. El primer intento quedó preservado en
 `paired_eval_failed_inputs.json`: una copia por indexado avanzado de NumPy
 impidió que los mandos llegaran al simulador. La causa y única corrección están
 predeclaradas en `eval_protocol_amendment.json`.

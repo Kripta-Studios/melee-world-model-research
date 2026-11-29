@@ -1,0 +1,100 @@
+{
+  "schema": "own_fox_game_prereg.v1",
+  "frozen_at": "2026-11-29T11:16:10+01:00",
+  "purpose": "first bounded closed-loop evaluation of a Fox policy trained from random initialization on own replay data",
+  "scope": "local Dolphin evidence only; not an official rating or publication authorization",
+  "candidate": {
+    "runtime": "upstream melee_llm.bots.MeleeBot / train.meleebot.play.Policy",
+    "checkpoint": "research/own_fox/train/run/last.pt (or the external path named by its traceability manifest)",
+    "character": "FOX",
+    "steer": {
+      "delay": 0,
+      "rank": "UNKNOWN",
+      "win": null,
+      "temperature": 1.0
+    },
+    "device": "cpu",
+    "threads": 2,
+    "seed_by_cell": true
+  },
+  "rules": {
+    "mode": "fast",
+    "stocks": 4,
+    "timer_seconds": 480,
+    "ucf": true,
+    "games_per_cell": 1,
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "candidate_ports": [1, 2]
+  },
+  "cells": [
+    {"id": "cpu9_bf_p1", "opponent": "cpu:9", "stage": "BATTLEFIELD", "candidate_port": 1, "candidate_seed": 2026112901, "opponent_seed": null, "slippi_port": 52100},
+    {"id": "cpu9_bf_p2", "opponent": "cpu:9", "stage": "BATTLEFIELD", "candidate_port": 2, "candidate_seed": 2026112902, "opponent_seed": null, "slippi_port": 52101},
+    {"id": "cpu9_fd_p1", "opponent": "cpu:9", "stage": "FINAL_DESTINATION", "candidate_port": 1, "candidate_seed": 2026112903, "opponent_seed": null, "slippi_port": 52102},
+    {"id": "cpu9_fd_p2", "opponent": "cpu:9", "stage": "FINAL_DESTINATION", "candidate_port": 2, "candidate_seed": 2026112904, "opponent_seed": null, "slippi_port": 52103},
+    {"id": "faynt_bf_p1", "opponent": "faynt:10M-Arena", "stage": "BATTLEFIELD", "candidate_port": 1, "candidate_seed": 2026112911, "opponent_seed": 2026112921, "slippi_port": 52110},
+    {"id": "faynt_bf_p2", "opponent": "faynt:10M-Arena", "stage": "BATTLEFIELD", "candidate_port": 2, "candidate_seed": 2026112912, "opponent_seed": 2026112922, "slippi_port": 52111},
+    {"id": "faynt_fd_p1", "opponent": "faynt:10M-Arena", "stage": "FINAL_DESTINATION", "candidate_port": 1, "candidate_seed": 2026112913, "opponent_seed": 2026112923, "slippi_port": 52112},
+    {"id": "faynt_fd_p2", "opponent": "faynt:10M-Arena", "stage": "FINAL_DESTINATION", "candidate_port": 2, "candidate_seed": 2026112914, "opponent_seed": 2026112924, "slippi_port": 52113}
+  ],
+  "gates": {
+    "checkpoint": [
+      "SHA-256 equals the training traceability manifest",
+      "random_init is explicitly true and no external weight source is named",
+      "config is pos=rope, features=v1, context=256",
+      "rank UNKNOWN has training support"
+    ],
+    "inference": [
+      "CPU benchmark completes with two threads and reports p95",
+      "every decoded main/C-stick/trigger/button value is finite and inside the libmelee controller ABI",
+      "250-frame Dolphin transport smoke has model outputs, zero bot errors and a non-empty Slippi replay"
+    ],
+    "scored_game": [
+      "exactly one replay with Game End GAME or TIME",
+      "no LRAS",
+      "stage, four stocks, 480-second timer and UCF match this preregistration",
+      "runner final stocks equal the last replay PostFrame",
+      "candidate checkpoint SHA-256 is unchanged"
+    ]
+  },
+  "resources": {
+    "schedule": "strictly sequential",
+    "taskset": "28-31",
+    "nice": 15,
+    "gpu": false,
+    "headless_display": ":0",
+    "torch_threads_per_learned_bot": 2,
+    "faynt_threads": 2,
+    "isolated_replay_directory_per_cell": true,
+    "isolated_slippi_port_per_cell": true,
+    "outputs_outside_repository": "/home/alvaro/melee-data/own_fox_game"
+  },
+  "frozen_runtime": {
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_llm_dirty_files": ["melee_llm/bots/__init__.py", "melee_llm/bots/bot_faynt.py"],
+    "sha256": {
+      "melee_llm/bots/__init__.py": "2c1252e58ce6621c2eab41d8f0fc2d2bc92d4f65d38c14218b2bb7f0b21b017d",
+      "melee_llm/bots/agent.py": "4ef9f84a4534d00b65813524cc9fe3994570895266cbb6fadd807b73b4e38c1d",
+      "melee_llm/bots/bot_faynt.py": "53721d1194448fbee502536b1eed0fe1204a91633620bcf0370a291eca30cea0",
+      "melee_llm/bots/bot_meleebot.py": "6b13a453993e9cdec95a8f6483ff91c87939115127d35296da7cd8dca4f79839",
+      "melee_llm/players.py": "4b10a8a4aefe5edad870caa0f4fff5af530236b58678733529a68e76728ea373",
+      "melee_llm/runner.py": "79d1ca0e4c97d3d01ba759efbabf8f573bb4cd5ccf2b0dbe2609556e78e181a1",
+      "train/meleebot/features.py": "b9a86f80717e1011f6761ec307654db91c5a7173f07953e5444396cfc61a4290",
+      "train/meleebot/model.py": "41a683c0d9c1d06d85dd88d81500ea121e5b9f1f5b61cfa16b5b8aff22217e02",
+      "train/meleebot/play.py": "6bf5bc74a6e87f5d2ca9ee2807a0deb9298931148f49504134ec3f7b2a3c036e",
+      "bin/Slippi_Mainline_ExiAI.AppImage": "3e8c26a76286d4d101b6ac252812c5c8cf9b681fdd5ce578bc4b65ccbbdd9bf0"
+    },
+    "iso": {
+      "identity": "local approved NTSC 1.02; path is not portable and is never copied",
+      "sha256": "0de05981a34156b9cedcef73c73d4244ac05cf6149ab3c9cfed917698819e464"
+    },
+    "faynt_10m_arena": {
+      "revision": "96929127f522c3fe3fc4721bb6fd6f0236e06888",
+      "revision_file_sha256": "f3fc3b44812261d9d4aa7d508284d6132de63251cf454e26fe54674c934bf2a1",
+      "config_sha256": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+      "controller_codec_sha256": "4a51a6eb2bd1da48a1a7c852194d914ab6e5072b7d353096f351e89b24252286",
+      "model_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2"
+    }
+  },
+  "stopping_rule": "run only the eight assigned cells after all gates pass; technical failures may be retried in the same cell and must remain recorded",
+  "interpretation": "report win/loss/draw, stocks, end method, frames, wall time, throughput and latency by opponent/stage/port; n=4 per opponent is descriptive"
+}

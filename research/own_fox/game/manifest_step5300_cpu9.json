@@ -1,0 +1,342 @@
+{
+  "aggregate": {
+    "cpu:9": {
+      "candidate_stocks": 0,
+      "draws": 0,
+      "games": 4,
+      "losses": 4,
+      "mean_stock_margin": -4.0,
+      "opponent_stocks": 16,
+      "score": 0.0,
+      "wins": 0
+    }
+  },
+  "attempts_sha256": "5cc0072042916358ebd199b29c4580d953b4f475aba32302d797e1e150731158",
+  "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+  "games": [
+    {
+      "bot_runtime": "existing local WSL Python 3.12 environment with Torch/libmelee; path withheld",
+      "candidate_errors": 0,
+      "candidate_latency": {
+        "model_ms": {
+          "max": 75.41,
+          "mean": 2.69,
+          "n": 2448,
+          "p50": 2.34,
+          "p95": 5.06,
+          "p99": 7.77
+        },
+        "round_trip_ms": {
+          "max": 75.92,
+          "mean": 3.33,
+          "n": 2448,
+          "p50": 2.89,
+          "p95": 6.26,
+          "p99": 8.99
+        }
+      },
+      "candidate_port": 1,
+      "candidate_seed": 2026112901,
+      "candidate_stocks": 0,
+      "cell": "cpu9_bf_p1",
+      "effective_checkpoint": {
+        "samefile_as_pinned_argument": true,
+        "sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff"
+      },
+      "faynt_artifacts": null,
+      "frames": 2448,
+      "game_end": "GAME",
+      "game_frames_per_second": 147.134,
+      "iso_sha256": "0de05981a34156b9cedcef73c73d4244ac05cf6149ab3c9cfed917698819e464",
+      "last_postframe_percents": {
+        "1": 3.0,
+        "2": 6.0
+      },
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "opponent": "cpu:9",
+      "opponent_seed": null,
+      "opponent_stocks": 4,
+      "replay": {
+        "bytes": 878657,
+        "path": "games/cpu9_bf_p1/replays/2026-11-Mainline/Game_20261129T120832.slp",
+        "sha256": "db6c7cce72a5c0f52d09fbbd46450dfccc99756195ae52aae01bb014ef707e61"
+      },
+      "result_sha256": "3533a3abf4bb66c93177d732d7ecda766e8cc4db525f07603cd6ed7b94c0e7d3",
+      "rules": {
+        "lras_initiator": null,
+        "stage_id": 31,
+        "stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "runtime_sha256": {
+        "bin/Slippi_Mainline_ExiAI.AppImage": "3e8c26a76286d4d101b6ac252812c5c8cf9b681fdd5ce578bc4b65ccbbdd9bf0",
+        "melee_llm/bots/__init__.py": "2c1252e58ce6621c2eab41d8f0fc2d2bc92d4f65d38c14218b2bb7f0b21b017d",
+        "melee_llm/bots/agent.py": "4ef9f84a4534d00b65813524cc9fe3994570895266cbb6fadd807b73b4e38c1d",
+        "melee_llm/bots/bot_faynt.py": "53721d1194448fbee502536b1eed0fe1204a91633620bcf0370a291eca30cea0",
+        "melee_llm/bots/bot_meleebot.py": "6b13a453993e9cdec95a8f6483ff91c87939115127d35296da7cd8dca4f79839",
+        "melee_llm/players.py": "4b10a8a4aefe5edad870caa0f4fff5af530236b58678733529a68e76728ea373",
+        "melee_llm/runner.py": "79d1ca0e4c97d3d01ba759efbabf8f573bb4cd5ccf2b0dbe2609556e78e181a1",
+        "train/meleebot/features.py": "b9a86f80717e1011f6761ec307654db91c5a7173f07953e5444396cfc61a4290",
+        "train/meleebot/model.py": "41a683c0d9c1d06d85dd88d81500ea121e5b9f1f5b61cfa16b5b8aff22217e02",
+        "train/meleebot/play.py": "6bf5bc74a6e87f5d2ca9ee2807a0deb9298931148f49504134ec3f7b2a3c036e"
+      },
+      "score": 0.0,
+      "slippi_port": 52120,
+      "stage": "BATTLEFIELD",
+      "wall_seconds": 16.637907028198242,
+      "winner_port": 2,
+      "winner_verified_from_final_postframe": true,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "bot_runtime": "existing local WSL Python 3.12 environment with Torch/libmelee; path withheld",
+      "candidate_errors": 0,
+      "candidate_latency": {
+        "model_ms": {
+          "max": 241.7,
+          "mean": 11.64,
+          "n": 3763,
+          "p50": 3.42,
+          "p95": 41.49,
+          "p99": 59.37
+        },
+        "round_trip_ms": {
+          "max": 256.34,
+          "mean": 13.69,
+          "n": 3763,
+          "p50": 4.31,
+          "p95": 47.39,
+          "p99": 68.71
+        }
+      },
+      "candidate_port": 2,
+      "candidate_seed": 2026112902,
+      "candidate_stocks": 0,
+      "cell": "cpu9_bf_p2",
+      "effective_checkpoint": {
+        "samefile_as_pinned_argument": true,
+        "sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff"
+      },
+      "faynt_artifacts": null,
+      "frames": 3763,
+      "game_end": "GAME",
+      "game_frames_per_second": 41.92,
+      "iso_sha256": "0de05981a34156b9cedcef73c73d4244ac05cf6149ab3c9cfed917698819e464",
+      "last_postframe_percents": {
+        "1": 18.0,
+        "2": 81.33000183105469
+      },
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "opponent": "cpu:9",
+      "opponent_seed": null,
+      "opponent_stocks": 4,
+      "replay": {
+        "bytes": 1311307,
+        "path": "games/cpu9_bf_p2/replays/2026-11-Mainline/Game_20261129T120912.slp",
+        "sha256": "31cea57394e99724febf2628149918f790a24ab8ac2bd2ad40acef4800bff3e5"
+      },
+      "result_sha256": "9ad490ce4768e309d1ec5035651588fee535e8f1b498785ef55b4246aaf83acc",
+      "rules": {
+        "lras_initiator": null,
+        "stage_id": 31,
+        "stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "runtime_sha256": {
+        "bin/Slippi_Mainline_ExiAI.AppImage": "3e8c26a76286d4d101b6ac252812c5c8cf9b681fdd5ce578bc4b65ccbbdd9bf0",
+        "melee_llm/bots/__init__.py": "2c1252e58ce6621c2eab41d8f0fc2d2bc92d4f65d38c14218b2bb7f0b21b017d",
+        "melee_llm/bots/agent.py": "4ef9f84a4534d00b65813524cc9fe3994570895266cbb6fadd807b73b4e38c1d",
+        "melee_llm/bots/bot_faynt.py": "53721d1194448fbee502536b1eed0fe1204a91633620bcf0370a291eca30cea0",
+        "melee_llm/bots/bot_meleebot.py": "6b13a453993e9cdec95a8f6483ff91c87939115127d35296da7cd8dca4f79839",
+        "melee_llm/players.py": "4b10a8a4aefe5edad870caa0f4fff5af530236b58678733529a68e76728ea373",
+        "melee_llm/runner.py": "79d1ca0e4c97d3d01ba759efbabf8f573bb4cd5ccf2b0dbe2609556e78e181a1",
+        "train/meleebot/features.py": "b9a86f80717e1011f6761ec307654db91c5a7173f07953e5444396cfc61a4290",
+        "train/meleebot/model.py": "41a683c0d9c1d06d85dd88d81500ea121e5b9f1f5b61cfa16b5b8aff22217e02",
+        "train/meleebot/play.py": "6bf5bc74a6e87f5d2ca9ee2807a0deb9298931148f49504134ec3f7b2a3c036e"
+      },
+      "score": 0.0,
+      "slippi_port": 52121,
+      "stage": "BATTLEFIELD",
+      "wall_seconds": 89.76663112640381,
+      "winner_port": 1,
+      "winner_verified_from_final_postframe": true,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "bot_runtime": "existing local WSL Python 3.12 environment with Torch/libmelee; path withheld",
+      "candidate_errors": 0,
+      "candidate_latency": {
+        "model_ms": {
+          "max": 35.5,
+          "mean": 2.28,
+          "n": 4315,
+          "p50": 2.04,
+          "p95": 4.1,
+          "p99": 6.88
+        },
+        "round_trip_ms": {
+          "max": 40.88,
+          "mean": 2.92,
+          "n": 4315,
+          "p50": 2.53,
+          "p95": 5.55,
+          "p99": 9.11
+        }
+      },
+      "candidate_port": 1,
+      "candidate_seed": 2026112903,
+      "candidate_stocks": 0,
+      "cell": "cpu9_fd_p1",
+      "effective_checkpoint": {
+        "samefile_as_pinned_argument": true,
+        "sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff"
+      },
+      "faynt_artifacts": null,
+      "frames": 4315,
+      "game_end": "GAME",
+      "game_frames_per_second": 154.649,
+      "iso_sha256": "0de05981a34156b9cedcef73c73d4244ac05cf6149ab3c9cfed917698819e464",
+      "last_postframe_percents": {
+        "1": 64.29000091552734,
+        "2": 29.549999237060547
+      },
+      "last_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "opponent": "cpu:9",
+      "opponent_seed": null,
+      "opponent_stocks": 4,
+      "replay": {
+        "bytes": 1494769,
+        "path": "games/cpu9_fd_p1/replays/2026-11-Mainline/Game_20261129T121101.slp",
+        "sha256": "d9dc984a4536b81bbf8b9dd732a65a512f8ad6ffa2fdac8a9e425638ccbc14bd"
+      },
+      "result_sha256": "d542dcba91cdd999b59515b73c50a6dbe4178e8b77dd5eb7a6a73eafee2465ec",
+      "rules": {
+        "lras_initiator": null,
+        "stage_id": 32,
+        "stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "runtime_sha256": {
+        "bin/Slippi_Mainline_ExiAI.AppImage": "3e8c26a76286d4d101b6ac252812c5c8cf9b681fdd5ce578bc4b65ccbbdd9bf0",
+        "melee_llm/bots/__init__.py": "2c1252e58ce6621c2eab41d8f0fc2d2bc92d4f65d38c14218b2bb7f0b21b017d",
+        "melee_llm/bots/agent.py": "4ef9f84a4534d00b65813524cc9fe3994570895266cbb6fadd807b73b4e38c1d",
+        "melee_llm/bots/bot_faynt.py": "53721d1194448fbee502536b1eed0fe1204a91633620bcf0370a291eca30cea0",
+        "melee_llm/bots/bot_meleebot.py": "6b13a453993e9cdec95a8f6483ff91c87939115127d35296da7cd8dca4f79839",
+        "melee_llm/players.py": "4b10a8a4aefe5edad870caa0f4fff5af530236b58678733529a68e76728ea373",
+        "melee_llm/runner.py": "79d1ca0e4c97d3d01ba759efbabf8f573bb4cd5ccf2b0dbe2609556e78e181a1",
+        "train/meleebot/features.py": "b9a86f80717e1011f6761ec307654db91c5a7173f07953e5444396cfc61a4290",
+        "train/meleebot/model.py": "41a683c0d9c1d06d85dd88d81500ea121e5b9f1f5b61cfa16b5b8aff22217e02",
+        "train/meleebot/play.py": "6bf5bc74a6e87f5d2ca9ee2807a0deb9298931148f49504134ec3f7b2a3c036e"
+      },
+      "score": 0.0,
+      "slippi_port": 52122,
+      "stage": "FINAL_DESTINATION",
+      "wall_seconds": 27.90189242362976,
+      "winner_port": 2,
+      "winner_verified_from_final_postframe": true,
+      "winner_verified_from_replay_placement": true
+    },
+    {
+      "bot_runtime": "existing local WSL Python 3.12 environment with Torch/libmelee; path withheld",
+      "candidate_errors": 0,
+      "candidate_latency": {
+        "model_ms": {
+          "max": 135.89,
+          "mean": 6.9,
+          "n": 6054,
+          "p50": 2.29,
+          "p95": 29.21,
+          "p99": 40.49
+        },
+        "round_trip_ms": {
+          "max": 148.68,
+          "mean": 8.27,
+          "n": 6054,
+          "p50": 2.85,
+          "p95": 33.9,
+          "p99": 45.92
+        }
+      },
+      "candidate_port": 2,
+      "candidate_seed": 2026112904,
+      "candidate_stocks": 0,
+      "cell": "cpu9_fd_p2",
+      "effective_checkpoint": {
+        "samefile_as_pinned_argument": true,
+        "sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff"
+      },
+      "faynt_artifacts": null,
+      "frames": 6054,
+      "game_end": "GAME",
+      "game_frames_per_second": 65.785,
+      "iso_sha256": "0de05981a34156b9cedcef73c73d4244ac05cf6149ab3c9cfed917698819e464",
+      "last_postframe_percents": {
+        "1": 37.0,
+        "2": 101.05999755859375
+      },
+      "last_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "opponent": "cpu:9",
+      "opponent_seed": null,
+      "opponent_stocks": 4,
+      "replay": {
+        "bytes": 2082203,
+        "path": "games/cpu9_fd_p2/replays/2026-11-Mainline/Game_20261129T121146.slp",
+        "sha256": "5b3e4f464d2fe881751077e0a1c21eedf48a24dad48b99d5380fde621c461209"
+      },
+      "result_sha256": "262cb5752d48021351952aec99d3bc6c2fa901c3eec5dd4289a0d93110b599a1",
+      "rules": {
+        "lras_initiator": null,
+        "stage_id": 32,
+        "stocks": 4,
+        "timer_seconds": 480,
+        "ucf": true
+      },
+      "runtime_sha256": {
+        "bin/Slippi_Mainline_ExiAI.AppImage": "3e8c26a76286d4d101b6ac252812c5c8cf9b681fdd5ce578bc4b65ccbbdd9bf0",
+        "melee_llm/bots/__init__.py": "2c1252e58ce6621c2eab41d8f0fc2d2bc92d4f65d38c14218b2bb7f0b21b017d",
+        "melee_llm/bots/agent.py": "4ef9f84a4534d00b65813524cc9fe3994570895266cbb6fadd807b73b4e38c1d",
+        "melee_llm/bots/bot_faynt.py": "53721d1194448fbee502536b1eed0fe1204a91633620bcf0370a291eca30cea0",
+        "melee_llm/bots/bot_meleebot.py": "6b13a453993e9cdec95a8f6483ff91c87939115127d35296da7cd8dca4f79839",
+        "melee_llm/players.py": "4b10a8a4aefe5edad870caa0f4fff5af530236b58678733529a68e76728ea373",
+        "melee_llm/runner.py": "79d1ca0e4c97d3d01ba759efbabf8f573bb4cd5ccf2b0dbe2609556e78e181a1",
+        "train/meleebot/features.py": "b9a86f80717e1011f6761ec307654db91c5a7173f07953e5444396cfc61a4290",
+        "train/meleebot/model.py": "41a683c0d9c1d06d85dd88d81500ea121e5b9f1f5b61cfa16b5b8aff22217e02",
+        "train/meleebot/play.py": "6bf5bc74a6e87f5d2ca9ee2807a0deb9298931148f49504134ec3f7b2a3c036e"
+      },
+      "score": 0.0,
+      "slippi_port": 52123,
+      "stage": "FINAL_DESTINATION",
+      "wall_seconds": 92.02743625640869,
+      "winner_port": 1,
+      "winner_verified_from_final_postframe": true,
+      "winner_verified_from_replay_placement": true
+    }
+  ],
+  "limitations": [
+    "four games per opponent are descriptive and do not estimate stable strength",
+    "Dolphin fast uses blocking input, so slow inference reduces wall-clock throughput instead of dropping decisions",
+    "the policy observes raw Slippi fields and both players' prior controller states; it has no future-state or rollback access",
+    "CPU 9 is deterministic enough for repeated trajectories to be possible; cells differ by stage, port and policy seed",
+    "this is not an official Melee Bench rating"
+  ],
+  "preflight_sha256": "4b14c98c3464bc8d1777353d52272113cef2a73194a20d0b6126be62e50c5eb1",
+  "prereg_sha256": "7549aee0e9c519da965cdf6eaf6fdcf5aafdb0576eb61ace1dbfb09aa187959e",
+  "schema": "own_fox_game_manifest.v1",
+  "scope": "local Dolphin evidence only; no promotion and no Faynt escalation unless both paired score and stock margin improve",
+  "smoke_sha256": "d64a21e4912618f0e119f0ac08f7082f7abd41d4c5ed5bdf3316c44dd6882dfb"
+}

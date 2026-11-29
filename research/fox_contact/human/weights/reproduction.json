@@ -1,0 +1,12 @@
+{
+  "schema": "fox-contact-human-reproduction-v1",
+  "command_matches_readme": true,
+  "source_samples_sha256": "fc47bcc705d034d037ac36a060fbe0f2751536a800dd40e20617b1b8fc4c0375",
+  "independent_output_directory": "outside_repository",
+  "state_dict_tensor_equal": true,
+  "torchscript_outputs_equal_on_seeded_97x44_probe": true,
+  "byte_identical": {
+    "contact_policy.pt": "19590e25190b6920d9d52111d77e9272653a9e8c85fc2ca4f5a0938af86f36cd",
+    "contact_policy.ts": "eb68760bf1fc9c1949d6928eb84e6d377f5953052ea755a25b6ad7e3bbb87e4c"
+  }
+}

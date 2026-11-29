@@ -1,0 +1,17 @@
+{
+  "schema": "fox-contact-human-release-v1",
+  "contains_test": false,
+  "training_backend": "cpu",
+  "environment": {
+    "python": "3.14.2",
+    "torch": "2.10.0+cu128",
+    "numpy": "2.3.5"
+  },
+  "files": {
+    "abi.json": "e95d6377e823e9e83c421e5b41dc93aa3207d1e055ea0f2f65f401c0e0d6a19b",
+    "contact_policy.pt": "19590e25190b6920d9d52111d77e9272653a9e8c85fc2ca4f5a0938af86f36cd",
+    "contact_policy.ts": "eb68760bf1fc9c1949d6928eb84e6d377f5953052ea755a25b6ad7e3bbb87e4c",
+    "result.json": "6be6349653fd82153ebeb0f486ad743b69b8a7a908d543fdcdcd6350843f7222",
+    "reproduction.json": "0d5b98ace4b905e963bb3a30081700d40eed648fddc24dc17d204950f8efc33a"
+  }
+}

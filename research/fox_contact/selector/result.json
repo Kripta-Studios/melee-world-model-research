@@ -1,0 +1,368 @@
+{
+  "artifact": {
+    "base_checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+    "path": "selector.joblib",
+    "sha256": "8e2a4612394607354416a87d61af161847fd4b64ca69d520e696be4f3f2236b0"
+  },
+  "causal": true,
+  "predictions": {
+    "path": "predictions.jsonl",
+    "sha256": "013e8a5ebfc6f7e7a83b2019d8bf47531524f2c20792c0358ff5619e3c4786c6",
+    "discordant_better": 10,
+    "discordant_worse": 3,
+    "two_sided_exact_sign_p": 0.09228515625,
+    "clustered_evaluation_seeds": 4
+  },
+  "data": {
+    "all_own_sequences_repeat_one_action_four_frames": true,
+    "dataset_sha256": "681630a839620d27b37e24051a08d099e1b1a469035e533e678aa553c17709e0",
+    "evaluation_roots": 256,
+    "feature_dim": 391,
+    "fit_roots": 256,
+    "outcomes": {
+      "no_event": 915,
+      "own_first": 552,
+      "received_first": 537,
+      "tie": 44
+    },
+    "roots": 512,
+    "rows_sha256": "aac2dacb1ac63ef9c8a1cfc7efaab859448b83c120c588c5d535d02ba3461572",
+    "unique_own_sequences_fit": 88
+  },
+  "evaluation": {
+    "bc_prior_control": {
+      "changed_from_prior": 0,
+      "eligible_roots": 173,
+      "own_first_all": 60,
+      "own_first_eligible": 60,
+      "received_first_eligible": 88,
+      "roots": 256,
+      "selected_outcomes": {
+        "no_event": 101,
+        "own_first": 60,
+        "received_first": 88,
+        "tie": 7
+      },
+      "success_rate_eligible": 0.3468208092485549
+    },
+    "paired_own_first_delta": 7,
+    "same_roots_candidates_and_outcomes": true,
+    "selector": {
+      "changed_from_prior": 152,
+      "eligible_roots": 173,
+      "own_first_all": 67,
+      "own_first_eligible": 67,
+      "received_first_eligible": 86,
+      "roots": 256,
+      "selected_outcomes": {
+        "no_event": 95,
+        "own_first": 67,
+        "received_first": 86,
+        "tie": 8
+      },
+      "success_rate_eligible": 0.3872832369942196
+    },
+    "selector_better_roots": 10,
+    "selector_worse_roots": 3
+  },
+  "limits": [
+    "The 256 evaluation roots are out-of-fit-seed, not independent human play.",
+    "Candidate own sequences in v2 repeat one action for four frames; no combo claim is made.",
+    "The control and selector rank the identical four candidates on each root.",
+    "Approach/recovery fallbacks are deterministic engineering, not learned from v2."
+  ],
+  "runtime": {
+    "numpy": "2.3.5",
+    "python": "3.14.2",
+    "sklearn": "1.8.0",
+    "wall_s": 171.45635795593262
+  },
+  "schema": "fox-contact-selector-result.v1",
+  "selection": {
+    "chosen_abstain_margin": -1000000000.0,
+    "fit_group_cv": "leave-one-fit-seed-out",
+    "model": "ExtraTreesRegressor",
+    "threshold_trials": [
+      {
+        "changed_from_prior": 150,
+        "eligible_roots": 155,
+        "objective": [
+          86,
+          -43,
+          -150
+        ],
+        "own_first_all": 86,
+        "own_first_eligible": 86,
+        "received_first_eligible": 43,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 122,
+          "own_first": 86,
+          "received_first": 43,
+          "tie": 5
+        },
+        "success_rate_eligible": 0.5548387096774193,
+        "threshold": -1000000000.0
+      },
+      {
+        "changed_from_prior": 150,
+        "eligible_roots": 155,
+        "objective": [
+          86,
+          -43,
+          -150
+        ],
+        "own_first_all": 86,
+        "own_first_eligible": 86,
+        "received_first_eligible": 43,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 122,
+          "own_first": 86,
+          "received_first": 43,
+          "tie": 5
+        },
+        "success_rate_eligible": 0.5548387096774193,
+        "threshold": 0.0
+      },
+      {
+        "changed_from_prior": 52,
+        "eligible_roots": 155,
+        "objective": [
+          80,
+          -43,
+          -52
+        ],
+        "own_first_all": 80,
+        "own_first_eligible": 80,
+        "received_first_eligible": 43,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 127,
+          "own_first": 80,
+          "received_first": 43,
+          "tie": 6
+        },
+        "success_rate_eligible": 0.5161290322580645,
+        "threshold": 0.01
+      },
+      {
+        "changed_from_prior": 35,
+        "eligible_roots": 155,
+        "objective": [
+          80,
+          -43,
+          -35
+        ],
+        "own_first_all": 80,
+        "own_first_eligible": 80,
+        "received_first_eligible": 43,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 127,
+          "own_first": 80,
+          "received_first": 43,
+          "tie": 6
+        },
+        "success_rate_eligible": 0.5161290322580645,
+        "threshold": 0.02
+      },
+      {
+        "changed_from_prior": 34,
+        "eligible_roots": 155,
+        "objective": [
+          80,
+          -43,
+          -34
+        ],
+        "own_first_all": 80,
+        "own_first_eligible": 80,
+        "received_first_eligible": 43,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 127,
+          "own_first": 80,
+          "received_first": 43,
+          "tie": 6
+        },
+        "success_rate_eligible": 0.5161290322580645,
+        "threshold": 0.03
+      },
+      {
+        "changed_from_prior": 26,
+        "eligible_roots": 155,
+        "objective": [
+          79,
+          -42,
+          -26
+        ],
+        "own_first_all": 79,
+        "own_first_eligible": 79,
+        "received_first_eligible": 42,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 129,
+          "own_first": 79,
+          "received_first": 42,
+          "tie": 6
+        },
+        "success_rate_eligible": 0.5096774193548387,
+        "threshold": 0.04
+      },
+      {
+        "changed_from_prior": 22,
+        "eligible_roots": 155,
+        "objective": [
+          79,
+          -42,
+          -22
+        ],
+        "own_first_all": 79,
+        "own_first_eligible": 79,
+        "received_first_eligible": 42,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 129,
+          "own_first": 79,
+          "received_first": 42,
+          "tie": 6
+        },
+        "success_rate_eligible": 0.5096774193548387,
+        "threshold": 0.05
+      },
+      {
+        "changed_from_prior": 18,
+        "eligible_roots": 155,
+        "objective": [
+          77,
+          -42,
+          -18
+        ],
+        "own_first_all": 77,
+        "own_first_eligible": 77,
+        "received_first_eligible": 42,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 131,
+          "own_first": 77,
+          "received_first": 42,
+          "tie": 6
+        },
+        "success_rate_eligible": 0.4967741935483871,
+        "threshold": 0.075
+      },
+      {
+        "changed_from_prior": 14,
+        "eligible_roots": 155,
+        "objective": [
+          75,
+          -41,
+          -14
+        ],
+        "own_first_all": 75,
+        "own_first_eligible": 75,
+        "received_first_eligible": 41,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 134,
+          "own_first": 75,
+          "received_first": 41,
+          "tie": 6
+        },
+        "success_rate_eligible": 0.4838709677419355,
+        "threshold": 0.1
+      },
+      {
+        "changed_from_prior": 6,
+        "eligible_roots": 155,
+        "objective": [
+          74,
+          -41,
+          -6
+        ],
+        "own_first_all": 74,
+        "own_first_eligible": 74,
+        "received_first_eligible": 41,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 136,
+          "own_first": 74,
+          "received_first": 41,
+          "tie": 5
+        },
+        "success_rate_eligible": 0.4774193548387097,
+        "threshold": 0.15
+      },
+      {
+        "changed_from_prior": 1,
+        "eligible_roots": 155,
+        "objective": [
+          72,
+          -41,
+          -1
+        ],
+        "own_first_all": 72,
+        "own_first_eligible": 72,
+        "received_first_eligible": 41,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 138,
+          "own_first": 72,
+          "received_first": 41,
+          "tie": 5
+        },
+        "success_rate_eligible": 0.4645161290322581,
+        "threshold": 0.2
+      },
+      {
+        "changed_from_prior": 0,
+        "eligible_roots": 155,
+        "objective": [
+          72,
+          -41,
+          0
+        ],
+        "own_first_all": 72,
+        "own_first_eligible": 72,
+        "received_first_eligible": 41,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 138,
+          "own_first": 72,
+          "received_first": 41,
+          "tie": 5
+        },
+        "success_rate_eligible": 0.4645161290322581,
+        "threshold": 0.3
+      },
+      {
+        "changed_from_prior": 0,
+        "eligible_roots": 155,
+        "objective": [
+          72,
+          -41,
+          0
+        ],
+        "own_first_all": 72,
+        "own_first_eligible": 72,
+        "received_first_eligible": 41,
+        "roots": 256,
+        "selected_outcomes": {
+          "no_event": 138,
+          "own_first": 72,
+          "received_first": 41,
+          "tie": 5
+        },
+        "success_rate_eligible": 0.4645161290322581,
+        "threshold": 0.5
+      }
+    ],
+    "utility": {
+      "no_event": 0,
+      "own_first": 1,
+      "received_first": -1,
+      "tie": -0.25
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "fox-contact-arena-abi-v1",
+  "tensor": {
+    "dtype": "float32",
+    "shape": [
+      1,
+      44
+    ],
+    "ordered_features": [
+      "dx",
+      "dy",
+      "distance",
+      "toward_sign",
+      "me_vx_air",
+      "me_vx_ground",
+      "me_vy",
+      "me_kbx",
+      "me_kby",
+      "opp_vx_air",
+      "opp_vx_ground",
+      "opp_vy",
+      "opp_kbx",
+      "opp_kby",
+      "me_percent",
+      "opp_percent",
+      "me_shield",
+      "opp_shield",
+      "me_state_age",
+      "opp_state_age",
+      "me_hitstun",
+      "opp_hitstun",
+      "me_hitlag",
+      "opp_hitlag",
+      "me_stocks",
+      "opp_stocks",
+      "me_jumps",
+      "opp_jumps",
+      "me_facing_toward",
+      "opp_facing_toward",
+      "me_airborne",
+      "opp_airborne",
+      "me_invuln",
+      "opp_invuln",
+      "prev_stick_x_toward",
+      "prev_stick_y",
+      "prev_cstick_active",
+      "prev_trigger",
+      "prev_a",
+      "prev_b",
+      "prev_jump",
+      "prev_shield",
+      "prev_z",
+      "command_age"
+    ]
+  },
+  "outputs": [
+    {
+      "name": "macro_logits",
+      "shape": [
+        1,
+        8
+      ]
+    },
+    {
+      "name": "outcome_logits",
+      "shape": [
+        1,
+        4
+      ]
+    }
+  ],
+  "macro_enum": [
+    "WAIT",
+    "APPROACH",
+    "RETREAT",
+    "ATTACK",
+    "SPECIAL",
+    "SHIELD",
+    "JUMP",
+    "GRAB"
+  ],
+  "outcome_enum": [
+    "NO_TOUCH",
+    "WHIFF",
+    "TOUCH",
+    "PUNISH_CONTEXT"
+  ],
+  "torchscript": "contact_policy.ts",
+  "state_dict": "contact_policy.pt",
+  "causality": "features are current/past only; outcome head is auxiliary and never fed back",
+  "execution": "decode selected macro with contact_policy.decode_macro; four controller frames; mirror x toward opponent",
+  "range_gate": "adapter should emit WAIT when distance > 45 game units"
+}

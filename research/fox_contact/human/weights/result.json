@@ -1,0 +1,106 @@
+{
+  "schema": "fox-contact-human-train-result-v1",
+  "contains_test": false,
+  "device": "cpu",
+  "gpu": null,
+  "seed": 20261129,
+  "epochs": 4,
+  "batch": 32768,
+  "lr": 0.001,
+  "max_train": 100000,
+  "elapsed_seconds": 35.03104901313782,
+  "parameters": 14796,
+  "samples_sha256": "fc47bcc705d034d037ac36a060fbe0f2751536a800dd40e20617b1b8fc4c0375",
+  "train": {
+    "samples": 100000,
+    "macro_accuracy": 0.64434,
+    "outcome_accuracy": 0.45959,
+    "repeat_macro_accuracy": 0.86247,
+    "command_change_rate": 0.46845,
+    "macro_accuracy_on_command_change": 0.5389048991354467,
+    "repeat_macro_accuracy_on_command_change": 0.706414772120824,
+    "macro_by_outcome": {
+      "NO_TOUCH": {
+        "n": 61481,
+        "accuracy": 0.5814153966266001
+      },
+      "WHIFF": {
+        "n": 29224,
+        "accuracy": 0.7761086777990692
+      },
+      "TOUCH": {
+        "n": 7018,
+        "accuracy": 0.6527500712453691
+      },
+      "PUNISH_CONTEXT": {
+        "n": 2277,
+        "accuracy": 0.6262626262626263
+      }
+    },
+    "predicted_macro_counts": {
+      "WAIT": 16675,
+      "APPROACH": 11026,
+      "RETREAT": 11543,
+      "ATTACK": 11699,
+      "SPECIAL": 17077,
+      "SHIELD": 13046,
+      "JUMP": 10810,
+      "GRAB": 8124
+    }
+  },
+  "validation": {
+    "samples": 293026,
+    "macro_accuracy": 0.6190986465364848,
+    "outcome_accuracy": 0.44997713513476617,
+    "repeat_macro_accuracy": 0.8754649758041948,
+    "command_change_rate": 0.44884412987243455,
+    "macro_accuracy_on_command_change": 0.5169666142043597,
+    "repeat_macro_accuracy_on_command_change": 0.722542825209279,
+    "macro_by_outcome": {
+      "NO_TOUCH": {
+        "n": 207243,
+        "accuracy": 0.5834792972500881
+      },
+      "WHIFF": {
+        "n": 60354,
+        "accuracy": 0.7394041819929085
+      },
+      "TOUCH": {
+        "n": 18963,
+        "accuracy": 0.6228972209038655
+      },
+      "PUNISH_CONTEXT": {
+        "n": 6466,
+        "accuracy": 0.6266625425301577
+      }
+    },
+    "predicted_macro_counts": {
+      "WAIT": 56687,
+      "APPROACH": 36118,
+      "RETREAT": 41440,
+      "ATTACK": 41541,
+      "SPECIAL": 35002,
+      "SHIELD": 48132,
+      "JUMP": 23440,
+      "GRAB": 10666
+    }
+  },
+  "log": [
+    {
+      "epoch": 1,
+      "train_loss": 2.5566949089050293
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.5047587828826905
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.4507078075408937
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.3905744091796874
+    }
+  ]
+}

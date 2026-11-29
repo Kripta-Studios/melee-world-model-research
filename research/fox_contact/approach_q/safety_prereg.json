@@ -1,0 +1,23 @@
+{
+  "schema": "fox_contact_approach_q_post_contact_safety_prereg.v1",
+  "status": "PREPARED_NOT_RUN",
+  "frozen_parent_policy_sha256": "41ffaa924ca6db772c47b2f55ba4689adea2c6e89e0b752160590d69ddfb02c3",
+  "question": "Can a short state-only exit after a safe close opening retain contact while reducing Faynt's reply damage?",
+  "arms": {
+    "approach_q": "frozen policy.json unchanged",
+    "approach_q_safe_exit": "after candidate deals close-range damage without simultaneous damage, shield if grounded threat is active; otherwise retreat toward centre for at most 18 frames, then return to frozen Approach-Q"
+  },
+  "design": {
+    "seeds": [71264100, 71264101, 71264102, 71264103],
+    "stages": [31, 32],
+    "candidate_ports": [0, 1],
+    "max_frame": 3600,
+    "paired": true,
+    "opponent": "frozen native Faynt-10M-Arena",
+    "opponent_actions_as_labels": false
+  },
+  "primary_metric": "damage received in the 90 frames after each candidate safe-close opening",
+  "retention_gate": "safe-close openings must be at least 80% of frozen Approach-Q",
+  "secondary_metrics": ["stocks_taken", "damage_margin", "first_damage", "candidate_self_destructs"],
+  "promotion_gate": "lower paired post-contact reply damage, pass retention gate, and no worse candidate self-destruct count"
+}

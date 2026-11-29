@@ -1,0 +1,94 @@
+{
+  "schema": "own-fox-d0-competitive-release-v1",
+  "status": "candidate_pending_gameplay",
+  "checkpoint": "step25300.pt",
+  "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "checkpoint_bytes": 4135605,
+  "state_sha256": "5bc31d073022f7b48ce56d6dffaaaa19b62820f518f767f4c105292df5dcd942",
+  "step": 25300,
+  "seed": 2,
+  "config": {"layers": 4, "width": 128, "heads": 4, "context": 256, "dropout": 0.1, "n_stick": 40, "pos": "rope", "features": "v1"},
+  "ranks": {"UNKNOWN": 1, "PLATINUM": 1504, "DIAMOND": 1094, "MASTER": 1800, "PRO": 0},
+  "lineage": {
+    "parent_step5300_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+    "grandparent_step1000_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+    "random_init_origin": true,
+    "initial_state_sha256": "6209f1a956e371ad4185f2821b9bda3a78fcd7f98caef58f3a4577e48eca7d81",
+    "teacher_checkpoint": null,
+    "external_weights": []
+  },
+  "conditioning": {"delay": 0, "rank": "UNKNOWN", "win": null},
+  "controller": {
+    "ordered_heads": ["shoulder", "cstick", "stick", "buttons"],
+    "sizes": [3, 9, 40, 32],
+    "complete_physical_decode": true,
+    "decoded_cases_tested": 7560,
+    "physical_ranges_ok": true,
+    "runtime_cpu_threads": 2,
+    "runtime_latency_ms": {"p50": 1.13, "p95": 1.74, "max": 2.06}
+  },
+  "data": {
+    "id": "e1-train2199-pilot24-val-no-test",
+    "contains_test": false,
+    "train_replays": 2199,
+    "validation_replays": 24,
+    "frames_bin_sha256": "1183b9d8ce5a78ead9334801823ec12da453d75a796c493990551f5499d151d3",
+    "games_npz_sha256": "daee08e85798db8379091bde8c0d432d1ccba7808b51f79fea884cf50c357c69",
+    "meta_json_sha256": "1d81dc5a21810e671a38bfb8940cb92b296fb073b27b42d94fcbb3703ae2692d"
+  },
+  "training": {
+    "additional_steps": 20000,
+    "sampled_frame_examples": 163840000,
+    "minutes": 19.59,
+    "device": "mps-fp32",
+    "optimizer": "AdamW reset from parent",
+    "learning_rate": 0.00005,
+    "betas": [0.9, 0.95],
+    "weight_decay": 0.05,
+    "schedule": "cosine from 1.0 to 0.1",
+    "sampling": "uniform game, then uniform valid window",
+    "script_sha256": "c5f609ed84b4fe89c5b5090b9803f6fc62bd857188ac5a933754ba5326838170",
+    "audited_final_protocol_sha256": "9240ee95da06adc13d55f68c61dbb15ff278497c2a139be0e21cf27776227524",
+    "prelaunch_protocol_snapshot_sha256": null,
+    "protocol_timing_note": "C1 conditioning amendment was written before the fixed relaunch; the exact prelaunch byte snapshot was not preserved. The only post-run edit corrected invalid-attempt accounting from observed 12250 to logged 12750/selected 12500."
+  },
+  "selection": {
+    "rule": "minimum fixed pilot24 D0 validation loss; minimum 15000 and maximum 20000 additional steps; degradation stop did not fire",
+    "selected_additional_step": 20000,
+    "stop_reason": "max_steps",
+    "validation_loss_curve": [
+      {"additional_step": 2500, "loss": 1.2497},
+      {"additional_step": 5000, "loss": 1.2055},
+      {"additional_step": 7500, "loss": 1.1739},
+      {"additional_step": 10000, "loss": 1.1610},
+      {"additional_step": 12500, "loss": 1.1480},
+      {"additional_step": 15000, "loss": 1.1418},
+      {"additional_step": 17500, "loss": 1.1381},
+      {"additional_step": 20000, "loss": 1.135349}
+    ]
+  },
+  "pilot24_d0": {
+    "same_20_target_hashes_parent_and_candidate": true,
+    "parent_step5300": {"loss": 1.321776, "joint_accuracy": 0.636493, "changed_joint_accuracy": 0.180120},
+    "candidate_step25300": {"loss": 1.135349, "joint_accuracy": 0.690656, "changed_joint_accuracy": 0.196334},
+    "persistence_joint_accuracy": 0.737622,
+    "changed_joint_n": 42988
+  },
+  "invalid_attempt": {
+    "eligible": false,
+    "reason": "real rank/win conditioning mismatched UNKNOWN/None deployment",
+    "last_logged_train_step": 12750,
+    "last_selected_step": 12500,
+    "selected_checkpoint_sha256": "eb66a4f1e08fc3b2c94d5ed2a31135ab3358d8c5b62aecd84137fa54184a197d",
+    "log_sha256": "1845ddc1d64460d4b0117324d9eb5944850917ead2bf80175042fa7d80831aa9",
+    "private_source_stdout_sha256": "e71a9391a46fb9bb64a9c0124d7ca65dbf7ef73b90599016c7baf98fe051f1d1",
+    "public_sanitized_stdout_sha256": "12b78c686157ebd7b813fe516289c27dc5310cecc4393706bf30a731628bf37e"
+  },
+  "evidence": {
+    "run_sha256": "a62086d22c781b907caffb362e5dc6f477bf579a2b40a2bc4d04c8d7144e6c5d",
+    "log_sha256": "dcc52498df057e5b63d8f1b07bc3d0431b2d2c482c257af4a489ce9bca5a7c5b",
+    "offline_sha256": "826b00ad1a31be49fd932172f726ecb80a06a3e7a8a0ab1136a7c4b5c9a9f11e",
+    "runtime_smoke_sha256": "afd3cb13a8c4c9023b8f2b338145d809d18daf5408040f551d121ee5f6420275"
+  },
+  "privacy": {"absolute_private_paths": false, "artifact_metadata_scan": "pass"}
+}

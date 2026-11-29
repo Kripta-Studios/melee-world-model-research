@@ -1,0 +1,18 @@
+{
+  "schema": "own-fox-d0-competitive-run-v1",
+  "parent_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+  "steps_completed": 20000,
+  "best_continuation_step": 20000,
+  "total_step": 25300,
+  "best_val_loss": 1.1353491928428412,
+  "sampled_frame_examples": 163840000,
+  "minutes": 19.59,
+  "conditioning": {
+    "delay": 0,
+    "rank": "UNKNOWN",
+    "win": null
+  },
+  "stop_reason": "max_steps",
+  "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "contains_test": false
+}

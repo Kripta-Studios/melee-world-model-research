@@ -24,12 +24,13 @@ def main():
     p=argparse.ArgumentParser(); p.add_argument("checkpoint"); p.add_argument("data_dir"); p.add_argument("out")
     p.add_argument("--batch",type=int,default=32); p.add_argument("--batches",type=int,default=20)
     p.add_argument("--checkpoint-id",help="canonical public identifier; defaults to checkpoint basename")
+    p.add_argument("--delay-min",type=int,default=0); p.add_argument("--delay-max",type=int,default=fe.MAX_DELAY)
     p.add_argument("--device",default="cuda" if torch.cuda.is_available() else "cpu"); a=p.parse_args()
     root=Path(a.data_dir); meta=json.loads((root/"meta.json").read_text(encoding="utf-8"))
     if meta.get("contains_test") is not False: raise SystemExit("dataset may not contain test")
     games=dict(np.load(root/"games.npz")); frames=np.memmap(root/"frames.bin",FRAME,"r")
     model,ck=load(a.checkpoint,a.device); centers=model.stick_centers.cpu().numpy(); val=subset(games,games["val"]==1)
-    maker=Windows(str(root),val,centers,a.batch,model.config.context,2,model.config.features,(0,fe.MAX_DELAY))
+    maker=Windows(str(root),val,centers,a.batch,model.config.context,2,model.config.features,(a.delay_min,a.delay_max))
     totals={h:{"nll":0.,"acc":0.} for h in HEADS}; n=jm=jp=cn=cm=0; hashes=[]; model.eval()
     with torch.inference_mode():
       for i in range(a.batches):
@@ -47,6 +48,7 @@ def main():
         n+=okm.numel(); jm+=okm.sum().item(); jp+=okp.sum().item(); cn+=changed.sum().item(); cm+=(okm&changed).sum().item()
     rec={"schema":"own-fox-offline-eval-v1","checkpoint":a.checkpoint_id or Path(a.checkpoint).name,"step":ck.get("step"),
       "initial_state_sha256":ck.get("initial_state_sha256"),"rank":"UNKNOWN","win":None,"device":a.device,"batch_seeds":list(range(a.batches)),
+      "delay_range":[a.delay_min,a.delay_max],
       "target_sha256":hashes,"heads":{h:{k:round(v,6) for k,v in d.items()} for h,d in totals.items()},
       "loss":round(sum(d["nll"] for d in totals.values()),6),"joint_acc":round(jm/n,6),
       "persistence_joint_acc":round(jp/n,6),"changed_joint_n":cn,"changed_joint_acc":round(cm/cn,6) if cn else None,

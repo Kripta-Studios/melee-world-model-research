@@ -1,0 +1,81 @@
+{
+  "schema": "own-fox-offline-eval-v1",
+  "checkpoint": "weights/step25300.pt",
+  "step": 25300,
+  "initial_state_sha256": null,
+  "rank": "UNKNOWN",
+  "win": null,
+  "device": "cuda",
+  "batch_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "delay_range": [
+    0,
+    0
+  ],
+  "target_sha256": [
+    "16242b8970b92e18e33b44993c67b15ceb60919f5e453244d69960c7d9dc502c",
+    "c20799dc3d92f9e43c266eba45a1a5dcdde29f2f5fef183f09e7f40f45701cb5",
+    "2ebb7c5378894de4bf2dca1e68b662e7606448fda87fae67eb7180b8d84f2f1d",
+    "dd6a5a1d936e8f7a4172ffccb2f8c2a617f5de325bfcbb51a156bceee62293c8",
+    "51612365add9ba38e59d1897a7046893c78aea09816cde5023451c6b30cbd67b",
+    "7d7107dc9924b635ac27af82831e07f8be0dcafaf61cae92373802d0d56dc21c",
+    "cb1a887351e65c5d53b261688933a7696a81af5872a6e3c09275553a1ded52d7",
+    "0a696808f4e9db3b74651b7d77b3624facd454a2b7cc9230178e467403715adc",
+    "da5ad11265a392240ef1d2c9d665a3a972417775d4cbabfdbe190daecf566584",
+    "2d4e77141e3ab6c30dd52a4de72f4aa4ed4562e04354917ed04c69bf9d7b8fc6",
+    "39e05416e753f4a992353c088caa03d86592266fcfcc7e2fe827078980ca9c61",
+    "b35755df899e63b9bcaf3f02682b73bd850653e4ece2f0a032f4d7a19297a404",
+    "b978fdaac8c961ee3b27bc8b793bcebbd8c41c9d4773c05e8701d48035825a2d",
+    "2e3f0c9805f48140a47bbc21a26d6b1a17ea5d396942b8d16083f55015bb902a",
+    "9d3418b6473596562b6571ef25574bb21845b7e1e952dce37fbf84dba63a571f",
+    "a56327470b0ef1a00a082e0967758c63f44e241a9ca0ef79a8c701d8b419e9f4",
+    "86e507c7a545a41fcb46336d041851c50f118d620903f1843809ff910e50f9dd",
+    "f0d6d062b06fa44ad15c7a644defa90be1494d62b1a30501fd15a321250ea093",
+    "cebe44a7a7f0f783932dfc9fa27b42a353604b60606f7f1fb2aecb187ab0ca1a",
+    "daac64de55240cd2dbbc0c88b4c913b5b5844902503841478474e13bb7176197"
+  ],
+  "heads": {
+    "shoulder": {
+      "nll": 0.07075,
+      "acc": 0.97887
+    },
+    "cstick": {
+      "nll": 0.044563,
+      "acc": 0.990125
+    },
+    "stick": {
+      "nll": 0.79742,
+      "acc": 0.757098
+    },
+    "buttons": {
+      "nll": 0.222616,
+      "acc": 0.934222
+    }
+  },
+  "loss": 1.135349,
+  "joint_acc": 0.690656,
+  "persistence_joint_acc": 0.737622,
+  "changed_joint_n": 42988,
+  "changed_joint_acc": 0.196334,
+  "contains_test": false
+}

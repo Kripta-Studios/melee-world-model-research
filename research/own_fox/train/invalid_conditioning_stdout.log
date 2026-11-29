@@ -1,0 +1,58 @@
+{"step": 250, "loss": 1.3372, "fps": 135098}
+{"step": 500, "loss": 1.3244, "fps": 138834}
+{"step": 750, "loss": 1.3093, "fps": 140080}
+{"step": 1000, "loss": 1.313, "fps": 140632}
+{"step": 1250, "loss": 1.3038, "fps": 140994}
+{"step": 1500, "loss": 1.2863, "fps": 141243}
+{"step": 1750, "loss": 1.2784, "fps": 141418}
+{"step": 2000, "loss": 1.2773, "fps": 141525}
+{"step": 2250, "loss": 1.2817, "fps": 141482}
+{"step": 2500, "loss": 1.2725, "fps": 141525}
+{"continuation_step": 2500, "total_step": 7800, "train": 1.2725, "minutes": 2.42, "shoulder": 0.0819, "cstick": 0.0482, "stick": 0.8983, "buttons": 0.2397, "acc_shoulder": 0.977, "acc_cstick": 0.9899, "acc_stick": 0.7171, "acc_buttons": 0.933, "loss": 1.2681, "best_loss": 1.2681, "best_step": 2500, "degradation_count": 0}
+{"step": 2750, "loss": 1.2763, "fps": 141252}
+{"step": 3000, "loss": 1.2711, "fps": 141323}
+{"step": 3250, "loss": 1.2562, "fps": 141386}
+{"step": 3500, "loss": 1.2483, "fps": 141457}
+{"step": 3750, "loss": 1.2401, "fps": 141519}
+{"step": 4000, "loss": 1.2461, "fps": 141576}
+{"step": 4250, "loss": 1.2488, "fps": 141625}
+{"step": 4500, "loss": 1.2407, "fps": 141666}
+{"step": 4750, "loss": 1.2308, "fps": 141704}
+{"step": 5000, "loss": 1.2289, "fps": 141738}
+{"continuation_step": 5000, "total_step": 10300, "train": 1.2289, "minutes": 4.82, "shoulder": 0.0807, "cstick": 0.0471, "stick": 0.8676, "buttons": 0.2347, "acc_shoulder": 0.977, "acc_cstick": 0.99, "acc_stick": 0.722, "acc_buttons": 0.9336, "loss": 1.2301, "best_loss": 1.2301, "best_step": 5000, "degradation_count": 0}
+{"step": 5250, "loss": 1.2245, "fps": 141634}
+{"step": 5500, "loss": 1.2249, "fps": 141659}
+{"step": 5750, "loss": 1.2238, "fps": 141682}
+{"step": 6000, "loss": 1.2156, "fps": 141702}
+{"step": 6250, "loss": 1.2208, "fps": 141718}
+{"step": 6500, "loss": 1.2173, "fps": 141732}
+{"step": 6750, "loss": 1.2203, "fps": 141729}
+{"step": 7000, "loss": 1.2123, "fps": 141723}
+{"step": 7250, "loss": 1.2044, "fps": 141719}
+{"step": 7500, "loss": 1.2088, "fps": 141712}
+{"continuation_step": 7500, "total_step": 12800, "train": 1.2088, "minutes": 7.23, "shoulder": 0.0787, "cstick": 0.0469, "stick": 0.8424, "buttons": 0.2317, "acc_shoulder": 0.9775, "acc_cstick": 0.99, "acc_stick": 0.7396, "acc_buttons": 0.9337, "loss": 1.1996, "best_loss": 1.1996, "best_step": 7500, "degradation_count": 0}
+{"step": 7750, "loss": 1.2066, "fps": 141618}
+{"step": 8000, "loss": 1.2021, "fps": 141621}
+{"step": 8250, "loss": 1.1967, "fps": 141629}
+{"step": 8500, "loss": 1.1859, "fps": 141624}
+{"step": 8750, "loss": 1.1916, "fps": 141618}
+{"step": 9000, "loss": 1.2007, "fps": 141624}
+{"step": 9250, "loss": 1.1897, "fps": 141630}
+{"step": 9500, "loss": 1.1871, "fps": 141634}
+{"step": 9750, "loss": 1.1837, "fps": 141638}
+{"step": 10000, "loss": 1.1903, "fps": 141643}
+{"continuation_step": 10000, "total_step": 15300, "train": 1.1903, "minutes": 9.64, "shoulder": 0.0748, "cstick": 0.0469, "stick": 0.8315, "buttons": 0.2324, "acc_shoulder": 0.978, "acc_cstick": 0.99, "acc_stick": 0.7448, "acc_buttons": 0.9336, "loss": 1.1857, "best_loss": 1.1857, "best_step": 10000, "degradation_count": 0}
+{"step": 10250, "loss": 1.1898, "fps": 141582}
+{"step": 10500, "loss": 1.1913, "fps": 141586}
+{"step": 10750, "loss": 1.1907, "fps": 141589}
+{"step": 11000, "loss": 1.1755, "fps": 141592}
+{"step": 11250, "loss": 1.1797, "fps": 141594}
+{"step": 11500, "loss": 1.1815, "fps": 141595}
+{"step": 11750, "loss": 1.1781, "fps": 141596}
+{"step": 12000, "loss": 1.1768, "fps": 141595}
+{"step": 12250, "loss": 1.1711, "fps": 141595}
+{"step": 12500, "loss": 1.1862, "fps": 141594}
+{"continuation_step": 12500, "total_step": 17800, "train": 1.1862, "minutes": 12.06, "shoulder": 0.0777, "cstick": 0.0465, "stick": 0.8246, "buttons": 0.2328, "acc_shoulder": 0.9776, "acc_cstick": 0.99, "acc_stick": 0.7491, "acc_buttons": 0.9335, "loss": 1.1816, "best_loss": 1.1816, "best_step": 12500, "degradation_count": 0}
+{"step": 12750, "loss": 1.1746, "fps": 141538}
+Traceback (most recent call last):
+  File "$MAC_STAGE/train_competitive_mps.py", line 58, in <module>

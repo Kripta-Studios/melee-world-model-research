@@ -36,3 +36,24 @@ not a replacement for step1000 and remains pending the same-cell game block.
 On the exact same 20 pilot24 target batches, joint accuracy improved from
 55.82% at step1000 to 63.81%; changed-controller joint accuracy improved from
 14.76% to 17.85%. Previous-pad persistence remained higher overall at 73.76%.
+
+## D=0 competitive candidate
+
+The deployment-aligned continuation restarted from immutable step5300 and added
+20,000 steps with `delay=0`, `rank=UNKNOWN`, `win=None` in both train and val.
+It sampled games uniformly, then windows within games. The fixed val loss
+improved at every 2,500-step selection point, from 1.2497 to 1.1353, so the
+predeclared degradation stop did not fire and the 20,000-step point was chosen
+(total logical step 25,300).
+
+On identical D=0 pilot24 targets, step5300 had loss 1.3218, joint accuracy
+63.65% and changed-controller accuracy 18.01%. Step25300 reached 1.1353,
+69.07% and 19.63%, respectively. Previous-pad persistence remained higher
+overall at 73.76%. Physical decode passed 7,560 cases; two-thread CPU latency
+was 1.74 ms p95 after warm-up. The artifact is still only a candidate until the
+same-cell gameplay comparison completes.
+
+An earlier continuation attempt accidentally trained on real rank/win metadata.
+It logged through step 12,750 and is explicitly ineligible; its selected
+checkpoint is not published. `COMPETITIVE_PROTOCOL.md` records the amendment
+made before the clean relaunch.

@@ -1,0 +1,26 @@
+{
+  "schema": "own-fox-runtime-smoke-v1",
+  "checkpoint": "step25300.pt",
+  "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+  "heads": [
+    "shoulder",
+    "cstick",
+    "stick",
+    "buttons"
+  ],
+  "action_sizes": [
+    3,
+    9,
+    40,
+    32
+  ],
+  "decoded_cases": 7560,
+  "physical_ranges_ok": true,
+  "threads": 2,
+  "decisions": 80,
+  "latency_ms": {
+    "p50": 1.13,
+    "p95": 1.74,
+    "max": 2.06
+  }
+}

@@ -42,7 +42,7 @@ def main():
             raise SystemExit("button decode")
          decoded.append(c)
     sha=hashlib.sha256(path.read_bytes()).hexdigest(); latency=speed(model,a.threads,a.n)
-    rec={"schema":"own-fox-runtime-smoke-v1","checkpoint":"run/last.pt","checkpoint_sha256":sha,
+    rec={"schema":"own-fox-runtime-smoke-v1","checkpoint":path.name,"checkpoint_sha256":sha,
          "heads":list(HEADS),"action_sizes":[3,9,40,32],"decoded_cases":len(decoded),
          "physical_ranges_ok":True,"threads":a.threads,"decisions":a.n,"latency_ms":latency}
     out=Path(a.out); out.write_text(json.dumps(rec,indent=2)+"\n",encoding="utf-8"); print(json.dumps(rec))

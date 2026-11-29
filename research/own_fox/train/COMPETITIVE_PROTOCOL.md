@@ -26,9 +26,10 @@ weights or teacher checkpoint.
 
 The first implementation attempt copied game metadata but omitted upstream
 `COND_DROP`, so train tokens always used real rank/win while validation and
-deployment use `UNKNOWN`/`None`. It was interrupted at continuation step 12,250
-and is ineligible for selection or gameplay. No artifact from that attempt is
-promoted.
+deployment use `UNKNOWN`/`None`. It logged training through continuation step
+12,750; its last selected checkpoint was the 12,500 validation point (SHA-256
+`eb66a4f1…`). It was then interrupted and is ineligible for selection or
+gameplay. No artifact from that attempt is promoted.
 
 Before the clean relaunch, the sampler is amended to fix every training token
 to `rank=UNKNOWN` (index 0) and `win=None` (index 2), exactly matching the

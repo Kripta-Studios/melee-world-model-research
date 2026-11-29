@@ -27,10 +27,28 @@
     "games_npz_sha256": "daee08e85798db8379091bde8c0d432d1ccba7808b51f79fea884cf50c357c69",
     "meta_json_sha256": "1d81dc5a21810e671a38bfb8940cb92b296fb073b27b42d94fcbb3703ae2692d"
   },
-  "training": {"continuation_steps": 4300, "total_steps": 5300, "sampled_frame_examples": 35225600, "device": "mps-fp32", "minutes": 4.12},
+  "training": {
+    "continuation_steps": 4300,
+    "total_steps": 5300,
+    "sampled_frame_examples": 35225600,
+    "device": "mps-fp32",
+    "minutes": 4.12,
+    "optimizer": "AdamW reset at continuation start",
+    "learning_rate": 0.0001,
+    "betas": [0.9, 0.95],
+    "weight_decay": 0.05,
+    "schedule": "cosine from 1.0 to 0.1 over 4300 steps",
+    "seed": 1,
+    "recipe_status": "exploratory: SCALE_PROTOCOL froze the throughput gate but did not preregister these optimizer details"
+  },
   "pilot24_validation": {
     "loss": 1.3270,
-    "accuracy": {"shoulder": 0.9753, "cstick": 0.9899, "stick": 0.7028, "buttons": 0.9326}
+    "accuracy": {"shoulder": 0.9753, "cstick": 0.9899, "stick": 0.7028, "buttons": 0.9326},
+    "same_20_target_hashes_as_step1000": true,
+    "joint_accuracy": 0.638086,
+    "persistence_joint_accuracy": 0.737622,
+    "changed_joint_n": 42988,
+    "changed_joint_accuracy": 0.178515
   },
   "promotion": "candidate_only_pending_paired_gameplay"
 }

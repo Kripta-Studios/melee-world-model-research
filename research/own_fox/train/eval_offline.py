@@ -23,6 +23,7 @@ def old_pad(batch, centers):
 def main():
     p=argparse.ArgumentParser(); p.add_argument("checkpoint"); p.add_argument("data_dir"); p.add_argument("out")
     p.add_argument("--batch",type=int,default=32); p.add_argument("--batches",type=int,default=20)
+    p.add_argument("--checkpoint-id",help="canonical public identifier; defaults to checkpoint basename")
     p.add_argument("--device",default="cuda" if torch.cuda.is_available() else "cpu"); a=p.parse_args()
     root=Path(a.data_dir); meta=json.loads((root/"meta.json").read_text(encoding="utf-8"))
     if meta.get("contains_test") is not False: raise SystemExit("dataset may not contain test")
@@ -44,7 +45,7 @@ def main():
           totals[h]["acc"]+=(pred[h]==b[h]).float().mean().item()/a.batches
           okm&=pred[h]==b[h]; okp&=old[h]==b[h]; changed|=old[h]!=b[h]
         n+=okm.numel(); jm+=okm.sum().item(); jp+=okp.sum().item(); cn+=changed.sum().item(); cm+=(okm&changed).sum().item()
-    rec={"schema":"own-fox-offline-eval-v1","checkpoint":str(Path(a.checkpoint).resolve()),"step":ck.get("step"),
+    rec={"schema":"own-fox-offline-eval-v1","checkpoint":a.checkpoint_id or Path(a.checkpoint).name,"step":ck.get("step"),
       "initial_state_sha256":ck.get("initial_state_sha256"),"rank":"UNKNOWN","win":None,"device":a.device,"batch_seeds":list(range(a.batches)),
       "target_sha256":hashes,"heads":{h:{k:round(v,6) for k,v in d.items()} for h,d in totals.items()},
       "loss":round(sum(d["nll"] for d in totals.values()),6),"joint_acc":round(jm/n,6),

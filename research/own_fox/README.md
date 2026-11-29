@@ -18,7 +18,7 @@ PYTHONPATH="$MELEE_LLM/train" python research/own_fox/verify_replay_inputs.py "$
 
 ## Experimentos
 
-En Dolphin, el checkpoint de 1.000 pasos perdió los cuatro cruces contra CPU 9 y los cuatro contra Faynt 10M Arena. Los ocho rivales terminaron con sus cuatro stocks. Se jugó en Battlefield y Final Destination desde ambos puertos. [Manifiesto de las ocho partidas](game/manifest_step1000.json)
+En Dolphin, el checkpoint de 1.000 pasos perdió los cuatro cruces contra CPU 9 y los cuatro contra Faynt 10M Arena. De los 32 stocks perdidos, siete se perdieron fuera del escenario sin haber recibido daño desde la reaparición. El siguiente checkpoint, entrenado hasta 5.300 pasos, mejoró del 55,82 % al 63,81 % de acierto de mando completo en validación. Volvió a perder los cuatro cruces emparejados contra CPU 9. En las doce partidas el rival conservó sus cuatro stocks. [Informe Dolphin](game/RESULT.md) · [Replays y verificador](game/replays/) · [Diagnóstico de las pérdidas](diagnostics/REPORT.md)
 
 | Línea | Qué se mide |
 |---|---|

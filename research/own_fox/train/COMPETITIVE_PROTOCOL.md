@@ -22,3 +22,17 @@ weights or teacher checkpoint.
   separately coordinated same-cell comparison; step1000 and step5300 remain
   immutable.
 
+## Amendment C1 — deployment conditioning
+
+The first implementation attempt copied game metadata but omitted upstream
+`COND_DROP`, so train tokens always used real rank/win while validation and
+deployment use `UNKNOWN`/`None`. It was interrupted at continuation step 12,250
+and is ineligible for selection or gameplay. No artifact from that attempt is
+promoted.
+
+Before the clean relaunch, the sampler is amended to fix every training token
+to `rank=UNKNOWN` (index 0) and `win=None` (index 2), exactly matching the
+already frozen validation and deployment condition. The relaunch starts again
+from immutable step5300, uses a new output directory, and keeps every other
+bound above unchanged.
+

@@ -18,19 +18,22 @@ GROUPS = {
 
 
 def compare(a, b):
-    ids = [game["frame_id"][game["frame_id"] >= 0] for game in (a, b)]
+    ids = [game["frame_id"] for game in (a, b)]
+    if any(len(frames) == 0 for frames in ids) or ids[0][0] != ids[1][0]:
+        raise ValueError("Expected a common first recorded frame")
     count = min(map(len, ids))
-    if not count or any(not np.array_equal(frames[:count], np.arange(count)) for frames in ids):
-        raise ValueError("Expected consecutive frames from zero in both replays")
-    starts = [int(np.searchsorted(game["frame_id"], 0)) for game in (a, b)]
-    out = {"common_frames_examined": count}
+    first_frame = int(ids[0][0])
+    expected = np.arange(first_frame, first_frame + count)
+    if any(not np.array_equal(frames[:count], expected) for frames in ids):
+        raise ValueError("Expected consecutive frames in both replays")
+    out = {"first_frame_examined": first_frame, "common_frames_examined": count}
     for name, keys in GROUPS.items():
         differences = {}
         for key in keys:
-            x, y = [game[key][i:i + count] for game, i in zip((a, b), starts)]
+            x, y = a[key][:count], b[key][:count]
             mismatch = np.flatnonzero(np.any((x != y).reshape(count, -1), axis=1))
             if len(mismatch):
-                differences[key] = int(mismatch[0])
+                differences[key] = first_frame + int(mismatch[0])
         first = min(differences.values(), default=None)
         out[name] = {"first_difference_frame": first,
                      "fields": [k for k, frame in differences.items() if frame == first]}

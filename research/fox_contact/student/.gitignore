@@ -3,6 +3,8 @@ artifacts/
 winner_artifacts/
 winner_artifacts_v2/
 winner_artifacts_v3/
+winner_artifacts_v4/
+winner_artifacts_v5/
 
 # Torch archives may embed workstation paths in debug pickle records.
 weights/*.pt

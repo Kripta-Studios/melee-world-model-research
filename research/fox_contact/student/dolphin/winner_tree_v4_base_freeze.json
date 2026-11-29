@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    {
+      "bytes": 9634,
+      "path": "research/fox_contact/game/run_game.py",
+      "sha256": "c7b65496ff3d41358fda319e7d9b0a221fa1463c88625db15e6efe551480833f"
+    },
+    {
+      "bytes": 1745,
+      "path": "research/fox_contact/student/winner_adapter.py",
+      "sha256": "0afc1fe20645368b1cc9192aa5d500361653cbc133719e9cecbeecfe1ac53bee"
+    },
+    {
+      "bytes": 3579,
+      "path": "research/fox_contact/student/winner.py",
+      "sha256": "255defb429891bff58adda06e0d88c0fe4ef07ca7ca28f2c8dee22c9d6b6a976"
+    },
+    {
+      "bytes": 68229,
+      "path": "research/fox_contact/student/winner_tree_v4/winner_tree.npz",
+      "sha256": "d774bbdc3362fc5b70f7b474df661861800fe81611ef7a51ced44bce2c5bbe43"
+    }
+  ],
+  "created_at": "2026-11-29T17:09:06.576729+00:00",
+  "label": "winner_student_tree_v4_faynt_base_bf_p1_seed20261149",
+  "path_policy": "repo-relative; source execution manifest may retain absolute paths only outside Git",
+  "schema": "fox_contact_freeze.v1"
+}

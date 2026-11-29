@@ -18,6 +18,9 @@ DECISIONS=(
  {"action":"usmash","dir":"toward"},{"action":"grab","throw":"u","dir":"toward"},
  {"action":"nair","jump":"short","dir":"toward","fastfall":True},
  {"action":"nair","jump":"none","dir":"toward","fastfall":True},)
+DECISIONS=DECISIONS+(
+ {"action":"ledge","ledge":"getup"},
+ {"action":"shine","then":"jump","dir":"toward"},)
 KEYS=tuple(json.dumps(x,sort_keys=True) for x in DECISIONS)
 
 def vec(me,op,edge=68.):

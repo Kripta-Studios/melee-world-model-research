@@ -1,0 +1,18 @@
+{
+  "schema": "fox-contact-student-dolphin-evaluation-v1",
+  "contains_test": false,
+  "opponent": "CPU9",
+  "negative_results_retained": true,
+  "games": [
+    {"model_sha256": "e058a195297157b92712b96d3cda0a84571b831de414a3a6e06a6cb444a15d10", "stage": "BATTLEFIELD", "port": 1, "seed": 20261140, "stocks": [0, 4], "winner": "CPU9"},
+    {"model_sha256": "47c75fc4cced390e43b5a8388081e9eb9c77d9f2a8d47eab10d882f062813382", "stage": "BATTLEFIELD", "port": 2, "seed": 20261141, "stocks": [0, 4], "winner": "CPU9"},
+    {"model_sha256": "2f44e128a313dbab7cc4cf0519edd6ae613485cec7254e6cbb32f7736729b02f", "stage": "BATTLEFIELD", "port": 2, "seed": 20261142, "stocks": [0, 3], "winner": "CPU9"},
+    {"model_sha256": "617efa3f3a25ce4a7b290796a161dfc253817eb3b088a1c0ee2eea73d7d823bd", "stage": "BATTLEFIELD", "port": 2, "seed": 20261143, "stocks": [0, 2], "winner": "CPU9"},
+    {"model_sha256": "33712f1210e0cb21591c7476c9b4c33b938e2768a19316f7145f95e30e4cc6f7", "stage": "BATTLEFIELD", "port": 2, "seed": 20261144, "stocks": [0, 1], "winner": "CPU9"},
+    {"model_sha256": "33712f1210e0cb21591c7476c9b4c33b938e2768a19316f7145f95e30e4cc6f7", "stage": "FINAL_DESTINATION", "port": 2, "seed": 20261145, "stocks": [0, 1], "winner": "CPU9"},
+    {"model_sha256": "33712f1210e0cb21591c7476c9b4c33b938e2768a19316f7145f95e30e4cc6f7", "stage": "FINAL_DESTINATION", "port": 1, "seed": 20261146, "stocks": [0, 1], "winner": "CPU9"},
+    {"model_sha256": "d774bbdc3362fc5b70f7b474df661861800fe81611ef7a51ced44bce2c5bbe43", "stage": "FINAL_DESTINATION", "port": 2, "seed": 20261147, "stocks": [0, 1], "winner": "CPU9"},
+    {"model_sha256": "d774bbdc3362fc5b70f7b474df661861800fe81611ef7a51ced44bce2c5bbe43", "stage": "BATTLEFIELD", "port": 1, "seed": 20261148, "stocks": [2, 0], "winner": "student", "frames": 11359, "percent": [140.22, 119.08], "replay_sha256": "2fcec856f7ed985cb1c9259f450d5a68e9d35bee82ef8345e60fe3b9344ddf9f", "result_sha256": "f360e34fa096e9047d0aca5ac6b3b8de3e6ea24e9d5bd3ee9639d09265be9e72", "metrics_sha256": "af1f06d7a475d8cbe67ee825df380213ffafba59dd3d083807155dd0863aefc5"}
+  ],
+  "interpretation": "Development games, not a sealed independent test. The final game proves the standalone learned selector can beat CPU9; all preceding losses remain reported."
+}

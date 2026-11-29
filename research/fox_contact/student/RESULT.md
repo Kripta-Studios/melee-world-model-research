@@ -20,7 +20,16 @@ estuvieron en rango. Los pesos TorchScript tienen SHA-256
 También se exporta un `.npz` equivalente para ejecutar sólo con NumPy en el
 entorno Dolphin, sin instalar PyTorch.
 
-Queda pendiente la prueba causal standalone en Dolphin contra CPU 9,
-contrabalanceando puerto y stage. No se lanzó aquí para no competir por la lane
-de Dolphin compartida. El harness la acepta con `--policy student --selector
-research/fox_contact/student/weights/student_policy.npz`.
+La línea se iteró sin ocultar ocho derrotas. El árbol DAgger
+`winner_tree_v4/winner_tree.npz` (SHA-256 `d774bbdc…`) finalmente ganó en
+Dolphin real a CPU 9 por 2 stocks a 0 en Battlefield/P1: 11.359 frames, 140,22
+% final del estudiante frente a 119,08 % del CPU. No hubo frames nulos ni
+valores no finitos/fuera de rango. El replay ganador tiene SHA-256
+`2fcec856…`; el bloque completo, incluidos los negativos, está resumido en
+`dolphin/evaluation_summary.json`.
+
+Después se destiló también el maestro v4 mejorado y ganador (`79909b…`), que
+añade get-up de cornisa y contacto shine/up-smash. El estudiante resultante
+está en `winner_tree_v5/winner_tree.npz` (SHA-256 `1b7c4738…`): 98,30 % de
+fidelidad en replays val, 99,34 % en cornisa y 97,31 % en shine. Aún no se le
+atribuye un resultado Dolphin; su promoción espera una lane asignada.

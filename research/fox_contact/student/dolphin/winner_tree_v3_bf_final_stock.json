@@ -1,0 +1,129 @@
+{
+  "schema": "fox-contact-final-stock-audit-v1",
+  "candidate_port": 2,
+  "loss_frame": 9866,
+  "first_offstage_frame": 9626,
+  "frames_from_offstage_to_loss": 240,
+  "min_y": -110.28229522705078,
+  "max_abs_x": 79.90813446044922,
+  "jumps_at_first_offstage": 1,
+  "samples_every_30f": [
+    {
+      "frame": 9626,
+      "x": -79.90813446044922,
+      "y": 6.507510185241699,
+      "action": 354,
+      "jumps": 1,
+      "airborne": true,
+      "joy": [
+        0.5,
+        -0.862500011920929
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9656,
+      "x": -70.31999969482422,
+      "y": -14.399999618530273,
+      "action": 253,
+      "jumps": 1,
+      "airborne": true,
+      "joy": [
+        0.0,
+        0.0
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9686,
+      "x": -70.31999969482422,
+      "y": -14.399999618530273,
+      "action": 253,
+      "jumps": 1,
+      "airborne": true,
+      "joy": [
+        0.0,
+        0.0
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9716,
+      "x": -69.51150512695312,
+      "y": -2.744072198867798,
+      "action": 86,
+      "jumps": 1,
+      "airborne": true,
+      "joy": [
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9746,
+      "x": -62.96172332763672,
+      "y": -23.36324691772461,
+      "action": 250,
+      "jumps": 0,
+      "airborne": true,
+      "joy": [
+        1.0,
+        0.0
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9776,
+      "x": -49.1317138671875,
+      "y": -24.41824722290039,
+      "action": 354,
+      "jumps": 0,
+      "airborne": true,
+      "joy": [
+        0.0,
+        1.0
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9806,
+      "x": -48.65571212768555,
+      "y": -24.392282485961914,
+      "action": 356,
+      "jumps": 0,
+      "airborne": true,
+      "joy": [
+        0.0,
+        1.0
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9836,
+      "x": -48.65571212768555,
+      "y": -28.422264099121094,
+      "action": 358,
+      "jumps": 0,
+      "airborne": true,
+      "joy": [
+        0.0,
+        1.0
+      ],
+      "buttons": 0
+    },
+    {
+      "frame": 9866,
+      "x": -34.295684814453125,
+      "y": -110.28229522705078,
+      "action": 0,
+      "jumps": 0,
+      "airborne": true,
+      "joy": [
+        1.0,
+        0.0
+      ],
+      "buttons": 0
+    }
+  ]
+}

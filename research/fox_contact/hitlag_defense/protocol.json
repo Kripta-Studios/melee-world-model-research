@@ -1,0 +1,23 @@
+{
+  "schema": "fox-contact-hitlag-opportunity-protocol.v1",
+  "question": "Can a two-frame main-stick angle intervention during verified received-damage hitlag improve defense against frozen Faynt-Base before any training?",
+  "candidate": "OWN Fox step25300 (frozen)",
+  "opponent": "Faynt-10M-Base (frozen, rival only)",
+  "arms": ["control", "stage_in", "up", "down", "kb_perp_in", "with_knockback"],
+  "eligibility": [
+    "candidate percent increased by more than 0.05 on the preceding simulator transition",
+    "candidate stock did not change",
+    "current candidate hitlag is positive",
+    "intervention is limited to hitlag_left <= 2"
+  ],
+  "pairing": "Each arm reruns identical fresh seeds, stages, candidate sides, actor seed and Faynt seed; control preserves the decoded stick exactly.",
+  "support_control": "Primary deltas use only paired lanes where control and the arm each observe at least one eligible period; support counts and interventions are published per lane.",
+  "metrics": ["damage_taken", "damage_dealt", "stock_losses", "stock_margin", "rollout_return", "eligible_periods", "intervened_frames"],
+  "opportunity_gate": {
+    "minimum_common_support_pairs": 6,
+    "minimum_mean_return_delta": 0.1,
+    "and_one_of": ["mean_damage_taken_delta <= -5", "mean_stock_losses_delta <= -0.25"],
+    "safety": "mean stock losses must not increase"
+  },
+  "decision": "Do not train unless at least one fixed angle passes the opportunity gate on fresh simulator seeds."
+}

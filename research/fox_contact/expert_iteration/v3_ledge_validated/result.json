@@ -1,0 +1,720 @@
+{
+  "attempts": 25,
+  "branches": {
+    "ledge_exit": {
+      "end": {
+        "action_frame": 18,
+        "action_id": 263,
+        "frame_id": 79,
+        "ground": false,
+        "jumps": 1,
+        "stocks": 4,
+        "x": -69.49852752685547,
+        "y": 35.378475189208984
+      },
+      "hang_frames_after_root": 0,
+      "left_hang_state": true,
+      "macro": "LEDGE_EXIT",
+      "restored_frame_sha256": "379f7131e6ac456ea218fdea70835f79cd8c8455c35dd903f3fa31bf13688400",
+      "trace": [
+        {
+          "action_frame": 0,
+          "action_id": 253,
+          "frame_id": 47,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 1,
+          "action_id": 262,
+          "frame_id": 48,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -88.00849914550781,
+          "y": -14.387757301330566
+        },
+        {
+          "action_frame": 2,
+          "action_id": 262,
+          "frame_id": 49,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -88.66015625,
+          "y": -14.320524215698242
+        },
+        {
+          "action_frame": 3,
+          "action_id": 262,
+          "frame_id": 50,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -89.35722351074219,
+          "y": -14.165201187133789
+        },
+        {
+          "action_frame": 4,
+          "action_id": 262,
+          "frame_id": 51,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -90.0162353515625,
+          "y": -13.888681411743164
+        },
+        {
+          "action_frame": 5,
+          "action_id": 262,
+          "frame_id": 52,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -90.55372619628906,
+          "y": -13.457866668701172
+        },
+        {
+          "action_frame": 6,
+          "action_id": 262,
+          "frame_id": 53,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -90.88623046875,
+          "y": -12.839653968811035
+        },
+        {
+          "action_frame": 7,
+          "action_id": 262,
+          "frame_id": 54,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -90.93030548095703,
+          "y": -12.000937461853027
+        },
+        {
+          "action_frame": 8,
+          "action_id": 262,
+          "frame_id": 55,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -90.66700744628906,
+          "y": -10.896108627319336
+        },
+        {
+          "action_frame": 9,
+          "action_id": 262,
+          "frame_id": 56,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -90.17162322998047,
+          "y": -9.54580020904541
+        },
+        {
+          "action_frame": 10,
+          "action_id": 262,
+          "frame_id": 57,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -89.50202178955078,
+          "y": -8.016283988952637
+        },
+        {
+          "action_frame": 11,
+          "action_id": 262,
+          "frame_id": 58,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -88.71604919433594,
+          "y": -6.373827934265137
+        },
+        {
+          "action_frame": 12,
+          "action_id": 262,
+          "frame_id": 59,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.87156677246094,
+          "y": -4.684701919555664
+        },
+        {
+          "action_frame": 13,
+          "action_id": 262,
+          "frame_id": 60,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.02644348144531,
+          "y": -3.0151758193969727
+        },
+        {
+          "action_frame": 14,
+          "action_id": 262,
+          "frame_id": 61,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -86.23853302001953,
+          "y": -1.4315185546875
+        },
+        {
+          "action_frame": 1,
+          "action_id": 263,
+          "frame_id": 62,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -85.13853454589844,
+          "y": 2.5684814453125
+        },
+        {
+          "action_frame": 2,
+          "action_id": 263,
+          "frame_id": 63,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -84.05853271484375,
+          "y": 6.338481426239014
+        },
+        {
+          "action_frame": 3,
+          "action_id": 263,
+          "frame_id": 64,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -82.99853515625,
+          "y": 9.878480911254883
+        },
+        {
+          "action_frame": 4,
+          "action_id": 263,
+          "frame_id": 65,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -81.95853424072266,
+          "y": 13.188480377197266
+        },
+        {
+          "action_frame": 5,
+          "action_id": 263,
+          "frame_id": 66,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -80.93853759765625,
+          "y": 16.26848030090332
+        },
+        {
+          "action_frame": 6,
+          "action_id": 263,
+          "frame_id": 67,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -79.93853759765625,
+          "y": 19.118480682373047
+        },
+        {
+          "action_frame": 7,
+          "action_id": 263,
+          "frame_id": 68,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -78.95853424072266,
+          "y": 21.738479614257812
+        },
+        {
+          "action_frame": 8,
+          "action_id": 263,
+          "frame_id": 69,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -77.99853515625,
+          "y": 24.12847900390625
+        },
+        {
+          "action_frame": 9,
+          "action_id": 263,
+          "frame_id": 70,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -77.05853271484375,
+          "y": 26.28847885131836
+        },
+        {
+          "action_frame": 10,
+          "action_id": 263,
+          "frame_id": 71,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -76.13853454589844,
+          "y": 28.21847915649414
+        },
+        {
+          "action_frame": 11,
+          "action_id": 263,
+          "frame_id": 72,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -75.23853302001953,
+          "y": 29.918479919433594
+        },
+        {
+          "action_frame": 12,
+          "action_id": 263,
+          "frame_id": 73,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -74.35853576660156,
+          "y": 31.388479232788086
+        },
+        {
+          "action_frame": 13,
+          "action_id": 263,
+          "frame_id": 74,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -73.49853515625,
+          "y": 32.62847900390625
+        },
+        {
+          "action_frame": 14,
+          "action_id": 263,
+          "frame_id": 75,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -72.65853118896484,
+          "y": 33.63847732543945
+        },
+        {
+          "action_frame": 15,
+          "action_id": 263,
+          "frame_id": 76,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -71.83853149414062,
+          "y": 34.41847610473633
+        },
+        {
+          "action_frame": 16,
+          "action_id": 263,
+          "frame_id": 77,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -71.03852844238281,
+          "y": 34.968475341796875
+        },
+        {
+          "action_frame": 17,
+          "action_id": 263,
+          "frame_id": 78,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -70.25852966308594,
+          "y": 35.288475036621094
+        },
+        {
+          "action_frame": 18,
+          "action_id": 263,
+          "frame_id": 79,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -69.49852752685547,
+          "y": 35.378475189208984
+        }
+      ]
+    },
+    "noop": {
+      "end": {
+        "action_frame": 28,
+        "action_id": 253,
+        "frame_id": 75,
+        "ground": false,
+        "jumps": 1,
+        "stocks": 4,
+        "x": -87.4856948852539,
+        "y": -14.399999618530273
+      },
+      "hang_frames_after_root": 28,
+      "left_hang_state": false,
+      "macro": "NOOP",
+      "restored_frame_sha256": "379f7131e6ac456ea218fdea70835f79cd8c8455c35dd903f3fa31bf13688400",
+      "trace": [
+        {
+          "action_frame": 0,
+          "action_id": 253,
+          "frame_id": 47,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 1,
+          "action_id": 253,
+          "frame_id": 48,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 2,
+          "action_id": 253,
+          "frame_id": 49,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 3,
+          "action_id": 253,
+          "frame_id": 50,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 4,
+          "action_id": 253,
+          "frame_id": 51,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 5,
+          "action_id": 253,
+          "frame_id": 52,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 6,
+          "action_id": 253,
+          "frame_id": 53,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 7,
+          "action_id": 253,
+          "frame_id": 54,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 8,
+          "action_id": 253,
+          "frame_id": 55,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 9,
+          "action_id": 253,
+          "frame_id": 56,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 10,
+          "action_id": 253,
+          "frame_id": 57,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 11,
+          "action_id": 253,
+          "frame_id": 58,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 12,
+          "action_id": 253,
+          "frame_id": 59,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 13,
+          "action_id": 253,
+          "frame_id": 60,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 14,
+          "action_id": 253,
+          "frame_id": 61,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 15,
+          "action_id": 253,
+          "frame_id": 62,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 16,
+          "action_id": 253,
+          "frame_id": 63,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 17,
+          "action_id": 253,
+          "frame_id": 64,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 18,
+          "action_id": 253,
+          "frame_id": 65,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 19,
+          "action_id": 253,
+          "frame_id": 66,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 20,
+          "action_id": 253,
+          "frame_id": 67,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 21,
+          "action_id": 253,
+          "frame_id": 68,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 22,
+          "action_id": 253,
+          "frame_id": 69,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 23,
+          "action_id": 253,
+          "frame_id": 70,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 24,
+          "action_id": 253,
+          "frame_id": 71,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 25,
+          "action_id": 253,
+          "frame_id": 72,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 26,
+          "action_id": 253,
+          "frame_id": 73,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 27,
+          "action_id": 253,
+          "frame_id": 74,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        },
+        {
+          "action_frame": 28,
+          "action_id": 253,
+          "frame_id": 75,
+          "ground": false,
+          "jumps": 1,
+          "stocks": 4,
+          "x": -87.4856948852539,
+          "y": -14.399999618530273
+        }
+      ]
+    }
+  },
+  "catch_state": {
+    "action_frame": 1,
+    "action_id": 252,
+    "frame_id": 40,
+    "ground": false,
+    "jumps": 1,
+    "stocks": 4,
+    "x": -90.26163482666016,
+    "y": -13.474687576293945
+  },
+  "checkpoint_files": {
+    "catch": {
+      "file": "natural_catch_checkpoint.npy",
+      "sha256": "45890252fbe0d2eb08ac3e65a8ddb874498a98fed6cad03d9b16ce7fd5d1e8d5"
+    },
+    "hang": {
+      "file": "natural_hang_checkpoint.npy",
+      "sha256": "29fcc0283fd22cd5ceff58c76d31e0c2a8b85326d3241640ea480e4221a744ac"
+    }
+  },
+  "code_sha256": "85db44b4261a83a723509a240a433c9c04e253d62d05bdffa475e70250dc841e",
+  "hang_checkpoint_array_sha256": "d6219e1aac52e127b844c854b7ef38d75357f829a561c7c66b98f52b576f3eba",
+  "hang_state": {
+    "action_frame": 0,
+    "action_id": 253,
+    "frame_id": 47,
+    "ground": false,
+    "jumps": 1,
+    "stocks": 4,
+    "x": -87.4856948852539,
+    "y": -14.399999618530273
+  },
+  "offstage_root": {
+    "action_frame": 0,
+    "action_id": 29,
+    "frame_id": 14,
+    "ground": false,
+    "jumps": 1,
+    "stocks": 4,
+    "x": -86.15997314453125,
+    "y": 9.999999747378752e-05
+  },
+  "provenance": "natural native simulation from spawn: walk offstage, parameterized own-Fox recovery; no state mutation",
+  "recovery_plan": {
+    "aim_y": -40,
+    "b": 10,
+    "delay": 0,
+    "jump": -1,
+    "kind": "up_b"
+  },
+  "runtime": {
+    "numpy": "2.5.4",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "same_root": true,
+  "schema": "fox_contact_expert_iteration_v3_ledge_validation.v1",
+  "seed": 96500,
+  "stage": "FINAL_DESTINATION",
+  "validated": true
+}

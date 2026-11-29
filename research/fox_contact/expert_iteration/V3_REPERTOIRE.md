@@ -13,8 +13,9 @@ position, relative geometry, velocity, facing, grounded/offstage state, jumps, a
 edge geometry. No future frame, hidden rival state, demonstration, or learned weight is consumed.
 
 `test_v3_repertoire.py` checks native dtype emission, directional invariants, pulses, and distinct attack
-signatures. `v3_native_trace.json` is a macOS arm64 native-simulator trace: 7/8 options realized their
-observable movement/action. `LEDGE_EXIT` is explicitly **not validated** because the harness did not reach a
-real ledge-hang root; it must remain masked from search until a same-root ledge trace succeeds. Success is
-reported per option, not inferred from the controller command alone. The trace SHA-256 is
-`6545150bbd9228540d839cd88b4864bbd88474785b26c3c3e5d50f0fc5ee74c8`.
+signatures. `v3_native_trace.json` is the original macOS arm64 trace: it realized 7/8 options but could not
+reach a ledge root. The focused follow-up in `v3_ledge_validated/result.json` closes that gap without state
+mutation: Fox walks naturally off Final Destination, a searched transparent up-B script reaches action 252
+(`EDGE_CATCHING`) and 253 (`EDGE_HANGING`), and that exact hang checkpoint is restored for both branches.
+`LEDGE_EXIT` changes immediately to ledge-jump action 262 while `NOOP` remains in 253 for all 28 observed
+frames. Thus all eight options now have native evidence and the old search mask may be removed.

@@ -1,0 +1,127 @@
+{
+  "checkpoint": {
+    "arm": "w0s_direct",
+    "path": "/mnt/d/melee-data/e1_runs_smoke/direct_s0_20261121-150944/ckpt.pt",
+    "sha256": "f49ebf6cc19a881fc5c90eb94e9d7b6c4cea84f140a12db04a43f9bd93064675",
+    "step": 300
+  },
+  "data": {
+    "anchors": 8770,
+    "cache": "/mnt/d/melee-data/cache/e1_smoke",
+    "frames": 8817,
+    "replay_sha1": "00e4223851539c47b8022b05c7780328a7860e83",
+    "split": "val",
+    "vocab_sha256": "5cbe33d40f7a8f601493c574c27c32a45bbe0762ec324462ea774998d358e960"
+  },
+  "limitations": [
+    "one replay is one validation unit; temporal bootstrap is not cross-game generalization",
+    "this evaluates W0SDirect state-action prediction, not a learned q action model",
+    "UNK is a deployment-relevant distribution shift from oracle future controls",
+    "offline action accuracy does not establish closed-loop game strength"
+  ],
+  "metrics": {
+    "13": {
+      "action_change_frames": {
+        "cluster_bootstrap_ci95": [
+          0.1398099911227005,
+          0.1962937706693965
+        ],
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.16559809488917385,
+        "paired_difference": 0.16559809488917385,
+        "persistence_accuracy": 0.0
+      },
+      "all_frames": {
+        "cluster_bootstrap_ci95": [
+          -0.16084352117511386,
+          -0.08074911889616497
+        ],
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.25610034207525656,
+        "paired_difference": -0.12143671607753706,
+        "persistence_accuracy": 0.3775370581527936
+      },
+      "anchors": 8770,
+      "delay_interpretation": 12,
+      "future_action_changed": 5459,
+      "future_action_changed_fraction": 0.6224629418472064,
+      "horizon": 13
+    },
+    "19": {
+      "action_change_frames": {
+        "cluster_bootstrap_ci95": [
+          0.11823388765162735,
+          0.17714970536709662
+        ],
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.14438585607940446,
+        "paired_difference": 0.14438585607940446,
+        "persistence_accuracy": 0.0
+      },
+      "all_frames": {
+        "cluster_bootstrap_ci95": [
+          -0.07456209532289478,
+          -0.007638890440623166
+        ],
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.22360319270239454,
+        "paired_difference": -0.0411630558722919,
+        "persistence_accuracy": 0.26476624857468645
+      },
+      "anchors": 8770,
+      "delay_interpretation": 18,
+      "future_action_changed": 6448,
+      "future_action_changed_fraction": 0.7352337514253136,
+      "horizon": 19
+    },
+    "7": {
+      "action_change_frames": {
+        "cluster_bootstrap_ci95": [
+          0.1693387398794212,
+          0.22623074469381463
+        ],
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.1956248428463666,
+        "paired_difference": 0.1956248428463666,
+        "persistence_accuracy": 0.0
+      },
+      "all_frames": {
+        "cluster_bootstrap_ci95": [
+          -0.2989094716399568,
+          -0.20551663323745725
+        ],
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.29418472063854045,
+        "paired_difference": -0.25233751425313566,
+        "persistence_accuracy": 0.5465222348916762
+      },
+      "anchors": 8770,
+      "delay_interpretation": 6,
+      "future_action_changed": 3977,
+      "future_action_changed_fraction": 0.4534777651083238,
+      "horizon": 7
+    }
+  },
+  "protocol": {
+    "baseline": "persist current opponent action",
+    "bootstrap": 2000,
+    "bootstrap_seed": 20261129,
+    "horizons": [
+      7,
+      13,
+      19
+    ],
+    "opponent_future_controls": "zero/UNK for all future frames",
+    "player_role": "p1 evaluated as opponent",
+    "temporal_cluster_frames": 240
+  },
+  "runtime": {
+    "anchors_per_second": 157.23211491598423,
+    "cuda_available": false,
+    "elapsed_seconds": 55.777409116999934,
+    "torch_threads": 1
+  },
+  "schema": "direct_present_action_change_val.v1",
+  "scope": "one existing val replay; no train/test access; CPU only; no gameplay",
+  "status": "exploratory_validation_only"
+}

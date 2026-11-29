@@ -1,0 +1,91 @@
+{
+  "runtime": {
+    "torch_threads": 1,
+    "cuda_available": false,
+    "elapsed_seconds": 55.777409116999934,
+    "anchors_per_second": 157.23211491598423
+  },
+  "metrics": {
+    "7": {
+      "horizon": 7,
+      "delay_interpretation": 6,
+      "anchors": 8770,
+      "future_action_changed": 3977,
+      "future_action_changed_fraction": 0.4534777651083238,
+      "all_frames": {
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.29418472063854045,
+        "persistence_accuracy": 0.5465222348916762,
+        "paired_difference": -0.25233751425313566,
+        "cluster_bootstrap_ci95": [
+          -0.2989094716399568,
+          -0.20551663323745725
+        ]
+      },
+      "action_change_frames": {
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.1956248428463666,
+        "persistence_accuracy": 0.0,
+        "paired_difference": 0.1956248428463666,
+        "cluster_bootstrap_ci95": [
+          0.1693387398794212,
+          0.22623074469381463
+        ]
+      }
+    },
+    "13": {
+      "horizon": 13,
+      "delay_interpretation": 12,
+      "anchors": 8770,
+      "future_action_changed": 5459,
+      "future_action_changed_fraction": 0.6224629418472064,
+      "all_frames": {
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.25610034207525656,
+        "persistence_accuracy": 0.3775370581527936,
+        "paired_difference": -0.12143671607753706,
+        "cluster_bootstrap_ci95": [
+          -0.16084352117511386,
+          -0.08074911889616497
+        ]
+      },
+      "action_change_frames": {
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.16559809488917385,
+        "persistence_accuracy": 0.0,
+        "paired_difference": 0.16559809488917385,
+        "cluster_bootstrap_ci95": [
+          0.1398099911227005,
+          0.1962937706693965
+        ]
+      }
+    },
+    "19": {
+      "horizon": 19,
+      "delay_interpretation": 18,
+      "anchors": 8770,
+      "future_action_changed": 6448,
+      "future_action_changed_fraction": 0.7352337514253136,
+      "all_frames": {
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.22360319270239454,
+        "persistence_accuracy": 0.26476624857468645,
+        "paired_difference": -0.0411630558722919,
+        "cluster_bootstrap_ci95": [
+          -0.07456209532289478,
+          -0.007638890440623166
+        ]
+      },
+      "action_change_frames": {
+        "clusters_240_frames": 37,
+        "model_accuracy": 0.14438585607940446,
+        "persistence_accuracy": 0.0,
+        "paired_difference": 0.14438585607940446,
+        "cluster_bootstrap_ci95": [
+          0.11823388765162735,
+          0.17714970536709662
+        ]
+      }
+    }
+  }
+}

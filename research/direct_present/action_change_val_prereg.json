@@ -1,0 +1,48 @@
+{
+  "schema": "direct_present_action_change_val_prereg.v1",
+  "frozen_before_execution": "2026-11-29",
+  "purpose": "incremental exploratory validation of deployment-realistic future opponent-action prediction",
+  "independence": {
+    "depends_on_e1_result": false,
+    "uses_existing_e1_artifact": true,
+    "note": "This does not use the neutral2/E1 decision result; it evaluates a pre-existing W0SDirect smoke checkpoint on val only.",
+    "e3_closed_loop_dependency": "Genuine E3 still requires frozen predictor/q inputs and prior gates; this analysis is not E3."
+  },
+  "inputs": {
+    "checkpoint": "/mnt/d/melee-data/e1_runs_smoke/direct_s0_20261121-150944/ckpt.pt",
+    "checkpoint_sha256": "f49ebf6cc19a881fc5c90eb94e9d7b6c4cea84f140a12db04a43f9bd93064675",
+    "cache": "/mnt/d/melee-data/cache/e1_smoke",
+    "vocab_sha256": "5cbe33d40f7a8f601493c574c27c32a45bbe0762ec324462ea774998d358e960",
+    "split": "val",
+    "max_games": 1,
+    "test_access_forbidden": true
+  },
+  "estimand": "paired action-accuracy difference W0SDirect minus current-action persistence for opponent P1",
+  "horizons": [7, 13, 19],
+  "delay_interpretation": [6, 12, 18],
+  "primary_slice": "frames where the future opponent action differs from its current action",
+  "secondary_slice": "all valid anchors",
+  "deployment_constraint": "all future P1 controls are zeroed/UNK; no oracle future opponent controls",
+  "uncertainty": {
+    "method": "bootstrap of 240-frame temporal clusters within the single validation replay",
+    "replicates": 2000,
+    "seed": 20261129,
+    "interpretation": "descriptive within-replay interval, not cross-game generalization"
+  },
+  "resources": {
+    "device": "cpu",
+    "logical_cpu": 28,
+    "threads": 1,
+    "nice": 19,
+    "gpu": false,
+    "dolphin": false,
+    "listeners": false
+  },
+  "frozen_hashes": {
+    "action_change_val.py": "e23fc95c6f1de93bf707506c131799f1ecf3b15ee4604fe7c3855bf0ea284e95",
+    "pilot/e1/data.py": "03c5c75fe80299cd064df49028d14d00ef67c2c79f4fc36b07fc82ade7d048e7",
+    "pilot/e1/models.py": "b1b9cbf52223ce551507237c9c6721236f2748beb55a277d38eb346f94b72115",
+    "pilot/e1/train.py": "426a0c8a8f65a3168f25ee07dba9c54d24fc73dd6ba8715e0bca0d742e7c60af"
+  },
+  "interpretation": "Positive or negative results guide whether action prediction deserves further validation; neither establishes E3 game strength."
+}

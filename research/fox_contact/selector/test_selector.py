@@ -4,11 +4,14 @@ from pathlib import Path
 import unittest
 import numpy as np
 import hashlib
+from types import SimpleNamespace
 
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE))
 from features import v2_feature, v2_feature_matrix, FEATURE_VERSION
 from research.fox_contact.selector.dolphin_adapter import _checkpoint
+from research.fox_contact.selector.dolphin_adapter_v5 import ContactDolphinPolicy as V5
+from research.fox_contact.selector.dolphin_adapter_v5_prior import ContactDolphinPolicy as V5Prior
 
 
 class FeatureTests(unittest.TestCase):
@@ -37,6 +40,19 @@ class FeatureTests(unittest.TestCase):
         h=hashlib.sha256(ck.read_bytes()).hexdigest()
         got=_checkpoint({"base_checkpoint":"Z:/absent/private/checkpoint.pt","base_checkpoint_sha256":h})
         self.assertEqual(got.resolve(),ck.resolve())
+
+    def test_v5_macro_geometry_and_control_domain(self):
+        def player(x,y,percent=0,on_ground=True,off_stage=False):
+            return SimpleNamespace(position=SimpleNamespace(x=x,y=y),percent=percent,on_ground=on_ground,
+                                   off_stage=off_stage,invulnerable=False,hitstun_frames_left=0,hitlag_left=0)
+        q=V5.__new__(V5);q.port,q.opp,q._cooldown=1,2,0
+        cases=[(player(0,0),player(6,0,70),"up_smash"),(player(50,0),player(62,0,70),"forward_smash"),
+               (player(0,0),player(5,8,70,False),"jump_up_air"),(player(0,4,on_ground=False),player(4,8,70,False),"air_up")]
+        for me,opp,kind in cases:
+            q._cooldown=0;got=q._make_macro(SimpleNamespace(players={1:me,2:opp}));self.assertEqual(got[0],kind)
+            for ctrl in got[1]:
+                self.assertTrue(all(0<=v<=1 for v in (*ctrl["main"],*ctrl["c"],ctrl["l"],ctrl["r"])))
+        self.assertTrue(issubclass(V5Prior,V5))
 
 
 if __name__=="__main__":unittest.main()

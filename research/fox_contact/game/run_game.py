@@ -51,6 +51,8 @@ def _load_selector(path: Path, port: int, opponent_port: int, variant: str = "se
         "selector": "research.fox_contact.selector.dolphin_adapter",
         "selector_v4": "research.fox_contact.selector.dolphin_adapter_v4",
         "selector_v4_prior": "research.fox_contact.selector.dolphin_adapter_v4_prior",
+        "selector_v5": "research.fox_contact.selector.dolphin_adapter_v5",
+        "selector_v5_prior": "research.fox_contact.selector.dolphin_adapter_v5_prior",
     }[variant]
     module = importlib.import_module(module_name)
     kwargs = {"selector": path, "port": port, "opponent_port": opponent_port,
@@ -68,7 +70,7 @@ class ContactAgent(Agent):
         super().__init__(character=melee.Character.FOX)
         if policy == "tactical":
             self.policy = TacticalPolicy(port, opponent_port)
-        elif policy in ("selector", "selector_v4", "selector_v4_prior"):
+        elif policy in ("selector", "selector_v4", "selector_v4_prior", "selector_v5", "selector_v5_prior"):
             if selector is None:
                 raise ValueError("selector policy requires --selector")
             self.policy = _load_selector(selector, port, opponent_port, policy)
@@ -135,7 +137,7 @@ def opponent_spec(opponent: str, seed: int) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--iso", required=True)
-    ap.add_argument("--policy", choices=("tactical", "selector", "selector_v4", "selector_v4_prior", "student", "winner_student", "human", "neutral2"), required=True)
+    ap.add_argument("--policy", choices=("tactical", "selector", "selector_v4", "selector_v4_prior", "selector_v5", "selector_v5_prior", "student", "winner_student", "human", "neutral2"), required=True)
     ap.add_argument("--selector", type=Path)
     ap.add_argument("--opponent", choices=("cpu9", "faynt_base", "faynt_arena"), default="cpu9")
     ap.add_argument("--stage", choices=("BATTLEFIELD", "FINAL_DESTINATION"), required=True)

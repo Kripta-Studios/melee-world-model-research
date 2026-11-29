@@ -68,7 +68,7 @@ lineage. In a relocated/WSL checkout the adapter falls back to the repo-relative
 `research/own_fox/train/weights/step25300.pt` and verifies its SHA-256 before
 loading; it never accepts a different checkpoint silently.
 
-`dolphin_adapter_v4.py` is a post-dev variant for future launches only. The
+`dolphin_adapter_v4.py` was evaluated against its matched prior on Final Destination. The
 completed BF/P1 game used the frozen v3 adapter. V4 changes one behaviour: when
 the rival has at least 60%, is within 12 units, vulnerable, and our Fox is
 grounded/actionable, it pulses C-up for one frame followed by one neutral
@@ -86,6 +86,32 @@ groundedness and stage position. Every sequence has explicit button release,
 aborts if Fox enters hitstun, and reports per-type trigger/completion counters.
 `dolphin_adapter_v5_prior.py` shares the entire executor and differs only by
 always selecting BC candidate zero.
+
+## Dolphin result
+
+The v3 development game lost 0–4 to CPU9 on Battlefield/P1 and dealt 79.76
+damage. The matched v4 development pair on FD/P2/seed 61600 lost 0–3 in both
+arms and took one stock in both. The selector changed 339/1,169 contact
+decisions and dealt 155.26 damage versus 59.16 for the candidate-zero control
+(+96.10), but stock margin and outcome were identical. The prior's rival stock
+loss had no preceding recorded damage (an unassisted-death proxy), whereas the
+selector's did not; this is favourable but not proof of a caused conversion.
+Both arms received the
+first hit, had no inferred unassisted deaths, and emitted no invalid controller
+values. This is descriptive `n=1` evidence of behavioural activity, not a win-
+rate claim; the CPU9 decision is **NO-GO**. Exact sanitized metrics and hashes
+of the private raw receipts are in `dolphin_result.json`; common replay
+packaging is owned by the game lane.
+
+V5 increased finisher coverage to 12 triggers (five up-smashes, two forward-
+smashes, one jump/up-air and four airborne up-airs); nine macros completed and
+three safely aborted on hitstun. In the matched FD/P2/seed 61700 pair, selector
+lost 0–3 after 9,451 frames and dealt 164.10 replay-parser damage; the identical
+candidate-zero executor lost 0–4 after 6,906 frames and dealt 36.76. Deltas
+were +127.34 damage, +1 stock and +2,545 frames, with 353 actual reranker
+changes. This is a favourable single development pair, but both arms lost, so
+the decision remains **NO-GO CPU9** with no Faynt/Base escalation or strength
+claim.
 
 ## Reproduction
 

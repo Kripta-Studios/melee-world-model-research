@@ -1,0 +1,116 @@
+{
+  "schema": "fox-contact-selector-dolphin-result.v1",
+  "status": "NO_GO_CPU9",
+  "selector_sha256": "8e2a4612394607354416a87d61af161847fd4b64ca69d520e696be4f3f2236b0",
+  "v3_development": {
+    "cell": "BATTLEFIELD/P1/seed61402",
+    "result": "loss",
+    "stocks_candidate": 0,
+    "stocks_cpu9": 4,
+    "frames": 5671,
+    "damage_dealt": 79.75999450683594,
+    "first_hit_by": "opponent",
+    "first_hit_row_index": 119,
+    "unassisted_deaths_inferred": 0,
+    "controller_frames": 5548,
+    "none_frames": 123,
+    "invalid_controller_values": 0,
+    "receipts_sha256": {
+      "result.json": "85b7cadd3a19063c203484f6177a1ec3fcbd1f618c2fae6047af70e9981f3fff",
+      "candidate_metrics.json": "31d3c6397ad5391c35194cfcbee7bcf2c4282406b88084e7202af3f6baba1a2c",
+      "diagnostic.json": "16baecf34f6205ac23ada39cbf5a7c8f5c17cbd92934f7840031ede58aac0283"
+    }
+  },
+  "v4_paired_development": {
+    "design": "same CPU9, Final Destination, candidate P2, seed 61600, frozen executor and selector artifact; sequential arms",
+    "freeze_manifest": "research/fox_contact/game/selector_v4_paired_freeze.json",
+    "freeze_manifest_sha256": "db5a75d762415b8858451716f0c14f6b16631336699b1ba53592b3cce7a9a79b",
+    "selector": {
+      "result": "loss",
+      "stocks_candidate": 0,
+      "stocks_cpu9": 3,
+      "frames": 8977,
+      "damage_dealt": 155.26000213623047,
+      "first_hit_by": "opponent",
+      "first_hit_row_index": 127,
+      "unassisted_deaths_inferred": 0,
+      "rival_stock_losses_without_recorded_damage": 0,
+      "controller_frames": 8854,
+      "none_frames": 123,
+      "invalid_controller_values": 0,
+      "telemetry": {"contact": 1169, "changes": 339, "approach": 3069, "recovery": 1367, "finisher_pulses": 5, "finisher_release_frames": 5},
+      "receipts_sha256": {
+        "result.json": "67d3df0c35bc0291e69c9ca5919b5ab6d04f943382ad97b2150fc1afe62e5018",
+        "candidate_metrics.json": "32fa297a9239206e87943f8437494f182338bce48f25eb04105606ff9fa5f5e7",
+        "diagnostic.json": "8e13fea02e76f95b886e60da7f6ad38c083fc834c93c4c349aec670f8a00cb7e"
+      }
+    },
+    "prior_control": {
+      "result": "loss",
+      "stocks_candidate": 0,
+      "stocks_cpu9": 3,
+      "frames": 6919,
+      "damage_dealt": 59.159996032714844,
+      "first_hit_by": "opponent",
+      "first_hit_row_index": 123,
+      "unassisted_deaths_inferred": 0,
+      "rival_stock_losses_without_recorded_damage": 1,
+      "controller_frames": 6796,
+      "none_frames": 123,
+      "invalid_controller_values": 0,
+      "telemetry": {"contact": 869, "changes": 0, "approach": 2442, "recovery": 1081, "finisher_pulses": 0, "finisher_release_frames": 0},
+      "receipts_sha256": {
+        "result.json": "c5722d11111ed41ea2e08e3bbc9cec243c773d099303d073868b903a9cc8f652",
+        "candidate_metrics.json": "8516ab0c42a7033885f3478337a26b4adc9d0e14fb10f79ddea12008769fd47f",
+        "diagnostic.json": "69afd42e89b389283a6deb4243d73f4376fcf83a2e7eee4397a4009cfe1c4368"
+      }
+    },
+    "paired_delta_selector_minus_prior": {"damage_dealt": 96.10000610351562, "frames_survived": 2058, "final_scoreboard_stocks_taken": 0, "rival_zero_damage_stock_loss_proxy": -1, "stock_margin": 0, "win": 0}
+  },
+  "v5_paired_development": {
+    "design": "same CPU9, Final Destination, candidate P2, seed 61700, frozen executor and selector artifact; sequential arms; state-aware finisher shared by both arms",
+    "freeze_manifest": "research/fox_contact/game/selector_v5_paired_freeze.json",
+    "freeze_manifest_sha256": "5371ac5d19f4a59354e119ed627d910ba2d322c163c84ff87e8d0a3c75cbc145",
+    "selector": {
+      "result": "loss",
+      "stocks_candidate": 0,
+      "stocks_cpu9": 3,
+      "frames": 9451,
+      "damage_dealt_replay_parser": 164.09999465942383,
+      "first_hit_by": "opponent",
+      "first_hit_row_index": 127,
+      "unassisted_deaths_inferred": 0,
+      "controller_frames": 9328,
+      "none_frames": 123,
+      "invalid_controller_values": 0,
+      "telemetry": {"contact": 1199, "changes": 353, "approach": 3181, "recovery": 1610, "finisher_triggers": 12, "finisher_frames": 24, "finisher_completed": 9, "finisher_aborted": 3, "finisher_up_smash": 5, "finisher_forward_smash": 2, "finisher_jump_up_air": 1, "finisher_air_up": 4},
+      "receipts_sha256": {
+        "result.json": "9b85a931401b8b214c1e82d94ef400c9dd7ce98326203adc6f930d94ab04a02f",
+        "candidate_metrics.json": "ddf9c0ec0eb7b3e46175bdba5f429956e212778e479f0bbdc61af3e69eae5c27",
+        "diagnostic.json": "eadad958ce9ebbd258054a782237aa0112cc6bbf6760e06e640cab06d6694515"
+      }
+    },
+    "prior_control": {
+      "result": "loss",
+      "stocks_candidate": 0,
+      "stocks_cpu9": 4,
+      "frames": 6906,
+      "damage_dealt_replay_parser": 36.7599983215332,
+      "first_hit_by": "opponent",
+      "first_hit_row_index": 127,
+      "unassisted_deaths_inferred": 0,
+      "controller_frames": 6783,
+      "none_frames": 123,
+      "invalid_controller_values": 0,
+      "telemetry": {"contact": 978, "changes": 0, "approach": 2447, "recovery": 598, "finisher_triggers": 0, "finisher_frames": 0, "finisher_completed": 0, "finisher_aborted": 0},
+      "receipts_sha256": {
+        "result.json": "a0ebde312b4a63a1171f023ffe1860497a7ad9e429b7997271010add082f119f",
+        "candidate_metrics.json": "5287de494d36454d9798b0c86a62c61b6ba18a06f78df129e9bb3156a4b83e5c",
+        "diagnostic.json": "086ee0ccf2aa7b77488f4c54411057036589f300e1b1e4d0b76104fb9efde0d1"
+      }
+    },
+    "paired_delta_selector_minus_prior": {"damage_dealt_replay_parser": 127.33999633789062, "frames_survived": 2545, "final_scoreboard_stocks_taken": 1, "stock_margin": 1, "win": 0}
+  },
+  "decision": "NO-GO for promotion or Faynt/Base escalation. V5 produced an active selector and a favourable matched development pair (+127.34 replay-parser damage, +1 stock, +2545 frames) but both arms lost to CPU9 and n=1 cannot establish win-rate or robust policy superiority.",
+  "raw_artifact_policy": "Receipts pin private raw cells; replay packaging is owned by the common game lane and is not duplicated here."
+}

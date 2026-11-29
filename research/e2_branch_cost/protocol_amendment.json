@@ -1,0 +1,15 @@
+{
+  "schema": "e2_melee_brute_branch_cost_protocol_amendment.v1",
+  "frozen_at": "2026-11-29T04:40:02+01:00",
+  "status_when_frozen": "no successful environment construction and no latency result existed",
+  "failed_attempts_preserved": [
+    "attempt 1: MSL_CORE_LIBRARY discovery was not configured; no EnvBatch created",
+    "attempt 2: after explicit library discovery, melee_brute.Match failed at msl_brute_create with code 3 because its brute handle is Linux-only; no rollout or latency result created"
+  ],
+  "change": "replace melee_brute.Match with a minimal duck-compatible wrapper over the public portable EnvBatch save/restore surface; root, actions, budgets, timing definitions, samples and output schema remain unchanged",
+  "reason": "Match unconditionally creates the Linux-only brute handle even when only its portable save/load methods are requested; EnvBatch is the documented portable contract on Darwin",
+  "old_benchmark_sha256": "bea7820377bee245e57a29c1f2415b64f94b2f7d2e1d36857c543fa9bf6fc3d5",
+  "effective_benchmark_sha256": "949d50a8503fbd21687505a20e5154df2fef31ae4253fcc7dc2379f9cabb2fd6",
+  "new_measurements_or_decisions": false,
+  "result_inspection_before_change": false
+}

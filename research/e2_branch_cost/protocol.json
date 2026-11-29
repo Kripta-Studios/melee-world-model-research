@@ -1,0 +1,43 @@
+{
+  "schema": "e2_melee_brute_branch_cost_protocol.v1",
+  "frozen_at": "2026-11-29T04:38:02+01:00",
+  "purpose": "measure real local CPU cost of exact hypothetical action branches from one Fox state",
+  "scope": "E2 engineering latency only; no game benchmark change, value/regret claim, policy tuning, Dolphin, laptop or cloud compute",
+  "host": "user Mac mini arm64",
+  "upstream_contract_audit": {
+    "portable_save_restore": "public Match.save/load and EnvBatch save/restore are supported and will be exercised",
+    "fast_checkpoint_rollback": "BRUTE.md and API.md mark write-protected take-back/search Linux-only; will not be invoked on Darwin",
+    "forced_search": "Linux-only; out of scope on this host"
+  },
+  "root": {
+    "characters": ["FOX", "FOX"],
+    "stage": "FINAL_DESTINATION",
+    "match_seed": 20261129,
+    "construction": "fox.corner(match, gap=11.5, hop=9)",
+    "causal_identity_check": "each candidate/horizon is replayed twice from the same serialized root and endpoint savestates must be byte-identical"
+  },
+  "candidate_actions_in_order": ["wait", "in", "out", "shine", "jab", "hop", "shield", "grab"],
+  "budgets": {
+    "candidate_counts": [1, 4, 8],
+    "horizon_frames": [1, 8, 32, 120],
+    "samples_per_candidate_horizon_cell": 30,
+    "baseline_samples": 200,
+    "save_restore_samples": 100
+  },
+  "measurements": {
+    "baseline": "one real Match.step from the root with no hypothetical search; reset excluded from timed interval",
+    "branch_decision": "one root save, then for each candidate restore root + simulate horizon + read public endpoint, then final root restore",
+    "reported": ["mean_us", "p50_us", "p95_us", "min_us", "max_us"],
+    "warmup": "five restore plus eight-frame rollouts before sampling",
+    "interpretation": "latency feasibility only; no endpoint score, value or regret"
+  },
+  "pins": {
+    "melee_brute_revision": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "benchmark.py_sha256": "bea7820377bee245e57a29c1f2415b64f94b2f7d2e1d36857c543fa9bf6fc3d5",
+    "melee_brute/match.py_sha256": "01f78e229a2a89fac0930f8dbf7e7ebf94a1b0b33133e582725c479703aa75f0",
+    "melee_brute/fox.py_sha256": "f55b96adae1fec0b14741b6b74f60723f1382959ddd2df435a946d26ab42b301",
+    "melee_sim/env_batch.py_sha256": "e6369d98b12350029720ee8bb77dcbc1319042ddb7ffaa582ad74ecc8c5ef02e",
+    "libmelee_core.so_sha256": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94"
+  },
+  "decision_rule": "none; report measured implementation and actual platform limitation"
+}

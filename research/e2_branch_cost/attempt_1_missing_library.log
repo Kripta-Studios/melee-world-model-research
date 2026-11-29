@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/e2_branch_cost_runtime/benchmark.py", line 204, in <module>
+    main()
+    ~~~~^^
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/e2_branch_cost_runtime/benchmark.py", line 80, in main
+    match = Match("FOX", "FOX", "FINAL_DESTINATION", seed=20261129,
+                  data_dir=args.data_dir)
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute/melee_brute/match.py", line 37, in __init__
+    self.env = env = msl.EnvBatch(batch_size=1, length=64, action_format="raw", data_dir=data_dir)
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute/melee_sim/env_batch.py", line 93, in __init__
+    lib = _native.library()
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute/melee_sim/_native.py", line 42, in library
+    lib = ctypes.CDLL(str(_library_path()))
+                          ~~~~~~~~~~~~~^^
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute/melee_sim/_native.py", line 34, in _library_path
+    raise FileNotFoundError(
+    ...<2 lines>...
+    )
+FileNotFoundError: canonical melee core library is not built; run `make python-library` or set MSL_CORE_LIBRARY

@@ -1,0 +1,39 @@
+{
+  "schema": "e2_melee_brute_branch_cost_runtime_attestation.v1",
+  "host": "user Mac mini arm64; Darwin 27.2.0; Python 3.14.10",
+  "serialized_run": {
+    "started_at": "2026-11-29T04:40:23+01:00",
+    "finished_at": "2026-11-29T04:40:27+01:00",
+    "result_sha256": "b9b9722a0cac7cac7953f7422f18a9e9a70cb38aed9b2e61a4c6da6b93eeb56a",
+    "run_log_sha256": "28871aedf3071f6460c324577ec3f739cb15b5234ac05ae10ac036d4ccd2b390"
+  },
+  "checkpoint_extension": {
+    "result_sha256": "3c8067399034f2ca71ee64c9491b819c8b96f0edcde1e850c0618d7b6a53ef60",
+    "run_log_sha256": "c1842d55c0d771cabadae6a96df8d983ce7adcbb75d5f38f216462d20e6d76db"
+  },
+  "protocol_sha256": {
+    "protocol.json": "3d2bfb8e4fc712dd763ce043aa2b66705c1b587a65be9e2d70a13e1ada244cd3",
+    "protocol_amendment.json": "2bcaab4832bb763c2b4c9e977da5261266a54919f5010a72a23235e63256c36e",
+    "checkpoint_protocol.json": "242848403e2f556203f39cc347090840107228b9a736288ae94c2386ec297f60"
+  },
+  "effective_code_sha256": {
+    "benchmark.py": "949d50a8503fbd21687505a20e5154df2fef31ae4253fcc7dc2379f9cabb2fd6",
+    "checkpoint_extension.py": "4773c0866d633c6f2892e929c50d688c7de84359317502732db5a5baa6779d01"
+  },
+  "upstream": {
+    "melee_brute_revision": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "working_tree_at_contract_audit": "clean",
+    "melee_brute/match.py_sha256": "01f78e229a2a89fac0930f8dbf7e7ebf94a1b0b33133e582725c479703aa75f0",
+    "melee_brute/fox.py_sha256": "f55b96adae1fec0b14741b6b74f60723f1382959ddd2df435a946d26ab42b301",
+    "melee_sim/env_batch.py_sha256": "e6369d98b12350029720ee8bb77dcbc1319042ddb7ffaa582ad74ecc8c5ef02e",
+    "libmelee_core.so_sha256": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94",
+    "core_format": "Mach-O 64-bit dynamically linked shared library arm64",
+    "extracted_game_data_present": true
+  },
+  "preserved_pre_measurement_failures": {
+    "attempt_1_missing_library.log_sha256": "3baa53b87e5ef80a2309086e796034b707c867152bfc8b919956ce1144c92607",
+    "attempt_2_linux_brute_handle.log_sha256": "562eb1503986ca90bf75ffbe5b55b3e090d28ab1e20efa1281794d13e20f6c84"
+  },
+  "compute": "local Mac CPU only; no laptop, cloud, RunPod or Dolphin",
+  "residual_process_check": "none matching e2_branch_cost"
+}

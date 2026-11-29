@@ -1,0 +1,19 @@
+{
+  "schema": "e2_melee_brute_checkpoint_extension_protocol.v1",
+  "frozen_at": "2026-11-29T04:41:41+01:00",
+  "status": "follow-up engineering measurement frozen after serialized save/restore latency was observed; no checkpoint latency result existed",
+  "motivation": "the installed public EnvBatch API supports a portable full same-match checkpoint/rollback path that avoids savestate serialization and is distinct from Linux-only write-protected msl_brute take-back",
+  "unchanged": ["Fox root", "eight candidate actions", "K=1/4/8", "H=1/8/32/120", "30 samples/cell", "endpoint materialization", "byte-exact replay check", "no value/regret"],
+  "measurement": {
+    "decision": "preallocated full checkpoint copy once, rollback+observe before every candidate, simulate horizon, read endpoint, final rollback+observe",
+    "primitive_samples": 100,
+    "primitive_variants": ["checkpoint allocating", "checkpoint preallocated", "rollback plus public observe"],
+    "checkpoint_scope": "valid only for the same match until reset/restore/copy; not a portable serialized artifact"
+  },
+  "pins": {
+    "checkpoint_extension.py_sha256": "4773c0866d633c6f2892e929c50d688c7de84359317502732db5a5baa6779d01",
+    "effective_benchmark.py_sha256": "949d50a8503fbd21687505a20e5154df2fef31ae4253fcc7dc2379f9cabb2fd6",
+    "melee_brute_revision": "090e54b048b7d51e82f9f6b551046c2ca8b130c7"
+  },
+  "decision_rule": "none; report both upstream portable paths and Linux-only limitation"
+}

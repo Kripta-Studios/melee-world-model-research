@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/e2_branch_cost_runtime/benchmark.py", line 204, in <module>
+    main()
+    ~~~~^^
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/e2_branch_cost_runtime/benchmark.py", line 80, in main
+    match = Match("FOX", "FOX", "FINAL_DESTINATION", seed=20261129,
+                  data_dir=args.data_dir)
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute/melee_brute/match.py", line 53, in __init__
+    engine.ok(self.lib.msl_brute_create(env._handle, 0, levels, ctypes.byref(self.brute)))
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/alvaroschwiedopsouto/codex/melee-world-model-arm64-probe/melee-brute/melee_brute/engine.py", line 71, in ok
+    raise RuntimeError(f"simulator search call failed ({code})")
+RuntimeError: simulator search call failed (3)

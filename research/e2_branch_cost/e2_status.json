@@ -1,0 +1,25 @@
+{
+  "schema": "e2_branch_cost_status.v1",
+  "status": "branching_latency_characterized_value_regret_unimplemented",
+  "host_capabilities": {
+    "portable_serialized_save_restore": "verified byte-exact",
+    "portable_same_match_checkpoint_rollback": "verified byte-exact",
+    "write_protected_takeback": "unavailable: upstream Linux-only",
+    "forced_search": "unavailable: upstream Linux-only"
+  },
+  "measured_feasible_examples_p50_ms": {
+    "k8_h32_checkpoint": 1.537229,
+    "k8_h120_checkpoint": 4.3698745
+  },
+  "baseline_no_search_one_frame_p50_us": 6.542,
+  "not_measured": [
+    "candidate generation",
+    "neural policy/value inference",
+    "opponent policy rollout",
+    "state value",
+    "regret",
+    "game-strength effect"
+  ],
+  "next_scientific_requirement": "freeze a state evaluator and opponent rollout policy, then validate their causal and predictive meaning before reporting value or regret"
+}
+

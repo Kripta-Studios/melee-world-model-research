@@ -1,0 +1,20 @@
+{
+  "result": "byte_identical",
+  "samples": [
+    {
+      "replay_sha256": "e529dc1a6976c51c9709c11879eb10e1eb431f2e62042a84d924b6e8c7f84cf3",
+      "perspectives": 2,
+      "records": 20236
+    },
+    {
+      "replay_sha256": "774a6be3051fc8b7b525ae797030acba52d60509572e4d15a5d255dfdfe3434b",
+      "perspectives": 2,
+      "records": 13502
+    },
+    {
+      "replay_sha256": "f7ad027c8ff45bcc07f6a479c1e06c9765147858ca42a0b965e699c59d068d29",
+      "perspectives": 2,
+      "records": 23022
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "own-fox-league-rl-prereg-v1",
+  "frozen_before_any_eval_or_update": true,
+  "initial_policy": {"path": "../train/weights/step25300.pt", "sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88", "state_sha256": "5bc31d073022f7b48ce56d6dffaaaa19b62820f518f767f4c105292df5dcd942"},
+  "reference_policy": "immutable step25300 initial policy",
+  "opponent": {"path": "../train/weights/step5300.pt", "sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff", "state_sha256": "d4b50c46095306bdb5ab8b9aa2329b6c64a0f1ac16493649f462cdefb24a85af"},
+  "training": {"iterations_max": 32, "value_only_warmup": 4, "policy_attempts_max": 28, "envs": 2, "unroll": 2048, "delay": 0, "seed": 43001, "lr": 0.000003, "value_lr": 0.0003, "ppo_clip": 0.2, "reference_kl_weight": 0.1, "kl_guard_old_to_new": 0.005, "reward": "stock differential + 0.01 damage differential", "device": "Mac CPU", "threads": 2},
+  "guard": "rollback policy and policy optimizer when mean KL(old||new), on the same teacher-forced states/actions and causal game mask, exceeds 0.005",
+  "early_stop": "after at least 8 policy attempts, stop if rollbacks are a strict majority",
+  "evaluation": {"before": "step25300", "after": "accepted final RL artifact only", "fixed_opponent": "step5300", "seeds": [42100,42101,42102,42103,42104,42105,42106,42107,42108,42109,42110,42111,42112,42113,42114,42115], "games_per_seed": 2, "ports": "reversed", "same_stage_and_simulator_rng_within_pair": true, "max_frame": 2400, "metrics": ["score", "stock margin", "accumulated damage margin", "non-neutral rate", "input-change rate", "unique trajectory hashes"]},
+  "claim_boundary": "exploratory native-simulator pilot; no rating, Dolphin, or competitive-strength claim; no sealed test data"
+}

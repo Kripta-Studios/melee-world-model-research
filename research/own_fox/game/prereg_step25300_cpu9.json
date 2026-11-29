@@ -1,0 +1,48 @@
+{
+  "schema": "own_fox_step25300_cpu9_final_prereg.v1",
+  "frozen_at": "2026-11-29T12:46:42+01:00",
+  "purpose": "final paired CPU9 comparison of the immutable sanitized step25300 checkpoint",
+  "scope": "local Dolphin evidence only; step1000 and step5300 outcomes were known before this preregistration",
+  "candidate": {
+    "checkpoint": "research/own_fox/train/weights/step25300.pt",
+    "checkpoint_sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+    "state_sha256": "5bc31d073022f7b48ce56d6dffaaaa19b62820f518f767f4c105292df5dcd942",
+    "sidecar": "research/own_fox/train/weights/step25300.json",
+    "sidecar_sha256": "85ba99079318952478aecb10701347c59936ec53f1f6d10a8cd215ed3d52e192",
+    "step": 25300,
+    "parent_checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+    "character": "FOX",
+    "steer": {"delay": 0, "rank": "UNKNOWN", "win": null, "temperature": 1.0},
+    "device": "cpu",
+    "threads": 2
+  },
+  "known_baselines": {
+    "step1000_cpu9": {"score": 0.0, "stocks": [0, 16], "mean_stock_margin": -4.0},
+    "step5300_cpu9": {"score": 0.0, "stocks": [0, 16], "mean_stock_margin": -4.0}
+  },
+  "rules": {"mode": "fast", "stocks": 4, "timer_seconds": 480, "ucf": true, "games_per_cell": 1},
+  "cells": [
+    {"id": "cpu9_bf_p1", "opponent": "cpu:9", "stage": "BATTLEFIELD", "candidate_port": 1, "candidate_seed": 2026112901, "opponent_seed": null, "slippi_port": 52130},
+    {"id": "cpu9_bf_p2", "opponent": "cpu:9", "stage": "BATTLEFIELD", "candidate_port": 2, "candidate_seed": 2026112902, "opponent_seed": null, "slippi_port": 52131},
+    {"id": "cpu9_fd_p1", "opponent": "cpu:9", "stage": "FINAL_DESTINATION", "candidate_port": 1, "candidate_seed": 2026112903, "opponent_seed": null, "slippi_port": 52132},
+    {"id": "cpu9_fd_p2", "opponent": "cpu:9", "stage": "FINAL_DESTINATION", "candidate_port": 2, "candidate_seed": 2026112904, "opponent_seed": null, "slippi_port": 52133}
+  ],
+  "primary_outcome": "number of wins; stocks and mean stock margin are secondary",
+  "no_retry_or_reroll": true,
+  "conditional_faynt_gate": "run the frozen Faynt cells below only if step25300 wins at least one CPU9 game",
+  "conditional_faynt_cells": [
+    {"id": "faynt_bf_p1", "opponent": "faynt:10M-Arena", "stage": "BATTLEFIELD", "candidate_port": 1, "candidate_seed": 2026112931, "opponent_seed": 2026112941, "slippi_port": 52140},
+    {"id": "faynt_bf_p2", "opponent": "faynt:10M-Arena", "stage": "BATTLEFIELD", "candidate_port": 2, "candidate_seed": 2026112932, "opponent_seed": 2026112942, "slippi_port": 52141},
+    {"id": "faynt_fd_p1", "opponent": "faynt:10M-Arena", "stage": "FINAL_DESTINATION", "candidate_port": 1, "candidate_seed": 2026112933, "opponent_seed": 2026112943, "slippi_port": 52142},
+    {"id": "faynt_fd_p2", "opponent": "faynt:10M-Arena", "stage": "FINAL_DESTINATION", "candidate_port": 2, "candidate_seed": 2026112934, "opponent_seed": 2026112944, "slippi_port": 52143}
+  ],
+  "resources": {"schedule": "strictly sequential", "taskset": "28-31", "nice": 15, "gpu": false, "headless_display": ":0", "threads_per_bot": 2},
+  "frozen_code_sha256": {
+    "run_game.py": "fa9de84de31ee4355daa2e5255ffd3850426855a14887a9baa193f58611bb5cf",
+    "run_block.py": "16a2b41c943cb55d7a2e183abe7cdf92e797d4b4fd7629d1b11a83b5c9ff339e",
+    "preflight.py": "917413ab4b9ae8c593ec445a4292d1695f26bc0439b2fd4da0a1592dae479f05",
+    "smoke_transport.py": "589fec8348a8279bc28503620b77c65e3a3190857dce3ee51669030580722e34",
+    "validate_block.py": "f5796d6078f337d14566640f94468d965c1cbb6108d470559529adb775fbd1f5",
+    "PROTOCOL_STEP25300.md": "e329e62bbfee99bb67bae71e369dc98cf1e417b1992b7ba85e8187c3a81aaee3"
+  }
+}

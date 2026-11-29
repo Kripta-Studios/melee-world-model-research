@@ -1,0 +1,5 @@
+# El selector aprendido llega al último stock de Faynt Base
+
+En Battlefield, puerto 1, el selector con salida de cornisa perdió 0–1 en 8.274 frames. Quitó tres stocks e infligió 182,69 puntos de daño. Al agarrar la cornisa volvió a pisar el escenario siete de siete veces. Pasó 63 frames en total en el agarre. [Resultados y replay](manifest.json) · [Salidas individuales](ledge.json)
+
+El mismo selector, con los mismos pesos y sin la orden de subida, perdió 0–2, infligió 69,31 puntos y acumuló 2.267 frames en la cornisa en una partida de 7.988 frames. Ambas partidas usaron el mismo escenario, puerto y semillas configuradas. El mecanismo funcionó en este ensayo; la diferencia de un stock procede de una sola partida por variante. [Partida de referencia](../macro_base_learned/)

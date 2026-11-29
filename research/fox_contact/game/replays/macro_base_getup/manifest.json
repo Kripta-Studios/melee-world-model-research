@@ -1,0 +1,61 @@
+{
+  "schema": "fox_contact_games.v1",
+  "games": [
+    {
+      "id": "macro_curriculum_base_ab_895500_retry1__learned_ledge",
+      "arm": "macro_curriculum_learned_ledge",
+      "candidate_port": 1,
+      "opponent": "faynt:10M-Base",
+      "policy_seed": 895500,
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "winner_port": 2,
+      "final_stocks": {
+        "1": 0,
+        "2": 1
+      },
+      "final_percents": {
+        "1": 133.61001586914062,
+        "2": 3.0
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 8150,
+      "frame_rows": 8274,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "1076b950c0e45976e4772308a1010a56111d655b51df4ca3ff079f2030c04381",
+      "replay": {
+        "member": "macro_curriculum_base_ab_895500_retry1__learned_ledge.slp",
+        "bytes": 2863388,
+        "sha256": "a9d09f81be29381497910d58e081a023498fb028e3d5103fa30a104c55b60f4e"
+      },
+      "measured": {
+        "opening": "received_first",
+        "opening_frame": 11,
+        "damage_dealt": 182.69000244140625,
+        "damage_received": 453.0200309753418,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 107,
+        "control_changes": 748
+      },
+      "code_sha256": {
+        "duelist/policy.py": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+        "macro_curriculum/arena_adapter.py": "ee6ec93c56066384dae4a6a9e6fc090015e1842da61cad1e6458b74468c105d7",
+        "macro_curriculum/ledge_policy.py": "4d8703781313e65f75bbd0f99e855e111a23050006857a7d94e618062cfe38c2",
+        "macro_curriculum/policy.py": "acd703d10e3a6e68004ddf7df94a0115b75a8479818ec494ff03dc8643da6b86",
+        "macro_curriculum/result.json": "1b738ba76b022a0af72ce7f8c092d2ea320139f117d24d13d07437d6951d8998",
+        "macro_curriculum/run_game.py": "7e9c4260b96f0a0a9339c80555259aa06bee39fa7ee748b4a6c9e924858bea0b"
+      },
+      "opponent_seed": 895501
+    }
+  ],
+  "archive": {
+    "file": "games.zip",
+    "sha256": "e871eae5b5f07bb912750f4a2af9b7b532526bdeaa80c90e6207bef2045148b2",
+    "bytes": 585933
+  }
+}

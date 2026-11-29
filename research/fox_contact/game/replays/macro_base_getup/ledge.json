@@ -1,0 +1,56 @@
+[
+  {
+    "game": "macro_curriculum_base_ab_895500_retry1__learned_ledge",
+    "sha256": "a9d09f81be29381497910d58e081a023498fb028e3d5103fa30a104c55b60f4e",
+    "replay_frames": 8274,
+    "ledge_frames": 63,
+    "holds": 7,
+    "outcomes": {
+      "landed": 7
+    },
+    "events": [
+      {
+        "start_frame": 3401,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 3894,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 4279,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 5423,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      },
+      {
+        "start_frame": 5669,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      },
+      {
+        "start_frame": 7638,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 22
+      },
+      {
+        "start_frame": 7841,
+        "hold_frames": 9,
+        "after_release": "landed",
+        "frames_after_release": 52
+      }
+    ]
+  }
+]

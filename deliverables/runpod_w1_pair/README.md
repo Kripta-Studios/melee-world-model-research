@@ -50,7 +50,7 @@ The release-ready ZIP is
 SHA-256 `f512099ea7bb351fd05cf4acbcbf511a092c696c41697679332bb14bdcfe9c01`.
 It contains two full safetensors state dicts, sanitized configs, hashes, fixed-panel results and the
 portable source archive. ZIP extraction, every inner hash and both 149-tensor safetensors files were
-verified. The root operator, not this worker, owns any release upload.
+verified. Kripta-Studios published the archive and verified its GitHub SHA-256. [Download both weights](https://github.com/Kripta-Studios/melee-world-model-research/releases/tag/e1-owned-checkpoints-20261129)
 
 ## RunPod audit
 

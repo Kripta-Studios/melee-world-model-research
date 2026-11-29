@@ -1,6 +1,6 @@
 # E1 owned-checkpoint release asset
 
-Status: **READY FOR OWNER PUBLICATION; NOT PUBLISHED BY THIS TASK**.
+Kripta-Studios published and verified both archives. The release tag points to the first 14 models at `73215d8`. The second archive contains the two W1-L action-ablation checkpoints documented at `90f9320`. [Download the 16 checkpoints](https://github.com/Kripta-Studios/melee-world-model-research/releases/tag/e1-owned-checkpoints-20261129)
 
 The release asset is stored outside Git at:
 
@@ -9,8 +9,7 @@ The release asset is stored outside Git at:
 - Size: 63,413,155 bytes (60.48 MiB).
 - SHA-256: `4dd90b2d06ab43c346111049b9acad93a4b2b22051030913b201b0476045eeff`.
 - Sidecar: `e1-owned-checkpoints-20261129-v2.zip.sha256`.
-- Intended placement: one release asset in the Kripta-Studios public repository;
-  do not add the ZIP to Git history.
+- The GitHub asset digest matches the local SHA-256 above.
 
 ## Scope
 

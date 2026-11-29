@@ -1,6 +1,6 @@
 {
   "schema": "fox-contact-predicate-student-dolphin.v1",
-  "status": "block_a_complete_block_b_and_base_pending",
+  "status": "no_go_after_base",
   "design": {
     "opponent": "cpu9", "stage": "BATTLEFIELD", "candidate_port": 1,
     "seed": 61800, "order": ["duelist_v4", "predicate_student"],
@@ -32,7 +32,44 @@
       }
     }
   },
+  "block_b": {
+    "design": {"opponent": "cpu9", "stage": "FINAL_DESTINATION", "candidate_port": 2, "seed": 61801, "order": ["duelist_v4", "predicate_student"], "execution": "sequential_same_cores"},
+    "duelist_v4": {
+      "winner": true, "stocks": {"candidate": 1, "opponent": 0}, "frames": 13204,
+      "final_percent": {"candidate": 178.8500518798828, "opponent": 113.1399917602539},
+      "first_damage": "dealt", "none_frames": 0, "nonfinite_values": 0, "out_of_range_values": 0,
+      "sha256": {"result_json": "f28ffe15de454a0f935b2e8667c5f74fdde2dcda96fc0828562c16f9b41ab3ee", "candidate_metrics_json": "681a590a3e6b5198cb6e56c7a3a7ad024f45aa5fcc2d3b68471a676b212c87e1", "replay_slp": "e4f099af80600ffb2c4e0f4b6c95d17af68015329a8cafc03eeae51d4fe6a818"}
+    },
+    "predicate_student": {
+      "winner": true, "stocks": {"candidate": 1, "opponent": 0}, "frames": 11857,
+      "final_percent": {"candidate": 0.0, "opponent": 113.13999938964844},
+      "first_damage": "dealt", "none_frames": 0, "nonfinite_values": 0, "out_of_range_values": 0,
+      "sha256": {"result_json": "1e2ff8114a518942768bef0c1e9ffef83d4bcf6d7598f8e3ed87297d26062919", "candidate_metrics_json": "1e553db9a7f84b2bebc262cc82d63a602dfd90f5b0e0575b24b65edc795cf892", "replay_slp": "16e992c18f16d187fb83f5030119abd4729d1f354f7af6a2298b6779caa36067"}
+    },
+    "raw_receipt": "block_b_fd_p2_s61801"
+  },
+  "aggregate_cpu9": {"paired_blocks": 2, "duelist_v4_wins": 2, "predicate_student_wins": 2, "both_dealt_first_damage": true, "invalid_controller_outputs": 0},
+  "base_pair": {
+    "design": {"opponent": "faynt_base", "opponent_seed": 61802, "stage": "FINAL_DESTINATION", "candidate_port": 2, "order": ["duelist_v4", "predicate_student"], "execution": "sequential_same_cores"},
+    "duelist_v4": {
+      "winner": false, "stocks": {"candidate": 0, "opponent": 2}, "frames": 9924,
+      "final_percent": {"candidate": 109.37000274658203, "opponent": 114.87000274658203},
+      "first_damage": "taken", "damage_dealt": 296.0200080871582, "damage_received": 441.0106506347656,
+      "none_frames": 0, "nonfinite_values": 0, "out_of_range_values": 0,
+      "sha256": {"result_json": "9f3c3f634a3aec7bd88a245f0e18a4fa6a47a9a082c3f67eefe96daf45c2a1a3", "candidate_metrics_json": "e02c59783be3f49a7bf23534efda014374189924c7962014254403ed5efce7d6", "replay_slp": "8d9a835c0c39e7bec7d6c1eb748110cec2424bf048117850afad4e7166734fb3"}
+    },
+    "predicate_student": {
+      "winner": false, "stocks": {"candidate": 0, "opponent": 3}, "frames": 9157,
+      "final_percent": {"candidate": 141.02999877929688, "opponent": 105.68000793457031},
+      "first_damage": "taken", "damage_dealt": 237.3900146484375, "damage_received": 462.90999603271484,
+      "none_frames": 0, "nonfinite_values": 0, "out_of_range_values": 0,
+      "sha256": {"result_json": "9fb2c803e3b9779a00f46e4064b44fce8b14dffccb60d047669810edf6e25d13", "candidate_metrics_json": "fa8cc823efaa6f3690fedd048117e6d6b86e88850e30e53a6971d8a10cf854dd", "replay_slp": "f6a869b64b307318e3f373c6c84f02332661f1329d627852a06cbbf7a13c11cc"}
+    },
+    "stock_margin_delta_student_minus_teacher": -1,
+    "public_package": {"path": "research/fox_contact/game/replays/predicate_base_fd", "archive_sha256": "2ae08f1b53af49ae8a960edec67add154b46ccae507bdb13c2483712f3bdce6b"},
+    "raw_receipt": "base_pair_fd_p2_s61802"
+  },
   "raw_receipt": "block_a_bf_p1_s61800_retry1",
   "excluded": "supervisor-aborted pre-comparison launch (not counted)",
-  "interpretation": "Both arms won 1-0 and dealt first damage. This single paired block supports executable behavioral fidelity, not superiority. The student ended at 156.92%, so its win was materially less safe than the teacher's. A second CPU9 block and a fresh paired Base benchmark are pending. Wall-clock duration is excluded because concurrent workload pauses inflated the teacher run."
+  "interpretation": "Both arms won 1-0 and dealt first damage in both fresh paired CPU9 blocks across Battlefield/P1 and Final Destination/P2, supporting executable behavioral fidelity. Against frozen Faynt Base, however, teacher and student both lost, and the student worsened the final stock margin from 0-2 to 0-3, dealt 58.63 less damage, and received 21.90 more. This is a NO-GO for Arena or a strength claim. Wall-clock duration is excluded because concurrent workload pauses inflated block A teacher timing."
 }

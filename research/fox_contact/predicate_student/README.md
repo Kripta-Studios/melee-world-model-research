@@ -42,6 +42,10 @@ python -m pytest research/fox_contact/predicate_student/test_policy.py -q
 and common runner. In the first fresh paired Dolphin block
 (`dolphin_result.json`), both real Duelist v4 and the student beat CPU9 1-0 and
 dealt first damage. The student nevertheless ended at 156.92%, versus 31.96%
-for the teacher, so this is executable-fidelity evidence rather than a strength
-or safety improvement claim. A second CPU9 block and paired Base benchmark
-remain pending.
+for the teacher. In a second FD/P2 block, both again won 1-0; the student ended
+at 0% and teacher at 178.85%. Thus the 2/2 matched outcomes support executable
+fidelity, while heterogeneous damage prevents a strength or safety improvement
+claim. In the paired frozen-Base benchmark, teacher lost 0-2 and student lost
+0-3; the student dealt 58.63 less damage and received 21.90 more. The promotion
+gate is therefore NO-GO and no Arena run was attempted. The two replay binaries
+and replay-derived metrics are published in `game/replays/predicate_base_fd`.

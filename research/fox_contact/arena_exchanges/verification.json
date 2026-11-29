@@ -1,0 +1,15 @@
+{
+  "code_sha256": {
+    "analyze.py": "63538559fa380230c78be7d2985617b104c4bfbf793a23c61b8e4e017f48f855",
+    "evaluation.json": "618824e42360228e8febb97593df4a9ca54ad32abeb20645f3fc2acc23a97783",
+    "policy_v3_counter.py": "73b3fa170a19e0d0cb3f8e7d928b1ddeb2f3352378f1398cb567ae8395fa49d3",
+    "result.json": "a7f3040aea718615e2e08db83de24a2f966e1a549a080d8ce578f1b2d929e187",
+    "run_v3.py": "f7d989145a1ae63bed7e99accbf335cd7b7b0dd09ae8dfc7a4752626c66d2c08"
+  },
+  "diagnostic_only_no_controller_labels": true,
+  "replays": 33,
+  "schema": "fox_contact_arena_exchanges_verify.v1",
+  "status": "PASS",
+  "unique_trajectories": 19,
+  "winning_unique": 15
+}

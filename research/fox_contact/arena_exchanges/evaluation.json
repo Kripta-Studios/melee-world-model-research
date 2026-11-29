@@ -1,0 +1,52 @@
+{
+  "schema": "fox_contact_arena_exchange_counter_evaluation.v1",
+  "authorization": "User and coordinator authorized one CPU9 game and one native Faynt-Arena game; both were run locally and sequentially.",
+  "policy": {
+    "name": "fox_contact:arena_exchange_counter_v3",
+    "sha256": "73b3fa170a19e0d0cb3f8e7d928b1ddeb2f3352378f1398cb567ae8395fa49d3"
+  },
+  "faynt_arena": {
+    "checkpoint_sha256": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "seed": 3191,
+    "stage": "BATTLEFIELD",
+    "candidate_port": 2,
+    "frames": 5798,
+    "winner_port": 1,
+    "final_stocks": {"faynt_arena": 4, "candidate": 0},
+    "final_percent": {"faynt_arena": 3.0, "candidate": 27.200000762939453},
+    "first_damage": "taken",
+    "candidate_openings": 1,
+    "candidate_opening_attacks": {"laser_projectile": 1},
+    "candidate_stocks_taken": 0,
+    "counter_macro_decisions": {"shine": 0, "usmash": 0, "bair": 0},
+    "receipt_sha256": {
+      "freeze": "d6387d779270a121f33af3169a74e2ebd0cf961532056c7547c800078a7fa087",
+      "result": "6ac407a0a465eb81b8774926bbc0bbdbd60687e54825ef458d370f87a65c253e",
+      "candidate_metrics": "d18fec0e45d84dea0dbc8573a4fd763bce54fc7e4a7dbae67ef11a629f2dc7f6",
+      "replay": "df451c094bc3754e88b20a7e3c8fe3043f67b96af768468380486ddf91d0cc33"
+    }
+  },
+  "cpu9": {
+    "seed": 3190,
+    "stage": "BATTLEFIELD",
+    "candidate_port": 2,
+    "frames": 7793,
+    "winner_port": 1,
+    "final_stocks": {"cpu9": 3, "candidate": 0},
+    "final_percent": {"cpu9": 22.96000099182129, "candidate": 156.06002807617188},
+    "first_damage": "dealt",
+    "candidate_openings": 13,
+    "candidate_opening_attribution": {"melee": 10, "laser": 3},
+    "candidate_stocks_taken": 1,
+    "conversion": {"opening_attack": "attack_id_55_unresolved", "final_attack": "uair", "opening_to_stock_frames": 208},
+    "counter_macro_decisions": {"shine": 4, "usmash": 3, "bair": 0},
+    "receipt_sha256": {
+      "freeze": "fc07933611f902d09031ec0562401b29195ed99de59a6eee3403fbe12e903965",
+      "result": "caa322e6c98e21c36cb1a74db82d5c19185753b400cf0ee0f54be65239bb40b4",
+      "candidate_metrics": "62f9ed3a6ca7201cc2573f2c91d9a76ffb1bda4cf7ba5da63fac1161f4efbd97",
+      "replay": "ee53a7c51ffcad0699419cc45daf20e36d96ac399ae623fc1386c0ead5d59104"
+    }
+  },
+  "decision": "NO-GO",
+  "reason": "The aligned counter took one CPU9 stock but no Faynt-Arena stock; against Arena its state gates never selected shine, up-smash, or bair and it produced only one remote laser opening."
+}

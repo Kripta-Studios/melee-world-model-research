@@ -7,6 +7,7 @@ Super Smash Bros. Melee frente a imitación, RL sin dinámica explícita y búsq
 
 | Pregunta | Dónde se explica y cómo comprobarla |
 |---|---|
+| ¿Puede el Fox propio ganar un stock decisivo? | [Partidas de los modelos aprendidos y victorias del controlador táctico](research/fox_contact/README.md). El [análisis del último stock](research/fox_contact/game/CLOSEOUTS.md) muestra cómo se midieron la recuperación de cornisa y las oportunidades de remate. |
 | ¿Por qué pierde el primer intercambio nuestro Fox? ¿Ayuda planificar varios mandos? | [Diagnóstico de las repeticiones, dos modelos entrenados desde cero y selección de secuencias con E1](research/fox_chunks/CAMPANA.md). |
 | ¿Cómo juega nuestro Fox entrenado desde cero? | [Datos, pesos, pruebas de juego y comparación con Mateo](research/own_fox/README.md). Los resultados de este agente propio se publican por checkpoint. |
 | ¿Qué implementó Kripta-Studios sobre Faynt y cuándo cambia el mando? | [Diseño del selector](research/fox_neutral2/README.md), [ablación frente a elegir siempre el mando más probable](research/fox_neutral2/greedy_ablation/) y [paridad con el agente instalable](deliverables/neutral2_upstream/EQUIVALENCE.md). |

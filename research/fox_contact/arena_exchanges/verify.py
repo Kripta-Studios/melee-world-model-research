@@ -30,6 +30,12 @@ def main() -> None:
     assert w["final_hitboxes"]["usmash"] == 21 and w["final_hitboxes"]["bair"] == 20
     assert r["duelist"]["summary"]["stocks_taken"] == 0
     assert r["duelist"]["summary"]["opening_attacks"] == {"laser_projectile": 2}
+    e = json.loads((a.root / "evaluation.json").read_text())
+    assert e["decision"] == "NO-GO"
+    assert e["cpu9"]["candidate_stocks_taken"] == 1
+    assert e["faynt_arena"]["candidate_stocks_taken"] == 0
+    assert e["faynt_arena"]["final_stocks"] == {"faynt_arena": 4, "candidate": 0}
+    assert e["faynt_arena"]["counter_macro_decisions"] == {"shine": 0, "usmash": 0, "bair": 0}
     # The artifact may expose action-state/attack IDs for diagnosis, but never
     # physical controller labels suitable for imitation.
     forbidden = {"buttons", "buttons_phys", "joy_x", "joy_y", "cstick_x", "cstick_y",
@@ -40,9 +46,10 @@ def main() -> None:
             for value in x.values(): walk(value)
         elif isinstance(x, list):
             for value in x: walk(value)
-    walk(r)
+    walk(r); walk(e)
     code = {name: sha(a.root / name) for name in
-            ("analyze.py", "policy_v3_counter.py", "run_v3.py", "result.json")}
+            ("analyze.py", "policy_v3_counter.py", "run_v3.py", "result.json",
+             "evaluation.json")}
     out = {"schema": "fox_contact_arena_exchanges_verify.v1", "status": "PASS",
            "replays": 33, "unique_trajectories": 19, "winning_unique": 15,
            "diagnostic_only_no_controller_labels": True, "code_sha256": code}

@@ -51,9 +51,22 @@ does not copy a replay sequence. It uses only aggregate findings:
 - retain v2 recovery and ledge safety.
 
 Three state-level tests pass for shine, up-smash and bair selection. The user
-and coordinator authorized CPU9 and Arena evaluation; launches are queued
-sequentially to respect current host load. Until those result files exist, this
-artifact makes no claim that v3 takes stocks.
+and coordinator authorized one CPU9 and one native Faynt-Arena evaluation;
+both ran locally and sequentially.
+
+The result is **NO-GO**. On BF/P2, v3 took one CPU9 stock but lost 0–3. It
+created 13 detected openings (10 melee, 3 laser); the stock conversion opened
+with unresolved attack ID 55 and ended with up-air 208 frames later. The
+counter gates fired four shines and three up-smashes.
+
+Against native Faynt-Arena on BF/P2, v3 lost 0–4 in 5,798 frames and took no
+stock. It took first damage, created only one detected opening (a laser from
+46.49 units), and never selected shine, up-smash or bair. Thus the replay
+diagnosis remains useful, but this narrow state-gated implementation did not
+reach the vulnerable close-melee states against Arena. `evaluation.json`
+contains the sanitized results, telemetry and hashes of each freeze, result,
+metrics file and replay. Each matchup has n=1 and is descriptive only; no more
+Counter replicas are warranted from this policy.
 
 ## Attribution definitions and limitations
 

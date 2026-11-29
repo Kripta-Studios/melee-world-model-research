@@ -37,14 +37,24 @@ CPU9 plan would transfer directly to Arena.
 - v2 (`policy_v2.py`) removed speculative nair and camped the entry boundary.
   It failed the worst CPU9 gate BF/P1, 0-3 while dealing zero percent
   (`dev05_v2_cpu9_bf_p1`), so it was rejected before a second Base run.
-- v4 (`policy_v4.py`) retains v1's contact-producing neutral but replaces
-  low-percent grab attempts with adjacent shine and 7.5-18 unit up-smash.
-  Its pure decision suite passes; its Dolphin gate is queued behind the
-  bounded worker cap.
+- v4 (`policy_v4.py`, SHA-256 `79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155`)
+  retains v1's contact-producing neutral but replaces low-percent grab
+  attempts with adjacent shine and 7.5-18 unit up-smash.  It also gives
+  `EDGE_CATCHING`/`EDGE_HANGING` an explicit get-up.  It **won the worst-cell
+  gate CPU9 BF/P1 1-0**, 9.41% to 113.18% (`dev07_v4_cpu9_bf_p1`).  The policy
+  selected shine 37 times (28 jump-cancelled) and up-smash 34 times (18
+  completed normally).
+- The v4 guard activated six times.  Every event is bound to the replay at
+  detection, next frame and clear: all six remained on ledge at `f+1` and
+  cleared in 9-10 frames.  See [guard_digest.json](guard_digest.json), whose
+  replay SHA-256 is `2fe01a6ac23813ba06008fea5eea384ae99646fcc5af1185ff53b501cfc87795`.
 - An exact Faynt-10M-Base v1 reference is running to completion in
   `reference01_v1_faynt_base_bf_p2` with one inference thread and isolated
   CPUs.  The earlier v2 Base attempt was supervisor-stopped incomplete after
   oversubscription and remains preserved as `dev04_v2_faynt_base_bf`.
+- After passing its CPU9 gate, v4 was promoted separately to exact
+  Faynt-10M-Base in `promote01_v4_faynt_base_bf_p1`; this result is not mixed
+  with the v1 reference.
 
 ## Reproduction
 
@@ -55,7 +65,7 @@ and the `.slp` replay into a unique output directory.  A typical invocation:
 PYTHONPATH="$HOME/melee-data/neutral2_dolphin4/runtime:$REPO" \
   "$HOME/melee-data/neutral2_dolphin4/runtime/.venv/bin/python" \
   -m research.fox_contact.duelist.run_game \
-  --iso "/mnt/d/melee-data/neutral2-disk-recovery/Super Smash Bros Melee v1.02.iso" \
+  --iso "$MELEE_ISO" \
   --opponent cpu9 --variant v1 --stage FINAL_DESTINATION \
   --candidate-port 2 --seed 5101 --slippi-port 52631 --out "$OUT"
 ```

@@ -50,8 +50,8 @@ def main() -> None:
                                       not frames.get(c, {}).get("on_ledge"))})
     payload = {
         "schema": "fox_contact_ledge_guard_digest.v1",
-        "replay": str(a.replay), "replay_sha256": sha256(a.replay),
-        "metrics": str(a.metrics), "metrics_sha256": sha256(a.metrics),
+        "replay_sha256": sha256(a.replay),
+        "metrics_sha256": sha256(a.metrics),
         "port": a.port, "activations": len(rows),
         "all_verified": all(r["verified"] for r in rows), "events": rows,
     }

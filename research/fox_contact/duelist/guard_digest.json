@@ -1,0 +1,232 @@
+{
+  "activations": 6,
+  "all_verified": true,
+  "events": [
+    {
+      "cleared_frame": 1419,
+      "detected_action": "EDGE_CATCHING",
+      "detected_frame": 1410,
+      "detected_utc": "2026-11-29T16:51:36.239736+00:00",
+      "frames_to_clear": 9,
+      "next_action": "EDGE_CATCHING",
+      "next_frame": 1411,
+      "replay_cleared": {
+        "action": "EDGE_GETUP_QUICK",
+        "action_frame": 1,
+        "on_ledge": false,
+        "percent": 92.51,
+        "stock": 4,
+        "x": 70.32,
+        "y": -14.4
+      },
+      "replay_detected": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 1,
+        "on_ledge": true,
+        "percent": 92.51,
+        "stock": 4,
+        "x": 73.096,
+        "y": -13.475
+      },
+      "replay_next": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 2,
+        "on_ledge": true,
+        "percent": 92.51,
+        "stock": 4,
+        "x": 72.818,
+        "y": -13.568
+      },
+      "verified": true
+    },
+    {
+      "cleared_frame": 3845,
+      "detected_action": "EDGE_CATCHING",
+      "detected_frame": 3836,
+      "detected_utc": "2026-11-29T16:52:55.721114+00:00",
+      "frames_to_clear": 9,
+      "next_action": "EDGE_CATCHING",
+      "next_frame": 3837,
+      "replay_cleared": {
+        "action": "EDGE_GETUP_QUICK",
+        "action_frame": 1,
+        "on_ledge": false,
+        "percent": 52.33,
+        "stock": 3,
+        "x": 70.32,
+        "y": -14.4
+      },
+      "replay_detected": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 1,
+        "on_ledge": true,
+        "percent": 52.33,
+        "stock": 3,
+        "x": 73.096,
+        "y": -13.475
+      },
+      "replay_next": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 2,
+        "on_ledge": true,
+        "percent": 52.33,
+        "stock": 3,
+        "x": 72.818,
+        "y": -13.568
+      },
+      "verified": true
+    },
+    {
+      "cleared_frame": 4686,
+      "detected_action": "EDGE_CATCHING",
+      "detected_frame": 4677,
+      "detected_utc": "2026-11-29T16:53:23.262768+00:00",
+      "frames_to_clear": 9,
+      "next_action": "EDGE_CATCHING",
+      "next_frame": 4678,
+      "replay_cleared": {
+        "action": "EDGE_GETUP_QUICK",
+        "action_frame": 1,
+        "on_ledge": false,
+        "percent": 90.85,
+        "stock": 3,
+        "x": 70.32,
+        "y": -14.4
+      },
+      "replay_detected": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 1,
+        "on_ledge": true,
+        "percent": 90.85,
+        "stock": 3,
+        "x": 73.096,
+        "y": -13.475
+      },
+      "replay_next": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 2,
+        "on_ledge": true,
+        "percent": 90.85,
+        "stock": 3,
+        "x": 72.818,
+        "y": -13.568
+      },
+      "verified": true
+    },
+    {
+      "cleared_frame": 5566,
+      "detected_action": "EDGE_CATCHING",
+      "detected_frame": 5556,
+      "detected_utc": "2026-11-29T16:53:51.769889+00:00",
+      "frames_to_clear": 10,
+      "next_action": "EDGE_CATCHING",
+      "next_frame": 5557,
+      "replay_cleared": {
+        "action": "EDGE_GETUP_SLOW",
+        "action_frame": 1,
+        "on_ledge": false,
+        "percent": 139.44,
+        "stock": 3,
+        "x": 70.32,
+        "y": -14.237
+      },
+      "replay_detected": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 1,
+        "on_ledge": true,
+        "percent": 139.44,
+        "stock": 3,
+        "x": 73.096,
+        "y": -13.475
+      },
+      "replay_next": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 2,
+        "on_ledge": true,
+        "percent": 139.44,
+        "stock": 3,
+        "x": 72.818,
+        "y": -13.568
+      },
+      "verified": true
+    },
+    {
+      "cleared_frame": 5856,
+      "detected_action": "EDGE_CATCHING",
+      "detected_frame": 5847,
+      "detected_utc": "2026-11-29T16:54:01.810594+00:00",
+      "frames_to_clear": 9,
+      "next_action": "EDGE_CATCHING",
+      "next_frame": 5848,
+      "replay_cleared": {
+        "action": "EDGE_GETUP_SLOW",
+        "action_frame": 1,
+        "on_ledge": false,
+        "percent": 151.43,
+        "stock": 3,
+        "x": 70.32,
+        "y": -14.237
+      },
+      "replay_detected": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 1,
+        "on_ledge": true,
+        "percent": 151.43,
+        "stock": 3,
+        "x": 73.096,
+        "y": -13.475
+      },
+      "replay_next": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 2,
+        "on_ledge": true,
+        "percent": 151.43,
+        "stock": 3,
+        "x": 72.818,
+        "y": -13.568
+      },
+      "verified": true
+    },
+    {
+      "cleared_frame": 7766,
+      "detected_action": "EDGE_CATCHING",
+      "detected_frame": 7757,
+      "detected_utc": "2026-11-29T16:55:13.831701+00:00",
+      "frames_to_clear": 9,
+      "next_action": "EDGE_CATCHING",
+      "next_frame": 7758,
+      "replay_cleared": {
+        "action": "EDGE_GETUP_QUICK",
+        "action_frame": 1,
+        "on_ledge": false,
+        "percent": 9.41,
+        "stock": 1,
+        "x": -70.32,
+        "y": -14.4
+      },
+      "replay_detected": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 1,
+        "on_ledge": true,
+        "percent": 9.41,
+        "stock": 1,
+        "x": -73.096,
+        "y": -13.475
+      },
+      "replay_next": {
+        "action": "EDGE_CATCHING",
+        "action_frame": 2,
+        "on_ledge": true,
+        "percent": 9.41,
+        "stock": 1,
+        "x": -72.818,
+        "y": -13.568
+      },
+      "verified": true
+    }
+  ],
+  "metrics_sha256": "94c23fb7e08525a83240b03d913c5b5b4494de4ce3859854000b525abfbefc90",
+  "port": 1,
+  "replay_sha256": "2fe01a6ac23813ba06008fea5eea384ae99646fcc5af1185ff53b501cfc87795",
+  "schema": "fox_contact_ledge_guard_digest.v1"
+}

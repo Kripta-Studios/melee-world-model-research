@@ -1,0 +1,26 @@
+{
+  "schema": "fox_contact_guard_ab_protocol.v1",
+  "frozen_before_results": true,
+  "hypothesis_scope": "ledge get-up guard only; no claim from dev07",
+  "policy_on_sha256": "79909b26d6f69f695a0f314b2a1648d5b92aafa4b49fc5aa54a12001dbf93155",
+  "policy_off_wrapper_sha256": "5c424202751f4dfbeab77ebc04f389480137adb2e4eea1400496f1534e138b7b",
+  "opponent": "cpu9",
+  "execution": {
+    "cpus": "12-13",
+    "slippi_port": 52631,
+    "sequential": true,
+    "order": [
+      {"condition": "on", "variant": "v4", "stage": "BATTLEFIELD", "candidate_port": 1, "seed": 10101},
+      {"condition": "off", "variant": "v4_off", "stage": "BATTLEFIELD", "candidate_port": 1, "seed": 10101},
+      {"condition": "on", "variant": "v4", "stage": "FINAL_DESTINATION", "candidate_port": 2, "seed": 10102},
+      {"condition": "off", "variant": "v4_off", "stage": "FINAL_DESTINATION", "candidate_port": 2, "seed": 10102}
+    ]
+  },
+  "outcomes": [
+    "win",
+    "ledge_guard_activations",
+    "ledge_clear_frames",
+    "stock_losses_after_ledge_hang",
+    "stock_losses_below_30_percent"
+  ]
+}

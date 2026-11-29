@@ -1,0 +1,3896 @@
+{
+  "lost_recoveries": [
+    {
+      "end_frame": 880,
+      "end_percent": 41.43,
+      "entry_frame": 765,
+      "entry_jumps": 1,
+      "entry_percent": 41.43,
+      "grabbed_ledge": false,
+      "outcome": "stock_loss",
+      "points": [
+        {
+          "action": "FALLING",
+          "action_frame": 1,
+          "frame": 765,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.83,
+          "vy": 0.0,
+          "x": 69.86,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 1,
+          "frame": 766,
+          "input": {
+            "buttons": [
+              "BUTTON_B"
+            ],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              1.0
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.644,
+          "vy": 0.0,
+          "x": 70.504,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 5,
+          "frame": 770,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.006
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.564,
+          "vy": 0.0,
+          "x": 72.88,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 10,
+          "frame": 775,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.3,
+              0.05
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.464,
+          "vy": 0.0,
+          "x": 75.4,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 15,
+          "frame": 780,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.213,
+              0.1
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.364,
+          "vy": 0.0,
+          "x": 77.42,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 20,
+          "frame": 785,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.156,
+              0.137
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.264,
+          "vy": -0.075,
+          "x": 78.94,
+          "y": -0.225
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 25,
+          "frame": 790,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.125,
+              0.181
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.164,
+          "vy": -0.15,
+          "x": 79.96,
+          "y": -0.825
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 30,
+          "frame": 795,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.094,
+              0.213
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.064,
+          "vy": -0.225,
+          "x": 80.48,
+          "y": -1.8
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 35,
+          "frame": 800,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.069,
+              0.262
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.3,
+          "x": 80.552,
+          "y": -3.15
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 40,
+          "frame": 805,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.037,
+              0.331
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.375,
+          "x": 80.552,
+          "y": -4.875
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 1,
+          "frame": 808,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.019,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -3.8,
+          "vy": 0.0,
+          "x": 76.752,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 3,
+          "frame": 810,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.213,
+              0.094
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -3.8,
+          "vy": 0.0,
+          "x": 72.086,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 8,
+          "frame": 815,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.006
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -3.5,
+          "vy": 0.0,
+          "x": 72.407,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 13,
+          "frame": 820,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.3,
+              0.05
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -3.0,
+          "vy": 0.0,
+          "x": 70.911,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 18,
+          "frame": 825,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.019
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -2.5,
+          "vy": 0.0,
+          "x": 72.363,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 23,
+          "frame": 830,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.312,
+              0.037
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -2.0,
+          "vy": 0.0,
+          "x": 72.095,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 28,
+          "frame": 835,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.006
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.5,
+          "vy": 0.0,
+          "x": 71.491,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 1,
+          "frame": 838,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.006
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.28,
+          "vy": -0.23,
+          "x": 71.467,
+          "y": -5.9
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 3,
+          "frame": 840,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.688,
+              0.044
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.218,
+          "vy": -0.69,
+          "x": 69.723,
+          "y": -7.05
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 8,
+          "frame": 845,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.25,
+              0.925
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.067,
+          "vy": -1.84,
+          "x": 64.19,
+          "y": -13.95
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 13,
+          "frame": 850,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.967,
+          "vy": -2.8,
+          "x": 59.158,
+          "y": -26.41
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 18,
+          "frame": 855,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.867,
+          "vy": -2.8,
+          "x": 54.625,
+          "y": -40.41
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 1,
+          "frame": 858,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              1.0
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.807,
+          "vy": -2.8,
+          "x": 52.146,
+          "y": -48.81
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 3,
+          "frame": 860,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 50.486,
+          "y": -54.41
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 8,
+          "frame": 865,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 46.336,
+          "y": -68.41
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 5,
+          "frame": 870,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 42.186,
+          "y": -82.41
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 2,
+          "frame": 875,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 38.036,
+          "y": -96.41
+        },
+        {
+          "action": "DEAD_DOWN",
+          "action_frame": -1,
+          "frame": 880,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.0,
+          "x": 33.886,
+          "y": -110.41
+        }
+      ],
+      "summary": {
+        "actions": [
+          "DEAD_DOWN",
+          "DEAD_FALL",
+          "FALLING",
+          "SWORD_DANCE_1_AIR",
+          "SWORD_DANCE_3_LOW",
+          "SWORD_DANCE_4_MID"
+        ],
+        "duration": 115,
+        "had_jump_at_entry": true,
+        "max_abs_x": 80.552,
+        "min_y": -110.41
+      }
+    },
+    {
+      "end_frame": 3460,
+      "end_percent": 141.66,
+      "entry_frame": 3252,
+      "entry_jumps": 1,
+      "entry_percent": 140.66,
+      "grabbed_ledge": false,
+      "outcome": "stock_loss",
+      "points": [
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3255,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 79.233,
+          "y": 80.029
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3260,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 95.085,
+          "y": 81.34
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3265,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 110.021,
+          "y": 81.766
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3270,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 124.039,
+          "y": 81.305
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3275,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 137.14,
+          "y": 79.959
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3280,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 149.324,
+          "y": 77.727
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3285,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 160.59,
+          "y": 74.61
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3290,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 170.94,
+          "y": 70.606
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3295,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 180.373,
+          "y": 65.717
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 3300,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": 188.888,
+          "y": 59.942
+        },
+        {
+          "action": "TUMBLING",
+          "action_frame": 1,
+          "frame": 3305,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.15,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": -0.062,
+          "vy": -2.8,
+          "x": 196.425,
+          "y": 53.281
+        },
+        {
+          "action": "JUMPING_ARIAL_FORWARD",
+          "action_frame": 1,
+          "frame": 3308,
+          "input": {
+            "buttons": [
+              "BUTTON_Y"
+            ],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.88,
+          "vy": 4.186,
+          "x": 199.6,
+          "y": 55.845
+        },
+        {
+          "action": "JUMPING_ARIAL_FORWARD",
+          "action_frame": 3,
+          "frame": 3310,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.84,
+          "vy": 3.726,
+          "x": 200.462,
+          "y": 66.002
+        },
+        {
+          "action": "JUMPING_ARIAL_FORWARD",
+          "action_frame": 8,
+          "frame": 3315,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": 2.576,
+          "x": 202.077,
+          "y": 86.75
+        },
+        {
+          "action": "JUMPING_ARIAL_FORWARD",
+          "action_frame": 13,
+          "frame": 3320,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": 1.426,
+          "x": 202.774,
+          "y": 100.862
+        },
+        {
+          "action": "JUMPING_ARIAL_FORWARD",
+          "action_frame": 18,
+          "frame": 3325,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": 0.276,
+          "x": 202.554,
+          "y": 108.338
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 1,
+          "frame": 3328,
+          "input": {
+            "buttons": [
+              "BUTTON_B"
+            ],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              1.0
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.644,
+          "vy": 0.0,
+          "x": 202.168,
+          "y": 110.053
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 3,
+          "frame": 3330,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.604,
+          "vy": 0.0,
+          "x": 202.035,
+          "y": 111.11
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 8,
+          "frame": 3335,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.504,
+          "vy": 0.0,
+          "x": 201.412,
+          "y": 113.135
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 13,
+          "frame": 3340,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.137,
+              0.156
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.404,
+          "vy": 0.0,
+          "x": 200.371,
+          "y": 114.274
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 18,
+          "frame": 3345,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.137,
+              0.156
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.304,
+          "vy": -0.045,
+          "x": 198.933,
+          "y": 114.457
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 23,
+          "frame": 3350,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.144,
+              0.156
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.204,
+          "vy": -0.12,
+          "x": 197.713,
+          "y": 114.007
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 28,
+          "frame": 3355,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.144,
+              0.156
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.104,
+          "vy": -0.195,
+          "x": 196.993,
+          "y": 113.182
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 33,
+          "frame": 3360,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.137,
+              0.156
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.004,
+          "vy": -0.27,
+          "x": 196.773,
+          "y": 111.982
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 38,
+          "frame": 3365,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.137,
+              0.156
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.345,
+          "x": 196.773,
+          "y": 110.407
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 1,
+          "frame": 3370,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.137,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -2.757,
+          "vy": -2.615,
+          "x": 194.016,
+          "y": 106.262
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 6,
+          "frame": 3375,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -2.685,
+          "vy": -2.546,
+          "x": 180.302,
+          "y": 93.257
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 11,
+          "frame": 3380,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -2.322,
+          "vy": -2.202,
+          "x": 167.966,
+          "y": 81.56
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 16,
+          "frame": 3385,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.959,
+          "vy": -1.858,
+          "x": 157.445,
+          "y": 71.582
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 21,
+          "frame": 3390,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.596,
+          "vy": -1.514,
+          "x": 148.737,
+          "y": 63.325
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 26,
+          "frame": 3395,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.234,
+          "vy": -1.17,
+          "x": 141.844,
+          "y": 56.788
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 1,
+          "frame": 3400,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.131,
+              0.162
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.923,
+          "vy": -1.125,
+          "x": 136.712,
+          "y": 51.673
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 6,
+          "frame": 3405,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.125,
+              0.181
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.823,
+          "vy": -2.275,
+          "x": 132.395,
+          "y": 42.6
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 11,
+          "frame": 3410,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.088,
+              0.219
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.723,
+          "vy": -2.8,
+          "x": 128.579,
+          "y": 28.961
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 16,
+          "frame": 3415,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.05,
+              0.287
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.747,
+          "vy": -2.8,
+          "x": 124.981,
+          "y": 14.961
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 1,
+          "frame": 3420,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.019,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.799,
+          "vy": -2.8,
+          "x": 121.09,
+          "y": 0.961
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 6,
+          "frame": 3425,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 116.94,
+          "y": -13.039
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 3,
+          "frame": 3430,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 112.79,
+          "y": -27.039
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 8,
+          "frame": 3435,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 108.64,
+          "y": -41.039
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 5,
+          "frame": 3440,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 104.49,
+          "y": -55.039
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 2,
+          "frame": 3445,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 100.34,
+          "y": -69.039
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 7,
+          "frame": 3450,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.79,
+          "vy": -2.8,
+          "x": 96.25,
+          "y": -83.039
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 4,
+          "frame": 3455,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.69,
+          "vy": -2.8,
+          "x": 92.6,
+          "y": -97.039
+        },
+        {
+          "action": "DEAD_DOWN",
+          "action_frame": -1,
+          "frame": 3460,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.0,
+          "x": 89.45,
+          "y": -111.039
+        }
+      ],
+      "summary": {
+        "actions": [
+          "DAMAGE_FLY_NEUTRAL",
+          "DEAD_DOWN",
+          "DEAD_FALL",
+          "JUMPING_ARIAL_FORWARD",
+          "SWORD_DANCE_1_AIR",
+          "SWORD_DANCE_3_LOW",
+          "SWORD_DANCE_4_MID",
+          "TUMBLING"
+        ],
+        "duration": 208,
+        "had_jump_at_entry": true,
+        "max_abs_x": 202.774,
+        "min_y": -111.039
+      }
+    },
+    {
+      "end_frame": 4392,
+      "end_percent": 24.95,
+      "entry_frame": 4154,
+      "entry_jumps": 1,
+      "entry_percent": 12.65,
+      "grabbed_ledge": false,
+      "outcome": "stock_loss",
+      "points": [
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 7,
+          "frame": 4155,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -1.38,
+          "x": -72.277,
+          "y": 3.613
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 12,
+          "frame": 4160,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.53,
+          "x": -82.401,
+          "y": -5.166
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 17,
+          "frame": 4165,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": -91.265,
+          "y": -17.751
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 22,
+          "frame": 4170,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": -98.869,
+          "y": -30.571
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 27,
+          "frame": 4175,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": -105.213,
+          "y": -43.586
+        },
+        {
+          "action": "DAMAGE_FLY_NEUTRAL",
+          "action_frame": 29,
+          "frame": 4180,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": -110.297,
+          "y": -56.797
+        },
+        {
+          "action": "TUMBLING",
+          "action_frame": 1,
+          "frame": 4182,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.062,
+          "vy": -2.8,
+          "x": -111.916,
+          "y": -62.137
+        },
+        {
+          "action": "JUMPING_ARIAL_FORWARD",
+          "action_frame": 1,
+          "frame": 4185,
+          "input": {
+            "buttons": [
+              "BUTTON_Y"
+            ],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.88,
+          "vy": 4.186,
+          "x": -113.116,
+          "y": -63.218
+        },
+        {
+          "action": "JUMPING_ARIAL_FORWARD",
+          "action_frame": 6,
+          "frame": 4190,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.83,
+          "vy": 3.036,
+          "x": -111.49,
+          "y": -45.34
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 1,
+          "frame": 4195,
+          "input": {
+            "buttons": [
+              "BUTTON_B"
+            ],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              1.0
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.644,
+          "vy": 0.0,
+          "x": -108.83,
+          "y": -35.294
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 6,
+          "frame": 4200,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.894,
+              0.806
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.544,
+          "vy": 0.0,
+          "x": -106.088,
+          "y": -35.266
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 11,
+          "frame": 4205,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.881,
+              0.812
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.444,
+          "vy": 0.0,
+          "x": -103.668,
+          "y": -35.266
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 16,
+          "frame": 4210,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.869,
+              0.825
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.344,
+          "vy": -0.015,
+          "x": -101.748,
+          "y": -35.281
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 21,
+          "frame": 4215,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.863,
+              0.844
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.244,
+          "vy": -0.09,
+          "x": -100.328,
+          "y": -35.581
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 26,
+          "frame": 4220,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.856,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.144,
+          "vy": -0.165,
+          "x": -99.408,
+          "y": -36.256
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 31,
+          "frame": 4225,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.844,
+              0.863
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.044,
+          "vy": -0.24,
+          "x": -98.988,
+          "y": -37.306
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 36,
+          "frame": 4230,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.837,
+              0.869
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.315,
+          "x": -98.96,
+          "y": -38.731
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 41,
+          "frame": 4235,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.819,
+              0.875
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.39,
+          "x": -98.96,
+          "y": -40.531
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 1,
+          "frame": 4237,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.819,
+              0.881
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 2.461,
+          "vy": 2.895,
+          "x": -96.499,
+          "y": -38.041
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 4,
+          "frame": 4240,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.819,
+              0.881
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 2.461,
+          "vy": 2.895,
+          "x": -89.116,
+          "y": -29.355
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 9,
+          "frame": 4245,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.812,
+              0.881
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 2.202,
+          "vy": 2.591,
+          "x": -77.458,
+          "y": -15.64
+        },
+        {
+          "action": "DAMAGE_AIR_2",
+          "action_frame": 1,
+          "frame": 4246,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.812,
+              0.887
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.0,
+          "x": -75.321,
+          "y": -13.125
+        },
+        {
+          "action": "DAMAGE_AIR_2",
+          "action_frame": 1,
+          "frame": 4250,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.0,
+          "x": -75.321,
+          "y": -13.125
+        },
+        {
+          "action": "DAMAGE_AIR_2",
+          "action_frame": 4,
+          "frame": 4255,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.69,
+          "x": -70.189,
+          "y": -9.373
+        },
+        {
+          "action": "DAMAGE_AIR_2",
+          "action_frame": 9,
+          "frame": 4260,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -1.84,
+          "x": -68.896,
+          "y": -11.94
+        },
+        {
+          "action": "DAMAGE_AIR_2",
+          "action_frame": 14,
+          "frame": 4265,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": -65.465,
+          "y": -20.969
+        },
+        {
+          "action": "DAMAGE_AIR_2",
+          "action_frame": 19,
+          "frame": 4270,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": -62.935,
+          "y": -32.44
+        },
+        {
+          "action": "FALLING",
+          "action_frame": 1,
+          "frame": 4275,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.85,
+              0.85
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.248,
+          "vy": -2.8,
+          "x": -60.687,
+          "y": -44.812
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 1,
+          "frame": 4277,
+          "input": {
+            "buttons": [
+              "BUTTON_B"
+            ],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              1.0
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.162,
+          "vy": 0.0,
+          "x": -59.898,
+          "y": -47.213
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 4,
+          "frame": 4280,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.102,
+          "vy": 0.0,
+          "x": -59.203,
+          "y": -46.886
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 9,
+          "frame": 4285,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.002,
+          "vy": 0.0,
+          "x": -58.953,
+          "y": -46.848
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 14,
+          "frame": 4290,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.0,
+          "x": -58.953,
+          "y": -46.848
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 19,
+          "frame": 4295,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.06,
+          "x": -58.953,
+          "y": -46.998
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 24,
+          "frame": 4300,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.135,
+          "x": -58.953,
+          "y": -47.523
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 29,
+          "frame": 4305,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.21,
+          "x": -58.953,
+          "y": -48.423
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 34,
+          "frame": 4310,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.285,
+          "x": -58.953,
+          "y": -49.698
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 39,
+          "frame": 4315,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.36,
+          "x": -58.953,
+          "y": -51.348
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 1,
+          "frame": 4319,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 3.8,
+          "x": -58.953,
+          "y": -48.718
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 2,
+          "frame": 4320,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 3.8,
+          "x": -58.953,
+          "y": -44.918
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 7,
+          "frame": 4325,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 3.6,
+          "x": -58.953,
+          "y": -26.218
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 12,
+          "frame": 4330,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 3.1,
+          "x": -58.953,
+          "y": -20.186
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 17,
+          "frame": 4335,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 2.6,
+          "x": -58.953,
+          "y": -20.186
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 22,
+          "frame": 4340,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 2.1,
+          "x": -58.953,
+          "y": -20.186
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 27,
+          "frame": 4345,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 1.6,
+          "x": -58.953,
+          "y": -20.186
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 1,
+          "frame": 4349,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 1.07,
+          "x": -58.953,
+          "y": -19.116
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 2,
+          "frame": 4350,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.84,
+          "x": -58.953,
+          "y": -18.276
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 7,
+          "frame": 4355,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.31,
+          "x": -58.953,
+          "y": -17.526
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 12,
+          "frame": 4360,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.988
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -1.46,
+          "x": -58.953,
+          "y": -22.526
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 17,
+          "frame": 4365,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.61,
+          "x": -58.953,
+          "y": -33.276
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 1,
+          "frame": 4369,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -2.8,
+          "x": -58.953,
+          "y": -44.476
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 2,
+          "frame": 4370,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.08,
+          "vy": -2.8,
+          "x": -58.873,
+          "y": -47.276
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 7,
+          "frame": 4375,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.48,
+          "vy": -2.8,
+          "x": -57.273,
+          "y": -61.276
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 4,
+          "frame": 4380,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.83,
+          "vy": -2.8,
+          "x": -53.723,
+          "y": -75.276
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 1,
+          "frame": 4385,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.83,
+          "vy": -2.8,
+          "x": -49.573,
+          "y": -89.276
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 6,
+          "frame": 4390,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.83,
+          "vy": -2.8,
+          "x": -45.423,
+          "y": -103.276
+        },
+        {
+          "action": "DEAD_DOWN",
+          "action_frame": -1,
+          "frame": 4392,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              1.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.0,
+          "x": -43.763,
+          "y": -108.876
+        }
+      ],
+      "summary": {
+        "actions": [
+          "DAMAGE_AIR_2",
+          "DAMAGE_FLY_NEUTRAL",
+          "DEAD_DOWN",
+          "DEAD_FALL",
+          "FALLING",
+          "JUMPING_ARIAL_FORWARD",
+          "SWORD_DANCE_1_AIR",
+          "SWORD_DANCE_3_LOW",
+          "SWORD_DANCE_4_MID",
+          "TUMBLING"
+        ],
+        "duration": 238,
+        "had_jump_at_entry": true,
+        "max_abs_x": 113.116,
+        "min_y": -108.876
+      }
+    },
+    {
+      "end_frame": 5243,
+      "end_percent": 26.353,
+      "entry_frame": 5128,
+      "entry_jumps": 1,
+      "entry_percent": 26.353,
+      "grabbed_ledge": false,
+      "outcome": "stock_loss",
+      "points": [
+        {
+          "action": "FALLING",
+          "action_frame": 1,
+          "frame": 5128,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.83,
+          "vy": 0.0,
+          "x": 69.694,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 1,
+          "frame": 5129,
+          "input": {
+            "buttons": [
+              "BUTTON_B"
+            ],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              1.0
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.644,
+          "vy": 0.0,
+          "x": 70.338,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 2,
+          "frame": 5130,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.006
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.624,
+          "vy": 0.0,
+          "x": 70.962,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 7,
+          "frame": 5135,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.019
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.524,
+          "vy": 0.0,
+          "x": 73.782,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 12,
+          "frame": 5140,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.262,
+              0.062
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.424,
+          "vy": 0.0,
+          "x": 76.102,
+          "y": 0.0
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 17,
+          "frame": 5145,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.194,
+              0.113
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.324,
+          "vy": -0.03,
+          "x": 77.922,
+          "y": -0.045
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 22,
+          "frame": 5150,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.144,
+              0.15
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.224,
+          "vy": -0.105,
+          "x": 79.242,
+          "y": -0.42
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 27,
+          "frame": 5155,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.113,
+              0.188
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.124,
+          "vy": -0.18,
+          "x": 80.062,
+          "y": -1.17
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 32,
+          "frame": 5160,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.088,
+              0.231
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.024,
+          "vy": -0.255,
+          "x": 80.382,
+          "y": -2.295
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 37,
+          "frame": 5165,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.056,
+              0.281
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.33,
+          "x": 80.386,
+          "y": -3.795
+        },
+        {
+          "action": "SWORD_DANCE_3_LOW",
+          "action_frame": 42,
+          "frame": 5170,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.025,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 1,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": -0.405,
+          "x": 80.386,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 1,
+          "frame": 5171,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.019,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -3.8,
+          "vy": 0.0,
+          "x": 76.586,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 5,
+          "frame": 5175,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.019
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -3.8,
+          "vy": 0.0,
+          "x": 71.698,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 10,
+          "frame": 5180,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.025
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -3.3,
+          "vy": 0.0,
+          "x": 72.062,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 15,
+          "frame": 5185,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.35,
+              0.025
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -2.8,
+          "vy": 0.0,
+          "x": 72.054,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 20,
+          "frame": 5190,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.287,
+              0.05
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -2.3,
+          "vy": 0.0,
+          "x": 70.11,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 25,
+          "frame": 5195,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.35,
+              0.025
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.8,
+          "vy": 0.0,
+          "x": 72.01,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_4_MID",
+          "action_frame": 30,
+          "frame": 5200,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.006
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.3,
+          "vy": 0.0,
+          "x": 71.584,
+          "y": -5.67
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 1,
+          "frame": 5201,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.006
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.28,
+          "vy": -0.23,
+          "x": 71.467,
+          "y": -5.9
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 5,
+          "frame": 5205,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.156,
+              0.863
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.127,
+          "vy": -1.15,
+          "x": 67.45,
+          "y": -9.12
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 10,
+          "frame": 5210,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.312,
+              0.962
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -1.027,
+          "vy": -2.3,
+          "x": 62.117,
+          "y": -18.32
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 15,
+          "frame": 5215,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.927,
+          "vy": -2.8,
+          "x": 57.285,
+          "y": -32.01
+        },
+        {
+          "action": "SWORD_DANCE_1_AIR",
+          "action_frame": 20,
+          "frame": 5220,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              0.994
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.827,
+          "vy": -2.8,
+          "x": 52.952,
+          "y": -46.01
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 1,
+          "frame": 5221,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.5,
+              1.0
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.807,
+          "vy": -2.8,
+          "x": 52.146,
+          "y": -48.81
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 5,
+          "frame": 5225,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 48.826,
+          "y": -60.01
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 2,
+          "frame": 5230,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 44.676,
+          "y": -74.01
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 7,
+          "frame": 5235,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 40.526,
+          "y": -88.01
+        },
+        {
+          "action": "DEAD_FALL",
+          "action_frame": 4,
+          "frame": 5240,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": -0.83,
+          "vy": -2.8,
+          "x": 36.376,
+          "y": -102.01
+        },
+        {
+          "action": "DEAD_DOWN",
+          "action_frame": -1,
+          "frame": 5243,
+          "input": {
+            "buttons": [],
+            "c": [
+              0.5,
+              0.5
+            ],
+            "l": 0.0,
+            "main": [
+              0.0,
+              0.5
+            ],
+            "r": 0.0
+          },
+          "jumps": 0,
+          "off_stage": true,
+          "vx_air": 0.0,
+          "vy": 0.0,
+          "x": 33.886,
+          "y": -110.41
+        }
+      ],
+      "summary": {
+        "actions": [
+          "DEAD_DOWN",
+          "DEAD_FALL",
+          "FALLING",
+          "SWORD_DANCE_1_AIR",
+          "SWORD_DANCE_3_LOW",
+          "SWORD_DANCE_4_MID"
+        ],
+        "duration": 115,
+        "had_jump_at_entry": true,
+        "max_abs_x": 80.386,
+        "min_y": -110.41
+      }
+    }
+  ],
+  "port": 1,
+  "replay_sha256": "b42302a226a1fed15dc0d5ea61dd8ee3bab868ac17b8e0b219e6c9de1757207f",
+  "returned_segments": 4,
+  "schema": "fox_contact_recovery_digest.v1"
+}

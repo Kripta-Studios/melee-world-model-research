@@ -1,0 +1,299 @@
+{
+  "aggregate": {
+    "off": {
+      "activations": 9,
+      "games": 2,
+      "max_clear_frames": 204,
+      "median_clear_frames": 59,
+      "stock_losses_below_30": 2,
+      "stock_losses_within_frames_of_ledge": {
+        "120": 0,
+        "240": 1,
+        "60": 0
+      },
+      "wins": 0
+    },
+    "on": {
+      "activations": 9,
+      "games": 2,
+      "max_clear_frames": 9,
+      "median_clear_frames": 9,
+      "stock_losses_below_30": 1,
+      "stock_losses_within_frames_of_ledge": {
+        "120": 0,
+        "240": 0,
+        "60": 0
+      },
+      "wins": 2
+    }
+  },
+  "cells": [
+    {
+      "activations": 4,
+      "candidate_port": 1,
+      "candidate_stock_losses": [
+        {
+          "frame": 3818,
+          "percent_before": 190.82
+        },
+        {
+          "frame": 4862,
+          "percent_before": 23.01
+        },
+        {
+          "frame": 8706,
+          "percent_before": 171.83
+        }
+      ],
+      "cell": "on_bf",
+      "clear_durations": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "condition": "on",
+      "metrics_sha256": "779aa0386a85ba07b63c6101ec100078879104d7e55a9b60c6d41d8e93dcd9ef",
+      "next_loss_after_each_activation": [
+        {
+          "delta_from_ledge": 1288,
+          "frame": 3818,
+          "percent_before": 190.82
+        },
+        {
+          "delta_from_ledge": 3040,
+          "frame": 8706,
+          "percent_before": 171.83
+        },
+        {
+          "delta_from_ledge": 1381,
+          "frame": 8706,
+          "percent_before": 171.83
+        },
+        {
+          "delta_from_ledge": 803,
+          "frame": 8706,
+          "percent_before": 171.83
+        }
+      ],
+      "opponent_stocks": 0,
+      "replay_sha256": "5517016a80808be78b4a1e3f6300e42315576835047c682d6c25bcf3e34aaab2",
+      "result_sha256": "c76a22ce934c27d160edfb283a3a7a5d00aa5ec78456be00b0ec675d7d29fbb8",
+      "seed": 10101,
+      "stage": "BATTLEFIELD",
+      "stock_losses_below_30": 1,
+      "stock_losses_within_frames_of_ledge": {
+        "120": 0,
+        "240": 0,
+        "60": 0
+      },
+      "stocks": 1,
+      "win": true
+    },
+    {
+      "activations": 2,
+      "candidate_port": 1,
+      "candidate_stock_losses": [
+        {
+          "frame": 321,
+          "percent_before": 7.0
+        },
+        {
+          "frame": 1814,
+          "percent_before": 111.52
+        },
+        {
+          "frame": 3881,
+          "percent_before": 112.3
+        },
+        {
+          "frame": 4633,
+          "percent_before": 18.81
+        }
+      ],
+      "cell": "off_bf",
+      "clear_durations": [
+        56,
+        52
+      ],
+      "condition": "off",
+      "metrics_sha256": "aa909adfdec1739a30f206c6d646960dff07045d4e7a7d964bea9de051ce0316",
+      "next_loss_after_each_activation": [
+        {
+          "delta_from_ledge": 1571,
+          "frame": 3881,
+          "percent_before": 112.3
+        },
+        {
+          "delta_from_ledge": 824,
+          "frame": 3881,
+          "percent_before": 112.3
+        }
+      ],
+      "opponent_stocks": 3,
+      "replay_sha256": "aab5f02bdf3d69a39ed31f226a09742fbd048923b989411f8649b50098a15a13",
+      "result_sha256": "61846082907247b85bdf24ab4012f35399ca10780267fa72860b437a2bd72bbf",
+      "seed": 10101,
+      "stage": "BATTLEFIELD",
+      "stock_losses_below_30": 2,
+      "stock_losses_within_frames_of_ledge": {
+        "120": 0,
+        "240": 0,
+        "60": 0
+      },
+      "stocks": 0,
+      "win": false
+    },
+    {
+      "activations": 5,
+      "candidate_port": 2,
+      "candidate_stock_losses": [
+        {
+          "frame": 5980,
+          "percent_before": 211.27
+        },
+        {
+          "frame": 9217,
+          "percent_before": 87.41
+        }
+      ],
+      "cell": "on_fd",
+      "clear_durations": [
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "condition": "on",
+      "metrics_sha256": "115363ed00189208f09017cb825995e69ae18d9af7bdf9362b95bd6b567dd2f8",
+      "next_loss_after_each_activation": [
+        {
+          "delta_from_ledge": 4603,
+          "frame": 5980,
+          "percent_before": 211.27
+        },
+        {
+          "delta_from_ledge": 3375,
+          "frame": 5980,
+          "percent_before": 211.27
+        },
+        {
+          "delta_from_ledge": 3245,
+          "frame": 5980,
+          "percent_before": 211.27
+        },
+        {
+          "delta_from_ledge": 2719,
+          "frame": 5980,
+          "percent_before": 211.27
+        },
+        {
+          "delta_from_ledge": 802,
+          "frame": 5980,
+          "percent_before": 211.27
+        }
+      ],
+      "opponent_stocks": 0,
+      "replay_sha256": "09bf27c3421b4f8ca6d4d520c341dd640c4463dec2e2311e27f05b6908bedfa3",
+      "result_sha256": "e8063efe6c984e9429394ea9a99229fa99257826cd5eb98c534f511dbe1b50d4",
+      "seed": 10102,
+      "stage": "FINAL_DESTINATION",
+      "stock_losses_below_30": 0,
+      "stock_losses_within_frames_of_ledge": {
+        "120": 0,
+        "240": 0,
+        "60": 0
+      },
+      "stocks": 2,
+      "win": true
+    },
+    {
+      "activations": 7,
+      "candidate_port": 2,
+      "candidate_stock_losses": [
+        {
+          "frame": 2680,
+          "percent_before": 146.4
+        },
+        {
+          "frame": 4003,
+          "percent_before": 74.06
+        },
+        {
+          "frame": 7352,
+          "percent_before": 137.67
+        },
+        {
+          "frame": 10012,
+          "percent_before": 109.74
+        }
+      ],
+      "cell": "off_fd",
+      "clear_durations": [
+        71,
+        52,
+        59,
+        52,
+        72,
+        204,
+        91
+      ],
+      "condition": "off",
+      "metrics_sha256": "22d472c915d5bbc156dfd751682849eab084a2bc453865ac1de876dc3bcc4e74",
+      "next_loss_after_each_activation": [
+        {
+          "delta_from_ledge": 1987,
+          "frame": 2680,
+          "percent_before": 146.4
+        },
+        {
+          "delta_from_ledge": 1722,
+          "frame": 2680,
+          "percent_before": 146.4
+        },
+        {
+          "delta_from_ledge": 1238,
+          "frame": 2680,
+          "percent_before": 146.4
+        },
+        {
+          "delta_from_ledge": 967,
+          "frame": 4003,
+          "percent_before": 74.06
+        },
+        {
+          "delta_from_ledge": 179,
+          "frame": 4003,
+          "percent_before": 74.06
+        },
+        {
+          "delta_from_ledge": 1101,
+          "frame": 7352,
+          "percent_before": 137.67
+        },
+        {
+          "delta_from_ledge": 290,
+          "frame": 10012,
+          "percent_before": 109.74
+        }
+      ],
+      "opponent_stocks": 1,
+      "replay_sha256": "221207d836b270d0ee79c8d1fcb33c46b6eb521fb89eab65a7e662118f4bce88",
+      "result_sha256": "1c78178f688b7eec22cbf988d7a5b461f95627aa80a15d2afbd408a6b0ff653f",
+      "seed": 10102,
+      "stage": "FINAL_DESTINATION",
+      "stock_losses_below_30": 0,
+      "stock_losses_within_frames_of_ledge": {
+        "120": 0,
+        "240": 1,
+        "60": 0
+      },
+      "stocks": 0,
+      "win": false
+    }
+  ],
+  "interpretation_limit": "two games per condition; descriptive paired evidence, not a population estimate",
+  "protocol": "guard_ab_protocol.json",
+  "schema": "fox_contact_guard_ab_result.v1"
+}

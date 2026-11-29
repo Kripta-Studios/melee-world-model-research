@@ -11,6 +11,7 @@ research/fox_neutral2/confirm192/master.pid
 research/fox_neutral2/faynt32_dolphin/manifest.json
 research/fox_neutral2/faynt32_dolphin/manifest.next.json
 ops/restore_services.sh
+research/own_fox/train/run/
 
 # Imágenes de disco: nunca se versionan
 *.iso

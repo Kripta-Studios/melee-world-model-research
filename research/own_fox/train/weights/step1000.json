@@ -1,0 +1,15 @@
+{
+  "schema": "own-fox-release-export-v1",
+  "kind": "step1000",
+  "path": "step1000.pt",
+  "raw_checkpoint_sha256": "c67a2d44c118353b1b604b6a954c30b67bc6b67d85b2e5e1fc5f0530e9a5bfbe",
+  "release_checkpoint_sha256": "899dae3dd353f8091a12c60cd3599d2beebaf66bd787e4633a7f9899ada08b94",
+  "state_sha256": "115c8e10190d4fdf71ec446efebef4c398138d058861243e2f7333f328c92e50",
+  "state_identical": true,
+  "cpu_logits_bit_exact": true,
+  "private_path_scan": "pass",
+  "step": 1000,
+  "random_init": false,
+  "teacher_checkpoint": null,
+  "external_weights": []
+}

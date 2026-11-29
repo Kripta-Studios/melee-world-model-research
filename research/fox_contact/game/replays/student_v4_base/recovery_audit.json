@@ -1,0 +1,71 @@
+[
+  {
+    "game": "student__promotion_base_bf_p1_seed20261149",
+    "sha256": "aafb760e18a37af3278097c85f45d4774a8ceeac6ed5542ae20ec0e164eec6f3",
+    "stage": "BATTLEFIELD",
+    "candidate_port": 1,
+    "attempts": [
+      {
+        "start_frame": 873,
+        "end_frame": 994,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 80.67,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "bumped_ceiling": false,
+        "lowest_y": -26.62
+      },
+      {
+        "start_frame": 1189,
+        "end_frame": 1384,
+        "outcome": "stock_loss",
+        "percent_at_departure": 102.67,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "bumped_ceiling": false,
+        "lowest_y": -110.74
+      },
+      {
+        "start_frame": 1594,
+        "end_frame": 2074,
+        "outcome": "stock_loss",
+        "percent_at_departure": 0.0,
+        "had_jump_at_departure": true,
+        "caught_ledge": true,
+        "bumped_ceiling": false,
+        "lowest_y": -109.93
+      },
+      {
+        "start_frame": 2307,
+        "end_frame": 2635,
+        "outcome": "stock_loss",
+        "percent_at_departure": 0.0,
+        "had_jump_at_departure": true,
+        "caught_ledge": true,
+        "bumped_ceiling": false,
+        "lowest_y": -111.26
+      },
+      {
+        "start_frame": 3001,
+        "end_frame": 3002,
+        "outcome": "back_on_stage",
+        "percent_at_departure": 8.65,
+        "had_jump_at_departure": true,
+        "caught_ledge": false,
+        "bumped_ceiling": false,
+        "lowest_y": -5.17
+      },
+      {
+        "start_frame": 3020,
+        "end_frame": 3815,
+        "outcome": "stock_loss",
+        "percent_at_departure": 8.65,
+        "had_jump_at_departure": true,
+        "caught_ledge": true,
+        "bumped_ceiling": false,
+        "lowest_y": -111.03
+      }
+    ],
+    "unfinished_at_end": false
+  }
+]

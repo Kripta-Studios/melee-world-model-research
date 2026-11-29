@@ -1,0 +1,7 @@
+{
+  "schema": "own-fox-recovery-amendment-v1",
+  "frozen_before_rerun": true,
+  "failed_attempt": "zero scenarios executed; libmelee rejected the simulator's external stage id as an enum value",
+  "fix": "map the six preregistered external stage ids to libmelee stage names only for edge-position lookup",
+  "protocol_changes": "none"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "fox-contact-winning-student-train-v1",
+  "contains_test": false,
+  "teacher_sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+  "random_initialization": true,
+  "teacher_weights_reused": false,
+  "parameters": 57742,
+  "epochs": 12,
+  "elapsed_seconds": 136.72404885292053,
+  "train": {
+    "n": 140461,
+    "accuracy": 0.9233096731477065,
+    "by_source": {
+      "counterfactual_grid": {
+        "n": 40000,
+        "accuracy": 0.8498
+      },
+      "offpolicy_jitter": {
+        "n": 23151,
+        "accuracy": 0.9529609952053907
+      },
+      "replay": {
+        "n": 77310,
+        "accuracy": 0.9524641055490881
+      }
+    }
+  },
+  "validation": {
+    "n": 26942,
+    "accuracy": 0.891247865785762,
+    "by_source": {
+      "counterfactual_grid": {
+        "n": 8000,
+        "accuracy": 0.784375
+      },
+      "replay": {
+        "n": 18942,
+        "accuracy": 0.9363847534579242
+      }
+    }
+  },
+  "validation_is_test": false
+}

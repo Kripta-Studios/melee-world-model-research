@@ -1,0 +1,10 @@
+# Reproducible private training caches (contain per-replay identifiers).
+artifacts/
+winner_artifacts/
+winner_artifacts_v2/
+winner_artifacts_v3/
+
+# Torch archives may embed workstation paths in debug pickle records.
+weights/*.pt
+weights/*.ts
+

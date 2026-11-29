@@ -1,0 +1,49 @@
+{
+  "schema": "fox-contact-student-abi-v1",
+  "numpy_weights": "student_policy.npz",
+  "runtime": "NumPy-only CPU inference; no TorchScript metadata",
+  "features": [
+    "me_x",
+    "me_y",
+    "opp_x",
+    "opp_y",
+    "dx",
+    "dy",
+    "distance",
+    "me_percent",
+    "opp_percent",
+    "me_hitstun",
+    "opp_hitstun",
+    "me_jumps",
+    "me_grounded",
+    "me_facing_toward",
+    "edge_margin",
+    "phase8",
+    "phase14",
+    "phase6"
+  ],
+  "actions": [
+    "approach",
+    "approach_short_hop",
+    "dash_attack",
+    "close_shine",
+    "close_jab",
+    "punish_smash",
+    "punish_shine",
+    "punish_jab",
+    "recovery_jump",
+    "recovery_illusion",
+    "recovery_firefox",
+    "ledge_safety",
+    "ledge_safety_attack",
+    "aerial_drift",
+    "aerial_drift_attack"
+  ],
+  "segments": [
+    "approach",
+    "contact",
+    "recovery"
+  ],
+  "adapter": "dolphin_adapter.py:StudentDolphinPolicy",
+  "controller_contract": "act(GameState)->melee-llm physical controller dictionary or None"
+}

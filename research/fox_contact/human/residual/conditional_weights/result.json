@@ -1,0 +1,128 @@
+{
+  "schema": "fox-contact-human-conditional-conversion-v1",
+  "contains_test": false,
+  "teacher_sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+  "source_sha256": "0ce47c5762be8c57e7338d118a4f454e171a3c54262290194c874b00102ad113",
+  "seed": 20261130,
+  "classes": [
+    "UAIR",
+    "USMASH",
+    "GRAB",
+    "NAIR_SHORT",
+    "NAIR_AIR"
+  ],
+  "train_attack_states": 12774,
+  "validation_attack_states": 2459,
+  "chosen": {
+    "n": 2459,
+    "threshold": 0.2,
+    "coverage": 1.0,
+    "emitted": 2459,
+    "exact_precision": 0.9076860512403416,
+    "overall_accuracy": 0.9076860512403416,
+    "abstained": 0
+  },
+  "train": {
+    "n": 12774,
+    "threshold": 0.2,
+    "coverage": 1.0,
+    "emitted": 12774,
+    "exact_precision": 0.9174886488179114,
+    "overall_accuracy": 0.9174886488179114,
+    "abstained": 0
+  },
+  "validation": {
+    "n": 2459,
+    "threshold": 0.2,
+    "coverage": 1.0,
+    "emitted": 2459,
+    "exact_precision": 0.9076860512403416,
+    "overall_accuracy": 0.9076860512403416,
+    "abstained": 0
+  },
+  "selection": "max coverage with >=85% exact precision and >=100 emissions",
+  "elapsed_seconds": 46.64018893241882,
+  "log": [
+    {
+      "epoch": 1,
+      "loss": 1.4645177454610228
+    },
+    {
+      "epoch": 2,
+      "loss": 1.1286506056412295
+    },
+    {
+      "epoch": 3,
+      "loss": 0.8538857972900017
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6624060977096939
+    },
+    {
+      "epoch": 5,
+      "loss": 0.53548916666202
+    },
+    {
+      "epoch": 6,
+      "loss": 0.4512762545988708
+    },
+    {
+      "epoch": 7,
+      "loss": 0.39452443962106876
+    },
+    {
+      "epoch": 8,
+      "loss": 0.35604837068802914
+    },
+    {
+      "epoch": 9,
+      "loss": 0.33029510081980884
+    },
+    {
+      "epoch": 10,
+      "loss": 0.3120178184646274
+    },
+    {
+      "epoch": 11,
+      "loss": 0.29790054456027104
+    },
+    {
+      "epoch": 12,
+      "loss": 0.28662239648057614
+    },
+    {
+      "epoch": 13,
+      "loss": 0.2772422037868222
+    },
+    {
+      "epoch": 14,
+      "loss": 0.26917954018339224
+    },
+    {
+      "epoch": 15,
+      "loss": 0.26185327682003123
+    },
+    {
+      "epoch": 16,
+      "loss": 0.2550704863890061
+    },
+    {
+      "epoch": 17,
+      "loss": 0.24903684381832442
+    },
+    {
+      "epoch": 18,
+      "loss": 0.2429108012724841
+    },
+    {
+      "epoch": 19,
+      "loss": 0.23755237520795594
+    },
+    {
+      "epoch": 20,
+      "loss": 0.2335811266461243
+    }
+  ],
+  "validation_is_test": false
+}

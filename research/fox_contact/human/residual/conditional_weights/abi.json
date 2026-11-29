@@ -1,0 +1,19 @@
+{
+  "schema": "fox-contact-human-conditional-conversion-abi-v1",
+  "input": {
+    "dtype": "float32",
+    "shape": [26],
+    "features": [
+      "mx", "my", "ox", "oy", "dx", "dy", "gap", "me_action", "opp_action",
+      "me_frame", "opp_frame", "me_ground", "opp_ground", "me_facing_toward",
+      "opp_facing_toward", "me_off", "opp_off", "me_pct", "opp_pct", "me_shield",
+      "opp_shield", "me_vx", "opp_vx", "me_hitstun", "opp_hitstun", "opp_invuln"
+    ]
+  },
+  "classes": ["UAIR", "USMASH", "GRAB", "NAIR_SHORT", "NAIR_AIR"],
+  "precondition": "invoke only when frozen Duelist has already chosen an attack action",
+  "output": "NumPy logits; softmax argmax selects conversion if confidence >= stored threshold",
+  "abstention": "below threshold retains the frozen Duelist attack unchanged",
+  "weights": "conditional_residual.npz",
+  "runtime_class": "research.fox_contact.human.residual.policy.ConditionalResidualDuelistPolicy"
+}

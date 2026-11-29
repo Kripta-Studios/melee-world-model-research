@@ -1,0 +1,24 @@
+{
+  "schema": "fox-contact-human-residual-game-decision-v1",
+  "decision": "NOT_RUN_AFTER_TEACHER_CONFIRMATION",
+  "scientific_status": "NO-GO exploratory offline; no causal game claim",
+  "planned_pair": {
+    "opponent": "cpu9",
+    "stage": "BATTLEFIELD",
+    "candidate_port": 2,
+    "seed": 61600,
+    "control": "frozen Duelist v1",
+    "treatment": "Duelist v1 plus abstaining human attack residual",
+    "execution": "sequential under identical executor/load"
+  },
+  "gate": "Do not spend paired games at 0.312% residual coverage if frozen Duelist independently confirms CPU9",
+  "gate_observation": {
+    "teacher_confirmation": "WIN",
+    "opponent": "cpu9",
+    "stage": "FINAL_DESTINATION",
+    "candidate_port": 2,
+    "teacher_stocks_remaining": 1,
+    "teacher_policy_sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9"
+  },
+  "ports_reserved_but_unused": [52626, 52627]
+}

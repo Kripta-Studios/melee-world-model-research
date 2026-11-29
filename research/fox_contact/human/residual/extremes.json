@@ -1,0 +1,48 @@
+{
+  "schema": "fox-contact-human-extremes-v1",
+  "v1_shield": {
+    "predicted_fraction": 0.16425846170646974,
+    "n": 48132,
+    "true_macro_counts": [
+      1413,
+      912,
+      1503,
+      4012,
+      244,
+      39637,
+      375,
+      36
+    ],
+    "outcome_counts": [
+      42378,
+      4048,
+      1330,
+      376
+    ],
+    "mean_distance_units": 19.595335006713867,
+    "opponent_hitstun_rate": 0.0627233441369567,
+    "previous_shield_rate": 0.9428031247402975
+  },
+  "v2_residual": {
+    "threshold": 0.5600000023841858,
+    "teacher_attack_states": 2459,
+    "emit": {
+      "n": 84,
+      "teacher_attack_rate": 0.8928571428571429,
+      "exact_rate": 0.8690476190476191,
+      "confidence_mean": 0.6125986576080322
+    },
+    "aborted_below_threshold": {
+      "n": 1178,
+      "teacher_attack_rate": 0.599320882852292,
+      "exact_rate": 0.2843803056027165,
+      "confidence_mean": 0.4070666432380676
+    },
+    "on_teacher_attack": {
+      "argmax_attack_rate": 0.3176087840585604,
+      "emit_coverage": 0.030500203334688898,
+      "exact_if_emitted": 0.9733333333333334
+    }
+  },
+  "inference": "V1 shield dominance is a closed-loop distribution/whole-policy failure; V2 wastes capacity detecting opportunities already supplied by the frozen teacher. Train conversion choice conditional on teacher attack states."
+}

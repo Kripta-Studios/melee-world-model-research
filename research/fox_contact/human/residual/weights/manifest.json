@@ -1,0 +1,11 @@
+{
+  "schema": "fox-contact-human-attack-residual-release-v1",
+  "contains_test": false,
+  "files": {
+    "abi.json": "36f15b5277616914ab4f2986040165f3497e2d2c85d0cef7c2828c3169ef805c",
+    "attack_residual.npz": "cbe026c5eca462ccdf0f12cd7d3d2ce65c5f92191282f59b0d6fb369933bcd96",
+    "result.json": "342d6b83e5e66e434d49d4aa6c3197b32e78b018f25df03a545c721de2dbf43a"
+  },
+  "teacher_sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+  "training_backend": "cpu"
+}

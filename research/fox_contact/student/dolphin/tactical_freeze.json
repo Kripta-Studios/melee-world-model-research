@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    {
+      "bytes": 9049,
+      "path": "research/fox_contact/game/run_game.py",
+      "sha256": "cf394e7b2e7357629b4eab3ff771635961e673a11d75b69ca1e6f5e067ddebcc"
+    },
+    {
+      "bytes": 2819,
+      "path": "research/fox_contact/student/dolphin_adapter.py",
+      "sha256": "47b4bc56193b9a357ea8a854a16132b094ab8e3a58150ce432eab38d8598dc24"
+    },
+    {
+      "bytes": 4078,
+      "path": "research/fox_contact/student/model.py",
+      "sha256": "aedc105b393c8e1b8448e4f911b91e1929f8c49b9cd7680a7a07e741eef21ce9"
+    },
+    {
+      "bytes": 17817,
+      "path": "research/fox_contact/student/weights/student_policy.npz",
+      "sha256": "e058a195297157b92712b96d3cda0a84571b831de414a3a6e06a6cb444a15d10"
+    }
+  ],
+  "created_at": "2026-11-29T15:39:15.262097+00:00",
+  "label": "student_tactical_npz_bf_p1_cpu9_seed20261140",
+  "path_policy": "repo-relative; source execution manifest may retain absolute paths only outside Git",
+  "schema": "fox_contact_freeze.v1"
+}

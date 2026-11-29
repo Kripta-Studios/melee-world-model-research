@@ -1,0 +1,98 @@
+{
+  "schema": "fox-contact-human-attack-residual-v1",
+  "contains_test": false,
+  "teacher_sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+  "source_samples_sha256": "0ce47c5762be8c57e7338d118a4f454e171a3c54262290194c874b00102ad113",
+  "seed": 20261129,
+  "epochs": 10,
+  "parameters": 6278,
+  "classes": [
+    "ABSTAIN",
+    "UAIR",
+    "USMASH",
+    "GRAB",
+    "NAIR_SHORT",
+    "NAIR_AIR"
+  ],
+  "training_target": "frozen Duelist attack decision on authorised human-replay train states plus existing counterfactual grid",
+  "selection": "maximum validation coverage subject to >=0.85 exact attack precision and >=50 emissions; fallback max precision",
+  "chosen": {
+    "n": 26942,
+    "teacher_attack_rate": 0.09127013584737584,
+    "threshold": 0.56,
+    "coverage": 0.0031178086259371985,
+    "emitted": 84,
+    "attack_opportunity_precision": 0.8928571428571429,
+    "exact_attack_precision": 0.8690476190476191,
+    "attack_recall": 0.030500203334688898,
+    "abstained": 26858
+  },
+  "train": {
+    "n": 140461,
+    "teacher_attack_rate": 0.0909433935398438,
+    "threshold": 0.56,
+    "coverage": 0.0030613479898334768,
+    "emitted": 430,
+    "attack_opportunity_precision": 0.813953488372093,
+    "exact_attack_precision": 0.7930232558139535,
+    "attack_recall": 0.027399405041490528,
+    "abstained": 140031
+  },
+  "validation": {
+    "n": 26942,
+    "teacher_attack_rate": 0.09127013584737584,
+    "threshold": 0.56,
+    "coverage": 0.0031178086259371985,
+    "emitted": 84,
+    "attack_opportunity_precision": 0.8928571428571429,
+    "exact_attack_precision": 0.8690476190476191,
+    "attack_recall": 0.030500203334688898,
+    "abstained": 26858
+  },
+  "validation_is_test": false,
+  "elapsed_seconds": 63.378844261169434,
+  "log": [
+    {
+      "epoch": 1,
+      "loss": 1.4009745110529235
+    },
+    {
+      "epoch": 2,
+      "loss": 0.48387508264061424
+    },
+    {
+      "epoch": 3,
+      "loss": 0.30972726857159516
+    },
+    {
+      "epoch": 4,
+      "loss": 0.2825560979377763
+    },
+    {
+      "epoch": 5,
+      "loss": 0.2703358401041
+    },
+    {
+      "epoch": 6,
+      "loss": 0.2600728925679417
+    },
+    {
+      "epoch": 7,
+      "loss": 0.2508775544367622
+    },
+    {
+      "epoch": 8,
+      "loss": 0.24307191420972601
+    },
+    {
+      "epoch": 9,
+      "loss": 0.23571715583735395
+    },
+    {
+      "epoch": 10,
+      "loss": 0.22956582983236692
+    }
+  ],
+  "window_diagnosis": "v1 multiclass balancing elevated SHIELD; residual removes defense/navigation classes and can only alter a frozen teacher attack with thresholded abstention",
+  "loss_weighting": "unweighted to prioritize calibrated precision and abstention over rare-class recall"
+}

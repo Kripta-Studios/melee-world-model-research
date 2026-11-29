@@ -1,0 +1,23 @@
+{
+  "schema": "fox-contact-human-conditional-pair-freeze-v1",
+  "created_at": "2026-11-29",
+  "execution": "sequential",
+  "resources": {"cpu_affinity": "24-27", "nice": 10},
+  "shared_config": {
+    "opponent": "cpu9",
+    "stage": "BATTLEFIELD",
+    "candidate_port": 2,
+    "seed": 61600,
+    "mode": "fast"
+  },
+  "arms": [
+    {"name": "control", "policy": "frozen Duelist v1", "slippi_port": 52626},
+    {"name": "conditional", "policy": "Duelist v1 plus conditional conversion residual", "slippi_port": 52627}
+  ],
+  "artifacts": [
+    {"path": "research/fox_contact/human/residual/run_game.py", "bytes": 2890, "sha256": "0a8bdbed0be4202a4855d8a107a2831db0f8bd4ce9030bcdccf724cdc4d3b66c"},
+    {"path": "research/fox_contact/human/residual/policy.py", "bytes": 2872, "sha256": "cf4625bcf6fdce576bbef3cb227afd0f6bd79bbd67a30510627bf0f38c7a1cc8"},
+    {"path": "research/fox_contact/duelist/policy.py", "bytes": 8692, "sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9"},
+    {"path": "research/fox_contact/human/residual/conditional_weights/conditional_residual.npz", "bytes": 25185, "sha256": "592615013b26e6f1b23c30b2a59439c9689da646ea04ef11f1674312d32e90ff"}
+  ]
+}

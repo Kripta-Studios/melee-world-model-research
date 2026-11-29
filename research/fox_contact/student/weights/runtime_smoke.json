@@ -1,0 +1,9 @@
+{
+  "schema": "fox-contact-student-runtime-smoke-v1",
+  "frames": 1000,
+  "elapsed_seconds": 0.06227160000707954,
+  "microseconds_per_frame": 62.27160000707954,
+  "weights_sha256": "dde172198e090fd347f798034165ab2552275cd3e9bd4770aa3166a2153b90ba",
+  "all_outputs_valid": true,
+  "libmelee_position_abi": true
+}

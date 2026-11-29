@@ -1,0 +1,48 @@
+{
+  "schema": "fox-contact-human-attack-residual-abi-v1",
+  "input": {
+    "dtype": "float32",
+    "shape": [
+      26
+    ],
+    "features": [
+      "mx",
+      "my",
+      "ox",
+      "oy",
+      "dx",
+      "dy",
+      "gap",
+      "me_action",
+      "opp_action",
+      "me_frame",
+      "opp_frame",
+      "me_ground",
+      "opp_ground",
+      "me_facing_toward",
+      "opp_facing_toward",
+      "me_off",
+      "opp_off",
+      "me_pct",
+      "opp_pct",
+      "me_shield",
+      "opp_shield",
+      "me_vx",
+      "opp_vx",
+      "me_hitstun",
+      "opp_hitstun",
+      "opp_invuln"
+    ]
+  },
+  "classes": [
+    "ABSTAIN",
+    "UAIR",
+    "USMASH",
+    "GRAB",
+    "NAIR_SHORT",
+    "NAIR_AIR"
+  ],
+  "output": "numpy logits; softmax; emit attack iff argmax != ABSTAIN and confidence >= stored threshold",
+  "abstention": "retain frozen Duelist decision unchanged",
+  "weights": "attack_residual.npz"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "fox-contact-human-conditional-game-decision-v1",
+  "decision": "QUEUED_AFTER_TEMPORARY_RESOURCE_PAUSE",
+  "scientific_status": "offline hypothesis supported; paired competitive evaluation authorized and pending",
+  "planned_pair": "sequential frozen Duelist control vs conditional conversion residual, identical CPU9/stage/port/seed/executor",
+  "reason": "arena observed six active AppRuns; temporary capacity pause, not a veto",
+  "queued_ports": [52626, 52627],
+  "offline_validation": {
+    "attack_states": 2459,
+    "coverage": 1.0,
+    "exact_teacher_precision": 0.9076860512403416
+  },
+  "extremes_sha256": "84aa0441c64b85805f51805b30ff074cfb843725d544dd4079b8ed8b33fa2fee"
+}

@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    {
+      "bytes": 9400,
+      "path": "research/fox_contact/game/run_game.py",
+      "sha256": "a574c02882c1d5cf76862901853db43c14275666a6f579fb57b71cee55476d2f"
+    },
+    {
+      "bytes": 1534,
+      "path": "research/fox_contact/student/winner_adapter.py",
+      "sha256": "900d196c2811933405a81f6690c8a78c93a210e252b73a4445bb0df9de601c20"
+    },
+    {
+      "bytes": 2392,
+      "path": "research/fox_contact/student/winner.py",
+      "sha256": "2b0cee19855ab5dac78bb532d75b4070e54870fcef933c096912b07736ecb9b7"
+    },
+    {
+      "bytes": 221169,
+      "path": "research/fox_contact/student/winner_weights_v2/winner_policy.npz",
+      "sha256": "2f44e128a313dbab7cc4cf0519edd6ae613485cec7254e6cbb32f7736729b02f"
+    }
+  ],
+  "created_at": "2026-11-29T15:57:39.835047+00:00",
+  "label": "winner_student_v2_bf_p2_cpu9_seed20261142",
+  "path_policy": "repo-relative; source execution manifest may retain absolute paths only outside Git",
+  "schema": "fox_contact_freeze.v1"
+}

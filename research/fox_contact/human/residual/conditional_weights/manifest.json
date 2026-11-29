@@ -1,0 +1,12 @@
+{
+  "schema": "fox-contact-human-conditional-conversion-release-v1",
+  "contains_test": false,
+  "files": {
+    "abi.json": "b30eb0d8bcb5983ecae324a6d87022a4d4ccd8df7799e492507822bcb2df4335",
+    "conditional_residual.npz": "592615013b26e6f1b23c30b2a59439c9689da646ea04ef11f1674312d32e90ff",
+    "result.json": "daafab4de597cf3ca38d81d13f70f7d29a3373584bad244668ff196a2fc77ce2"
+  },
+  "teacher_sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9",
+  "training_backend": "cpu",
+  "runtime_class": "research.fox_contact.human.residual.policy.ConditionalResidualDuelistPolicy"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "fox-contact-human-dolphin-metrics-v1",
+  "controller_frames": 2977,
+  "none_frames_before_gameplay": 123,
+  "nonfinite_values": 0,
+  "out_of_range_values": 0,
+  "policy_metrics": {
+    "model_decisions": 385,
+    "range_gate_wait": 360,
+    "queued_frames_emitted": 2232,
+    "macro_decisions": {"ATTACK": 8, "SHIELD": 358, "WAIT": 379},
+    "last_frame": 2976,
+    "queued_frames_at_end": 3,
+    "command_age_at_end": 28
+  }
+}

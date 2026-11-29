@@ -1,0 +1,22 @@
+{
+  "first_frame_examined": -123,
+  "common_frames_examined": 5981,
+  "inputs": {
+    "first_difference_frame": 860,
+    "fields": [
+      "raw_x"
+    ]
+  },
+  "fighters": {
+    "first_difference_frame": 840,
+    "fields": [
+      "action"
+    ]
+  },
+  "rng": {
+    "first_difference_frame": -123,
+    "fields": [
+      "rng_seed"
+    ]
+  }
+}

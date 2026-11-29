@@ -1,0 +1,90 @@
+{
+  "schema": "fox_contact_fixed_nair_ab_receipt.v1",
+  "status": "closed_after_battlefield_pair",
+  "hypothesis_result": {
+    "physical_mechanism_confirmed": true,
+    "game_score_causal_claim": false,
+    "summary": "The fixed executor produced real nair states instead of directional aerials and improved the observed stock margin by one, but RNG and fighter state diverged before the first recorded controller difference, so the score change cannot be attributed causally to the intervention."
+  },
+  "battlefield_pair": {
+    "shared": {
+      "candidate_port": 1,
+      "candidate_seed": 895520,
+      "opponent_seed": 895521,
+      "opponent": "faynt:10M-Base",
+      "threads": 1,
+      "cores": [12, 13]
+    },
+    "control": {
+      "arm": "learned_ledge",
+      "result": "loss_0_3",
+      "frames": 5981,
+      "wall_seconds": 1311.220466375351,
+      "wall_seconds_per_game_frame": 0.219230976,
+      "damage_dealt": 158.2699851989746,
+      "damage_received": 276.86000061035156,
+      "first_hit": "opponent",
+      "candidate_autodeaths": 0,
+      "opponent_autodeaths": 0,
+      "named_nair_decisions": 16,
+      "real_aerial_sequences": {
+        "fair": {"sequences": 6, "confirmed": 0},
+        "bair": {"sequences": 8, "confirmed": 4},
+        "uair": {"sequences": 4, "confirmed": 0}
+      }
+    },
+    "fixed": {
+      "arm": "learned_ledge_fixed",
+      "result": "loss_0_2",
+      "frames": 7759,
+      "wall_seconds": 1642.969086408615,
+      "wall_seconds_per_game_frame": 0.211750108,
+      "damage_dealt": 176.20000076293945,
+      "damage_received": 449.49000549316406,
+      "first_hit": "opponent",
+      "candidate_autodeaths": 0,
+      "opponent_autodeaths": 0,
+      "named_nair_decisions": 17,
+      "real_aerial_sequences": {
+        "nair": {"sequences": 16, "confirmed": 6},
+        "uair": {"sequences": 1, "confirmed": 0}
+      }
+    }
+  },
+  "paired_prefix": {
+    "first_frame_examined": -123,
+    "common_frames_examined": 5981,
+    "rng_first_difference_frame": -123,
+    "fighter_first_difference_frame": 840,
+    "fighter_first_difference_fields": ["action"],
+    "input_first_difference_frame": 860,
+    "input_first_difference_fields": ["raw_x"],
+    "interpretation": "The treatment replay verifies the intended physical hitbox, but it is not a same-trajectory score ablation because RNG differs from the pregame prefix and fighter action differs 20 frames before the first recorded input difference."
+  },
+  "offline_trace": {
+    "fair_starts": 40,
+    "attributed_to_named_nair": 40,
+    "original_shadow_command_matches_real": 40,
+    "fixed_shadow_neutralizes_attack_axis": 40
+  },
+  "second_pair": {
+    "stage": "FINAL_DESTINATION",
+    "candidate_port": 2,
+    "status": "not_run_user_close",
+    "proposal": "fixed_nair_ab_fd_addendum_v2.json"
+  },
+  "sha256": {
+    "fixed_nair_ab_result.json": "ba4a136defebf42526853c458cda87aff1e203d4e4e27fd493442c4aaf820a0d",
+    "fixed_nair_ab_prefix.json": "b2ab4dd3ec0d95efe53764f9813da579dcbaf4c6d0cd7e4e6973f30d098a4fcf",
+    "fixed_nair_ab_freeze.json": "93136c6d58fcf460cd6d8b43b92c59dbbb408fee6439313357aeb40b966723e1",
+    "fixed_nair_ab_fd_addendum_v2.json": "b39de08a030ea9ab6d7297dc349ed71f6c45228c30542efe14f8f1d909a09910",
+    "fair_trace.json": "377a18ce901f57addc9b972117140e17d3cecf2ed21851ebbc3811493d636bf7",
+    "control_result": "b075aada35819de739ec6793552933c95fb9e0814b293a3d7621572bc4e5723f",
+    "control_metrics": "313980caeb57c96d1cf7aebc9f91a68ac5d4aba37894462a787959bfa875ebbc",
+    "control_replay": "0e483801c831a28cbe76d44dac3c6adebe129db373b6161d6b77ecb17305a167",
+    "fixed_result": "f0ff24abbbfd05133664d9a4ab923071da426af6231a592a51ebe51f7e46f015",
+    "fixed_metrics": "6d9aec740fe27cd7da8ff88ca6271fe7d4d148afbe624305ee9f328f0637a9d2",
+    "fixed_replay": "cc5a5570dc12b1d674161a52406fcdfc3f8e244cda2998b640f3847c4231d9c6"
+  },
+  "closeout": "No Final Destination pair, Arena promotion, or further Dolphin game was launched."
+}

@@ -1,0 +1,77 @@
+{
+  "cells": [
+    {
+      "aerials": {
+        "bair": {
+          "confirmed": 4,
+          "sequences": 8
+        },
+        "fair": {
+          "confirmed": 0,
+          "sequences": 6
+        },
+        "uair": {
+          "confirmed": 0,
+          "sequences": 4
+        }
+      },
+      "arm": "learned_ledge",
+      "candidate_autodeaths": 0,
+      "candidate_port": 1,
+      "final_percent": {
+        "candidate": 112.30000305175781,
+        "opponent": 56.179996490478516
+      },
+      "final_stocks": {
+        "candidate": 0,
+        "opponent": 3
+      },
+      "first_hit": "opponent",
+      "frames": 5981,
+      "label": "control",
+      "named_nair_decisions": 16,
+      "opponent_autodeaths": 0,
+      "sha256": {
+        "candidate_metrics": "313980caeb57c96d1cf7aebc9f91a68ac5d4aba37894462a787959bfa875ebbc",
+        "replay": "0e483801c831a28cbe76d44dac3c6adebe129db373b6161d6b77ecb17305a167",
+        "result": "b075aada35819de739ec6793552933c95fb9e0814b293a3d7621572bc4e5723f"
+      },
+      "winner": 2
+    },
+    {
+      "aerials": {
+        "nair": {
+          "confirmed": 6,
+          "sequences": 16
+        },
+        "uair": {
+          "confirmed": 0,
+          "sequences": 1
+        }
+      },
+      "arm": "learned_ledge_fixed",
+      "candidate_autodeaths": 0,
+      "candidate_port": 1,
+      "final_percent": {
+        "candidate": 115.70000457763672,
+        "opponent": 9.90999984741211
+      },
+      "final_stocks": {
+        "candidate": 0,
+        "opponent": 2
+      },
+      "first_hit": "opponent",
+      "frames": 7759,
+      "label": "fixed",
+      "named_nair_decisions": 17,
+      "opponent_autodeaths": 0,
+      "sha256": {
+        "candidate_metrics": "6d9aec740fe27cd7da8ff88ca6271fe7d4d148afbe624305ee9f328f0637a9d2",
+        "replay": "cc5a5570dc12b1d674161a52406fcdfc3f8e244cda2998b640f3847c4231d9c6",
+        "result": "f0ff24abbbfd05133664d9a4ab923071da426af6231a592a51ebe51f7e46f015"
+      },
+      "winner": 2
+    }
+  ],
+  "schema": "fox_contact_fixed_nair_ab_result.v1"
+}

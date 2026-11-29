@@ -1,0 +1,28 @@
+{
+  "schema": "fox_neutral2_faynt32_protocol_amendment.v1",
+  "written_before_any_game_started": "2026-11-29T01:00:00+01:00",
+  "authority": "resume authorized after inspecting complete append-only history",
+  "original_prereg_sha256": "5f8f9f6cdf436b41d3f07d574e87663d4addd8ab6967dfb3c5c76ce12472885f",
+  "prior_amendment_sha256": "8e43fe44a210d044ad4728b314df20c96c13abe498c819b2d1f3e67f35553d51",
+  "state_before_amendment": {
+    "accepted_games": 0,
+    "result_json": 0,
+    "replays": 0,
+    "rows_with_three_attempt_records": 24,
+    "rows_with_two_attempt_records": 8,
+    "latest_failure": "Dolphin could not initialize X11 after WSL restart; no CONNECT event",
+    "policy_process_started": false
+  },
+  "unchanged": [
+    "policies, implicit seed 0, schedule and N32",
+    "all outcome inclusion and no early stopping",
+    "25-minute limit and validation",
+    "primary and secondary acceptance gates"
+  ],
+  "recovery": {
+    "display_preflight": "DISPLAY=:0, WAYLAND_DISPLAY=wayland-0, XDG_RUNTIME_DIR=/run/user/1000 and WSLg X0 socket present",
+    "postfix_launches": "one final launch per row; attempt_4 for 24 rows and attempt_3 for 8 rows",
+    "automatic_requeue": false,
+    "complete_game_reroll": "forbidden"
+  }
+}

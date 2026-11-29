@@ -1,0 +1,42 @@
+{
+  "schema": "fox_neutral2_faynt32_protocol_amendment.v1",
+  "written_before_any_game_started": "2026-11-29T01:06:54.1443744+01:00",
+  "authority": "resume authorized after append-only orphan reconciliation and one-game smoke",
+  "original_prereg_sha256": "5f8f9f6cdf436b41d3f07d574e87663d4addd8ab6967dfb3c5c76ce12472885f",
+  "state": {
+    "accepted_games": 0,
+    "result_json_files": 0,
+    "replays": 0,
+    "attempt_record_counts": {
+      "2": 8,
+      "3": 7,
+      "4": 17
+    }
+  },
+  "orphan_reconciliation": {
+    "game_id": "r05_bf_p1",
+    "attempt": 4,
+    "classification": "startup_failure_no_replay",
+    "observed": "attempt directory, empty replay directory, and X11 failure log existed; no replay or result existed",
+    "inferred": "no game start is claimed and no score is assigned",
+    "numbering_rule": "next attempt is max(attempt records, attempt directories, external run logs) + 1",
+    "overwrite_policy": "abort if the reserved directory or log already exists"
+  },
+  "effective_environment": {
+    "PYTHONPATH_prefix": "/home/alvaro/melee-data/neutral2_faynt32_dolphin/runtime",
+    "DISPLAY": ":0",
+    "MELEE_HEADLESS_DISPLAY": ":0",
+    "WAYLAND_DISPLAY": "wayland-0",
+    "XDG_RUNTIME_DIR": "/run/user/1000/",
+    "APPIMAGE_EXTRACT_AND_RUN": "1",
+    "CUDA_VISIBLE_DEVICES": "",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "breaker": "launch only r01_bf_p1; require a growing replay and completed accepted artifact before remaining 31",
+  "postfix_policy": "append-only launches; no automatic requeue; no completed-game reroll",
+  "fixed_orchestrator_sha256": "b38f08e330a0be54d9f1f2b497786b40f2b265e539fecc85b80eb248876171e5",
+  "unchanged": "all policy, schedule, outcome, validation and inference clauses"
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "fox_neutral2_faynt32_protocol_amendment.v1",
+  "written_before_any_game_started": "2026-11-29T01:04:00+01:00",
+  "authority": "resume authorized with mandatory one-game real smoke",
+  "original_prereg_sha256": "5f8f9f6cdf436b41d3f07d574e87663d4addd8ab6967dfb3c5c76ce12472885f",
+  "state": {
+    "accepted_games": 0,
+    "replays": 0,
+    "rows_with_four_records": 16,
+    "rows_with_three_records": 8,
+    "rows_with_two_records": 8,
+    "latest_failure": "Dolphin startup lacked MELEE_HEADLESS_DISPLAY despite valid module preflight"
+  },
+  "effective_environment_fix": {
+    "PYTHONPATH_prefix": "/home/alvaro/melee-data/neutral2_faynt32_dolphin/runtime",
+    "DISPLAY": ":0",
+    "MELEE_HEADLESS_DISPLAY": ":0",
+    "WAYLAND_DISPLAY": "wayland-0",
+    "XDG_RUNTIME_DIR": "/run/user/1000/",
+    "APPIMAGE_EXTRACT_AND_RUN": "1",
+    "CUDA_VISIBLE_DEVICES": "",
+    "threads": 1
+  },
+  "breaker": "launch only r01_bf_p1; require replay creation and growth, then full completion before resuming remaining 31",
+  "postfix_policy": "one final append-only launch per row; no automatic requeue; no complete-game reroll",
+  "fixed_orchestrator_sha256": "0cfe32715bd429bbb5c40387fe71d29eacc08af9e6b399f493753c37ac9aecdc",
+  "unchanged": "all policy, schedule, outcome, validation and inference clauses"
+}

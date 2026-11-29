@@ -11,7 +11,7 @@ import time
 
 
 PROCESS_TIMEOUT_SECONDS = 1500
-MAX_ATTEMPTS = 3
+MAX_ATTEMPTS = 6
 
 
 def attempt_acceptable(attempt: Path, returncode: int) -> bool:
@@ -25,8 +25,22 @@ def child_env(runtime: Path, source=None):
     existing = env.get("PYTHONPATH")
     env["PYTHONPATH"] = runtime.as_posix() + ((":" + existing) if existing else "")
     env.update(OMP_NUM_THREADS="1", MKL_NUM_THREADS="1",
-               OPENBLAS_NUM_THREADS="1", NUMEXPR_NUM_THREADS="1")
+               OPENBLAS_NUM_THREADS="1", NUMEXPR_NUM_THREADS="1",
+               MELEE_HEADLESS_DISPLAY=":0", APPIMAGE_EXTRACT_AND_RUN="1",
+               CUDA_VISIBLE_DEVICES="")
+    env.setdefault("DISPLAY", ":0")
+    env.setdefault("WAYLAND_DISPLAY", "wayland-0")
+    env.setdefault("XDG_RUNTIME_DIR", "/run/user/1000/")
     return env
+
+
+def next_attempt_number(game_root: Path, attempts) -> int:
+    numbers = {int(row["attempt"]) for row in attempts}
+    for path in game_root.glob("attempt_*"):
+        suffix = path.name.removeprefix("attempt_").removesuffix(".run.log")
+        if suffix.isdigit():
+            numbers.add(int(suffix))
+    return max(numbers, default=0) + 1
 
 
 def _write_json(path: Path, value) -> None:
@@ -46,6 +60,7 @@ def main() -> None:
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--max-parallel", type=int, default=2)
     parser.add_argument("--load-threshold", type=float, default=12.0)
+    parser.add_argument("--launch-limit", type=int)
     args = parser.parse_args()
     if args.max_parallel not in (1, 2):
         raise ValueError("max parallelism must be 1 or 2")
@@ -74,6 +89,11 @@ def main() -> None:
         if (game_root / "accepted_attempt.json").is_file():
             continue
         pending.append(row)
+    if args.launch_limit is not None:
+        if args.launch_limit <= 0:
+            raise ValueError("launch limit must be positive")
+        pending = pending[:args.launch_limit]
+    target_accepts = len(list((args.out / "games").glob("*/accepted_attempt.json"))) + len(pending)
 
     running = {}
     failures = []
@@ -85,12 +105,14 @@ def main() -> None:
             game_root.mkdir(parents=True, exist_ok=True)
             attempts_path = game_root / "attempts.json"
             attempts = json.loads(attempts_path.read_text()) if attempts_path.is_file() else []
-            attempt_number = len(attempts) + 1
+            attempt_number = next_attempt_number(game_root, attempts)
             if attempt_number > MAX_ATTEMPTS:
                 failures.append(row["id"])
                 continue
             attempt = game_root / f"attempt_{attempt_number}"
             external_log = game_root / f"attempt_{attempt_number}.run.log"
+            if attempt.exists() or external_log.exists():
+                raise RuntimeError(f"refusing to overwrite attempt {attempt_number}: {game_root}")
             command = [
                 "taskset", "-c", row["core_set"], "nice", "-n", "15",
                 "timeout", "--signal=TERM", "--kill-after=30s",
@@ -154,9 +176,12 @@ def main() -> None:
     if failures:
         raise RuntimeError(f"games exhausted retry policy: {sorted(failures)}")
     accepted = len(list((args.out / "games").glob("*/accepted_attempt.json")))
-    if accepted != len(plan["schedule"]):
-        raise RuntimeError(f"accepted {accepted}/{len(plan['schedule'])} games")
-    print(json.dumps({"accepted_games": accepted, "failures": failures}, sort_keys=True))
+    if accepted != target_accepts:
+        raise RuntimeError(f"accepted {accepted}/{target_accepts} targeted games")
+    print(json.dumps({"accepted_games_total": accepted,
+                      "accepted_games_this_run": len(pending),
+                      "campaign_complete": accepted == len(plan["schedule"]),
+                      "failures": failures}, sort_keys=True))
 
 
 if __name__ == "__main__":

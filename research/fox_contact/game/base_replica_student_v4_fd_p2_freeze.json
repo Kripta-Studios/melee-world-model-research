@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    {
+      "bytes": 10266,
+      "path": "research/fox_contact/game/run_game.py",
+      "sha256": "c8b1a9c9783a96fa275b5117ec5a1ae298a8c7b6082766fecf1df572c84bcec4"
+    },
+    {
+      "bytes": 1877,
+      "path": "research/fox_contact/student/winner_adapter.py",
+      "sha256": "a91898c7245253354ec712b5ab031836f70559643b75c334dd24319fcee493ae"
+    },
+    {
+      "bytes": 68229,
+      "path": "research/fox_contact/student/winner_tree_v4/winner_tree.npz",
+      "sha256": "d774bbdc3362fc5b70f7b474df661861800fe81611ef7a51ced44bce2c5bbe43"
+    },
+    {
+      "bytes": 8692,
+      "path": "research/fox_contact/duelist/policy.py",
+      "sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9"
+    }
+  ],
+  "created_at": "2026-11-29T19:59:40.676106+00:00",
+  "label": "base_replica_student_v4_fd_p2_895503",
+  "path_policy": "repo-relative; source execution manifest may retain absolute paths only outside Git",
+  "schema": "fox_contact_freeze.v1"
+}

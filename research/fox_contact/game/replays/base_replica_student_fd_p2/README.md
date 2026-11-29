@@ -1,0 +1,5 @@
+# Student V4 contra Faynt Base en Final Destination
+
+Desde el puerto 2 el estudiante congelado perdió 0–1 frente a Faynt Base. Quitó tres stocks e infligió 155,21 puntos de daño. Su maestro táctico Duelist V1 perdió 0–3 en la misma configuración. En su prueba anterior en Battlefield desde el puerto 1, el mismo estudiante había perdido 0–4. La réplica aporta una partida por brazo. [Replay del estudiante](manifest.json) · [Partida del maestro](../base_contested_replica/) · [Primera partida del estudiante](../student_v4_base/)
+
+El marcador llegó al 1–1 en el frame 11.215. Fox ya estaba fuera del escenario en caída especial con el salto gastado. El estudiante perdió su stock 23 frames después, sin que aumentara el daño de ninguno de los dos jugadores durante ese intervalo. Su última excursión había empezado en el frame 10.795 e incluyó un agarre de cornisa. La decisión que interesa reproducir ocurre antes de que el marcador pase a 1–1. [Cronología del último stock](closeouts.json) · [Excursiones](recoveries.json)

@@ -1,0 +1,54 @@
+{
+  "schema": "fox_contact_games.v1",
+  "games": [
+    {
+      "id": "base_replica_fd_p2_895503__student_v4",
+      "arm": "winner_student",
+      "candidate_port": 2,
+      "opponent": "faynt_base",
+      "policy_seed": 895504,
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "winner_port": 1,
+      "final_stocks": {
+        "1": 1,
+        "2": 0
+      },
+      "final_percents": {
+        "1": 17.59000015258789,
+        "2": 38.650001525878906
+      },
+      "won": false,
+      "end_method": "GAME",
+      "last_frame": 11238,
+      "frame_rows": 11362,
+      "rules": {
+        "timer_seconds": 480,
+        "starting_stocks": 4
+      },
+      "result_sha256": "e9afc426b44178e53dd8b240c013727f564763908e47dd00de8b2620815889ef",
+      "replay": {
+        "member": "base_replica_fd_p2_895503__student_v4.slp",
+        "bytes": 3866026,
+        "sha256": "9e6fbb999b74c12c6ef81b1f2502359ac8f3969db048856b11bfdd64cca267a8"
+      },
+      "measured": {
+        "opening": "own_first",
+        "opening_frame": -11,
+        "damage_dealt": 155.21000289916992,
+        "damage_received": 330.88999938964844,
+        "own_stock_losses_without_recorded_damage": 0,
+        "rival_stock_losses_without_recorded_damage": 0,
+        "recorded_controls": 215,
+        "control_changes": 949
+      },
+      "selector_sha256": "d774bbdc3362fc5b70f7b474df661861800fe81611ef7a51ced44bce2c5bbe43",
+      "freeze_manifest_sha256": "7ec3c91d4542ac6f0d55471018d8a2f0b73f7535028689a31f443da05163847a"
+    }
+  ],
+  "archive": {
+    "file": "games.zip",
+    "sha256": "425c672cef531d694eba19c524cbd14fc3fcd424716fc621a370b3a745dfa03b",
+    "bytes": 744957
+  }
+}

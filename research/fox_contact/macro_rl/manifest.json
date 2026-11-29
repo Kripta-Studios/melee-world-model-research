@@ -13,7 +13,7 @@
     "final_base.json": {"sha256": "2bcb464d4b2ce1f96f55b29a06e5c6eb683f55cd6f850f2d0c2bf72b3e843467", "bytes": 4053},
     "learned_params.json": {"sha256": "bd13322cd6d982d65b97959421164ad4a06e946bb5af3f78fcc54003d1a6ca10", "bytes": 273},
     "macro_policy.py": {"sha256": "a97377aea9765fb626aa831525542f9123185d214bfdced8eb28153f78c235f6", "bytes": 3477},
-    "README.md": {"sha256": "f06c4c22b73a8b696be4f9f062aad900281c4b67edf76291a7f858b2e795de3e", "bytes": 2011},
+    "README.md": {"sha256": "467b65e712d501f929bcac9f3271a9d891c502ffcf564c00b8b26f1800c726a7", "bytes": 2863},
     "test_macro_policy.py": {"sha256": "cb1a076d6c4043d4d563fe32c59d591fb191a9210614541b3494a53f1b5a81c8", "bytes": 371},
     "train_mac.py": {"sha256": "93dede7dfc69a2878538d4556a7421dbdf500c61a7efac86b631a2d0108ef77d", "bytes": 7471},
     "training_result.json": {"sha256": "f6a30468ac95802d8349a7485c34610303f512143ee0b28e0fac89716bdcda8d", "bytes": 22968},

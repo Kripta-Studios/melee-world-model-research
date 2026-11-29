@@ -1,0 +1,166 @@
+{
+  "schema": "fox-contact-student-base-ledge-audit-v1",
+  "candidate_port": 1,
+  "stage": "BATTLEFIELD",
+  "losses": [
+    {
+      "stock_lost_at": 1384,
+      "percent_at_loss": 103.66999816894531,
+      "ledge_episodes": [],
+      "last_ledge_to_loss": null
+    },
+    {
+      "stock_lost_at": 2074,
+      "percent_at_loss": 5.0,
+      "ledge_episodes": [
+        {
+          "start_frame": 1636,
+          "end_frame": 2038,
+          "duration": 403,
+          "action_start": "EDGE_CATCHING",
+          "student_shadow": {
+            "action": "recover"
+          },
+          "teacher_v4": {
+            "action": "ledge",
+            "ledge": "getup"
+          },
+          "own_percent": 0.0,
+          "own_xy": [
+            73.09593963623047,
+            -13.474687576293945
+          ],
+          "opp_action": "LANDING_SPECIAL",
+          "opp_percent": 58.06999969482422,
+          "opp_xy": [
+            -13.478002548217773,
+            9.999999747378752e-05
+          ],
+          "gap": 86.57394218444824,
+          "control_start": {
+            "joy": [
+              -0.987500011920929,
+              0.0
+            ],
+            "buttons": 0
+          },
+          "first_after": {
+            "frame": 2039,
+            "action": "DAMAGE_FLY_NEUTRAL",
+            "xy": [
+              70.31999969482422,
+              -14.399999618530273
+            ],
+            "joy": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "last_ledge_to_loss": 36
+    },
+    {
+      "stock_lost_at": 2635,
+      "percent_at_loss": 9.0,
+      "ledge_episodes": [
+        {
+          "start_frame": 2359,
+          "end_frame": 2479,
+          "duration": 121,
+          "action_start": "EDGE_CATCHING",
+          "student_shadow": {
+            "action": "recover"
+          },
+          "teacher_v4": {
+            "action": "ledge",
+            "ledge": "getup"
+          },
+          "own_percent": 0.0,
+          "own_xy": [
+            73.09593963623047,
+            -13.474687576293945
+          ],
+          "opp_action": "DAMAGE_FLY_TOP",
+          "opp_percent": 74.62999725341797,
+          "opp_xy": [
+            71.12606811523438,
+            1.7501840591430664
+          ],
+          "gap": 1.9698715209960938,
+          "control_start": {
+            "joy": [
+              -0.987500011920929,
+              0.0
+            ],
+            "buttons": 0
+          },
+          "first_after": {
+            "frame": 2480,
+            "action": "DAMAGE_AIR_2",
+            "xy": [
+              70.31999969482422,
+              -14.399999618530273
+            ],
+            "joy": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "last_ledge_to_loss": 156
+    },
+    {
+      "stock_lost_at": 3815,
+      "percent_at_loss": 27.700000762939453,
+      "ledge_episodes": [
+        {
+          "start_frame": 3062,
+          "end_frame": 3708,
+          "duration": 647,
+          "action_start": "EDGE_CATCHING",
+          "student_shadow": {
+            "action": "recover"
+          },
+          "teacher_v4": {
+            "action": "ledge",
+            "ledge": "getup"
+          },
+          "own_percent": 8.649999618530273,
+          "own_xy": [
+            73.09593963623047,
+            -13.474687576293945
+          ],
+          "opp_action": "LANDING",
+          "opp_percent": 74.62999725341797,
+          "opp_xy": [
+            6.613651752471924,
+            9.999999747378752e-05
+          ],
+          "gap": 66.48228788375854,
+          "control_start": {
+            "joy": [
+              0.36250001192092896,
+              0.925000011920929
+            ],
+            "buttons": 0
+          },
+          "first_after": {
+            "frame": 3709,
+            "action": "TUMBLING",
+            "xy": [
+              70.31999969482422,
+              -14.629999160766602
+            ],
+            "joy": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "last_ledge_to_loss": 107
+    }
+  ]
+}

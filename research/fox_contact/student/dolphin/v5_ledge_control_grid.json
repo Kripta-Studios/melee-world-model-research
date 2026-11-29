@@ -1,0 +1,181 @@
+{
+  "schema": "fox-contact-ledge-control-grid-v1",
+  "weights": "winner_tree.npz",
+  "cases": 16,
+  "passed": 16,
+  "false_positive_controls": 0,
+  "rows": [
+    {
+      "side": -1,
+      "opp_x": 0,
+      "state": "EDGE_CATCHING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": -1,
+      "opp_x": 0,
+      "state": "EDGE_HANGING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": -1,
+      "opp_x": 0,
+      "state": "FALLING",
+      "prediction": {
+        "action": "recover"
+      },
+      "expected_ledge": false,
+      "pass": true
+    },
+    {
+      "side": -1,
+      "opp_x": 0,
+      "state": "STANDING",
+      "prediction": {
+        "action": "approach",
+        "frames": 9
+      },
+      "expected_ledge": false,
+      "pass": true
+    },
+    {
+      "side": -1,
+      "opp_x": -70,
+      "state": "EDGE_CATCHING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": -1,
+      "opp_x": -70,
+      "state": "EDGE_HANGING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": -1,
+      "opp_x": -70,
+      "state": "FALLING",
+      "prediction": {
+        "action": "recover"
+      },
+      "expected_ledge": false,
+      "pass": true
+    },
+    {
+      "side": -1,
+      "opp_x": -70,
+      "state": "STANDING",
+      "prediction": {
+        "action": "grab",
+        "throw": "u",
+        "dir": "toward"
+      },
+      "expected_ledge": false,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 0,
+      "state": "EDGE_CATCHING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 0,
+      "state": "EDGE_HANGING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 0,
+      "state": "FALLING",
+      "prediction": {
+        "action": "recover"
+      },
+      "expected_ledge": false,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 0,
+      "state": "STANDING",
+      "prediction": {
+        "action": "recover"
+      },
+      "expected_ledge": false,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 70,
+      "state": "EDGE_CATCHING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 70,
+      "state": "EDGE_HANGING",
+      "prediction": {
+        "action": "ledge",
+        "ledge": "getup"
+      },
+      "expected_ledge": true,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 70,
+      "state": "FALLING",
+      "prediction": {
+        "action": "recover"
+      },
+      "expected_ledge": false,
+      "pass": true
+    },
+    {
+      "side": 1,
+      "opp_x": 70,
+      "state": "STANDING",
+      "prediction": {
+        "action": "shield",
+        "frames": 12
+      },
+      "expected_ledge": false,
+      "pass": true
+    }
+  ]
+}

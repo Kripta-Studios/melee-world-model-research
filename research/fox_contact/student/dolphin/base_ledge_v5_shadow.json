@@ -1,0 +1,75 @@
+{
+  "schema": "fox-contact-ledge-selector-shadow-v1",
+  "frames": 3939,
+  "ledge_frames": 1171,
+  "outside_frames": 2768,
+  "old_teacher_accuracy": 0.6704747397816705,
+  "new_teacher_accuracy": 0.9921299822289922,
+  "new_ledge_accuracy": 1.0,
+  "new_outside_accuracy": 0.9888005780346821,
+  "changed_frames": 1318,
+  "changed_ledge_frames": 1171,
+  "false_ledge_outside": 0,
+  "top_new_confusions": [
+    {
+      "predicted": "wait",
+      "teacher": "wait",
+      "n": 1261
+    },
+    {
+      "predicted": "ledge",
+      "teacher": "ledge",
+      "n": 1171
+    },
+    {
+      "predicted": "recover",
+      "teacher": "recover",
+      "n": 856
+    },
+    {
+      "predicted": "approach",
+      "teacher": "approach",
+      "n": 260
+    },
+    {
+      "predicted": "drop_platform",
+      "teacher": "drop_platform",
+      "n": 88
+    },
+    {
+      "predicted": "laser",
+      "teacher": "laser",
+      "n": 74
+    },
+    {
+      "predicted": "dash_dance",
+      "teacher": "dash_dance",
+      "n": 50
+    },
+    {
+      "predicted": "usmash",
+      "teacher": "usmash",
+      "n": 49
+    },
+    {
+      "predicted": "shine",
+      "teacher": "shine",
+      "n": 38
+    },
+    {
+      "predicted": "grab",
+      "teacher": "grab",
+      "n": 32
+    },
+    {
+      "predicted": "nair",
+      "teacher": "nair",
+      "n": 14
+    },
+    {
+      "predicted": "shield",
+      "teacher": "shield",
+      "n": 13
+    }
+  ]
+}

@@ -1,0 +1,871 @@
+{
+  "schema": "fox-contact-offstage-window-audit-v1",
+  "range": [
+    3118,
+    3278
+  ],
+  "stride": 8,
+  "rows": [
+    {
+      "frame": 3118,
+      "own": {
+        "xy": [
+          70.93353271484375,
+          9.999999747378752e-05
+        ],
+        "percent": 0.0,
+        "action": "SWORD_DANCE_3_LOW",
+        "action_frame": 3.0,
+        "jumps": 1,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          71.35043334960938,
+          28.71610450744629
+        ],
+        "percent": 59.41999816894531,
+        "action": "DAIR"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          -0.987500011920929
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3126,
+      "own": {
+        "xy": [
+          70.40153503417969,
+          4.200099945068359
+        ],
+        "percent": 3.0,
+        "action": "DAMAGE_AIR_2",
+        "action_frame": 1.0,
+        "jumps": 1,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          66.33740997314453,
+          4.916106700897217
+        ],
+        "percent": 59.41999816894531,
+        "action": "DAIR"
+      },
+      "control": {
+        "joy": [
+          -0.699999988079071,
+          0.699999988079071
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3134,
+      "own": {
+        "xy": [
+          70.2658920288086,
+          -5.015962600708008
+        ],
+        "percent": 3.0,
+        "action": "DAMAGE_AIR_2",
+        "action_frame": 7.0,
+        "jumps": 1,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          61.837406158447266,
+          9.999999747378752e-05
+        ],
+        "percent": 59.41999816894531,
+        "action": "DAIR_LANDING"
+      },
+      "control": {
+        "joy": [
+          -0.699999988079071,
+          0.699999988079071
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3142,
+      "own": {
+        "xy": [
+          72.05719757080078,
+          -29.64065170288086
+        ],
+        "percent": 3.0,
+        "action": "DAMAGE_AIR_2",
+        "action_frame": 15.0,
+        "jumps": 1,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          59.947410583496094,
+          9.999999747378752e-05
+        ],
+        "percent": 59.41999816894531,
+        "action": "SHIELD_START"
+      },
+      "control": {
+        "joy": [
+          -0.699999988079071,
+          0.699999988079071
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3150,
+      "own": {
+        "xy": [
+          71.60043334960938,
+          -54.83145523071289
+        ],
+        "percent": 3.0,
+        "action": "DAMAGE_AIR_2",
+        "action_frame": 23.0,
+        "jumps": 1,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          57.597408294677734,
+          10.35010051727295
+        ],
+        "percent": 59.41999816894531,
+        "action": "JUMPING_FORWARD"
+      },
+      "control": {
+        "joy": [
+          -0.699999988079071,
+          0.699999988079071
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3158,
+      "own": {
+        "xy": [
+          66.19148254394531,
+          -44.842628479003906
+        ],
+        "percent": 3.0,
+        "action": "JUMPING_ARIAL_FORWARD",
+        "action_frame": 4.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          53.163150787353516,
+          27.83009910583496
+        ],
+        "percent": 59.41999816894531,
+        "action": "JUMPING_FORWARD"
+      },
+      "control": {
+        "joy": [
+          -1.0,
+          0.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3166,
+      "own": {
+        "xy": [
+          60.169471740722656,
+          -31.962627410888672
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_3_LOW",
+        "action_frame": 3.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          53.8211555480957,
+          30.590097427368164
+        ],
+        "percent": 59.41999816894531,
+        "action": "JUMPING_FORWARD"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          0.9750000238418579
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3174,
+      "own": {
+        "xy": [
+          56.057472229003906,
+          -31.962627410888672
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_3_LOW",
+        "action_frame": 11.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          59.322410583496094,
+          18.630096435546875
+        ],
+        "percent": 59.41999816894531,
+        "action": "JUMPING_FORWARD"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          0.987500011920929
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3182,
+      "own": {
+        "xy": [
+          53.22547149658203,
+          -32.11262512207031
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_3_LOW",
+        "action_frame": 19.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          65.9624252319336,
+          -3.459904909133911
+        ],
+        "percent": 59.41999816894531,
+        "action": "JUMPING_FORWARD"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3190,
+      "own": {
+        "xy": [
+          51.6734733581543,
+          -33.132625579833984
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_3_LOW",
+        "action_frame": 27.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          70.80242919921875,
+          -2.2999000549316406
+        ],
+        "percent": 59.41999816894531,
+        "action": "FALLING"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3198,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -35.11262512207031
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_3_LOW",
+        "action_frame": 35.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          71.94000244140625,
+          -13.859999656677246
+        ],
+        "percent": 59.41999816894531,
+        "action": "EDGE_CATCHING"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3206,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -33.83262252807617
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_4_MID",
+        "action_frame": 0.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          71.49446105957031,
+          -14.320524215698242
+        ],
+        "percent": 59.41999816894531,
+        "action": "EDGE_JUMP_1_QUICK"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3214,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -23.29203987121582
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_4_MID",
+        "action_frame": 8.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          72.3363265991211,
+          -8.016283988952637
+        ],
+        "percent": 59.41999816894531,
+        "action": "EDGE_JUMP_1_QUICK"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3222,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -23.29203987121582
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_4_MID",
+        "action_frame": 16.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          64.79283905029297,
+          13.188480377197266
+        ],
+        "percent": 59.41999816894531,
+        "action": "EDGE_JUMP_2_QUICK"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3230,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -23.29203987121582
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_4_MID",
+        "action_frame": 24.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          57.19283676147461,
+          31.388479232788086
+        ],
+        "percent": 59.41999816894531,
+        "action": "EDGE_JUMP_2_QUICK"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3238,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -20.772035598754883
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_1_AIR",
+        "action_frame": 2.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          50.51282501220703,
+          34.86847686767578
+        ],
+        "percent": 59.41999816894531,
+        "action": "EDGE_JUMP_2_QUICK"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3246,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -24.17202377319336
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_1_AIR",
+        "action_frame": 10.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          43.8928108215332,
+          23.62847328186035
+        ],
+        "percent": 59.41999816894531,
+        "action": "EDGE_JUMP_2_QUICK"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3254,
+      "own": {
+        "xy": [
+          51.3494758605957,
+          -41.98200988769531
+        ],
+        "percent": 3.0,
+        "action": "SWORD_DANCE_1_AIR",
+        "action_frame": 18.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          39.812808990478516,
+          27.20009994506836
+        ],
+        "percent": 59.41999816894531,
+        "action": "SHIELD_START"
+      },
+      "control": {
+        "joy": [
+          0.0,
+          1.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3262,
+      "own": {
+        "xy": [
+          49.669471740722656,
+          -64.38200378417969
+        ],
+        "percent": 3.0,
+        "action": "DEAD_FALL",
+        "action_frame": 6.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          37.93268585205078,
+          19.370101928710938
+        ],
+        "percent": 59.41999816894531,
+        "action": "DOWN_B_STUN"
+      },
+      "control": {
+        "joy": [
+          -1.0,
+          0.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3270,
+      "own": {
+        "xy": [
+          43.62946319580078,
+          -86.78202819824219
+        ],
+        "percent": 3.0,
+        "action": "DEAD_FALL",
+        "action_frame": 6.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          37.68955612182617,
+          18.970102310180664
+        ],
+        "percent": 59.41999816894531,
+        "action": "DOWN_B_AIR"
+      },
+      "control": {
+        "joy": [
+          -1.0,
+          0.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    },
+    {
+      "frame": 3278,
+      "own": {
+        "xy": [
+          36.98944854736328,
+          -109.18205261230469
+        ],
+        "percent": 3.0,
+        "action": "DEAD_DOWN",
+        "action_frame": -1.0,
+        "jumps": 0,
+        "off_stage": true
+      },
+      "opp": {
+        "xy": [
+          37.68955612182617,
+          16.943437576293945
+        ],
+        "percent": 59.41999816894531,
+        "action": "DOWN_B_AIR"
+      },
+      "control": {
+        "joy": [
+          -1.0,
+          0.0
+        ],
+        "buttons": 0
+      },
+      "v5": {
+        "action": "recover"
+      },
+      "v6": {
+        "action": "recover"
+      },
+      "teacher_v1": {
+        "action": "recover"
+      },
+      "teacher_v4": {
+        "action": "recover"
+      }
+    }
+  ]
+}

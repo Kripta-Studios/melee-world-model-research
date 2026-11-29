@@ -31,8 +31,9 @@ valores no finitos/fuera de rango. El replay ganador tiene SHA-256
 Después se destiló también el maestro v4 mejorado y ganador (`79909b…`), que
 añade get-up de cornisa y contacto shine/up-smash. El estudiante resultante
 está en `winner_tree_v5/winner_tree.npz` (SHA-256 `1b7c4738…`): 98,30 % de
-fidelidad en replays val, 99,34 % en cornisa y 97,31 % en shine. Aún no se le
-atribuye un resultado Dolphin; su promoción espera una lane asignada.
+fidelidad en replays val, 99,34 % en cornisa y 97,31 % en shine. En Dolphin
+eliminó los hangs largos y volvió al suelo 7/7 veces, pero perdió 0–2 contra
+Faynt Base; no pasó a Arena.
 
 La promoción del modelo ganador `d774…` se detuvo en el gate siguiente: perdió
 0–4 contra Faynt 10M-Base en 3.939 frames (27,70 % frente a 74,63 %). El

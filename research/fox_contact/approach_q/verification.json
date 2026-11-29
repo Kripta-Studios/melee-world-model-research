@@ -3,12 +3,14 @@
     "evaluation.json": "b3d595b980e4a583abc2ea3c1cf5bf7b95ce03a8b2d1795b7ac86e6f86f8c02f",
     "evaluation_long.json": "ede60b5360fd3f84d97e8ace7d896a6ff118733f772f9377e179a2ac51391998",
     "policy.json": "41ffaa924ca6db772c47b2f55ba4689adea2c6e89e0b752160590d69ddfb02c3",
-    "safety_prereg.json": "8748799209a54b39f2d09136c20a1a437c405acbc8cc34a3d3427af19b657e27"
+    "safety_prereg.json": "8748799209a54b39f2d09136c20a1a437c405acbc8cc34a3d3427af19b657e27",
+    "safety_result.json": "c5e03bbf2ec52a6325efa764f344c806ab273a203d2eda19ffe42e2f69b56970"
   },
   "code_sha256": {
     "adapter.py": "3ef2a610b7ac7f427af15dc17c250fbc8ccb4b3cf9a95548c0000fbf982e5598",
     "evaluate.py": "9c09ae1a4003040734d37bcce693329ee93c912508db1111c0cf2289ad5f2f3e",
-    "train.py": "6dc3e63267d77d36bb4b6dce2105f9701cfae0ea43004238130833be82450de6"
+    "safety_eval.py": "037723d1000e3b66404e69e591ba1ba266b73479412eb0abed5ce452fa84764f",
+    "train.py": "0db9ab119fa5329fc7d1bfec9b5fd817347f608e52ab31f0c3cc806d8390bf23"
   },
   "result_sha256": "f2f5729f682f9bbc72973192b563210fa52556e5f4fc9f2eea29b81d361dc781",
   "schema": "fox_contact_approach_q_verify.v1",

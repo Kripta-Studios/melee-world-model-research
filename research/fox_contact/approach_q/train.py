@@ -83,22 +83,40 @@ class EntrySelector:
 
 
 class QEntrySelector(EntrySelector):
-    def __init__(self, arms, sides, weights, q_mask):
+    def __init__(self, arms, sides, weights, q_mask, safe_exit_mask=None):
         super().__init__(arms, sides)
         self.weights = {k: np.asarray(v, float) for k, v in weights.items()}
         self.q_mask = np.asarray(q_mask, bool)
+        self.safe_exit_mask = np.zeros(len(arms), bool) if safe_exit_mask is None else np.asarray(safe_exit_mask, bool)
+        self.exit_remaining = np.zeros(len(arms), np.int64)
+
+    def trigger_safe_exit(self, lane):
+        if self.safe_exit_mask[lane]: self.exit_remaining[lane] = 18
 
     def apply(self, frames, raw, active):
         # Hold each choice for a complete physical macro cycle, then reconsider.
-        for i in np.flatnonzero(active & self.q_mask):
+        exiting = self.exit_remaining > 0
+        for i in np.flatnonzero(active & self.q_mask & ~exiting):
             if self.phase[i] % 16 == 0:
                 x = feature(frames[i], self.sides[i])
                 self.arms[i] = max(self.weights, key=lambda a: float(self.weights[a] @ x))
-        return super().apply(frames, raw, active)
+        out = super().apply(frames, raw, active & ~exiting)
+        for i in np.flatnonzero(active & exiting):
+            side = self.sides[i]; me, opp = frames[i, side]["me"], frames[i, side]["opp"]
+            x = float(me["pos"][0]); gap = abs(float(opp["pos"][0] - x)); r = self.exit_remaining[i]
+            row = out[i]; row["main_y"] = row["c_x"] = row["c_y"] = 0
+            row["buttons"] = 0; row["l"] = row["r"] = 0
+            if r > 10 and gap < 22:
+                row["main_x"] = 0; row["l"] = np.uint8(150); self.counts["safe_exit_shield"] += 1
+            else:
+                row["main_x"] = np.int8(-80 if x > 0 else 80); self.counts["safe_exit_centre"] += 1
+            self.exit_remaining[i] -= 1
+        return out
 
 
 def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sides,
-                    max_frame: int, policy_seed: int, selector_weights=None, q_mask=None):
+                    max_frame: int, policy_seed: int, selector_weights=None, q_mask=None,
+                    safe_exit_mask=None):
     from meleebot.model import load
     from meleebot.rl import env as E
     from meleebot.rl.env import SelfPlay, to_inputs
@@ -134,10 +152,11 @@ def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sid
     previous = np.zeros(n, dtype=env.env.raw_action_view.dtype)
     frames, frame_id = env.frames.copy(), env.frame_id.copy()
     last_done = np.zeros(n, bool); finished = np.zeros(n, bool); has_input = np.zeros(n, bool)
-    selector = (QEntrySelector(arms, sides, selector_weights, q_mask) if selector_weights is not None
+    selector = (QEntrySelector(arms, sides, selector_weights, q_mask, safe_exit_mask) if selector_weights is not None
                 else EntrySelector(arms, sides))
     dealt = np.zeros(n); taken = np.zeros(n); safe = np.zeros(n, np.int64)
     unsafe = np.zeros(n, np.int64); stocks = np.zeros(n, np.int64)
+    reply_damage = np.zeros(n); safe_last = np.full(n, -1000, np.int64); elapsed = np.zeros(n, np.int64)
     terminal = [None] * n; started = time.monotonic()
     try:
         while not finished.all():
@@ -157,12 +176,16 @@ def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sid
                 if not finished[lane]: inputs[lane, port - 1] = rival[j]
             before = frames.copy(); out, done, _ = env.step(inputs); frames = out.copy()
             for i in np.flatnonzero(active):
+                elapsed[i] += 1
                 side = sides[i]; old, new = before[i, side], frames[i, side]
                 dd = max(float(new["opp"]["percent"]) - float(old["opp"]["percent"]), 0.)
                 dt = max(float(new["me"]["percent"]) - float(old["me"]["percent"]), 0.)
                 gap = abs(float(old["opp"]["pos"][0] - old["me"]["pos"][0]))
                 dealt[i] += dd; taken[i] += dt
-                if gap <= 18 and dd > 0 and dt == 0: safe[i] += 1
+                if gap <= 18 and dd > 0 and dt == 0 and elapsed[i] - safe_last[i] >= 90:
+                    safe[i] += 1; safe_last[i] = elapsed[i]
+                    if hasattr(selector, "trigger_safe_exit"): selector.trigger_safe_exit(i)
+                if 0 < elapsed[i] - safe_last[i] <= 90: reply_damage[i] += dt
                 if dt > 0 and dd == 0: unsafe[i] += 1
                 stocks[i] += max(int(old["opp"]["stocks"]) - int(new["opp"]["stocks"]), 0)
             previous["players"][:, :2] = inputs; has_input |= ~finished
@@ -184,6 +207,7 @@ def play_population(source: Path, own_checkpoint: Path, arms, seeds, stages, sid
             "entry_frames": int(selector.context_n[i]), "safe_close_openings": int(safe[i]),
             "unsafe_hits_taken": int(unsafe[i]), "damage_dealt": float(dealt[i]),
             "damage_taken": float(taken[i]), "stocks_taken": int(stocks[i]),
+            "post_contact_reply_damage_90f": float(reply_damage[i]),
             "return": float(reward), "terminal": terminal[i]})
     return rows, dict(selector.counts), time.monotonic() - started
 

@@ -47,9 +47,16 @@ retreat decisions; all close combat and recovery fall through unchanged. Pass
 `policy.json` as `model_path`. This adapter is deployable for further local
 testing, but the zero-stock result prohibits promotion.
 
-`safety_prereg.json` freezes the next test: a bounded shield/centre-retreat
-exit after genuine contact, measured by Faynt reply damage over the following
-90 frames with an 80% contact-retention gate. It is prepared but not run.
+`safety_prereg.json` froze the next test: a bounded shield/centre-retreat exit
+after genuine contact, measured by Faynt reply damage over the following 90
+frames with an 80% contact-retention gate. The exact preregistered seeds were
+then executed in `safety_result.json` (eight paired games per arm, 3,600
+frames). Safe exit reduced reply damage per opening from **11.27 to 7.45**
+(33.8%), while safe-close openings increased from 2 to 7, so the preregistered
+safety/contact gate passed. Total damage taken remained high (1,790.17 versus
+1,725.33) because the candidate entered much more often, and neither arm took
+a stock. This promotes the safe-exit mechanism for integration testing, not
+the whole policy for Arena deployment.
 
 Run `verify.py --root . --out verification.json` to check sample counts,
 identities, code/result hashes and absence of opponent action-label fields.

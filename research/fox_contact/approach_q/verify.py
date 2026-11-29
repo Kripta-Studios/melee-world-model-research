@@ -30,10 +30,17 @@ def main():
     policy=json.loads((a.root/"policy.json").read_text())
     assert policy["training_result_sha256"] == sha(a.root/"result.json")
     assert policy["candidate_checkpoint_sha256"] == r["identity"]["candidate_checkpoint_sha256"]
+    safety=json.loads((a.root/"safety_result.json").read_text())
+    prereg=json.loads((a.root/"safety_prereg.json").read_text())
+    assert safety["preregistered_seeds"] == prereg["design"]["seeds"]
+    assert safety["promotion_gate_pass"] is True and safety["contact_retention"] >= .8
+    assert safety["safe_exit"]["reply_damage_per_opening"] < safety["baseline"]["reply_damage_per_opening"]
+    assert safety["safe_exit"]["stocks_taken"] == safety["baseline"]["stocks_taken"] == 0
     out={"status":"PASS","schema":"fox_contact_approach_q_verify.v1","result_sha256":sha(a.root/"result.json"),
-         "code_sha256":{n:sha(a.root/n) for n in ("train.py","evaluate.py","adapter.py")},
+         "code_sha256":{n:sha(a.root/n) for n in ("train.py","evaluate.py","safety_eval.py","adapter.py")},
          "artifact_sha256":{"policy.json":sha(a.root/"policy.json"),"evaluation.json":sha(a.root/"evaluation.json"),
                             "evaluation_long.json":sha(a.root/"evaluation_long.json"),
-                            "safety_prereg.json":sha(a.root/"safety_prereg.json")}}
+                            "safety_prereg.json":sha(a.root/"safety_prereg.json"),
+                            "safety_result.json":sha(a.root/"safety_result.json")}}
     a.out.write_text(json.dumps(out,indent=2,sort_keys=True)+"\n"); print(json.dumps(out,sort_keys=True))
 if __name__=="__main__": main()

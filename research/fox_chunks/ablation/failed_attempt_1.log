@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "$MAC_ROOT/fox_chunks_ablation_runtime/ablation/run.py", line 322, in <module>
+    main()
+  File "$MAC_ROOT/fox_chunks_ablation_runtime/ablation/run.py", line 285, in main
+    row = run_cell(paths[weight], args.opponent, weight, decoder,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$MAC_ROOT/melee-llm/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$MAC_ROOT/fox_chunks_ablation_runtime/ablation/run.py", line 79, in run_cell
+    raise RuntimeError("candidate and opponent stick centers differ")
+RuntimeError: candidate and opponent stick centers differ

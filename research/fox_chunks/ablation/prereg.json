@@ -1,0 +1,73 @@
+{
+  "schema": "fox_chunks_weight_decoder_ablation_prereg_v1",
+  "frozen_before_execution": "2026-11-29",
+  "pre_execution_amendment": "Attempt 1 stopped before any active/game frame because candidate and opponent stick centers differ; each port now uses its own centers. Attempt 2 completed cells but was rejected before result creation because exact roots differed: countdown outputs can alter frame 0. Countdown inputs are now forced neutral while policy caches still warm. Printed attempt-2 outcomes are rejected and were not used to choose this mechanical CRN repair.",
+  "scope": "complementary exploratory simulator-only 2x2; separate from the official Dolphin pilot",
+  "question": "With the exact same two trained checkpoints, what changes are attributable to learned horizon targets, to execution commitment, and to their interaction?",
+  "factors": {
+    "weights": {
+      "next_control": "eight output slots trained on repeated controller(t+1)",
+      "chunk_4_8": "eight output slots trained on controller(t+h), h=1..8"
+    },
+    "decoder": {
+      "per_frame": "replan every observed frame and consume slot 1",
+      "commit_4_8": "commit 4 frames when either player is airborne, in hitstun or on ledge; otherwise 8; interrupt only on the same causal events as the official adapter"
+    }
+  },
+  "artifacts": {
+    "next_control": {
+      "path": "research/fox_chunks/checkpoints/next_control.pt",
+      "sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952"
+    },
+    "chunk_4_8": {
+      "path": "research/fox_chunks/checkpoints/chunk_4_8.pt",
+      "sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5"
+    },
+    "opponent_step25300": {
+      "path": "research/own_fox/train/weights/step25300.pt",
+      "sha256": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88",
+      "conditioning": {"delay": 0, "rank": "UNKNOWN", "win": null, "temperature": 1.0}
+    }
+  },
+  "execution": {
+    "host": "private Mac mini arm64",
+    "device": "CPU",
+    "torch_threads": 2,
+    "simulator": "melee-sim-light through meleebot.rl.env.SelfPlay",
+    "candidate_temperature": "greedy argmax, matching the official chunk Dolphin adapter",
+    "opponent": "active frozen own-Fox step25300 sampled at temperature 1",
+    "physical_decode": "each port uses its own checkpoint's frozen stick centers",
+    "countdown": "both physical controllers forced neutral before frame 0; causal policy caches still warm and reset at frame 0",
+    "seeds": [42700, 42701, 42702, 42703],
+    "seed_separation": "disjoint from official simulator seeds 42600..42607 and Dolphin policy seeds 43199..43407",
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "candidate_sides": [0, 1],
+    "cells": 32,
+    "max_frame": 1800,
+    "order": "four conditions rotated deterministically within successive seed/side blocks; no result inspection",
+    "crn": "same simulator seed, stage, candidate side, root and isolated opponent sampling stream across the four conditions in each block; trajectories may diverge after candidate actions"
+  },
+  "interruptions": [
+    "stock_change",
+    "hitstun_onset",
+    "airborne_transition",
+    "ledge_capture",
+    "action_state_discontinuity with current state_age <= 1"
+  ],
+  "metrics": {
+    "outcomes": ["stock differential", "accumulated positive percent dealt/received", "damage differential", "proxy reward"],
+    "timing": ["first damage frame and actor", "first dealt frame", "first received frame", "active frames", "wall seconds"],
+    "execution": ["replans", "replans per active frame", "interruptions", "realized block lengths", "action transitions"],
+    "contrasts": ["weight effect at each decoder", "decoder effect for each weight", "difference-in-differences interaction"]
+  },
+  "interpretation": "descriptive exploratory n=8 matched blocks; positive percent increments undercount stock-ending hits; not validation, a rating, or Dolphin strength",
+  "sources": {
+    "run.py": "e19d0b63968bcaac96217bbb38ff06e6dbf09665127240f057f00a66311bdd25",
+    "run_mac.sh": "fb3e7a9d0f6b00a14a4e015f9c1c2ba3fec21adb13ab74620f82e2df260788cd",
+    "adapter.py": "53aff40ead7c8e2e7fe95d46d16eb391b4ced44c880885d100421d5297124f2a",
+    "model.py": "5df405b77e420a0206c8bccb406e5d4addb08c32ffe9ecc84134c9c726a8734f",
+    "upstream_policy.py": "42de55e03b28b5595a1b4dc5590759bc084f4c439594bc0fd675618d3cf7eea7",
+    "upstream_env.py": "120dc8e8146ec3beb252c4cef4559582a019e5b9e065132dd6059a9c5e99e00a"
+  },
+  "forbidden": ["RunPod", "Dolphin", "training", "checkpoint selection", "git push", "pull request", "overlap with official pilot process"]
+}

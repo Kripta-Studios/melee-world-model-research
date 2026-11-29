@@ -1,0 +1,49 @@
+{
+  "schema": "fox_chunks_weight_decoder_ablation_manifest_v1",
+  "accepted": true,
+  "accepted_cells": 32,
+  "matched_blocks": 8,
+  "root_check": "8/8 byte-identical across the four 2x2 conditions",
+  "runtime": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "torch": "2.15.0",
+    "device": "cpu",
+    "threads": 2,
+    "started_at": "2026-11-29T15:17:46+01:00",
+    "finished_at": "2026-11-29T15:19:10+01:00"
+  },
+  "inputs": {
+    "next_control.pt": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+    "chunk_4_8.pt": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+    "step25300.pt": "d9d54a8701d5a7300ac9aad679e2b8a7e2f2fea23da208abdf40d87509629a88"
+  },
+  "files": {
+    "prereg.json": "ae85a8bf27f1cf6cd2ae78a782d7bc2a51e1b9de10f330a9e3b8bc5381e7b4be",
+    "debug_roots.py": "4d24a6d663a1df58eb6a4ec9ab3348a11d3c243f3c61206a65012930eeddc433",
+    "run.py": "e19d0b63968bcaac96217bbb38ff06e6dbf09665127240f057f00a66311bdd25",
+    "run_mac.sh": "fb3e7a9d0f6b00a14a4e015f9c1c2ba3fec21adb13ab74620f82e2df260788cd",
+    "result.json": "9d298699223f73aa6a11cc7a918c83602541b5b35ade8c9cd582d15d2671de72",
+    "run.log": "2e75b946b76b2292b12ac6bae607d1ef4190dee41664417ac50341634346b08c",
+    "failed_attempt_1.log": "4fff2966d36c6a7572c24546fffe8713e10a20690069ef2cffd98a7acf90b3ad",
+    "failed_attempt_2.log": "859846d03dd0ca72469f8585bbaacfd5b9f90629ca3b26d59c9d32c771593424"
+  },
+  "sanitization": {
+    "logs": ["failed_attempt_1.log", "failed_attempt_2.log", "run.log"],
+    "replacement": "private absolute Mac prefix -> $MAC_ROOT",
+    "accepted_run_log_changed": false,
+    "post_scan_private_paths": 0
+  },
+  "activity_audit": {
+    "candidate_unique_action_one_cells": 31,
+    "candidate_zero_transition_cells": 31,
+    "candidate_damage_positive_cells": 12,
+    "candidate_damage_total": 16.0,
+    "candidate_damage_max_per_cell": 2.0,
+    "opponent_stocks_lost_total_across_conditions": 41,
+    "opponent_stocks_lost_in_zero_candidate_damage_cells": 21,
+    "only_nonzero_stock_contrast": "42702/side1 chunk_4_8 per_frame: +1 opponent stock lost with zero contacts and zero candidate damage; confirmed opponent self-destruct"
+  },
+  "residual_processes": 0,
+  "cloud_cost_usd": 0
+}

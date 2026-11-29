@@ -1,0 +1,29 @@
+{
+  "schema": "fox_contact_macro_rl_manifest.v1",
+  "frozen_teacher": {
+    "path": "research/fox_contact/duelist/policy.py",
+    "sha256": "125c7e7e53f3cf626fe67c71c8bf5d8245b14c577cb839b664b85352d19290d9"
+  },
+  "files": {
+    "arena_adapter.py": {"sha256": "5bff816ac4ccb337777d7f564ee771490d8c9b46d1906c13837852273267bcc0", "bytes": 931},
+    "backend_benchmark.json": {"sha256": "26bbcc2ab2941095ad772ffc811393816b7104f9d09231a7c567a307fc325a92", "bytes": 468},
+    "bench_backend.py": {"sha256": "def06cad86d28ad2aa6bafd8e6e2c82d83169dd9857c055e2436b3fa01a3a7de", "bytes": 1319},
+    "eval_frozen.py": {"sha256": "09937b07615b39b8c90d7baed06dced0a2784ecdb5d95eabf5acc3de5b0838d3", "bytes": 1299},
+    "final_arena.json": {"sha256": "7d3de1b702e87ecd5ece32821aef954b167200214c748ac1ed77aade6f609750", "bytes": 4060},
+    "final_base.json": {"sha256": "2bcb464d4b2ce1f96f55b29a06e5c6eb683f55cd6f850f2d0c2bf72b3e843467", "bytes": 4053},
+    "learned_params.json": {"sha256": "bd13322cd6d982d65b97959421164ad4a06e946bb5af3f78fcc54003d1a6ca10", "bytes": 273},
+    "macro_policy.py": {"sha256": "a97377aea9765fb626aa831525542f9123185d214bfdced8eb28153f78c235f6", "bytes": 3477},
+    "README.md": {"sha256": "f06c4c22b73a8b696be4f9f062aad900281c4b67edf76291a7f858b2e795de3e", "bytes": 2011},
+    "test_macro_policy.py": {"sha256": "cb1a076d6c4043d4d563fe32c59d591fb191a9210614541b3494a53f1b5a81c8", "bytes": 371},
+    "train_mac.py": {"sha256": "93dede7dfc69a2878538d4556a7421dbdf500c61a7efac86b631a2d0108ef77d", "bytes": 7471},
+    "training_result.json": {"sha256": "f6a30468ac95802d8349a7485c34610303f512143ee0b28e0fac89716bdcda8d", "bytes": 22968},
+    "verify.py": {"sha256": "1d4cab3b89fd0960e76d261ccaf273d253798c3c56944f7cd900894c770e5983", "bytes": 1680}
+  },
+  "execution": {
+    "training_host": "local Apple Silicon Mac via macmini-uni",
+    "training_opponent": "real Faynt-10M-Arena",
+    "transfer_opponent": "real Faynt-10M-Base",
+    "cloud": false,
+    "dolphin_gate": "NO-GO"
+  }
+}

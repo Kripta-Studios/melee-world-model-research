@@ -1,0 +1,10 @@
+{
+  "schema": "fox_contact_macro_backend_benchmark.v1",
+  "host": "local WSL2, RTX 5070 Ti Laptop GPU",
+  "workload": "Faynt-10M-Base plus one macro lane, timer 200; 323 simulated frames including startup",
+  "cpu_wall_seconds": 143.73761748800052,
+  "cuda_wall_seconds": 120.07253973000024,
+  "cuda_speedup": 1.197091302276253,
+  "decision": "CUDA for WSL cohorts; Mac portable CPU for the requested Arena campaign",
+  "includes_model_load_and_graph_capture": true
+}

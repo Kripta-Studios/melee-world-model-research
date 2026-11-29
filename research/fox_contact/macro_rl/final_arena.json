@@ -1,0 +1,182 @@
+{
+  "arms": [
+    "frozen_duelist_script",
+    "arena_cem_learned"
+  ],
+  "games": [
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 1,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 3860,
+      "score": 0.0,
+      "seed": 794900,
+      "sim": true,
+      "stage": "BATTLEFIELD",
+      "stocks_a": 0,
+      "stocks_b": 4,
+      "time": 1795969256.627531,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 1,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 4688,
+      "score": 0.0,
+      "seed": 794902,
+      "sim": true,
+      "stage": "FINAL_DESTINATION",
+      "stocks_a": 0,
+      "stocks_b": 4,
+      "time": 1795969259.723729,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 1,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 5167,
+      "score": 0.0,
+      "seed": 794906,
+      "sim": true,
+      "stage": "FINAL_DESTINATION",
+      "stocks_a": 0,
+      "stocks_b": 4,
+      "time": 1795969261.472843,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 2,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 5461,
+      "score": 0.0,
+      "seed": 794901,
+      "sim": true,
+      "stage": "BATTLEFIELD",
+      "stocks_a": 0,
+      "stocks_b": 4,
+      "time": 1795969262.519864,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 2,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 5538,
+      "score": 0.0,
+      "seed": 794907,
+      "sim": true,
+      "stage": "FINAL_DESTINATION",
+      "stocks_a": 0,
+      "stocks_b": 4,
+      "time": 1795969262.787337,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 2,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 6647,
+      "score": 0.0,
+      "seed": 794903,
+      "sim": true,
+      "stage": "FINAL_DESTINATION",
+      "stocks_a": 0,
+      "stocks_b": 4,
+      "time": 1795969266.526216,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 1,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 7846,
+      "score": 0.0,
+      "seed": 794904,
+      "sim": true,
+      "stage": "BATTLEFIELD",
+      "stocks_a": 0,
+      "stocks_b": 3,
+      "time": 1795969270.4473789,
+      "timeout": false,
+      "ucf": true
+    },
+    {
+      "a": "macro:transfer/FOX",
+      "a_char": "FOX",
+      "a_port": 2,
+      "b": "faynt:10M-Arena,temperature=1/FOX",
+      "b_char": "FOX",
+      "frames": 7971,
+      "score": 0.0,
+      "seed": 794905,
+      "sim": true,
+      "stage": "BATTLEFIELD",
+      "stocks_a": 0,
+      "stocks_b": 4,
+      "time": 1795969270.854901,
+      "timeout": false,
+      "ucf": true
+    }
+  ],
+  "metrics": [
+    {
+      "damage_dealt": 191.3400001525879,
+      "damage_taken": 1451.4199752807617,
+      "games": 4,
+      "objective": -751.5149936676025,
+      "stocks_lost": 16.0,
+      "stocks_taken": 1.0
+    },
+    {
+      "damage_dealt": 94.54000091552734,
+      "damage_taken": 1562.6700057983398,
+      "games": 4,
+      "objective": -1016.1275005340576,
+      "stocks_lost": 16.0,
+      "stocks_taken": 0.0
+    }
+  ],
+  "opponent": "10M-Arena",
+  "schema": "fox_contact_macro_transfer.v1",
+  "seed": 794900,
+  "simulated_frames": 47178,
+  "stages": [
+    "BATTLEFIELD",
+    "FINAL_DESTINATION"
+  ],
+  "vectors": [
+    null,
+    [
+      18.827845333986133,
+      62.32320098569344,
+      12.300247173861937,
+      28.16378948594753,
+      50.082881671661625,
+      18.048544063171377,
+      9.862563110953825
+    ]
+  ]
+}

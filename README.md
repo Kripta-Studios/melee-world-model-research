@@ -5,6 +5,8 @@ Super Smash Bros. Melee frente a imitación, RL sin dinámica explícita y búsq
 
 ## Guía de los experimentos publicados
 
+[Informe de cierre del 29 de noviembre de 2026](research/fox_contact/CIERRE_2026-11-29.md). Recoge los resultados de Fox frente a CPU 9 y Faynt, las pruebas de autojuego y modelo del mundo, y los comandos para verificar las repeticiones y los pesos publicados.
+
 | Pregunta | Dónde se explica y cómo comprobarla |
 |---|---|
 | ¿Puede el Fox propio ganar un stock decisivo? | [Partidas de los modelos aprendidos y victorias del controlador táctico](research/fox_contact/README.md). El [análisis del último stock](research/fox_contact/game/CLOSEOUTS.md) muestra cómo se midieron la recuperación de cornisa y las oportunidades de remate. |

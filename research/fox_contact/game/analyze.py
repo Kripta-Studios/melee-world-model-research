@@ -24,6 +24,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("cell", type=Path)
     ap.add_argument("--out", type=Path)
+    ap.add_argument("--stage", choices=tuple(EDGES), help="required for legacy cells lacking stage in result.json")
     args = ap.parse_args()
     result = json.loads((args.cell / "result.json").read_text())
     replay = next((args.cell / "replays").rglob("*.slp"))
@@ -38,7 +39,10 @@ def main() -> None:
     if recv.any(): candidates.append((int(np.flatnonzero(recv)[0]), "opponent"))
     if dealt.any(): candidates.append((int(np.flatnonzero(dealt)[0]), "candidate"))
     first = min(candidates) if candidates else None
-    edge = EDGES[result["stage"]]
+    stage = result.get("stage") or args.stage
+    if stage is None:
+        raise ValueError("stage absent from result; pass --stage")
+    edge = EDGES[stage]
     deaths = []
     previous = 0
     for at in np.flatnonzero(cs[1:] < cs[:-1]) + 1:

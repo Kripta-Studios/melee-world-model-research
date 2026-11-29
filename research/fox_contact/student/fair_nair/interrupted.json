@@ -1,0 +1,21 @@
+{
+  "schema": "fox-contact-fair-nair-interrupted-v1",
+  "status": "interrupted_without_result",
+  "reason": "user-requested repository shutdown",
+  "approximate_runtime_minutes": 66,
+  "result_file_written": false,
+  "partial_groups_written": false,
+  "restarted": false,
+  "claims": {
+    "root_coverage": null,
+    "branch_returns": null,
+    "learned_model": null,
+    "holdout_performance": null,
+    "promotion": false
+  },
+  "protocol_commit": "1cbc91a",
+  "fixed_seed_counts": {"train": 4, "holdout": 4},
+  "maximum_native_executions": 24,
+  "duelist_fixed_nair_sha256": "4db8c4e7784ab6bcb02a012312f624f9cbfea5887e11cb807b0d40afe30ca6f7",
+  "orthogonality": "Duelist fixed-nair executor was not imported, modified or combined."
+}

@@ -14,3 +14,12 @@ game-strength test.
 
 The experiment changes only fair-versus-nair selection. Duelist's fixed nair
 executor correction remains a separate frozen intervention.
+
+## Execution status
+
+The preregistered run was stopped during repository shutdown after roughly 66
+minutes. The runner writes groups only after all branches finish, so it emitted
+neither `result.json` nor valid partial groups. Consequently there is no claim
+about root coverage, branch return, learned split or holdout performance. The
+protocol is preserved for reproduction, but it was not restarted and no model
+was promoted. `interrupted.json` records this negative operational outcome.

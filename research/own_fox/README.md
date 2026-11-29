@@ -28,6 +28,7 @@ En Dolphin, el checkpoint de 1.000 pasos perdió los cuatro cruces contra CPU 9 
 | [Búsqueda táctica](search/) | Probar cuatro acciones a ocho frames cambió 0 de 7.200 decisiones. En un diagnóstico posterior con 600 estados, las acciones candidatas eran físicamente diferentes, pero la función de puntuación les asignó siempre el mismo valor. |
 | [Selector de cambios de mando](persistence/) | En validación mejoró en 200 de 163.840 mandos frente a repetir el anterior. Al jugar con sus propias salidas en el simulador, mantuvo un único mando durante cada una de cuatro trayectorias de 1.800 frames. Quedó descartado para Dolphin. |
 | [Recuperación de Fox](recovery/RESULT.md) | Sobre 24 situaciones emparejadas fuera del escenario, la política aprendida regresó 19 veces y la variante con maniobra programada regresó 21. El criterio previo exigía cuatro recuperaciones adicionales para pasar a partidas. |
+| [Condición de rango Master](steering/) | Aplicar al Fox de 5.300 pasos la condición «Master ganador» redujo su margen medio en 0,28 stocks respecto a dejar rango y resultado sin especificar, en 32 celdas emparejadas del simulador. |
 | [Predicción auxiliar de dinámica](dynamics/RESULT.md) | Con ocho replays de entrenamiento y dos de validación, añadir esta pérdida empeoró la pérdida de imitación en las tres semillas. El aumento medio fue del 0,396 %. |
 | [Inventario y selección de partidas](data/) | Corpus de entrenamiento disponible, asignación por replay y volumen de datos. |
 

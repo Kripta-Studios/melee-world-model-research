@@ -1,0 +1,13 @@
+{
+  "schema": "own_fox_steering_runtime_attestation.v1",
+  "started_at": "2026-11-29T12:26:59+01:00",
+  "finished_at": "2026-11-29T12:31:21+01:00",
+  "compute": "Mac mini arm64 CPU, 2 torch threads; no Dolphin, GPU or RunPod",
+  "checkpoint_sha256": "c8ba48153bf93d5989b1250fefd4c34f835fcd0d7e81142489bd70155a303cff",
+  "prereg_sha256": "8322379fdeaedab2e669a5b151981cac4e2ce405104d9d5eef816a9eee716033",
+  "code_sha256": "e57d34e56569fe89f3f215ae42f1069af276f03d36d9af1fd63dbb3b61e7bfc3",
+  "result_sha256": "06b58ffb3833c1fdacfa3fe3d5e51842d09c1b8d66e766bbd2eaec3e12ee18e8",
+  "run_log_sha256": "7c7deece69d1fe5b52b0b0d449d09395e58cf427d8e98ffce249ebdb33cf0b53",
+  "stopping_rule_satisfied": "exactly 64 frozen runs; no retries or adaptive extension",
+  "public_sanitization": "result contains logical labels and hashes only; no absolute host paths or raw logs are published"
+}

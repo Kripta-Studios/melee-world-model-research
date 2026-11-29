@@ -1,0 +1,16 @@
+{
+  "frames": 103644,
+  "margin_nats": 2.0,
+  "mean_greedy_minus_sampled_logp": 0.6654803916209837,
+  "mode": "greedyall",
+  "proposals": [
+    "faynt_temperature_1_sample",
+    "same_hidden_state_greedy_decode"
+  ],
+  "reasons": {
+    "always_greedy": 103644
+  },
+  "schema": "faynt_greedy_ablation_metrics.v1",
+  "selected": 103644,
+  "selection_rate": 1.0
+}

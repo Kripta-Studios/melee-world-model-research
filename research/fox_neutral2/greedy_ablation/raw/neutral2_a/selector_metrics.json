@@ -1,0 +1,19 @@
+{
+  "frames": 172567,
+  "margin_nats": 2.0,
+  "mean_greedy_minus_sampled_logp": 0.11978822733053329,
+  "mode": "neutral2",
+  "proposals": [
+    "faynt_temperature_1_sample",
+    "same_hidden_state_greedy_decode"
+  ],
+  "reasons": {
+    "confidence_margin_below_threshold": 1082,
+    "greedy_low_confidence": 2006,
+    "ineligible_context": 52136,
+    "same_proposal": 117343
+  },
+  "schema": "faynt_greedy_ablation_metrics.v1",
+  "selected": 2006,
+  "selection_rate": 0.011624470495517684
+}

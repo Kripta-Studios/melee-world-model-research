@@ -1,0 +1,56 @@
+{
+  "schema": "fox_neutral2_greedy_ablation_prereg.v1",
+  "frozen_at": "2026-11-29T01:55:03+01:00",
+  "purpose": "distinguish contextual neutral2 selection from decoding the same greedy controller proposal on every frame",
+  "scope": "small paired simulator exploration; not Elo, promotion, tuning, policy selection or Dolphin evidence",
+  "hypothesis": "neutral2 can outperform always-greedy because it retains the frozen temperature-1 action outside the grounded central context, when proposals agree, or when greedy lacks the frozen 2-nat confidence advantage",
+  "arms": {
+    "neutral2": "faynt:10M-Arena,neutral2=1/FOX",
+    "greedyall": "faynt:10M-Arena,greedyall=1/FOX",
+    "control_for_each": "faynt:10M-Arena/FOX"
+  },
+  "implementation": {
+    "proposal_a": "frozen Faynt temperature-1 sample",
+    "proposal_b": "autoregressive greedy controller-head decode from the same hidden state",
+    "neutral2": "proposal B only in grounded central neutral, proposals differ, finite scores, and greedy joint logp advantage >=2.0 nats",
+    "greedyall": "proposal B on every active frame; proposal A is still generated first so model/cache/RNG call structure is unchanged",
+    "checkpoint_shared_by_all_policies": true
+  },
+  "design": {
+    "new_game_seeds": [16800, 16801, 16802, 16803, 16804, 16805, 16806, 16807],
+    "games_per_arm": 16,
+    "total_games": 32,
+    "raw_orientations_per_arm": ["candidate_a", "candidate_b"],
+    "games_per_orientation": 8,
+    "stages": ["BATTLEFIELD", "FINAL_DESTINATION"],
+    "expected_balance_per_arm": "4 games in each candidate stage x P1/P2 cell",
+    "pairing": "same seed, raw orientation, stage and candidate port across neutral2 and greedyall",
+    "execution_order": ["neutral2_a", "greedyall_a", "neutral2_b", "greedyall_b"],
+    "execution": "sequential batches, one worker, eight lanes, four Faynt CPU threads",
+    "interim_result_inspection": false,
+    "selective_retry": false
+  },
+  "analysis": {
+    "primary_descriptive_estimand": "mean paired candidate-normalized score difference, neutral2 minus greedyall",
+    "uncertainty": "two-sided 95% Student-t interval over 16 paired blocks (df=15)",
+    "secondary": [
+      "paired stock-margin difference",
+      "arm win-loss-draw and stock margin",
+      "timeouts",
+      "stage-port cells",
+      "selector activation rate"
+    ],
+    "decision_rule": "none; report all frozen outcomes and limitations"
+  },
+  "pins_sha256": {
+    "private_backend": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6",
+    "faynt_selector_ablation.py": "3fb61f9ec0a2b2b29bb9e6bfca33ee2491dbd44495ac1c502cf899068c469516",
+    "run_ablation.py": "ae7f6baab2b349158b6c5698128f5b2556774646991c0f24becb301cd1ad10fb",
+    "run_mac.sh": "4e17f6476197ce5060ce13c39ea9864d9f9de5f6848b8b1b7bf31f98fbe12ba7",
+    "analyze.py": "ef9b38f6d52b3fe91373cff9511c88bb094325d85f3ae0bfbecc11fc707f106b",
+    "checkpoint": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "checkpoint_config": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+    "native_core": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94",
+    "shared_backend_not_used": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc"
+  }
+}

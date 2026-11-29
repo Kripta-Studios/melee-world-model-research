@@ -1,0 +1,585 @@
+{
+  "arms": {
+    "greedyall": {
+      "draws": 0,
+      "games": 16,
+      "losses": 16,
+      "score": 0.0,
+      "stock_margin": -3.4375,
+      "timeouts": 1,
+      "wins": 0
+    },
+    "neutral2": {
+      "draws": 0,
+      "games": 16,
+      "losses": 5,
+      "score": 0.6875,
+      "stock_margin": 0.9375,
+      "timeouts": 4,
+      "wins": 11
+    }
+  },
+  "by_stage_port": {
+    "greedyall": {
+      "BATTLEFIELD/P1": {
+        "draws": 0,
+        "games": 4,
+        "losses": 4,
+        "score": 0.0,
+        "stock_margin": -3.5,
+        "timeouts": 0,
+        "wins": 0
+      },
+      "BATTLEFIELD/P2": {
+        "draws": 0,
+        "games": 4,
+        "losses": 4,
+        "score": 0.0,
+        "stock_margin": -3,
+        "timeouts": 1,
+        "wins": 0
+      },
+      "FINAL_DESTINATION/P1": {
+        "draws": 0,
+        "games": 4,
+        "losses": 4,
+        "score": 0.0,
+        "stock_margin": -3.75,
+        "timeouts": 0,
+        "wins": 0
+      },
+      "FINAL_DESTINATION/P2": {
+        "draws": 0,
+        "games": 4,
+        "losses": 4,
+        "score": 0.0,
+        "stock_margin": -3.5,
+        "timeouts": 0,
+        "wins": 0
+      }
+    },
+    "neutral2": {
+      "BATTLEFIELD/P1": {
+        "draws": 0,
+        "games": 4,
+        "losses": 1,
+        "score": 0.75,
+        "stock_margin": 1.5,
+        "timeouts": 0,
+        "wins": 3
+      },
+      "BATTLEFIELD/P2": {
+        "draws": 0,
+        "games": 4,
+        "losses": 1,
+        "score": 0.75,
+        "stock_margin": 0.75,
+        "timeouts": 3,
+        "wins": 3
+      },
+      "FINAL_DESTINATION/P1": {
+        "draws": 0,
+        "games": 4,
+        "losses": 2,
+        "score": 0.5,
+        "stock_margin": 0.75,
+        "timeouts": 0,
+        "wins": 2
+      },
+      "FINAL_DESTINATION/P2": {
+        "draws": 0,
+        "games": 4,
+        "losses": 1,
+        "score": 0.75,
+        "stock_margin": 0.75,
+        "timeouts": 1,
+        "wins": 3
+      }
+    }
+  },
+  "input_sha256": {
+    "greedyall_a": "0f805ae59a5321875f302226bd1413e3f4c2a4a1f3edd1efdf5ec82da4cf2db0",
+    "greedyall_b": "b6240bad28fc9d7c7ce562f0016e7be557532123b8fd9d995cccc542f134a09f",
+    "neutral2_a": "a7e76ba41ff6fbebc050d3364d96fd1e744e60733f8784a1b157801e18cb1341",
+    "neutral2_b": "81d05b00c8fa007ec77cab2f80a2163ebcf53d552387f3cceadc448cae1f179c"
+  },
+  "normalized": [
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 3,
+      "frames": 22909,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16800,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -3,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 2,
+      "control_stocks": 4,
+      "frames": 28923,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16801,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -2,
+      "timeout": true
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 15666,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16802,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 2,
+      "frames": 10763,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16803,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -2,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 3,
+      "frames": 4375,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16804,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -3,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 3139,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16805,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 9328,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16806,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 7007,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16807,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 2,
+      "frames": 11621,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16800,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -2,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 5358,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16801,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 25909,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16802,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 3,
+      "frames": 24989,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16803,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -3,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 4445,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16804,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 2567,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16805,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 5134,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16806,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "greedyall",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 4,
+      "frames": 23621,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16807,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -4,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 2,
+      "control_stocks": 0,
+      "frames": 14792,
+      "orientation": "a",
+      "score": 1.0,
+      "seed": 16800,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 2,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 3,
+      "control_stocks": 4,
+      "frames": 28923,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16801,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -1,
+      "timeout": true
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 3,
+      "control_stocks": 0,
+      "frames": 26743,
+      "orientation": "a",
+      "score": 1.0,
+      "seed": 16802,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": 3,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 4,
+      "control_stocks": 3,
+      "frames": 28923,
+      "orientation": "a",
+      "score": 1.0,
+      "seed": 16803,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": 1,
+      "timeout": true
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 3,
+      "control_stocks": 0,
+      "frames": 12265,
+      "orientation": "a",
+      "score": 1.0,
+      "seed": 16804,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 3,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 3,
+      "control_stocks": 1,
+      "frames": 28923,
+      "orientation": "a",
+      "score": 1.0,
+      "seed": 16805,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 2,
+      "timeout": true
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 1,
+      "frames": 15604,
+      "orientation": "a",
+      "score": 0.0,
+      "seed": 16806,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -1,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 2,
+      "control_stocks": 0,
+      "frames": 16394,
+      "orientation": "a",
+      "score": 1.0,
+      "seed": 16807,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": 2,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 3,
+      "control_stocks": 3,
+      "frames": 28923,
+      "orientation": "b",
+      "score": 1.0,
+      "seed": 16800,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 0,
+      "timeout": true
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 1,
+      "frames": 28187,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16801,
+      "stage": "BATTLEFIELD",
+      "stock_margin": -1,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 2,
+      "control_stocks": 0,
+      "frames": 24542,
+      "orientation": "b",
+      "score": 1.0,
+      "seed": 16802,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": 2,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 2,
+      "control_stocks": 0,
+      "frames": 21583,
+      "orientation": "b",
+      "score": 1.0,
+      "seed": 16803,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": 2,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 2,
+      "control_stocks": 0,
+      "frames": 6455,
+      "orientation": "b",
+      "score": 1.0,
+      "seed": 16804,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 2,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 2,
+      "control_stocks": 0,
+      "frames": 21386,
+      "orientation": "b",
+      "score": 1.0,
+      "seed": 16805,
+      "stage": "BATTLEFIELD",
+      "stock_margin": 2,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 2,
+      "candidate_stocks": 0,
+      "control_stocks": 2,
+      "frames": 13940,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16806,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -2,
+      "timeout": false
+    },
+    {
+      "arm": "neutral2",
+      "candidate_port": 1,
+      "candidate_stocks": 0,
+      "control_stocks": 1,
+      "frames": 21739,
+      "orientation": "b",
+      "score": 0.0,
+      "seed": 16807,
+      "stage": "FINAL_DESTINATION",
+      "stock_margin": -1,
+      "timeout": false
+    }
+  ],
+  "paired": {
+    "estimand": "neutral2 minus greedyall on the same seed, raw orientation, stage and candidate port",
+    "outcome_pairs": {
+      "equal": 5,
+      "greedyall_higher": 0,
+      "neutral2_higher": 11
+    },
+    "score_difference": {
+      "ci95_two_sided": [
+        0.43241155328332204,
+        0.942588446716678
+      ],
+      "mean": 0.6875,
+      "pairs": 16,
+      "sd": 0.47871355387816905,
+      "se": 0.11967838846954226,
+      "t_0.975_df15": 2.131449545559323
+    },
+    "stock_margin_difference": {
+      "ci95_two_sided": [
+        3.3663077822559133,
+        5.383692217744087
+      ],
+      "mean": 4.375,
+      "pairs": 16,
+      "sd": 1.8929694486000912,
+      "se": 0.4732423621500228,
+      "t_0.975_df15": 2.131449545559323
+    }
+  },
+  "schema": "fox_neutral2_greedy_ablation.v1",
+  "scope": "paired simulator exploration; not Elo or policy selection",
+  "selector_metrics": {
+    "greedyall": {
+      "frames": 205754,
+      "reasons": {
+        "always_greedy": 205754
+      },
+      "selected": 205754,
+      "selection_rate": 1.0,
+      "sha256": [
+        "53d377948eeafd7d00b3e63bccca36c500fd9fa833deb19c049a711ac1bb25e0",
+        "2a7aa290b350fae7332f79786dde8ed673e6fd6ae7869b587401d21d7f19e3ec"
+      ]
+    },
+    "neutral2": {
+      "frames": 339322,
+      "reasons": {
+        "confidence_margin_below_threshold": 2133,
+        "greedy_low_confidence": 3704,
+        "ineligible_context": 110575,
+        "same_proposal": 222910
+      },
+      "selected": 3704,
+      "selection_rate": 0.010915885206382139,
+      "sha256": [
+        "86b6ac2af1de033d085cc17a9718998852692164d1bfa71642865cc5b3e796a7",
+        "69b133671c65e5da1f66ce87fc88bcc8ae60874b6c8b086f9fccc7909be639ed"
+      ]
+    }
+  }
+}

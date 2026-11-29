@@ -1,0 +1,61 @@
+{
+  "per_seed": {
+    "16800": {
+      "score_difference": 1.0,
+      "stock_margin_difference": 3.5
+    },
+    "16801": {
+      "score_difference": 0.0,
+      "stock_margin_difference": 2
+    },
+    "16802": {
+      "score_difference": 1.0,
+      "stock_margin_difference": 6.5
+    },
+    "16803": {
+      "score_difference": 1.0,
+      "stock_margin_difference": 4
+    },
+    "16804": {
+      "score_difference": 1.0,
+      "stock_margin_difference": 6
+    },
+    "16805": {
+      "score_difference": 1.0,
+      "stock_margin_difference": 6
+    },
+    "16806": {
+      "score_difference": 0.0,
+      "stock_margin_difference": 2.5
+    },
+    "16807": {
+      "score_difference": 0.5,
+      "stock_margin_difference": 4.5
+    }
+  },
+  "reason": "the 16 paired games contain only eight unique game seeds, each used in two raw orientations",
+  "schema": "fox_neutral2_greedy_ablation_seed_cluster_sensitivity.v1",
+  "score_difference_neutral2_minus_greedyall": {
+    "ci95_two_sided": [
+      0.3045500072892087,
+      1.0704499927107913
+    ],
+    "clusters": 8,
+    "mean": 0.6875,
+    "sd": 0.45806269065645216,
+    "se": 0.16194961738586655,
+    "t_0.975_df7": 2.364624251
+  },
+  "status": "post-run conservative sensitivity; not preregistered primary",
+  "stock_margin_difference_neutral2_minus_greedyall": {
+    "ci95_two_sided": [
+      2.9662896856439547,
+      5.783710314356045
+    ],
+    "clusters": 8,
+    "mean": 4.375,
+    "sd": 1.685018016012207,
+    "se": 0.595743832771867,
+    "t_0.975_df7": 2.364624251
+  }
+}

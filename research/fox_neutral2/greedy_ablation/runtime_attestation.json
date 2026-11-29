@@ -1,0 +1,58 @@
+{
+  "schema": "fox_neutral2_greedy_ablation_runtime_attestation.v1",
+  "host": "private user Mac mini; CPU eager",
+  "started_at": "2026-11-29T01:55:51+01:00",
+  "finished_at": "2026-11-29T02:07:58+01:00",
+  "execution": {
+    "batch_order": ["neutral2_a", "greedyall_a", "neutral2_b", "greedyall_b"],
+    "batches_sequential": true,
+    "workers": 1,
+    "lanes": 8,
+    "faynt_threads": 4,
+    "games": 32,
+    "rows_per_batch": 8,
+    "selective_retry": false,
+    "residual_process_check": "none matching fox_neutral2_greedy_ablation or run_ablation"
+  },
+  "revisions": {
+    "melee_llm": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "melee_brute": "090e54b048b7d51e82f9f6b551046c2ca8b130c7",
+    "evidence_repo_at_run": "6e25e2afc57243be86d9d6707a0e2e36eb8c4021"
+  },
+  "frozen_sha256": {
+    "prereg.json": "446bbe7a598873268a6589b92224653b22aa5a30f6a6b066743834a640d18dd4",
+    "private_backend": "5b66a98e15a528c16da251ff4a61011fc1644a8d4ea427504eee58f8673b93c6",
+    "faynt_selector_ablation.py": "3fb61f9ec0a2b2b29bb9e6bfca33ee2491dbd44495ac1c502cf899068c469516",
+    "run_ablation.py": "ae7f6baab2b349158b6c5698128f5b2556774646991c0f24becb301cd1ad10fb",
+    "run_mac.sh": "4e17f6476197ce5060ce13c39ea9864d9f9de5f6848b8b1b7bf31f98fbe12ba7",
+    "analyze.py": "ef9b38f6d52b3fe91373cff9511c88bb094325d85f3ae0bfbecc11fc707f106b"
+  },
+  "model_and_core_sha256": {
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "config.json": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+    "libmelee_core.so": "76f1009590aa6875284d35921885be6f4ca31de06e7bec696aa344301efeae94"
+  },
+  "shared_runtime": {
+    "used": false,
+    "modified": false,
+    "faynt_backend_override.py_sha256_after_run": "0c223070da4a306a1f2fd973e409cba484e2e3ad1fabdd6a1f71e730474652bc"
+  },
+  "raw_results_sha256": {
+    "neutral2_a": "a7e76ba41ff6fbebc050d3364d96fd1e744e60733f8784a1b157801e18cb1341",
+    "neutral2_b": "81d05b00c8fa007ec77cab2f80a2163ebcf53d552387f3cceadc448cae1f179c",
+    "greedyall_a": "0f805ae59a5321875f302226bd1413e3f4c2a4a1f3edd1efdf5ec82da4cf2db0",
+    "greedyall_b": "b6240bad28fc9d7c7ce562f0016e7be557532123b8fd9d995cccc542f134a09f"
+  },
+  "selector_metrics_sha256": {
+    "neutral2_a": "86b6ac2af1de033d085cc17a9718998852692164d1bfa71642865cc5b3e796a7",
+    "neutral2_b": "69b133671c65e5da1f66ce87fc88bcc8ae60874b6c8b086f9fccc7909be639ed",
+    "greedyall_a": "53d377948eeafd7d00b3e63bccca36c500fd9fa833deb19c049a711ac1bb25e0",
+    "greedyall_b": "2a7aa290b350fae7332f79786dde8ed673e6fd6ae7869b587401d21d7f19e3ec"
+  },
+  "result_sha256": "e6ec9278a7317e2cf1d64c81bafa4014888ec39639fc0a2938862977ae466095",
+  "postrun_seed_cluster_sensitivity": {
+    "status": "not preregistered; added conservatively because two orientations share each seed",
+    "script_sha256": "2d019acceaa52deab53813e429f4f4a86707e86077f5032ce40bbb64f5f0d9bf",
+    "result_sha256": "65ad3c739bbc95e40718a85e37f4761178d3b718aa6aa8a251ce69e36b7e0e6d"
+  }
+}

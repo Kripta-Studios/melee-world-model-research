@@ -24,12 +24,22 @@ def require(condition: bool, message: str) -> None:
 
 def verify_bytes(manifest: dict) -> dict[tuple[str, str], bytes]:
     payloads: dict[tuple[str, str], bytes] = {}
+    declared_games = {game["id"] for game in manifest["games"]}
+    require(len(declared_games) == len(manifest["games"]), "duplicate game ids")
+    member_games: set[str] = set()
     for archive in manifest["archives"]:
         archive_path = HERE / archive["file"]
         raw = archive_path.read_bytes()
         require(len(raw) == archive["bytes"], f"{archive_path}: byte count differs")
         require(sha256(raw) == archive["sha256"], f"{archive_path}: SHA-256 differs")
+        source = archive.get("source_manifest")
+        if source:
+            source_path = HERE / source["path"]
+            require(sha256(source_path.read_bytes()) == source["sha256"],
+                    f"{source_path}: source manifest SHA-256 differs")
         expected = {member["path"]: member for member in archive["members"]}
+        require(len(expected) == len(archive["members"]),
+                f"{archive_path}: duplicate declared members")
         with zipfile.ZipFile(archive_path) as bundle:
             names = bundle.namelist()
             require(len(names) == len(set(names)), f"{archive_path}: duplicate members")
@@ -43,6 +53,10 @@ def verify_bytes(manifest: dict) -> dict[tuple[str, str], bytes]:
                 require(len(data) == item["bytes"], f"{name}: byte count differs")
                 require(sha256(data) == item["sha256"], f"{name}: SHA-256 differs")
                 payloads[(archive["file"], name)] = data
+                member_games.add(item["game"])
+    require(member_games == declared_games, "archive/game manifest mapping differs")
+    require({(game["archive"], game["member"]) for game in manifest["games"]}
+            == set(payloads), "game entries do not map exactly to archive members")
     return payloads
 
 

@@ -56,6 +56,43 @@
           "sha256": "beb9bf55a571dab73cddf99e316b07d0d944fb6e0fb27466dcae2bd346ecdc89"
         }
       ]
+    },
+    {
+      "file": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "bytes": 1221809,
+      "sha256": "840c3e4413a661c803519123faa439c0a8263ae028fa9439d50a2eb720eb3612",
+      "format": "ZIP/Deflate",
+      "selection_note": "BF/P2 is the valid completed bf_p2_retry3 run; earlier BF/P2 attempts produced no eligible result",
+      "source_manifest": {
+        "path": "../official_phillip_gm4/manifest.json",
+        "sha256": "6d84da9218916afd571032ebf2c128f5c74b69c342df19b362bbd697d9b917f6"
+      },
+      "members": [
+        {
+          "game": "neutral2_phillip_gm_bf_p1",
+          "path": "Game_20261129T000433.slp",
+          "bytes": 1417916,
+          "sha256": "47f9c080ca62d1e5f23515cebd2b2a9bcffafa12ec047427d4d75b0bdb643c48"
+        },
+        {
+          "game": "neutral2_phillip_gm_bf_p2",
+          "path": "Game_20261129T003328.slp",
+          "bytes": 1590541,
+          "sha256": "c24d8e0b39c9d0e4d654a86530b08195d4cbae0f571ab949c9e735db0e3edb10"
+        },
+        {
+          "game": "neutral2_phillip_gm_fd_p1",
+          "path": "Game_20261129T005817.slp",
+          "bytes": 1425166,
+          "sha256": "63515c0ac1d196e5aa73b85d651c2a6833e19ac56d38f39dad36d01100665381"
+        },
+        {
+          "game": "neutral2_phillip_gm_fd_p2",
+          "path": "Game_20261129T010017.slp",
+          "bytes": 1175771,
+          "sha256": "3527223b89e8d52b36efcac3b053c2d25e0f8267a0a6ba233f5e2a7d6edbac82"
+        }
+      ]
     }
   ],
   "games": [
@@ -149,6 +186,87 @@
       "source_data_sha256": {
         "result.json": "f713cffe29a935ee7ec9f618d2856c757b4cb7ff98fb3c19b9243c60d4da17cf",
         "candidate_metrics.json": "94c545e6dc63e36165647ea4d5b5b13202a06b95d699d6bed8f2edb2df9f0c2c"
+      }
+    },
+    {
+      "id": "neutral2_phillip_gm_bf_p1",
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "member": "Game_20261129T000433.slp",
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "candidate_port": 1,
+      "ports": {"1": "Faynt-10M-Arena + neutral2", "2": "Phillip GM"},
+      "end_method": "GAME",
+      "lras_initiator": null,
+      "frame_rows": 4107,
+      "last_frame": 3983,
+      "final_stocks": {"1": 3, "2": 0},
+      "candidate_won": true,
+      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
+      "source_data_sha256": {
+        "result.json": "f88cae6938b36ede5e0839281211cb79803680ba2d8acb146f85491325d78add",
+        "candidate_metrics.json": "f14199b2bd868164d75fa7e77ba0425e32c9bb75efa86e92ef41cd733e4e974d"
+      }
+    },
+    {
+      "id": "neutral2_phillip_gm_bf_p2",
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "member": "Game_20261129T003328.slp",
+      "source_run": "bf_p2_retry3",
+      "stage": "BATTLEFIELD",
+      "stage_id": 31,
+      "candidate_port": 2,
+      "ports": {"1": "Phillip GM", "2": "Faynt-10M-Arena + neutral2"},
+      "end_method": "GAME",
+      "lras_initiator": null,
+      "frame_rows": 4672,
+      "last_frame": 4548,
+      "final_stocks": {"1": 0, "2": 3},
+      "candidate_won": true,
+      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
+      "source_data_sha256": {
+        "result.json": "82bd01927ead8bd2dac9169b2ff154e44a38bf18e5ffe7510c603c1d636ce46c",
+        "candidate_metrics.json": "e68dd551f66de27403131c12231b108422efb6b1e926a3045a703dbd47cee8d4"
+      }
+    },
+    {
+      "id": "neutral2_phillip_gm_fd_p1",
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "member": "Game_20261129T005817.slp",
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "candidate_port": 1,
+      "ports": {"1": "Faynt-10M-Arena + neutral2", "2": "Phillip GM"},
+      "end_method": "GAME",
+      "lras_initiator": null,
+      "frame_rows": 3997,
+      "last_frame": 3873,
+      "final_stocks": {"1": 4, "2": 0},
+      "candidate_won": true,
+      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
+      "source_data_sha256": {
+        "result.json": "3f23064f2bc20c2389dbcb27b8c676c5c15c8ed60ce792b73d5941ba9c1ff12c",
+        "candidate_metrics.json": "38b38590c58f9fa380bd79f2e9b0125aeb1a2021832c5b98254dd445e47b1283"
+      }
+    },
+    {
+      "id": "neutral2_phillip_gm_fd_p2",
+      "archive": "neutral2_vs_phillip_gm_dolphin4.zip",
+      "member": "Game_20261129T010017.slp",
+      "stage": "FINAL_DESTINATION",
+      "stage_id": 32,
+      "candidate_port": 2,
+      "ports": {"1": "Phillip GM", "2": "Faynt-10M-Arena + neutral2"},
+      "end_method": "GAME",
+      "lras_initiator": null,
+      "frame_rows": 3342,
+      "last_frame": 3218,
+      "final_stocks": {"1": 0, "2": 4},
+      "candidate_won": true,
+      "rules": {"starting_stocks": 4, "timer_seconds": 480, "ucf": true},
+      "source_data_sha256": {
+        "result.json": "ee54f5dccae8dd4c431a4afc9ee99974e4f57b3b05021fb163762a6fd3f4b7d9",
+        "candidate_metrics.json": "1e2bca58b12a3a98f02a934193843a38891ee3663c894eabd3e78331a74cc6e7"
       }
     }
   ]

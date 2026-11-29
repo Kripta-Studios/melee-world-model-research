@@ -1,0 +1,656 @@
+{
+  "aggregate": {
+    "all_within_1500_seconds": true,
+    "candidate_losses": 0,
+    "candidate_stocks": 14,
+    "candidate_wins": 4,
+    "opponent_stocks": 0,
+    "selector_frames": 16118,
+    "selector_selected": 209,
+    "timeouts": 0
+  },
+  "effective_hashes": {
+    "installer": "3c38ceb4d2d22987ecc193d50a709a0543d1a491d3e097d7bac7eb59c2f1600b",
+    "melee_llm_revision": "ef8ff4ac180722a63bc623c90b3e0f57395bb0d6",
+    "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+    "phillip_gm.onnx": "dd4112b3e1fe83aa56a7c74ae365e35d21401f87d7bc78a17ff1fcc105c57b66",
+    "run_game.py": "a33779c5e43b189996276020001889fbd7866cdd21fb5df34df4d0ebd13f69ad",
+    "runtime_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+    "runtime_bots_init.py": "53c84d440a75a6a5be5d83fa8e73bc2c554929b92e3ee93e97c336fda8ad87c5",
+    "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+    "technical_parity.json": "08da2a292267c896e2753d6c5bb91bb575ba089bcc9ddc8baa5fbe9549524f49",
+    "validate_block.py": "85e454a2af8897a1499cdb290dc687a149d6e333376544c036ecbfb89bcc69f2"
+  },
+  "games": [
+    {
+      "artifacts": {
+        "candidate_metrics.json": "f14199b2bd868164d75fa7e77ba0425e32c9bb75efa86e92ef41cd733e4e974d",
+        "replay": {
+          "bytes": 1417916,
+          "path": "/home/alvaro/melee-data/neutral2_official_phillip_gm4/games/bf_p1/replays/2026-11-Mainline/Game_20261129T000433.slp",
+          "sha256": "47f9c080ca62d1e5f23515cebd2b2a9bcffafa12ec047427d4d75b0bdb643c48"
+        },
+        "result.json": "f88cae6938b36ede5e0839281211cb79803680ba2d8acb146f85491325d78add",
+        "run.log": "2e873b23dd4f62f7ee5d1b891a329330c80ef15790e07cdeaa59ecfe12a96e39"
+      },
+      "candidate_port": 1,
+      "candidate_stocks": 3,
+      "candidate_won": true,
+      "cell": "bf_p1",
+      "final_postframe_stocks": {
+        "1": 3,
+        "2": 0
+      },
+      "game_end": "GAME",
+      "id": "neutral2_phillip_gm4_bf_p1",
+      "last_frame": 3983,
+      "latency": {
+        "candidate": {
+          "model_ms": {
+            "max": 783.42,
+            "mean": 195.76,
+            "n": 4107,
+            "p50": 161.33,
+            "p95": 421.57,
+            "p99": 522.0
+          },
+          "round_trip_ms": {
+            "max": 797.0,
+            "mean": 200.78,
+            "n": 4107,
+            "p50": 166.19,
+            "p95": 429.51,
+            "p99": 531.24
+          }
+        },
+        "opponent": {
+          "model_ms": {
+            "max": 507.59,
+            "mean": 125.45,
+            "n": 4107,
+            "p50": 102.74,
+            "p95": 269.55,
+            "p99": 361.26
+          },
+          "round_trip_ms": {
+            "max": 797.1,
+            "mean": 201.52,
+            "n": 4107,
+            "p50": 167.49,
+            "p95": 429.94,
+            "p99": 533.06
+          }
+        }
+      },
+      "opponent": "phillip:gm",
+      "opponent_stocks": 0,
+      "policy_seed_faynt": 0,
+      "process_timeout_seconds": 1500,
+      "rows": 4107,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "random_seed": 1596161808,
+        "stage_id": 31,
+        "starting_stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "score": 1.0,
+      "selector": {
+        "frames": 4107,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 2.16961057744996,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 70,
+          "greedy_low_confidence": 53,
+          "ineligible_context": 2859,
+          "same_proposal": 1125
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 53
+      },
+      "slippi_port": 52024,
+      "stage": "BATTLEFIELD",
+      "stage_name": "BATTLEFIELD",
+      "stage_short": "BF",
+      "technical_failure": false,
+      "wall_seconds": 928.9876062870026,
+      "winner_verified": true,
+      "within_process_timeout": true
+    },
+    {
+      "artifacts": {
+        "candidate_metrics.json": "e68dd551f66de27403131c12231b108422efb6b1e926a3045a703dbd47cee8d4",
+        "replay": {
+          "bytes": 1590541,
+          "path": "/home/alvaro/melee-data/neutral2_official_phillip_gm4/games/bf_p2_retry3/replays/2026-11-Mainline/Game_20261129T003328.slp",
+          "sha256": "c24d8e0b39c9d0e4d654a86530b08195d4cbae0f571ab949c9e735db0e3edb10"
+        },
+        "result.json": "82bd01927ead8bd2dac9169b2ff154e44a38bf18e5ffe7510c603c1d636ce46c",
+        "run.log": "d427db9ef2f846d0c16e325464b1b46a535baf8f4b16eb98660d08cb23dd6382"
+      },
+      "candidate_port": 2,
+      "candidate_stocks": 3,
+      "candidate_won": true,
+      "cell": "bf_p2",
+      "final_postframe_stocks": {
+        "1": 0,
+        "2": 3
+      },
+      "game_end": "GAME",
+      "id": "neutral2_phillip_gm4_bf_p2",
+      "last_frame": 4548,
+      "latency": {
+        "candidate": {
+          "model_ms": {
+            "max": 452.21,
+            "mean": 91.68,
+            "n": 4672,
+            "p50": 42.7,
+            "p95": 241.69,
+            "p99": 279.96
+          },
+          "round_trip_ms": {
+            "max": 467.37,
+            "mean": 93.7,
+            "n": 4672,
+            "p50": 44.18,
+            "p95": 245.72,
+            "p99": 283.69
+          }
+        },
+        "opponent": {
+          "model_ms": {
+            "max": 2518.29,
+            "mean": 45.61,
+            "n": 4672,
+            "p50": 27.57,
+            "p95": 101.52,
+            "p99": 118.95
+          },
+          "round_trip_ms": {
+            "max": 2572.61,
+            "mean": 94.35,
+            "n": 4672,
+            "p50": 44.3,
+            "p95": 246.37,
+            "p99": 284.07
+          }
+        }
+      },
+      "opponent": "phillip:gm",
+      "opponent_stocks": 0,
+      "policy_seed_faynt": 0,
+      "process_timeout_seconds": 1500,
+      "rows": 4672,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "random_seed": 4055240976,
+        "stage_id": 31,
+        "starting_stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "score": 1.0,
+      "selector": {
+        "frames": 4672,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 2.2013106443186254,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 126,
+          "greedy_low_confidence": 90,
+          "ineligible_context": 2889,
+          "same_proposal": 1567
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 90
+      },
+      "slippi_port": 52025,
+      "stage": "BATTLEFIELD",
+      "stage_name": "BATTLEFIELD",
+      "stage_short": "BF",
+      "technical_failure": false,
+      "wall_seconds": 491.66052055358887,
+      "winner_verified": true,
+      "within_process_timeout": true
+    },
+    {
+      "artifacts": {
+        "candidate_metrics.json": "38b38590c58f9fa380bd79f2e9b0125aeb1a2021832c5b98254dd445e47b1283",
+        "replay": {
+          "bytes": 1425166,
+          "path": "/home/alvaro/melee-data/neutral2_official_phillip_gm4/games/fd_p1/replays/2026-11-Mainline/Game_20261129T005817.slp",
+          "sha256": "63515c0ac1d196e5aa73b85d651c2a6833e19ac56d38f39dad36d01100665381"
+        },
+        "result.json": "3f23064f2bc20c2389dbcb27b8c676c5c15c8ed60ce792b73d5941ba9c1ff12c",
+        "run.log": "da9391ed372009e52e27dab1cb8d4ea2f649f9f37d2d31a20b616c0322df48da"
+      },
+      "candidate_port": 1,
+      "candidate_stocks": 4,
+      "candidate_won": true,
+      "cell": "fd_p1",
+      "final_postframe_stocks": {
+        "1": 4,
+        "2": 0
+      },
+      "game_end": "GAME",
+      "id": "neutral2_phillip_gm4_fd_p1",
+      "last_frame": 3873,
+      "latency": {
+        "candidate": {
+          "model_ms": {
+            "max": 70.83,
+            "mean": 18.51,
+            "n": 3997,
+            "p50": 17.74,
+            "p95": 26.61,
+            "p99": 35.61
+          },
+          "round_trip_ms": {
+            "max": 71.9,
+            "mean": 19.13,
+            "n": 3997,
+            "p50": 18.36,
+            "p95": 27.41,
+            "p99": 36.62
+          }
+        },
+        "opponent": {
+          "model_ms": {
+            "max": 42.92,
+            "mean": 16.45,
+            "n": 3997,
+            "p50": 15.93,
+            "p95": 21.02,
+            "p99": 24.85
+          },
+          "round_trip_ms": {
+            "max": 71.88,
+            "mean": 19.37,
+            "n": 3997,
+            "p50": 18.5,
+            "p95": 27.63,
+            "p99": 36.61
+          }
+        }
+      },
+      "opponent": "phillip:gm",
+      "opponent_stocks": 0,
+      "policy_seed_faynt": 0,
+      "process_timeout_seconds": 1500,
+      "rows": 3997,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "random_seed": 302297616,
+        "stage_id": 32,
+        "starting_stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "score": 1.0,
+      "selector": {
+        "frames": 3997,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 1.7994535049900977,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 79,
+          "greedy_low_confidence": 40,
+          "ineligible_context": 2815,
+          "same_proposal": 1063
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 40
+      },
+      "slippi_port": 52026,
+      "stage": "FINAL_DESTINATION",
+      "stage_name": "FINAL_DESTINATION",
+      "stage_short": "FD",
+      "technical_failure": false,
+      "wall_seconds": 94.53792643547058,
+      "winner_verified": true,
+      "within_process_timeout": true
+    },
+    {
+      "artifacts": {
+        "candidate_metrics.json": "1e2bca58b12a3a98f02a934193843a38891ee3663c894eabd3e78331a74cc6e7",
+        "replay": {
+          "bytes": 1175771,
+          "path": "/home/alvaro/melee-data/neutral2_official_phillip_gm4/games/fd_p2/replays/2026-11-Mainline/Game_20261129T010017.slp",
+          "sha256": "3527223b89e8d52b36efcac3b053c2d25e0f8267a0a6ba233f5e2a7d6edbac82"
+        },
+        "result.json": "ee54f5dccae8dd4c431a4afc9ee99974e4f57b3b05021fb163762a6fd3f4b7d9",
+        "run.log": "5c77378acc920269cfab6a7cadabace0191fb7480b03cf02f3ff64a84f2cf0b1"
+      },
+      "candidate_port": 2,
+      "candidate_stocks": 4,
+      "candidate_won": true,
+      "cell": "fd_p2",
+      "final_postframe_stocks": {
+        "1": 0,
+        "2": 4
+      },
+      "game_end": "GAME",
+      "id": "neutral2_phillip_gm4_fd_p2",
+      "last_frame": 3218,
+      "latency": {
+        "candidate": {
+          "model_ms": {
+            "max": 150.75,
+            "mean": 29.72,
+            "n": 3342,
+            "p50": 27.36,
+            "p95": 49.25,
+            "p99": 67.68
+          },
+          "round_trip_ms": {
+            "max": 153.56,
+            "mean": 30.61,
+            "n": 3342,
+            "p50": 28.2,
+            "p95": 50.91,
+            "p99": 69.62
+          }
+        },
+        "opponent": {
+          "model_ms": {
+            "max": 120.11,
+            "mean": 22.33,
+            "n": 3342,
+            "p50": 21.59,
+            "p95": 30.45,
+            "p99": 39.66
+          },
+          "round_trip_ms": {
+            "max": 153.69,
+            "mean": 30.83,
+            "n": 3342,
+            "p50": 28.35,
+            "p95": 50.97,
+            "p99": 69.72
+          }
+        }
+      },
+      "opponent": "phillip:gm",
+      "opponent_stocks": 0,
+      "policy_seed_faynt": 0,
+      "process_timeout_seconds": 1500,
+      "rows": 3342,
+      "rules_from_replay": {
+        "lras_initiator": null,
+        "random_seed": 49913136,
+        "stage_id": 32,
+        "starting_stocks": [
+          4,
+          4
+        ],
+        "timer_seconds": 480,
+        "ucf": [
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          },
+          {
+            "dash_back": "UCF",
+            "shield_drop": "UCF"
+          }
+        ]
+      },
+      "score": 1.0,
+      "selector": {
+        "frames": 3342,
+        "margin_nats": 2.0,
+        "mean_logp_advantage_on_eligible_disagreement": 1.8363655371218919,
+        "mode": "neutral2",
+        "reasons": {
+          "confidence_margin_below_threshold": 49,
+          "greedy_low_confidence": 26,
+          "ineligible_context": 2584,
+          "same_proposal": 683
+        },
+        "schema": "faynt_dolphin_neutral2_metrics.v1",
+        "selected": 26
+      },
+      "slippi_port": 52027,
+      "stage": "FINAL_DESTINATION",
+      "stage_name": "FINAL_DESTINATION",
+      "stage_short": "FD",
+      "technical_failure": false,
+      "wall_seconds": 121.30303287506104,
+      "winner_verified": true,
+      "within_process_timeout": true
+    }
+  ],
+  "opponent": "phillip:gm",
+  "schema": "fox_neutral2_official_phillip_gm4_manifest.v1",
+  "scope": "local official-compatible evidence; not registration or publication",
+  "technical_attempts_excluded": [
+    {
+      "cause": "WSL disk-full/EIO incident; no replay or result produced",
+      "cell": "bf_p2",
+      "counted": false,
+      "id": "neutral2_phillip_gm4_bf_p2_technical",
+      "log": {
+        "bytes": 0,
+        "path": "/home/alvaro/melee-data/neutral2_official_phillip_gm4/games/bf_p2.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "replay_present": true,
+      "result_present": false,
+      "technical_failure": true
+    },
+    {
+      "cause": "launch configuration error: runtime absent from PYTHONPATH",
+      "cell": "bf_p2",
+      "counted": false,
+      "id": "neutral2_phillip_gm4_bf_p2_retry1_technical",
+      "log": {
+        "bytes": 289,
+        "path": "/home/alvaro/melee-data/neutral2_official_phillip_gm4/games/bf_p2_retry1.log",
+        "sha256": "962694a4edfa8189bedc6fe5d610451254dd2cf40e8566102742a02771abc023"
+      },
+      "replay_present": false,
+      "result_present": false,
+      "technical_failure": true
+    },
+    {
+      "cause": "launch configuration error: DISPLAY not inherited",
+      "cell": "bf_p2",
+      "counted": false,
+      "id": "neutral2_phillip_gm4_bf_p2_retry2_technical",
+      "log": {
+        "bytes": 810,
+        "path": "/home/alvaro/melee-data/neutral2_official_phillip_gm4/games/bf_p2_retry2.log",
+        "sha256": "20ca7ceca63488d665ab2579ff7a7012c7671a3bb22568701f8dea5230c8430e"
+      },
+      "replay_present": true,
+      "result_present": false,
+      "technical_failure": true
+    }
+  ],
+  "technical_parity": {
+    "abstention_selector_summary": {
+      "frames": 5,
+      "mean_logp_advantage_on_eligible_disagreement": null,
+      "reasons": {
+        "ineligible_context": 5
+      },
+      "selected": 0
+    },
+    "applied_events_sha256": "1e1e7e63a7011b9e3c7d0e05f69ae25f81c487ebfdd04a6911f465b20154488b",
+    "device": "cpu",
+    "events_per_frame": [
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "exact_applied_input_parity": true,
+    "exact_generator_state_parity": true,
+    "frames": 5,
+    "positive_intervention": {
+      "applied_events": [
+        [
+          "tilt",
+          "BUTTON_MAIN",
+          0.5,
+          0.5
+        ],
+        [
+          "tilt",
+          "BUTTON_C",
+          0.5,
+          0.5
+        ],
+        [
+          "shoulder",
+          "BUTTON_L",
+          0.0
+        ],
+        [
+          "release",
+          "BUTTON_A"
+        ],
+        [
+          "release",
+          "BUTTON_B"
+        ],
+        [
+          "release",
+          "BUTTON_X"
+        ],
+        [
+          "release",
+          "BUTTON_Y"
+        ],
+        [
+          "release",
+          "BUTTON_Z"
+        ],
+        [
+          "release",
+          "BUTTON_L"
+        ],
+        [
+          "release",
+          "BUTTON_R"
+        ],
+        [
+          "release",
+          "BUTTON_D_UP"
+        ]
+      ],
+      "applied_packed": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attempts": 9,
+      "changed_from_temperature_1_sample": true,
+      "exact_farm_selector_output": true,
+      "exact_selected_controller_application": true,
+      "greedy_logp": -0.1423846334218979,
+      "greedy_packed": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "logp_advantage": 5.541289702057838,
+      "reason": "greedy_low_confidence",
+      "sampled_logp": -5.683674335479736,
+      "sampled_packed": [
+        0.35624998807907104,
+        0.5,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 8
+    },
+    "schema": "faynt_dolphin_neutral2_real_weight_parity.v2",
+    "seed": 20261128,
+    "sha256": {
+      "adapted_bot_faynt.py": "f72d21319669f686ffc5085e50718126e077af546463d351c71297d2292b7a41",
+      "config.json": "e8b97d0ceaf0d6a6f0a6f0b1532ece2fa4d720166407a5662a963867e2b69e81",
+      "model.safetensors": "d3a841e6f18eb86ed86d1e94ad0ffc8decebf8dfbb26cc5e670c0fd68a5409b2",
+      "selector": "bbc6ce55d7c89f9f82d27a784c2f1e9a7df8a902b18a221e51b4cb6992118e89",
+      "upstream_bot_faynt.py": "c1fb0826a7d63bcad0e2c9aca7d56efc69ad9abe2146b16a6fdc4827f61ac348"
+    },
+    "states": [
+      "airborne",
+      "outside_center",
+      "high_percent",
+      "self_below_floor",
+      "rival_below_floor"
+    ],
+    "temperature": 1.0,
+    "torch": "2.11.0+cu128"
+  }
+}

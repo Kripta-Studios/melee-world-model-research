@@ -11,6 +11,12 @@ frozen Faynt Arena games from Battlefield/Final Destination × candidate P1/P2.
 The archive is 4.12 MB; every uncompressed replay remains byte-identical to the
 source whose SHA-256 was recorded before packaging.
 
+`neutral2_vs_phillip_gm_dolphin4.zip` contains the four original `neutral2`
+versus Phillip GM games over the same stage/port cells. The candidate won all
+four games, with final stock counts 3–0, 3–0, 4–0 and 4–0. The archive is
+1.22 MB. BF/P2 is the completed `bf_p2_retry3` run; the earlier attempts did
+not produce an eligible completed result.
+
 [`manifest.json`](manifest.json) maps every archive member to its stage, ports,
 end condition, final stocks, frame count, source data hashes, original replay
 hash and privacy audit. The replays are bot versus bot. Slippi metadata has no
@@ -35,6 +41,3 @@ python research/fox_neutral2/replays/verify.py --semantic
 
 The second command extracts members only into an automatically removed system
 temporary directory. No source replay path is required.
-
-The later `neutral2` versus Phillip GM block is intentionally absent until its
-four games finish and pass the same replay-derived checks.

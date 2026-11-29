@@ -69,3 +69,19 @@ an insensitive short-horizon proxy on these roots, not by duplicate candidates
 or the BC prior suppressing a tactical preference. The frozen rule prohibited
 an adjusted evaluation when no tactical alternative appeared, so no further
 search run was made.
+
+## Integrity verification
+
+`executed_code/` contains the byte-exact planner and pilot recovered from the
+Mac staging directory. Their hashes match `result.json`; the published source
+differs only in three output-hardening changes made after the run: undefined
+latencies become `null`, the checkpoint path is logical instead of absolute,
+and JSON rejects non-finite numbers. No scoring, branching, decoding or outcome
+logic changed.
+
+Run `python research/own_fox/search/verify.py` from any working directory. It
+checks the recovered and published source hashes, checkpoint, preregistrations,
+public evidence, disjoint game/diagnostic/evaluation seeds, all four paired
+outcomes, the 7,200-decision zero-change count and the 600 diagnostic proxy
+ties. It was exercised both from the repository and from the system temporary
+directory with the checkpoint check enabled; both returned `PASS`.

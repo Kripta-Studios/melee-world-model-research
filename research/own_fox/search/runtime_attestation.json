@@ -24,4 +24,20 @@
     "scope": "greedy-only trajectory; no alternative action applied; mechanism diagnosis, not evaluation"
   },
   "post_run_code_fixes": "planner percentile now emits None and pilot emits a logical checkpoint ID with allow_nan=False; these output-only fixes were not used to recalculate metrics"
+  ,
+  "source_snapshots": {
+    "executed": {
+      "planner.py": "executed_code/planner.py",
+      "planner_sha256": "635d592d63b12a13b363849bc70ebe1cef00ac56a28cc40539ac16031418b27f",
+      "pilot.py": "executed_code/pilot.py",
+      "pilot_sha256": "7bec90b8cb7276176b114200074a17fe39eb39011df58c24d32b28d5de98ecd8"
+    },
+    "published_after_output_fixes": {
+      "planner.py": "planner.py",
+      "planner_sha256": "befad44c68f9b92d7dd26a917bbf207d2ea2707c95fe8288501a2a0df10921a0",
+      "pilot.py": "pilot.py",
+      "pilot_sha256": "04e6c008c61ac106d581cfbb0a8e5ced36bf025b46f6700a1079a91edbeffbed"
+    },
+    "difference_scope": "Only empty-sample latency serialization (NaN to null), logical checkpoint path serialization, and strict allow_nan=False changed after the run; planner scoring, branching, model decode, seeds and outcome computation are byte-identical."
+  }
 }

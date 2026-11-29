@@ -45,6 +45,6 @@
     "output_state_sha256": "c9ba46aea127cee753b0f5ec227dac0bd6bb12cea17066abfb3d67937cdaf1b1",
     "max_abs_parameter_delta": 1.0013580322265625e-05,
     "bc_unchanged": true,
-    "interpretation": "PPO plumbing and a nonzero real-game reward batch are verified. Playing strength is not evaluated."
+    "interpretation": "PPO plumbing and a nonzero native-simulator reward batch are verified. Playing strength is not evaluated."
   }
 }

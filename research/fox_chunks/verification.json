@@ -1,0 +1,53 @@
+{
+  "artifact_sha256": {
+    "PREREG.md": "fc3be6b29f50973853cbfc88008e91f20b662bf826b896b707c1d118920722be",
+    "PREREG.sha256": "63fac842257e2312caa24814ac91dcb047728f7bdf7a8813568662aeee319856",
+    "PREREG_AMENDMENT_1.md": "a874cc521f65f48ea238fd4841dde18b7bf310e437277031c9c10a043b397297",
+    "adapter/adapter.py": "53aff40ead7c8e2e7fe95d46d16eb391b4ced44c880885d100421d5297124f2a",
+    "adapter/dolphin_adapter.py": "1f42a348627242b9f892162755b27e4e0685ca35b9c2963bcbf0f7c1db353dcd",
+    "adapter/test_adapter.py": "334114ee1e9949bb593b29ef9ca2b4bda3ae109e6ae9a041f19ab70109ba64de",
+    "checkpoints/chunk_4_8.pt": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+    "checkpoints/initial.pt": "53a148f92040086fa7f868fe74b9faa970158b09f5cd6c14fde3d3d7c3d29231",
+    "checkpoints/next_control.pt": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+    "offline/evaluate.py": "d51114e2c3ff9dd3767e605cb85f998727ab829f0dd04eff6f235292c6e1fb04",
+    "offline/result.json": "448d80a5203e9a16e5241d6dc74d70b3f4e6bd5a8382469ad070f66aeb9118ce",
+    "prereg.json": "bb2a6e487f4d78d4fd6b27e885fc6fe4d4a5aa2f1bbead7e3da013f3e1d60d44",
+    "simulator/FIRST_ATTEMPT.md": "d8cdd63c5d016ae84337539f4055d273827b830fc4a2215447ae2ef1f9c74e36",
+    "simulator/result.json": "280ed5437288433a71804f64c5b270fd0a2e517a0f536cda36fac72c84666d75",
+    "simulator/run.py": "efe7e2029d261e69686ff1ac3eaae10eb52e0cee15a859aab69c9e4b1c4a8a67",
+    "train/model.py": "5df405b77e420a0206c8bccb406e5d4addb08c32ffe9ecc84134c9c726a8734f",
+    "train/train.py": "ec68e980bdc2338049e3830c34841e5a4a018d1c6e1627633cec22aae38e775c"
+  },
+  "machine_role": "E1 CPU independent verifier",
+  "offline_recomputed_deltas": {
+    "chunk_minus_control_autoregressive_exact_h1": -0.0206298828125,
+    "chunk_minus_control_autoregressive_mean_exact_h4_h8": 0.01863403320312501,
+    "chunk_minus_control_teacher_forced_nll_h1": 0.07276415033265948
+  },
+  "runtime": {
+    "platform": "Windows-10-10.0-19041",
+    "python": "3.14.2"
+  },
+  "schema": "fox_chunks_verification_v1",
+  "simulator_recomputed_pairs": 16,
+  "status": "PASS",
+  "training_parity_fields": [
+    "initial_checkpoint_sha256",
+    "initial_state_sha256",
+    "steps",
+    "sampled_tokens",
+    "contains_test",
+    "parameters",
+    "batch",
+    "context",
+    "horizons",
+    "device",
+    "precision",
+    "ordered_train_windows_sha256",
+    "ordered_validation_windows_sha256",
+    "target_count_per_horizon",
+    "optimizer",
+    "scheduler",
+    "data_sha256"
+  ]
+}

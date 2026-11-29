@@ -1,0 +1,9 @@
+{
+  "schema": "fox_chunks_export_v1",
+  "arm": "chunk_4_8",
+  "checkpoint": "chunk_4_8.pt",
+  "sha256": "9685ed2b57f5f0f0493f0b6b074cb18a16bc106b95570275498bccb302f06fb5",
+  "loader": "../train/model.py::load_checkpoint",
+  "dolphin_adapter": "../adapter/dolphin_adapter.py::DolphinPolicyAdapter",
+  "contains_test": false
+}

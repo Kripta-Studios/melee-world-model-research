@@ -1,0 +1,9 @@
+{
+  "schema": "fox_chunks_export_v1",
+  "arm": "next_control",
+  "checkpoint": "next_control.pt",
+  "sha256": "69e40396948595af30b66c83c301bd04cdede1d69f459077e928a0c307da2952",
+  "loader": "../train/model.py::load_checkpoint",
+  "dolphin_adapter": "../adapter/dolphin_adapter.py::DolphinPolicyAdapter",
+  "contains_test": false
+}

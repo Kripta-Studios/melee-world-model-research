@@ -1,0 +1,22 @@
+{
+  "schema": "fox_chunks_initial_v1",
+  "checkpoint_sha256": "53a148f92040086fa7f868fe74b9faa970158b09f5cd6c14fde3d3d7c3d29231",
+  "parameters": 1619616,
+  "config": {
+    "layers": 4,
+    "width": 128,
+    "heads": 4,
+    "context": 128,
+    "dropout": 0.1,
+    "n_stick": 40,
+    "pos": "rope",
+    "features": "v1"
+  },
+  "arm": "untrained_matched_initialization",
+  "seed": 20261129,
+  "random_init": true,
+  "normalization_split": "train",
+  "normalization_samples": 200000,
+  "initial_state_sha256": "d54fda46b74e0f722b44a7f754cc2802181e4c758c1b8b276c4ec924b82e2c39",
+  "contains_test": false
+}

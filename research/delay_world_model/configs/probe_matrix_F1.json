@@ -1,0 +1,34 @@
+{
+  "_origen": "R3 05 F1-3, 11 §3. Sondas T-F1-02, lotes independientes en la GPU local y lectura de recuperación aparte.",
+  "schema": "dwm-f1-readout-execution/1",
+  "design_sha256": "bb12c34e6b6577cc0cc8a3a45a330acf34cb150cd3fb5f3082d598dec4c29bf4",
+  "device": "cuda",
+  "max_tasks_per_group": 32,
+  "max_models_per_group": 4,
+  "measure_recovery": true,
+  "stages": [
+    2,
+    3,
+    8,
+    28,
+    31,
+    32
+  ],
+  "edge": [
+    63.3475494385,
+    87.75,
+    56,
+    77.2713012695,
+    68.4000015259,
+    85.5656967163
+  ],
+  "below": -6,
+  "dead_max_action": 10,
+  "bootstrap_block": 32,
+  "seed_groups": [
+    "inv",
+    "noinv",
+    "invperm"
+  ],
+  "selection": "none"
+}

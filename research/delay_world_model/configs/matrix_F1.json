@@ -1,0 +1,78 @@
+[
+  {
+    "config": "configs/enc_inv.json",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "alias": "inv"
+  },
+  {
+    "config": "configs/enc_noinv.json",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "alias": "noinv"
+  },
+  {
+    "config": "configs/enc_invperm.json",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "alias": "invperm"
+  },
+  {
+    "config": "configs/enc_sig.json",
+    "seeds": [
+      0
+    ],
+    "alias": "sig"
+  },
+  {
+    "config": "configs/enc_rec.json",
+    "seeds": [
+      0
+    ],
+    "alias": "rec"
+  },
+  {
+    "config": "configs/enc_rnd128.json",
+    "seeds": [
+      0
+    ],
+    "alias": "rnd128"
+  },
+  {
+    "config": "configs/enc_inv64.json",
+    "seeds": [
+      0
+    ],
+    "alias": "inv64"
+  },
+  {
+    "config": "configs/enc_rnd64.json",
+    "seeds": [
+      0
+    ],
+    "alias": "rnd64"
+  },
+  {
+    "config": "configs/enc_sup64.json",
+    "seeds": [
+      0
+    ],
+    "alias": "sup64"
+  },
+  {
+    "config": "configs/enc_inv_k4.json",
+    "seeds": [
+      0
+    ],
+    "alias": "inv_k4"
+  }
+]

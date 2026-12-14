@@ -19,3 +19,9 @@ research/own_fox/train/run/
 *.gcm
 *.rvz
 MELEE-GALE01-dumpinfo.txt
+
+# Secretos locales
+.env
+
+# Bloqueo local del libro de gastos de la granja
+research/delay_world_model/registry/runpod_costs.lock

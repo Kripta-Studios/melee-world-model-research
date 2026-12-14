@@ -1,0 +1,35 @@
+{
+  "continuacion_12dic/gimnasio_bordes/RESULTADOS.md": {
+    "sha256": "a6999ecd79d8f73d717db5c6efcb1ba619150f8e3beb90f992cfca7edf4b3e8e",
+    "verdicts": [
+      {
+        "research": "Recuperación ante bandas de luz",
+        "verdict": "Recorte gana 51,37 pp frente a Amplia con banda, pero el límite en empuje es −6,51 pp frente a blanco y falla la regla conjunta.",
+        "status": "cerrado",
+        "melee_affected": ["F2-1", "F2-5"],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Transferencia a un borde curvo",
+        "verdict": "Recorte gana 69,92 pp frente a Amplia con curva. Frente a blanco fallan los límites inferiores de conservación del total (−5,86 pp) y en empuje (−10,68 pp).",
+        "status": "cerrado",
+        "melee_affected": ["F2-1", "F2-5"],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_compresion/MUESTRA.md": {
+    "sha256": "7fdf7804b0b6bd66f66ba41ff00ccfaa4673b0abf51c3199a60ae2dc8f940cae",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_dos_fases/MUESTRA.md": {
+    "sha256": "9f3cbf51d67742744ca0402b60b01cc917ba6ec5b15f2c8355fd35beb70c7c14",
+    "verdicts": []
+  },
+  "continuacion_12dic/luz_bordes/RESULTADOS.md": {
+    "sha256": "ba2a3de9c02e2ae4dabea3a3f62ed23f953a3f31e4ff400532e8298211dd0b9e",
+    "verdicts": []
+  }
+}

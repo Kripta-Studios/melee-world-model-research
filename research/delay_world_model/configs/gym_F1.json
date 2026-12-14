@@ -1,0 +1,50 @@
+{
+  "_origen": "R3, 05 F1-4 y 11 §3. Decisiones de T-F1-06 en experiments/F1/AMENDMENTS.md antes de medir.",
+  "schema": "dwm-gym-protocol/1",
+  "device": "cuda",
+  "fit": "rpar_train",
+  "valid": "val_a",
+  "games": [
+    512,
+    128
+  ],
+  "steps": [
+    "0",
+    "500",
+    "1000",
+    "2000",
+    "4000",
+    "final"
+  ],
+  "horizons": [
+    1,
+    2,
+    4,
+    6,
+    12
+  ],
+  "ridge": 0.001,
+  "noise": 0.05,
+  "seed": 0,
+  "pca": [
+    90,
+    99
+  ],
+  "perturbations": [
+    "action_frame/own",
+    "facing/own",
+    "action_frame/opponent",
+    "facing/opponent"
+  ],
+  "pair_offset": 64,
+  "p95_anchor": 0,
+  "p95_skip_same_game": true,
+  "physical_weight": "family",
+  "reference": "Faynt-10M-Arena",
+  "history": 16,
+  "readouts": "frozen",
+  "constant_button": "neutral",
+  "workers": 1,
+  "selection": "none",
+  "diagnostic": true
+}

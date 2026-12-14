@@ -1,0 +1,233 @@
+{
+  "continuacion_12dic/fondo_contorno/RESULTADOS.md": {
+    "sha256": "946bb4891b1b1903fd52d70f420e344d8c2c84ceedd9f8057a01ae82ea06a193",
+    "verdicts": [
+      {
+        "research": "Señal visual con fondo 159",
+        "verdict": "Al omitir solo el dibujo de la pieza queda el contorno y un 10,66 % de contraste a 48 × 48, IC95 [10,27, 11,07]. Sustituye al 11,02 % del diagnóstico inicial.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_movil/PRERREGISTRO.md": {
+    "sha256": "e398f82e6a9ce6a5dc09ed6413055a6e4ba470852c9140dac7a3e4440052aef8",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_movil/RESULTADOS.md": {
+    "sha256": "778b91029def1b65702d6d4dd6565c0222f307a7f763a0ee73dfdd5ff66baa9e",
+    "verdicts": [
+      {
+        "research": "Filtro bajo sombra móvil",
+        "verdict": "En 512 tareas nuevas, T50 pasa de 4 a 1.307 de 1.536. Frente a blanco en empuje, −3,65 pp [−5,86, −1,43]. Falla la conservación conjunta. Mantener los controles de L5.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_pares/PRERREGISTRO.md": {
+    "sha256": "5fba83e59efeadef4c370c13e4eb55344724649132352ad6a31e1d0ae54de607",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_pares/RESULTADOS.md": {
+    "sha256": "9b8426ce5525e404a5e7d8bc11e6e7442fc3e788717d46a19354b6c8600c9292",
+    "verdicts": [
+      {
+        "research": "Filtro con pares en fondo fijo",
+        "verdict": "Con 384 pares de calibración y las mismas 512 tareas, en gris 159 pasa de 611 con mediana a 1.298 de 1.536. Cumple el margen frente a blanco con supervisión visual adicional.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_sin_pares/PRERREGISTRO.md": {
+    "sha256": "e00bfbdb57dd39678eb2098fd4af22d72e0bc2320590e5e517a077f13cc3eb2f",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_sin_pares/RESULTADOS.md": {
+    "sha256": "8f73ef4b15449a461624cb935326cf9c54feed9ad4d503913a75afe14a5f45ab",
+    "verdicts": [
+      {
+        "research": "Filtro sin pares",
+        "verdict": "Borde cumple los 15 requisitos en dos bancos reutilizados. Conserva frente al filtro con pares con 1.293 de 1.536 en gris 159 y 1.292 en sombra.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Borde frente a blanco",
+        "verdict": "Falla uno de los seis contrastes adicionales. En empuje bajo sombra, −5,08 pp [−7,68, −2,60] frente al blanco del mismo banco. Mantener la lectura por distribución.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_sistemas/PRERREGISTRO.md": {
+    "sha256": "1b3d151e7b102e8f70f58f2647c330cab1ed50764e40b730e1432b18a38709c3",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_sistemas/RESULTADOS.md": {
+    "sha256": "7c6e1ce0d41f961874cbd6d30435d89f801f5d378e782beaaaf57731cbec72d0",
+    "verdicts": [
+      {
+        "research": "Fragilidad del actor doble",
+        "verdict": "En gris 159 el actor cae de 1.285 a 651 de 1.536, −41,28 pp a T50. La pérdida se observa en las tres inicializaciones.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Recuperación del actor doble",
+        "verdict": "El filtro eleva T50 a 1.234 de 1.536. Cumple rescate y conservación frente a blanco por margen estrecho, −3,32 pp con límite inferior de −4,948.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Fragilidad de B12",
+        "verdict": "En gris 159 B12 cae de 411 a 4 de 512, −79,49 pp a T50. El contraste se limita a la semilla distribuida.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Recuperación de B12",
+        "verdict": "El filtro recupera 336 aciertos en gris 159. Fallan los cuatro contrastes de conservación, con −13,87 pp a T50 frente a blanco. Mantener la evaluación por consumidor.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_senal/RESULTADOS.md": {
+    "sha256": "0fcd37f3b38b1c006c2ab4daa658844385ea2ba12f6897d4e6c73ec00c67a613",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_unico/RESULTADOS.md": {
+    "sha256": "e2489e2f63db2038d7f9afd29c04ffd144795374f6fc92eaaae68e2ec7ee1935",
+    "verdicts": [
+      {
+        "research": "Estimación con una foto",
+        "verdict": "Mapa conserva en gris 223 con 1.336 de 1.536. En franjas da 1.207, −6,51 pp [−9,05, −4,04] frente a blanco. Incumple el criterio conjunto en el banco reutilizado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_visual/RESULTADOS.md": {
+    "sha256": "d0be1fd93a014ae377aa185ba6a4232e4fe25c8180eb14e357776b67dedb751b",
+    "verdicts": [
+      {
+        "research": "Cambio de fondo",
+        "verdict": "Cumple los cinco criterios. En gris 223, de 1.307 a 43 de 1.536 con referencia fija y a 1.340 al actualizar la mediana, +84,44 pp con IC97,5 [81,18, 87,57] frente a la lectura directa.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/oclusion_185/PRERREGISTRO.md": {
+    "sha256": "a3dfb9a3fea28e9ee1dcab0cf0f212d9bb806c95e9f431c4bec495c086a105ef",
+    "verdicts": []
+  },
+  "continuacion_12dic/oclusion_185/RESULTADOS.md": {
+    "sha256": "98e5c4fd97a2a660d9bff4500d766fb9ea10ce7df9560f78f7e4bb6f5cbbc407",
+    "verdicts": [
+      {
+        "research": "Oclusión y error de lectura",
+        "verdict": "En A, 74 de 101 y 72 de 96 errores grandes coinciden con menos de un cuarto de señal. Ambos límites inferiores superan el 50 %. El segundo banco reproduce la asociación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Desplazamiento de la pieza",
+        "verdict": "Al apartar la pieza en la imagen, el error medio de las lecturas directas malas de A baja 149,29 y 158,35 unidades. Cumple en ambos bancos. El contraste está condicionado al error inicial.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Umbral de contraste en la lectura",
+        "verdict": "Al retirar votos de contraste débil, los errores directos graves de A pasan de 102 y 96 a uno por banco. Es un diagnóstico exploratorio sin medida de control.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/luz_amplia/PRERREGISTRO.md": {
+    "sha256": "77684c5c4db7dcc608695725e670d8eb33ef303f6a5234a166f50535d7ec7698",
+    "verdicts": []
+  },
+  "continuacion_12dic/luz_amplia/RESULTADOS.md": {
+    "sha256": "5a7c29dd35d11c042a7eba446ef60c5af7d0351e7cae88657dd90350a4656b83",
+    "verdicts": [
+      {
+        "research": "Variedad de iluminación y muestra",
+        "verdict": "En el banco reutilizado de sombra, la luz regional aporta +3,125 pp a T50 y ampliar las fotos +0,716 pp. El intervalo de la interacción incluye cero. Factorial descriptivo.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}

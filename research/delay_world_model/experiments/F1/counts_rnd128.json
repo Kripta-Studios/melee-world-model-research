@@ -1,0 +1,1 @@
+{"latent_dim":128,"modules":{"animation_embedding":{"frozen":5728,"trainable":0},"encoder":{"frozen":636864,"trainable":0}},"rep_dim":128,"total":{"frozen":642592,"trainable":0}}

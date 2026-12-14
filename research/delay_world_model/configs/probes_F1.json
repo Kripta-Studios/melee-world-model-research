@@ -1,0 +1,62 @@
+{
+  "_origen": "R3 05 F1-1 y T-F1-02. El diseño normalizado conserva la huella de las mediciones de L0.",
+  "schema": "dwm-probes-design/1",
+  "fit_split": "rpar_train",
+  "training_games": 512,
+  "validation_games": 128,
+  "subset_games": 60,
+  "train_seed": 0,
+  "validation_seed": 20261212,
+  "anchors_per_game": 16,
+  "perspectives": [
+    0,
+    1
+  ],
+  "representations": [
+    "h_pre",
+    "z_post"
+  ],
+  "roles": [
+    "own",
+    "opponent"
+  ],
+  "heads": [
+    "linear",
+    "mlp"
+  ],
+  "hidden": 256,
+  "activation": "gelu",
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "steps": 1500,
+  "batch": 256,
+  "encoder_batch": 128,
+  "seed": 0,
+  "bootstrap.seed": 0,
+  "bootstrap.replicates": 10000,
+  "bootstrap.unit": "game",
+  "bootstrap.confidence": 0.95,
+  "device": "cpu",
+  "workers": 1,
+  "max_tasks_per_group": 4,
+  "loss.continuous": "mse",
+  "loss.categorical": "cross_entropy",
+  "standardize": "train_only",
+  "fields": [
+    "action",
+    "action_frame",
+    "hitlag_left",
+    "hitstun_left",
+    "facing",
+    "jumps_left",
+    "shield",
+    "pos_x",
+    "pos_y",
+    "vel_air_x_self",
+    "vel_y_self",
+    "vel_x_attack",
+    "vel_y_attack",
+    "vel_ground_x_self"
+  ]
+}

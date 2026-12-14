@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Gimnasio de replays · F1</title>
+<style>
+:root{--ink:#172e31;--sub:#475c5a;--paper:#f7f6f0;--line:#cbd2c8;--a:#00675e;--b:#ae421f;--mono:Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{max-width:1280px;margin:auto;padding:0 clamp(16px,4vw,48px)}
+a{color:var(--a);text-underline-offset:.2em}
+a:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+nav,footer,.shelf,.keys{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--ink);padding:21px 0;font:600 13px var(--mono);letter-spacing:.04em}
+nav div{display:flex;gap:20px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:clamp(35px,5vw,68px);line-height:1.04;letter-spacing:-.06em;margin:28px 0 10px}
+h2{font-size:23px;letter-spacing:-.03em}p,small,footer,figcaption{color:var(--sub)}
+p{max-width:80ch}small,footer,figcaption{font-size:14px;line-height:1.5}
+form{display:grid;grid-template-columns:repeat(2,minmax(144px,1.3fr)) repeat(4,minmax(112px,1fr));gap:16px;margin:29px 0}
+label{display:grid;gap:6px;color:var(--sub);font-weight:600;font-size:14px}
+label span{font-weight:700}
+select,button{color:var(--ink);background:var(--paper);cursor:pointer;border:1px solid #8e9f97;font:inherit;min-height:44px;border-radius:4px;padding:8px;max-width:100%;width:100%}
+select:hover,button:hover{border-color:var(--ink);background:#eeefe6}
+#a,#b{font:600 15px var(--mono)}#a{border-left:5px solid var(--a)}#b{border-left:5px solid var(--b)}
+.a{color:var(--a)}.b{color:var(--b)}
+figure{margin:0;background:#fffefa;padding:23px clamp(14px,3vw,34px);border:1px solid var(--line);border-top:4px solid var(--ink)}
+figure label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}figure select{width:auto}
+#chart{display:block;width:100%;height:278px;margin:4px 0}
+#chart text{font-size:13px;font-family:var(--mono);fill:var(--sub)}
+.keys{justify-content:flex-start;font:600 14px var(--mono);margin-top:12px}
+#steps{display:flex;gap:6px;margin:15px 0 10px;flex-wrap:wrap}
+button{width:auto;min-width:65px;font:600 14px var(--mono)}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+button:disabled,option:disabled{opacity:.45;cursor:default}
+section{padding:30px 0 14px}
+#summary{border-top:1px solid var(--ink);margin:18px 0 24px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:right;font-size:15px}
+th,td{padding:10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th:first-child{text-align:left;padding-left:4px;width:46%}td,thead th{font-family:var(--mono)}
+thead th{font-size:15px}tbody th{font-weight:400}
+.group th{padding-top:23px;font:600 18px "Segoe UI",sans-serif;letter-spacing:-.025em}
+.group b{font:14px var(--mono);color:var(--sub);margin-right:12px}
+footer{padding-top:22px;padding-bottom:38px;border-top:1px solid var(--line)}
+code{overflow-wrap:anywhere}
+@media(max-width:950px){form{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){form{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}th,td{padding:9px 3px}table,thead th{font-size:13px}
+#chart{height:245px}figure label{display:grid;width:100%}button{min-width:51px;flex:1;padding:6px}
+nav{font-size:12px}h2{font-size:21px}label,figcaption{font-size:13px}.group th{font-size:17px}}
+</style>
+<header>
+<nav><strong>MELEE &nbsp;/&nbsp; F1 &nbsp;·&nbsp; 04</strong><div><a href="GIMNASIO.tsv" download>Presente ↓</a><a href="GIMNASIO_FUTUROS.tsv" download>Futuros ↓</a><a href="gym.json" download>JSON ↓</a></div></nav>
+<h1>Gimnasio de replays</h1>
+<p>Compara lo que conserva cada representación en 4.096 historias de validación de 128 partidas de V<sub>a</sub>. Cada eje mide una propiedad distinta. La selección de modelos queda pendiente.</p>
+</header>
+<main>
+<form id="filters">
+<label><span class="a">● Modelo A</span><select id="a"></select></label>
+<label><span class="b">◆ Modelo B</span><select id="b"></select></label>
+<label>Representación<select id="rep"><option value="h_pre">H · previa</option><option value="z_post">Z · posterior</option></select></label>
+<label>Sonda<select id="head"><option value="linear">Lineal</option><option value="mlp">MLP</option></select></label>
+<label>Jugador<select id="role"><option value="own">Propio</option><option value="opponent">Rival</option></select></label>
+<label>Horizonte<select id="horizon"></select></label>
+</form>
+<figure>
+<div class="shelf"><h2>Evolución por paso</h2><label>Medida<select id="metric"></select></label></div>
+<div class="keys"><span class="a" id="keyA"></span><span class="b" id="keyB"></span></div>
+<svg id="chart" role="img"></svg>
+<div id="steps" role="group" aria-label="Paso para el desglose"></div>
+<figcaption>Los pasos se muestran a intervalos iguales. «Final» equivale a 5.000 actualizaciones para los modelos entrenados en esta matriz. Los controles aleatorios mantienen sus pesos. Las referencias L0 solo tienen medida final.</figcaption>
+</figure>
+<section>
+<div class="shelf"><h2 id="title">Desglose</h2><small id="status" role="status"></small></div>
+<div id="summary"><table aria-labelledby="title"><thead><tr><th scope="col">Medida</th><th id="nameA" class="a" scope="col"></th><th id="nameB" class="b" scope="col"></th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>La transición lineal estima el futuro sin mandos. El predictor nativo solo se muestra para Z en el horizonte al que se entrenó. Las correlaciones y la distancia al vecino se miden sobre la representación completa. El umbral del vecino se fija con entrenamiento. Un guion indica que falta la medida.</p>
+</section>
+</main>
+<footer><span>Datos pendientes de F2 · SIM-TRAJ y SIM-BANK-v2</span><span>SHA-256 del informe &nbsp;<code>@@SHA@@</code></span></footer>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const db=JSON.parse($("data").textContent);
+const names=[...new Set(Object.keys(db).map(k=>k.split("/")[0]))].sort();
+const steps=["0","500","1000","2000","4000","final"];
+const groups=[
+ ["Información",[
+  ["Acierto de la acción","accuracy","%"]]],
+ ["Intensidad",[
+  ["Componentes al 90 %","components90","n"],["Acierto tras PCA al 90 %","accuracy90","%"],
+  ["Componentes al 99 %","components99","n"],["Acierto tras PCA al 99 %","accuracy99","%"],
+  ["Acierto con ruido","accuracy_noise","%"],["Fase +1 · distancia L2","phase_abs"],
+  ["Fase +1 · distancia relativa","phase_rel","%"],["Cambiar orientación · L2","facing_abs"],
+  ["Cambiar orientación · relativa","facing_rel","%"]]],
+ ["Suavidad predictiva",[
+  ["Acción · futuro observado","action_accuracy_observed","%","ridge"],
+  ["Acción · transición lineal","action_accuracy_imagined","%","ridge"],
+  ["Acción · predictor nativo","action_accuracy_imagined","%","native"],
+  ["Acción · persistencia","action_accuracy_persistence","%","ridge"],
+  ["Posición X · RMSE lineal","x_rmse_imagined","","ridge"],
+  ["Posición X · RMSE cinemático","x_rmse_kinematics","","ridge"],
+  ["Posición Y · RMSE lineal","y_rmse_imagined","","ridge"],
+  ["Posición Y · RMSE cinemático","y_rmse_kinematics","","ridge"]]],
+ ["Alineación",[
+  ["Estado físico · ρ","rho_physics"],["Botones de Faynt · ρ","rho_buttons"],["Stick de Faynt · ρ","rho_main_stick"]]],
+ ["Plausibilidad",[
+  ["Distancia al vecino · p95 de train","p95_train"],["Fuera del p95 de train","outside","%"]]]
+];
+const metrics=groups.flatMap(g=>g[1]);
+const fmt=(v,unit)=>v==null?"—":new Intl.NumberFormat("es-ES",{
+  style:unit==="%"?"percent":"decimal",maximumFractionDigits:unit==="%"?2:unit==="n"?0:4,
+  minimumFractionDigits:unit==="%"?2:0
+}).format(v);
+const value=(id,step,m)=>{
+ const key=[$(id).value,step,$("rep").value,$("head").value,$("role").value].join("/");
+ return db[key]?.[m[3]?m[3]+$("horizon").value:"now"]?.[m[1]]??null;
+};
+function create(tag,txt,parent){
+ const el=document.createElement(tag);el.textContent=txt;parent.appendChild(el);return el;
+}
+let chosen="final";
+function chart(){
+ const m=metrics[+$("metric").value],s=$("chart"),w=s.clientWidth,h=s.clientHeight;
+ const series=["a","b"].map(id=>steps.map(step=>value(id,step,m)));
+ const valid=series.flat().filter(Number.isFinite);
+ s.replaceChildren();
+ const summary=series.map((row,i)=>$(!i?"a":"b").value+" "+row.map((v,j)=>steps[j]+" "+fmt(v,m[2])).join(", ")).join(". ");
+ s.setAttribute("aria-label",m[0]+". "+summary);
+ function draw(tag,attrs,txt,parent=s){
+   const el=document.createElementNS("http://www.w3.org/2000/svg",tag);
+   Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));
+   if(txt!=null)el.textContent=txt;parent.append(el);return el;
+ }
+ if(!valid.length){draw("text",{x:w/2,y:h/2,"text-anchor":"middle"},"Sin datos para esta medida");return}
+ const low=Math.min(...valid), high=Math.max(...valid);
+ const margin=Math.max((high-low)*.12, m[2]==="%"?.0005:m[2]==="n"?1:.0001);
+ const floor=m[1].startsWith("rho")?-1:0;
+ const ceil=m[1].startsWith("rho")||m[1].includes("accuracy")||m[1]==="outside"?1:Infinity;
+ const a=Math.max(floor,low-margin), b=Math.min(ceil,high+margin);
+ const left=w>470?90:78, x=j=>left+(w-left-23)*j/5, y=v=>18+(b-v)*(h-56)/(b-a);
+ draw("rect",{x:x(steps.indexOf(chosen))-12,y:9,width:24,height:h-38,fill:"#ebeee5"});
+ for(let i=0;i<5;i++){
+  const z=a+(b-a)*i/4;
+  draw("line",{x1:left-6,y1:y(z),x2:w-4,y2:y(z),stroke:"#dce1d7"});
+  draw("text",{x:left-13,y:y(z)+4,"text-anchor":"end"},fmt(z,m[2]==="n"?"":m[2]));
+ }
+ steps.forEach((v,j)=>draw("text",{x:x(j),y:h-9,"text-anchor":"middle",style:w<423?"font-size:10px":""},v));
+ series.forEach((row,i)=>{
+  let path="",cmd="M";
+  const color=i?"#ae421f":"#00675e";
+  row.forEach((v,j)=>{if(v===null){cmd="M";return}path+=cmd+x(j)+" "+y(v)+" ";cmd="L"});
+  draw("path",{d:path,stroke:color,fill:"none","stroke-width":i?2:3,"stroke-dasharray":i?"5 4":"none"});
+  row.forEach((v,j)=>{
+   if(v==null)return;
+   const node=i?draw("rect",{x:-3.8,y:-3.8,width:7.6,height:7.6,transform:"translate("+x(j)+" "+y(v)+") rotate(45)",fill:color}):
+                draw("circle",{cx:x(j),cy:y(v),r:5.7,stroke:color,"stroke-width":2.5,fill:"#fffefa"});
+   draw("title",{},$(!i?"a":"b").value+" · "+steps[j]+" · "+fmt(v,m[2]),node);
+   node.addEventListener("click",()=>choose(steps[j]));
+  });
+ });
+}
+function choose(step){chosen=step;update()}
+function update(){
+ const s=steps.map(v=>["a","b"].some(id=>value(id,v,metrics[0])!==null));
+ if(!s[steps.indexOf(chosen)])chosen="final";
+ Array.from($("steps").children).forEach((el,i)=>{
+  el.setAttribute("aria-pressed",String(chosen===steps[i]));el.disabled=!s[i]
+ });
+ $("nameA").textContent=$("a").value;$("nameB").textContent=$("b").value;
+ $("keyA").textContent="● "+$("a").value;$("keyB").textContent="◆ "+$("b").value;
+ $("title").textContent="Desglose · paso "+chosen;
+ $("status").textContent=$("a").value+" / "+$("b").value+" · "+$("rep").value+" · +"+$("horizon").value+" f";
+ $("rows").replaceChildren();
+ groups.forEach(([title,fields],i)=>{
+  const row=create("tr","",$("rows"));row.className="group";
+  const box=create("th","",row);box.colSpan=3;
+  create("b","0"+(i+1),box);box.append(title);
+  fields.forEach(m=>{
+    const tr=create("tr","",$("rows"));
+    create("th",m[0],tr).scope="row";
+    for(const id of ["a","b"])create("td",fmt(value(id,chosen,m),m[2]),tr);
+  });
+ });
+ chart();
+}
+for(const id of ["a","b"])for(const name of names)$(id).add(new Option(name,name));
+$("a").value="inv_s0";$("b").value="noinv_s0";
+for(const h of [1,2,4,6,12])$("horizon").add(new Option("+"+h+" f",h));
+metrics.forEach(([label],i)=>$("metric").add(new Option(label,i)));
+steps.forEach(step=>{const el=create("button",step,$("steps"));el.type="button";el.onclick=()=>choose(step)});
+$("filters").onchange=update;$("metric").onchange=chart;
+window.addEventListener("resize",chart);update();
+</script>
+</html>

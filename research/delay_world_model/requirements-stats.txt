@@ -1,0 +1,2 @@
+# python 3.12, dedicated $G/dwm-deps, without modifying the vendor venv
+scipy==1.18.1

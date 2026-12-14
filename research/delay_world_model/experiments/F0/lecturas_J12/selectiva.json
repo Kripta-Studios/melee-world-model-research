@@ -1,0 +1,29 @@
+{
+  "continuacion_12dic/luz_selectiva/PRERREGISTRO.md": {
+    "sha256": "a7ac98965995b670cf6e05eead2960f8ccce4244e5b9a367fd02e4fb9f43fadc",
+    "verdicts": [
+      {
+        "research": "Coste de corregir una imagen limpia",
+        "verdict": "En un resultado preliminar de B12, con fondo blanco la corrección fija da 400 aciertos de 512 frente a 421 sin filtro. Es un resultado parcial en una muestra conocida.",
+        "status": "parcial",
+        "melee_affected": [
+          "F3 control",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Corrección selectiva de la observación",
+        "verdict": "Se fija una prueba con 512 inicios nuevos y 1.024 fotos comunes. El control principal se realizará con v12 y el contraste del actor será secundario. Pendientes los efectos de la selección.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "continuacion_12dic/aislar_fase/EJECUCION.md": {
+    "sha256": "c33357bdab369960590979f0d4a1121c171e61a73d4a715350a1c67c90f68f1c",
+    "verdicts": []
+  },
+  "continuacion_12dic/aislar_fase/RESULTADOS.md": {
+    "sha256": "59faea41307541c388f78f00675a42e6d06b833d510283881a52db7c17e830b7",
+    "verdicts": [
+      {
+        "research": "Aislamiento de la segunda fase",
+        "verdict": "En desarrollo, continuar la dinámica llega a 119/120 y reiniciarla a 114/120. Congelar el encoder de tramos frente a ajustarlo da +0,83 pp. Ninguno de los dos contrastes principales cumple.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/aislar_fase/desarrollo/decision.json": {
+    "sha256": "d4a106268a9c4fef00ed19d1473c6165afbb0cb031ad8b90441e506d268c173e",
+    "verdicts": []
+  },
+  "continuacion_12dic/direccion_densa/PRERREGISTRO.md": {
+    "sha256": "f8eab84aebb51e26053639abab7d0be9990b749aebe81d1d42a662097bdfc5aa",
+    "verdicts": []
+  },
+  "continuacion_12dic/direccion_densa/RESULTADOS.md": {
+    "sha256": "c6ca46e38ec4016462f38ff7060814fc5adf72d9c801dc4f10c44038ad0c0716",
+    "verdicts": [
+      {
+        "research": "Dirección del código denso",
+        "verdict": "El par Móvil sigue el giro global en el 94,40 % y el giro aislado de la pieza en el 2,02 %. Falla el criterio de dirección relativa. La asociación más alta corresponde al radio hacia el pivote (0,911).",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/direccion_traslacion/PRERREGISTRO.md": {
+    "sha256": "96cdcfa0d6adab37907c7d49a41fabd13e945fcfac4849d75c54899deded133c",
+    "verdicts": []
+  },
+  "continuacion_12dic/direccion_traslacion/RESULTADOS.md": {
+    "sha256": "d8ba593cfe0c834802b8484a694a70ab38ea96d35ca1a3166a085a999fab17f6",
+    "verdicts": [
+      {
+        "research": "Dirección bajo traslación",
+        "verdict": "Se cumplen las cinco condiciones sobre posición absoluta. El par Móvil cambia 21,38° al trasladar ambos cuerpos, 21,24° al mover solo la pieza, 1,50° al mover el empujador y 4,12° al girar la pieza.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gradiente_neutro/PRERREGISTRO.md": {
+    "sha256": "8fe94f1de2f9b37ea8a2a352b144ef124111bb8cd9b4db4f98eb00ca4d97083c",
+    "verdicts": []
+  },
+  "continuacion_12dic/gradiente_neutro/RESULTADOS.md": {
+    "sha256": "8ddde4b9b034eca184c72114e4438f2caa8250144f020d1b96b8286cdf196baa",
+    "verdicts": [
+      {
+        "research": "Gradiente del arranque neutro",
+        "verdict": "En 48/48 inicios neutros solo la inversa dirigida rompe la simetría en primer orden. Frente a la permutación, la primera actualización mejora en 3,393×10⁻⁶ [2,594, 4,211]×10⁻⁶. Queda por medir el control atribuible a ese primer paso.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gradiente_neutro/decision.json": {
+    "sha256": "47a264096a96e8b3e8b4595119cdac22c0cafba134e7740319359cfd629b59b1",
+    "verdicts": []
+  },
+  "continuacion_12dic/replica_neutra/EJECUCION.md": {
+    "sha256": "9069cae3264d5e25f694be882a87e5fb0466b0a29e231808c1bba7f3d1cd8833",
+    "verdicts": []
+  },
+  "continuacion_12dic/replica_neutra/RESULTADOS.md": {
+    "sha256": "dc2ceccc4a074308f802f2008ee10f5ddefee33edc5fb386efa18a7dcf442c0e",
+    "verdicts": [
+      {
+        "research": "Réplica de la inicialización neutra",
+        "verdict": "Se cumplen los cuatro requisitos en 48 parejas, con +25,94 pp a T50 [17,03, 35,16], 46/48 asignaciones útiles frente a 29/48 y cero aciertos con meta oculta.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/replica_neutra/desarrollo/decision.json": {
+    "sha256": "1624acb0e3ab63d68e5f4a4f1332d14f4fac7241a55cf82a5e6e51d9787ca4ec",
+    "verdicts": []
+  },
+  "continuacion_12dic/rotacion_densa/CONTROL.md": {
+    "sha256": "50b083e81c32fa25136e6a606ff84edb1b0d9165d0f81917bbcffeb91c4e1c8e",
+    "verdicts": [
+      {
+        "research": "Rotación densa",
+        "verdict": "Las dos variantes principales obtienen 70/120 frente a 79/120 y no cumplen. Imponer leyes de giro a pares del código denso no mejora las decisiones.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotacion_densa/ESTADOS.md": {
+    "sha256": "99269b2fdebc82780ad0f65d7559f04b4a3930308eab9967e6b40c6786bd5fe2",
+    "verdicts": [
+      {
+        "research": "Lectura física de la rotación densa",
+        "verdict": "Las 36 redes tienen R² de orientación negativo. Combinada logra el mejor R² futuro (0,8902) y el peor control (27/120), separando predictibilidad interna y utilidad.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotacion_densa/desarrollo/decision.json": {
+    "sha256": "0e51c6b7b36ce241ae00134dfcc840377bc3c7d7ddec847ab44152006e8e0a54",
+    "verdicts": []
+  },
+  "continuacion_12dic/tramos_giro/EJECUCION.md": {
+    "sha256": "e782ab2d171751a7947efbc898c0d711aa3a34d43a6a01940f3a2673a874b3cb",
+    "verdicts": []
+  },
+  "continuacion_12dic/tramos_giro/RESULTADOS.md": {
+    "sha256": "88ca280708617a8f3264c3ae6b7c6b24de02b86826d9edc56c02d5f62d04f38a",
+    "verdicts": [
+      {
+        "research": "Tramos con dirección aprendida",
+        "verdict": "La condición principal sube de 99 a 110/120, +9,17 pp [1,59, 17,09], pero gana once casos y exigía doce. El predictor por tramos no supera su regla de transferencia.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/tramos_giro/desarrollo/decision.json": {
+    "sha256": "4254f32189d927378485c5ee04f71249e46b6d850dad38883022e4174a4fa2e1",
+    "verdicts": []
+  }
+}

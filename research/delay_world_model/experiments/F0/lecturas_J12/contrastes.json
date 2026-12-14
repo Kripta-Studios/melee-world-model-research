@@ -1,0 +1,91 @@
+{
+  "continuacion_12dic/agente_recorte/RESULTADOS.md": {
+    "sha256": "9cf2834af5e1f20c8260e7a97c2afb063192a63801298375581e36a46fb3e241",
+    "verdicts": [
+      {
+        "research": "Portabilidad del filtro Recorte",
+        "verdict": "Las 1.200 salidas exportadas coinciden en la máquina de origen. En Windows hay cuatro redondeos distintos de 2.764.800 y ningún cambio de lado respecto al umbral. Esta comprobación técnica no mide control.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F0 paridad",
+          "F1 lectura"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_recorte/USO.md": {
+    "sha256": "5516fb00eb959235a810be009e32e6f6e38511f19781eafbfde18b1c72ccee37",
+    "verdicts": []
+  },
+  "continuacion_12dic/compresion_fase/COSTE_PROTOCOLO.md": {
+    "sha256": "6cb7a36473c007b2219110fef9bb7f2b8b59215be28cc511a4856b8b7598400f",
+    "verdicts": [
+      {
+        "research": "Coste de comprimir la segunda fase",
+        "verdict": "Se fija la comparación de latencias para siete condiciones, tres semillas y doce pilotos con un hilo y orden intercalado. Los tiempos se separan de la selección de anchura y del consumo energético.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1 capacidad",
+          "F3 latencia"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/cruce_luz/PRERREGISTRO.md": {
+    "sha256": "86c5dc3764c8d2ce74483a46c4834166367f76a64f7644f6eb579d0753ee4eed",
+    "verdicts": [
+      {
+        "research": "Efecto de la luz en la segunda decisión",
+        "verdict": "Se han registrado dieciséis cruces de observación y meta sobre episodios ya conocidos. Está pendiente atribuir la pérdida de 58 aciertos al primer o al segundo tramo y separar el efecto de la meta.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2 alineación",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/dos_fases_185/PRERREGISTRO.md": {
+    "sha256": "3f119f4c80b8e30140ced875a0bc04f9bd7c2317cfe3414782d19fc6beda3df8",
+    "verdicts": [
+      {
+        "research": "Dos fases con 185 demostraciones",
+        "verdict": "La prueba de la cámara corregida y la dinámica de 9.162 parámetros exigirá superar los criterios de lectura, recuperación, tamaño y control en 1.024 tareas. Aún no hay veredicto.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1 capacidad",
+          "F2 inversión",
+          "F3 control"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/oclusion_185/VISOR.md": {
+    "sha256": "69ae8c8cddb3c6e3cdd91273a0b376b3b6eea4f9235721d21971ef67486b667c",
+    "verdicts": []
+  },
+  "continuacion_12dic/recorte_sistemas/PRERREGISTRO.md": {
+    "sha256": "6a8bd0abed1c06fb29b86bc481bc2fa1234d6c2f88d33714fe2aa6cb6962d680",
+    "verdicts": [
+      {
+        "research": "Transferencia de Recorte a otros controladores",
+        "verdict": "Se ha fijado una evaluación separada del actor y de B12 con 512 inicios conocidos, tres iluminaciones alteradas y controles de meta permutada. No se conoce todavía la respuesta de esos dos consumidores.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F3 control",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}

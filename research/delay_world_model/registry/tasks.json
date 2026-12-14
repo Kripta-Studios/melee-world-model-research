@@ -1,0 +1,1603 @@
+[
+  {
+    "id": "T-F0-01",
+    "title": "Árbol `DWM/`, scripts, contrato y copia base de `M/` **antes de cualquier parche**",
+    "depends_on": [],
+    "dependency_text": "—",
+    "cwd": "$DWM",
+    "inputs": [],
+    "outputs": "`DWM/README.md`, `scripts/{env,check_env,sync_wsl,pull_results,launch_bg,mem_guard,profile_arms,camp}.sh`, `dwm/contract.py`, `dwm/registry/{access,gates,report}.py` (esqueleto), `registry/{tasks.json,task_log.jsonl,access_log.jsonl,arms.json}`",
+    "required_gates": [],
+    "command": "`bash \"/mnt/c/Users/Álvaro Schwiedop/Desktop/KriptaStudios/melee-world-model-research/research/delay_world_model/scripts/sync_wsl.sh\" --snapshot-base && source ~/melee-farm/dwm-code/scripts/env.sh && cd \"$DWM\" && $PY -c \"import dwm.contract as c, dwm.registry.access; print(c.D_TRAIN, c.D_HELD)\" && $PY -m pytest tests/test_env.py -q -k \"sync_excludes or anthropic\"`",
+    "acceptance": "imprime `(0, 1, 2, 4, 6, 12) (3, 8, 18)`; T-SYNC-01 y T-ENV-01 en verde: `dwm/registry/` **sí** llega a `G/dwm-code`, `registry/` y `experiments/` de la raíz no; `check_env.sh` informa **ausencia** de `ANTHROPIC_API_KEY` y de SDK de Anthropic sin imprimir valores; `G/melee-llm-base/` (copia de `M/` previa a los parches, solo lectura) creada con su sha de árbol en `$DWM_REG/baselines/m_base_tree.json`",
+    "budget": "1 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-02",
+    "title": "Aislamiento: `LIVE` configurable, caché propia de Phillip (`import os` + override en `phillip.py:20`), conversión de Phillip **sin red** (`UV_OFFLINE=1`), `PYTHONPATH` de procesos secundarios (`DWM_EXTRA_PYTHONPATH`), flag `--dwm`",
+    "depends_on": [
+      "T-F0-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-01"
+    ],
+    "outputs": "`M/train/farm/{common,phillip,remote,run}.py`, `DWM/tests/test_env.py`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m pytest tests/test_env.py -q -k \"not watcher\"`",
+    "acceptance": "T-ISO-01/02/03, T-ENV-01, T-SYNC-01, T-LAUNCH-01 en verde; sin `--dwm` el comportamiento es idéntico al actual; si la conversión ONNX de Phillip necesitara descargar dependencias, el error lo dice y la tarea queda `BLOCKED` hasta STOP-12",
+    "budget": "1 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-03",
+    "title": "Specs estrictas (`own=0/1`, `tape=0/1`, combinaciones por brazo), `pseed`, specs de espejo distintas, `own=1` también a D0, T = 1 para neutral2, tests de cola con índice lógico y físico. **Crea `FX-SYNTH`**",
+    "depends_on": [
+      "T-F0-02"
+    ],
+    "dependency_text": "02",
+    "cwd": "$MD",
+    "inputs": [
+      "T-F0-02"
+    ],
+    "outputs": "`M/train/farm/{faynt,run}.py`, `M/train/tests/{conftest,test_delay_queue}.py`, `M/tests/test_neutral2.py`",
+    "required_gates": [],
+    "command": "`cd \"$MD\" && $PY -m pytest train/tests/test_delay_queue.py tests/test_neutral2.py -q -k \"not gate_counts\"`",
+    "acceptance": "T-Q-01…06, T-SPEC-01/02, T-N2-01 (test **nuevo** de fronteras) y T-N2-02 en verde; los cuatro tests existentes de `M/tests/test_neutral2.py` siguen en verde",
+    "budget": "1,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-04",
+    "title": "Fixtures `FX-SCRIPTED` (rival `scripted:`), `FX-TRACE`, `FX-SENTINEL`, `FX-TOY`, `FX-TAPE` y líneas base en `registry/baselines/`. Las líneas base de comportamiento histórico se obtienen ejecutando **el árbol base** `G/melee-llm-base` sobre la misma traza",
+    "depends_on": [
+      "T-F0-03"
+    ],
+    "dependency_text": "03",
+    "cwd": "$MD",
+    "inputs": [
+      "T-F0-03"
+    ],
+    "outputs": "`M/train/farm/{scripted,run}.py`, `M/train/tests/{conftest,test_fixtures}.py`, `DWM/tests/{conftest,test_fixtures}.py`",
+    "required_gates": [],
+    "command": "`cd \"$MD\" && $PY -m pytest train/tests/test_fixtures.py tests/test_neutral2.py -q && cd \"$DWM\" && $PY -m pytest tests/test_fixtures.py -q`",
+    "acceptance": "T-FX-01 (el rival `scripted` da el mismo `traj_hash` en dos ejecuciones), T-FX-02 (toda fixture grabada tiene sha en `baselines/`) y T-REG-02 (el selector parcheado activa greedy en los mismos frames que el del árbol base) en verde",
+    "budget": "1 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-05",
+    "title": "Supervisor, integridad de celdas, `campaign build`, generadores de prerregistro, **`camp.sh`**, guardas de reservas y **guarda de acceso previa a la lectura**",
+    "depends_on": [
+      "T-F0-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-01"
+    ],
+    "outputs": "`dwm/farm/{supervisor,campaign,integrity}.py`, `dwm/eval/prereg.py`, `dwm/registry/{access,frozen,gates,report}.py`, `scripts/camp.sh`, `tests/{test_supervisor,test_registry}.py`",
+    "required_gates": [
+      "G-SUPERVISOR-BASE"
+    ],
+    "command": "`G-SUPERVISOR-BASE`",
+    "acceptance": "T-SUP-01…10, T-RNG-02, T-CAMP-01, T-RES-01/02, T-HELD-01, T-SEAL-01 en verde; rechaza escribir en `sweep_1812`, campañas con reservas sin STOP y lecturas de `V_b` sin STOP-B; `camp.sh` se detiene en el primer paso fallido y no regenera contratos sellados",
+    "budget": "2,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-06",
+    "title": "Esquema `dwm-row/1` (con `pair_group`, `design_D`, `rival_id`), normalización, estimador emparejado, veredictos ordenados, α familiar 0,05, adaptador al esquema de `W/pilot/e3`, simulación de potencia",
+    "depends_on": [
+      "T-F0-05"
+    ],
+    "dependency_text": "05",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-05"
+    ],
+    "outputs": "`dwm/farm/normalize.py`, `dwm/eval/{analyze,power_sim}.py`, `tests/{test_analysis,test_power}.py`, `tests/fixtures/prereg_f6_ref.json`",
+    "required_gates": [
+      "G-ESTADISTICA"
+    ],
+    "command": "`G-ESTADISTICA`",
+    "acceptance": "T-SCORE-01, T-STAT-01…11, T-POW-01 en verde. T-STAT-04 y T-STAT-09 usan aquí el **prerregistro sintético de referencia**; se vuelven a medir con el definitivo en T-F6-01",
+    "budget": "2,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-07",
+    "title": "Registros de semillas y rivales; saludo de `RemoteBrain` con la demora (cliente: `remote.py:61-64` guarda `self.delay`; servidor: `:105-110` la envía)",
+    "depends_on": [
+      "T-F0-05"
+    ],
+    "dependency_text": "05",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-05"
+    ],
+    "outputs": "`registry/{seeds.json,rivals.json}`, `tools/inspect_rival.py`, `M/train/farm/remote.py`",
+    "required_gates": [
+      "G-SUPERVISOR"
+    ],
+    "command": "`cd \"$DWM\" && $PY tools/inspect_rival.py --rivals gm,plat,fox_d18_ditto_v4,fox_d18_imitation_v3,fox_d18_vs_yoshi_v3 --out $DWM_REG/rivals.json` y `G-SUPERVISOR`",
+    "acceptance": "`seeds.json` = [00](00_INDICE.md) §6.5, **incluidos los usos históricos** 20000–20003 y 30000–30031; `rivals.json` con sha de pesos y demora leída (anotar si `gm`/`plat` dan 21); las reservas se identifican por **sha del modelo**, no solo por nombre; informe de si algún rival reservado aparece en ejecuciones previas (solo metadatos; ninguna partida); T-RIV-01 en verde",
+    "budget": "0,75 d",
+    "requires_stop": [
+      "STOP-0"
+    ],
+    "stop_condition": "STOP-0 si el barrido vive (carga pesos)",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-08",
+    "title": "Cinta de aleatoriedad `TapeStep` y sus pruebas; el RNG de Phillip se registra aparte (semilla, tamaño y orden de lote)",
+    "depends_on": [
+      "T-F0-03",
+      "T-F0-04",
+      "T-F0-05",
+      "T-F0-07"
+    ],
+    "dependency_text": "03, 04, 05, 07",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-03",
+      "T-F0-04",
+      "T-F0-05",
+      "T-F0-07"
+    ],
+    "outputs": "`dwm/farm/rngtape.py`, `M/train/farm/faynt.py`, `M/train/tests/{test_rng_tape,test_regression}.py`",
+    "required_gates": [
+      "G-RNG"
+    ],
+    "command": "`G-RNG`",
+    "acceptance": "T-RNG-01/03/04, T-RNG-02, T-DET-02 en verde. **Toda comparación emparejada usa `TapeStep` eager**; el grafo es un backend de rendimiento aparte: `G-GRAFO` (T-RNG-05) es opcional y su fallo no bloquea la cinta",
+    "budget": "2 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-09",
+    "title": "`ObsRing`, `FayntPresentBrain` con brazo `A`, `Checker` DWM, carriles terminados, *fallback* registrado",
+    "depends_on": [
+      "T-F0-04",
+      "T-F0-08"
+    ],
+    "dependency_text": "04, 08",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-04",
+      "T-F0-08"
+    ],
+    "outputs": "`M/train/farm/present.py`, `run.py`, `M/train/tests/{test_present_d0,test_present_parity}.py`",
+    "required_gates": [
+      "G-ARNES-BASE"
+    ],
+    "command": "`G-ARNES-BASE`",
+    "acceptance": "T-D0-01…03 (T-D0-03 con una factoría espía de predictor), T-PAR-01/02/05/07/08/09 en verde con `compared == expected_active_seat_frames > 0`",
+    "budget": "4 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-10",
+    "title": "Interfaces `CausalArm`/`OracleArm`/`Observer`; oráculos `E-full`, `E-matched`, `Ea`; adaptador `gamestate_to_row`; **recorrido exacto de `chosen13`** (`last_chosen13`); máscaras de paridad de ítems, OTHER y FoD",
+    "depends_on": [
+      "T-F0-09"
+    ],
+    "dependency_text": "09",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-09"
+    ],
+    "outputs": "`present.py`, `DWM/tests/{test_causality,test_leaks}.py`",
+    "required_gates": [
+      "G-ARNES",
+      "G-ORACULOS"
+    ],
+    "command": "`G-ARNES` y `G-ORACULOS`",
+    "acceptance": "G-ARNES completa (añade T-PAR-06) y T-PAR-03/10, T-CAUS-01 (fixtures)…03, T-LEAK-01/08 en verde, incluido el control positivo sintético",
+    "budget": "2,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-11",
+    "title": "`ShadowSim` (primero el test de `copy_matches_from`), brazos `Es`, `Xp`, `Xz`",
+    "depends_on": [
+      "T-F0-10"
+    ],
+    "dependency_text": "10",
+    "cwd": "$MD",
+    "inputs": [
+      "T-F0-10"
+    ],
+    "outputs": "`M/train/farm/shadow.py`, `M/train/tests/test_shadow.py`",
+    "required_gates": [
+      "G-SOMBRA"
+    ],
+    "command": "`cd \"$MD\" && $PY -m pytest train/tests/test_shadow.py -q -k copy_matches_from` y, después, `G-SOMBRA`",
+    "acceptance": "T-SHADOW-06 en verde **antes** de implementar la sombra; después T-SHADOW-01…05; `Es` con `es_mismatch_frames == 0` en 10.000 frames a D ∈ {1, 6, 12} (estado nativo **y** observación canónica) y cruce de la frontera 1024",
+    "budget": "3,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-12",
+    "title": "F0-D: humo de 8 partidas (20008–20015) y perfilado sobre **un B48 común** (20144–20191): `A`, `E-full`, `E-matched`, `Es`, `Xp` a D = 12 contra Arena D0; `A` a D = 6 contra Base D6; `A` a D = 12 contra `phillip:plat` (336 partidas). Fija `JOBS`",
+    "depends_on": [
+      "T-F0-05",
+      "T-F0-06",
+      "T-F0-07",
+      "T-F0-08",
+      "T-F0-09",
+      "T-F0-10",
+      "T-F0-11"
+    ],
+    "dependency_text": "05–11",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-05",
+      "T-F0-06",
+      "T-F0-07",
+      "T-F0-08",
+      "T-F0-09",
+      "T-F0-10",
+      "T-F0-11"
+    ],
+    "outputs": "`$DWM_EXP/F0-profile/profile.json`",
+    "required_gates": [],
+    "command": "`CAMP(F0-smoke, 1)`; `CAMP(F0-profile, 1)`; `cd \"$DWM\" && bash scripts/profile_arms.sh --exp F0-profile --out $DWM_EXP/F0-profile/profile.json`",
+    "acceptance": "f/s, frames por partida, `shadow_ms`, RSS máximo y VRAM por proceso y por brazo, incluido el perfil con Phillip; `JOBS` y presupuesto de RAM (RSS máximo × procesos + 2 GB) escritos en `profile.json`; costes de [05](05_EXPERIMENTOS.md) y [08](08_INFRA_Y_COMPUTO.md) corregidos por enmienda",
+    "budget": "0,5 d + ≈ 6–10 h",
+    "requires_stop": [
+      "STOP-0"
+    ],
+    "stop_condition": "STOP-0",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-13",
+    "title": "Telemetría (después de congelar la decisión), `traj_hash` y `simlog` en **dos etapas**: `farm.run` entrega al registrador el input ensamblado antes de `env.step` y el estado, el input aplicado y el terminal después del paso, antes de cualquier reinicio; `DWM_SIMLOG_DIR`; cierre terminal; disponibilidad de mandos por jugador",
+    "depends_on": [
+      "T-F0-10"
+    ],
+    "dependency_text": "10",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-10"
+    ],
+    "outputs": "`present.py`, `M/train/farm/run.py`, `dwm/data/simlog.py`, `tests/test_data.py`",
+    "required_gates": [
+      "G-DATOS-SIM"
+    ],
+    "command": "`G-DATOS-SIM`; `cd \"$DWM\" && $PY -m pytest tests/test_leaks.py -q -k telemetry_rate`; `cd \"$MD\" && $PY -m pytest train/tests/test_regression.py -q -k eager_single_process`",
+    "acceptance": "T-DATA-04/05/08, T-DET-02 en verde; T-LEAK-08 repetido **con el registrador real**: activar telemetría o `simlog` no cambia decisiones; el último frame de cada partida queda registrado",
+    "budget": "2 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-14",
+    "title": "Regresión histórica de la granja: los parches no cambian el comportamiento por defecto",
+    "depends_on": [
+      "T-F0-03",
+      "T-F0-09",
+      "T-F0-13"
+    ],
+    "dependency_text": "03, 09, 13",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-03",
+      "T-F0-09",
+      "T-F0-13"
+    ],
+    "outputs": "—",
+    "required_gates": [
+      "G-HIST-FARM"
+    ],
+    "command": "`G-HIST-FARM` (≈ 30 min de granja)",
+    "acceptance": "T-REG-01 (Yoshi 11/48, margen −1,3125; **único** uso permitido del bloque histórico 10000–10047), T-REG-04 (árbol base frente a árbol parcheado, representación canónica idéntica) y T-DET-03 (ruido del grafo, solo línea base) en verde",
+    "budget": "0,5 d",
+    "requires_stop": [
+      "STOP-0"
+    ],
+    "stop_condition": "STOP-0",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-15",
+    "title": "Vigilante de Push-T (solo lectura; rutas reales y profundidad 5 de [11](11_LECCIONES_JEPA_PUSHT.md) §6) y **primera lectura**",
+    "depends_on": [
+      "T-F0-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-01"
+    ],
+    "outputs": "`dwm/registry/pusht_watch.py`, `tests/test_env.py`",
+    "required_gates": [
+      "G-VIGIA"
+    ],
+    "command": "`G-VIGIA` y el comando de T-F0-15b",
+    "acceptance": "T-WATCH-01 en verde; no crea nada bajo `J/`; primera línea en `pusht_watch.jsonl`",
+    "budget": "0,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-15b",
+    "title": "**Relectura de Push-T** (tarea recurrente, regla 7)",
+    "depends_on": [
+      "T-F0-15"
+    ],
+    "dependency_text": "15",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-15"
+    ],
+    "outputs": "`$DWM_REG/pusht_watch.jsonl`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.pusht_watch --root \"/mnt/c/Users/Álvaro Schwiedop/Desktop/KriptaStudios/investigacion-encoder-jepa-pusht\" --maxdepth 5 --out $DWM_REG/pusht_watch.jsonl`",
+    "acceptance": "una línea por veredicto nuevo con la acción de [11](11_LECCIONES_JEPA_PUSHT.md) §5, o una línea `sin_cambios` con la última hora UTC leída; si contradice una decisión tomada: enmienda fechada y el STOP de la fase",
+    "budget": "0,25 d cada vez",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-16",
+    "title": "**F0a + F0b + F0c** (624 partidas; 20048–20143). F0a y F0b comparten bloque, `pair_group=F0ab` y `campaign_seed`",
+    "depends_on": [
+      "T-F0-05",
+      "T-F0-06",
+      "T-F0-07",
+      "T-F0-08",
+      "T-F0-09",
+      "T-F0-12",
+      "T-F0-13",
+      "T-F0-14"
+    ],
+    "dependency_text": "05–09, 12–14",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-05",
+      "T-F0-06",
+      "T-F0-07",
+      "T-F0-08",
+      "T-F0-09",
+      "T-F0-12",
+      "T-F0-13",
+      "T-F0-14"
+    ],
+    "outputs": "`$DWM_EXP/{F0a,F0b,F0c}/{PREREG.md,PREREG.sha256,prereg.json,contract.json,REPORT.md}`",
+    "required_gates": [],
+    "command": "`CAMP(F0a, JOBS)`; `CAMP(F0b, JOBS)`; `CAMP(F0c, JOBS)`; `cd \"$DWM\" && $PY -m dwm.eval.analyze --rows $DWM_EXP/F0a/rows.jsonl $DWM_EXP/F0b/rows.jsonl --prereg $DWM_EXP/F0b/prereg.json --pair-group F0ab --out $DWM_EXP/F0b/analysis_joint.json`",
+    "acceptance": "puertas G-ARNES, G-RNG, G-SUPERVISOR, G-ESTADISTICA, G-HIST-FARM registradas; F0a: efecto de un frame con `own` ∈ {0, 1} y agrupación homogénea, con IC emparejado; F0b: neutral2 frente a las celdas `own=1` de F0a (análisis conjunto por `pair_group`); F0c: `A` contra `plat`, contraste unilateral **solo** en D = 12",
+    "budget": "1 d + 7–13 h",
+    "requires_stop": [
+      "STOP-0"
+    ],
+    "stop_condition": "STOP-0",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-17",
+    "title": "Informe de F0",
+    "depends_on": [
+      "T-F0-01",
+      "T-F0-02",
+      "T-F0-03",
+      "T-F0-04",
+      "T-F0-05",
+      "T-F0-06",
+      "T-F0-07",
+      "T-F0-08",
+      "T-F0-09",
+      "T-F0-10",
+      "T-F0-11",
+      "T-F0-12",
+      "T-F0-13",
+      "T-F0-14",
+      "T-F0-15",
+      "T-F0-16"
+    ],
+    "dependency_text": "01–16",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-01",
+      "T-F0-02",
+      "T-F0-03",
+      "T-F0-04",
+      "T-F0-05",
+      "T-F0-06",
+      "T-F0-07",
+      "T-F0-08",
+      "T-F0-09",
+      "T-F0-10",
+      "T-F0-11",
+      "T-F0-12",
+      "T-F0-13",
+      "T-F0-14",
+      "T-F0-15",
+      "T-F0-16"
+    ],
+    "outputs": "`$DWM_EXP/F0/REPORT.md`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.report check --exp F0 && $PY -m dwm.registry.access check --phase F3a --expect-denied STOP-A`",
+    "acceptance": "lista de puertas en verde, paridades, perfilado, lectura de F0a/b/c, lo no verificado; la guarda deniega F3a hasta que el humano abra STOP-A",
+    "budget": "0,5 d",
+    "requires_stop": [
+      "STOP-A"
+    ],
+    "stop_condition": "**STOP-A**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-18",
+    "title": "Verificar el repositorio público de Mateo (HEAD, E45, E47) frente al fork local",
+    "depends_on": [],
+    "dependency_text": "—",
+    "cwd": "$DWM",
+    "inputs": [],
+    "outputs": "`$DWM_EXP/F0/MATEO_UPSTREAM.md`",
+    "required_gates": [],
+    "command": "(1) sin red: `git -C \"/mnt/c/Users/Álvaro Schwiedop/Desktop/KriptaStudios/melee-llm-neutral2-pr\" rev-parse HEAD`; (2) **tras STOP-12**: `git clone --depth 1 https://github.com/mateo19182/melee-llm \"$G/dwm-data/upstream/melee-llm\"` y lectura de `docs/experiments/E4*.md` en ese clon",
+    "acceptance": "revisión local anotada; diferencias con la pública anotadas; [01](01_BENCHMARKS_Y_SOTA.md) B3 enmendado si cambian las referencias. Sin autorización queda `BLOCKED` (paso 2) **sin bloquear** el resto de F0 ni STOP-A",
+    "budget": "0,25 d",
+    "requires_stop": [
+      "STOP-12"
+    ],
+    "stop_condition": "STOP-12 (paso 2)",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F0-19",
+    "title": "Colocar y verificar el checkpoint W1-L (`L0`) desde la **copia local** (no requiere descarga)",
+    "depends_on": [
+      "T-F0-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-01"
+    ],
+    "outputs": "`$DWM_CKPT/l0/{w1l_actions_s1.pt,w1l_actions_s1.config.json}`",
+    "required_gates": [],
+    "command": "`mkdir -p $DWM_CKPT/l0 && cp \"/mnt/d/melee-data/e1_runs/w1_pair_seed1_local/w1l_seed1_actions_auto_20261129-023407/ckpt.pt\" $DWM_CKPT/l0/w1l_actions_s1.pt && cp \"/mnt/d/melee-data/e1_runs/w1_pair_seed1_local/w1l_seed1_actions_auto_20261129-023407/config.json\" $DWM_CKPT/l0/w1l_actions_s1.config.json && cd \"$DWM\" && $PY -m dwm.registry.frozen check-file --path $DWM_CKPT/l0/w1l_actions_s1.pt --sha256 20a9335437bd1e3f3e8de802cda888fbb0d4a6d74950dbf00dee16b82d116491`",
+    "acceptance": "sha256 completo idéntico; `enc_kind=prereg` (BlockEncoder, NC33, sin sidecar) anotado",
+    "budget": "0,25 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F1-01",
+    "title": "Ventanas causales **acotadas** sobre memmap (implementación nueva; no se reutiliza la materialización de `E1/data.py:85-106`), `to_nc61` con el sidecar de proyectiles, `sample_windows(oracle=False, Dmax, …)`, máscaras, guardas anti-fuga",
+    "depends_on": [
+      "T-F0-01"
+    ],
+    "dependency_text": "F0-01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-01"
+    ],
+    "outputs": "`dwm/data/{windows,leak}.py`, `tests/{test_data,test_leaks}.py`",
+    "required_gates": [
+      "G-DATOS-OFFLINE"
+    ],
+    "command": "`G-DATOS-OFFLINE`",
+    "acceptance": "T-ALIGN-01…03, T-DATA-01…03/09, T-LEAK-02/04/06 en verde (T-LEAK-02 con el predictor de juguete; T-ALIGN-01 sobre la fixture y el subconjunto permitido de E0); RSS < 6 GB al iterar R-FOX",
+    "budget": "2 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F1-02",
+    "title": "F1-1: evaluador de sondas sobre **`V_a`-128** (primeras 128 partidas de `V_a` por sha; 16 anclas por partida con el RNG registrado) y lectura descriptiva de las 60 partidas val de R-PAR que pertenecen a `V_a`. **La réplica histórica completa (128 de R-PAR) pasa a STOP-B**",
+    "depends_on": [
+      "T-F1-01",
+      "T-F0-19"
+    ],
+    "dependency_text": "01, F0-19",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-01",
+      "T-F0-19"
+    ],
+    "outputs": "`dwm/eval/probes.py`, `$DWM_EXP/F1/{probes_l0.json,probes_l0_rpar_va.json}`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.eval.probes --ckpt $DWM_CKPT/l0/w1l_actions_s1.pt --split val_a --games 128 --fields action --out $DWM_EXP/F1/probes_l0.json && $PY -m dwm.eval.probes --ckpt $DWM_CKPT/l0/w1l_actions_s1.pt --split rpar_val_a --fields action --out $DWM_EXP/F1/probes_l0_rpar_va.json && $PY -m pytest tests/test_gym.py -q -k probe_evaluator && $PY -m dwm.registry.access check --phase rpar_val --expect-denied STOP-B`",
+    "acceptance": "T-PROBE-01 en verde; sonda de animación de W1-L s1 y control aleatorio **remedido** con IC por partida (sin umbral: la cifra histórica 11,96 % se contrasta en STOP-B); la guarda deniega el split con partidas de `V_b`",
+    "budget": "1 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F1-03",
+    "title": "Entrenador de encoders de un frame y **matriz F1** (`configs/matrix_F1.json`): `inv`, `noinv`, `invperm`, `sig`, `rec`, `rnd128`, `inv64`, `rnd64`, `sup64`, `inv_k4`; LayerNorm en el proyector; piloto de 200 pasos que congela **una sola vez** el presupuesto común",
+    "depends_on": [
+      "T-F1-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-01"
+    ],
+    "outputs": "`dwm/models/{encoders,inverse,regularizers}.py`, `dwm/train/{train_encoder,run_matrix,pilot}.py`, `configs/enc_{inv,noinv,invperm,sig,rec,rnd128,inv64,rnd64,sup64,inv_k4}.json`, `configs/matrix_F1.json`",
+    "required_gates": [
+      "G-ENCODER-BASE"
+    ],
+    "command": "`G-ENCODER-BASE`; humo: `cd \"$DWM\" && for c in inv noinv invperm sig rec rnd128 inv64 rnd64 sup64 inv_k4; do $PY -m dwm.train.train_encoder --config configs/enc_$c.json --seed 0 --max-steps 50 --games-train 16 --games-val 8 --out /tmp/dwm_smoke_enc_$c; done`; piloto: `$PY -m dwm.train.pilot --matrix configs/matrix_F1.json --steps 200 --out $DWM_EXP/F1/budget.json`",
+    "acceptance": "T-LEAK-03/05/07, T-MODEL-07, T-DET-01 en verde; humo de **todas** las variantes sin NaN (50 pasos: funcionamiento); `budget.json` con posiciones/s, VRAM, RSS y el número de actualizaciones común (200 pasos: perfilado); cada config declara optimizador, LR, lote, actualizaciones, horizonte, máscara, distribución de D, gradientes y pesos de pérdida",
+    "budget": "3 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F1-04",
+    "title": "F1-3: entrenar la matriz (`inv`, `noinv`, `invperm` con semillas 0, 1, 2; el resto con semilla 0; `rnd128`/`rnd64` sin entrenamiento) y sondas. El manifiesto `runs.json` se **genera** a partir de las configs y los `run.json`",
+    "depends_on": [
+      "T-F1-02",
+      "T-F1-03"
+    ],
+    "dependency_text": "02, 03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-02",
+      "T-F1-03"
+    ],
+    "outputs": "`$DWM_CKPT/enc/*/{step_0,step_500,step_1000,step_2000,step_4000,final}.pt`, `$DWM_EXP/F1/{runs.json,probes.json}`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.train.run_matrix --matrix configs/matrix_F1.json --out $DWM_CKPT/enc --manifest $DWM_EXP/F1/runs.json && $PY -m dwm.eval.probes --runs $DWM_EXP/F1/runs.json --split val_a --games 128 --out $DWM_EXP/F1/probes.json`",
+    "acceptance": "14 entrenamientos + 2 encoders aleatorios en `runs.json` con sha; instantáneas individuales de los pasos 0, 500, 1.000, 2.000, 4.000 y final (un `last.pt` sobrescrito no sirve al gimnasio); tabla de sondas por campo con IC por partida; **ninguna decisión de selección** ni elección de semilla por puntuación",
+    "budget": "1,5 d + GPU",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F1-05",
+    "title": "F1-2: **M-PERM-obs** (persistencia en train para Δ ∈ {1, 2, 4, 8, 16}; pérdida de legibilidad = sonda aleatoria − sonda JEPA sobre las anclas de `V_a`-128; Spearman con IC por partida) e intervención k = 1 frente a k = 4 (`inv` frente a `inv_k4`, misma arquitectura, datos y presupuesto)",
+    "depends_on": [
+      "T-F1-04"
+    ],
+    "dependency_text": "04",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-04"
+    ],
+    "outputs": "`dwm/eval/perm_obs.py`, `tests/test_gym.py`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m pytest tests/test_gym.py -q -k perm && $PY -m dwm.eval.perm_obs --persistence-split train --probe-split val_a --games 128 --lags 1,2,4,8,16 --encoders $DWM_EXP/F1/runs.json --compare inv_s0,inv_k4_s0 --out $DWM_EXP/F1/perm_obs.json`",
+    "acceptance": "T-PERM-01 en verde; resultado redactado como evidencia **compatible o incompatible** con la hipótesis de permanencia (no como confirmación causal); decisión escrita sobre si hay ambigüedad que justifique el M-PERM sintético (que exigiría enmienda previa)",
+    "budget": "1 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F1-06",
+    "title": "F1-4: gimnasio de cinco ejes sobre **replays** (SIM-TRAJ y banco se añaden en T-F2-06)",
+    "depends_on": [
+      "T-F1-04"
+    ],
+    "dependency_text": "04",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-04"
+    ],
+    "outputs": "`dwm/eval/gym.py`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m pytest tests/test_gym.py -q -k \"gym_reports\" && $PY -m dwm.eval.gym --runs $DWM_EXP/F1/runs.json --dists replays --steps 0,500,1000,2000,4000,final --out $DWM_EXP/F1/gym.json`",
+    "acceptance": "T-GYM-01 (parte sintética) en verde; sensibilidad absoluta y relativa; sin puntuación agregada; `simtraj` y `bank` figuran como `pending`",
+    "budget": "1,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F1-07",
+    "title": "Cierre **provisional** de F1",
+    "depends_on": [
+      "T-F1-02",
+      "T-F1-03",
+      "T-F1-04",
+      "T-F1-05",
+      "T-F1-06",
+      "T-F0-15b"
+    ],
+    "dependency_text": "02–06, F0-15b",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-02",
+      "T-F1-03",
+      "T-F1-04",
+      "T-F1-05",
+      "T-F1-06",
+      "T-F0-15b"
+    ],
+    "outputs": "`$DWM_EXP/F1/REPORT.md`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.report check --exp F1 --require variants,hashes,probes,perm_obs,gym:replays --pending gym:simtraj,gym:bank --no-held`",
+    "acceptance": "manifiesto de variantes y hashes completo, resultados presentes, ausencia de `D_HELD` y de `V_b`, distribuciones pendientes declaradas; informe diagnóstico: la selección se hace en T-F2-09a",
+    "budget": "0,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-01",
+    "title": "F2-1: dinámicas y cabezas (`dense12`, `sparse` con despliegue predicho), recuento de parámetros, y **matriz F2-1** (10 entrenamientos): cuatro geometrías (`S`, geo-T, geo-R, `S-geo`) en `dense12` con semilla 0; fijada la geometría principal, `sparse` con semilla 0 y `dense12` con semillas 1 y 2 para `S` y para la geometría principal",
+    "depends_on": [
+      "T-F1-01",
+      "T-F0-17"
+    ],
+    "dependency_text": "F1-01, F0-17",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-01",
+      "T-F0-17"
+    ],
+    "outputs": "`dwm/models/{dynamics,heads,count,geo}.py`, `dwm/train/train_dynamics.py`, `configs/dyn_{S,SgeoT,SgeoR,Sgeo}.json`, `configs/matrix_F2-1.json`, `$DWM_EXP/F2/{GEO_MAIN.md,models_S.json}`",
+    "required_gates": [
+      "G-DINAMICA-BASE"
+    ],
+    "command": "`G-DINAMICA-BASE`; `cd \"$MD\" && $PY -m pytest train/tests/test_shadow.py -q -k mirror_physics`; `cd \"$DWM\" && $PY -m dwm.models.count --config configs/dyn_S.json --out $DWM_EXP/F2/budget_S.json && $PY -m dwm.train.run_matrix --matrix configs/matrix_F2-1.json --stage geo --out $DWM_CKPT/dyn --manifest $DWM_EXP/F2/models_S.json && $PY -m dwm.eval.offline_present --models $DWM_EXP/F2/models_S.json --split val_a --D 1,2,4,6,12 --opp persist,unk,oracle --out $DWM_EXP/F2/present_S.json && $PY -m dwm.eval.select geo --present $DWM_EXP/F2/present_S.json --geo-test $DWM_REG/baselines/geo01b.json --out $DWM_EXP/F2/GEO_MAIN.md && $PY -m dwm.train.run_matrix --matrix configs/matrix_F2-1.json --stage main --out $DWM_CKPT/dyn --manifest $DWM_EXP/F2/models_S.json`",
+    "acceptance": "T-MODEL-01/02/03/05/13/14 y T-GEO-01a en verde; T-GEO-01b registra por escenario y condición dónde vale la correspondencia física reflejada (el aumento se desactiva donde falle); geometría principal fijada **antes** de comparar representaciones (por defecto `S-geo` donde pasa T-GEO-01b, salvo inferioridad offline frente a `S` con límite superior del IC < 0 en `V_a`); la ablación factorial queda **reducida expresamente** a estos 10 entrenamientos; ninguna lectura de D = 18",
+    "budget": "3 d + GPU",
+    "requires_stop": [
+      "STOP-A"
+    ],
+    "stop_condition": "STOP-A",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-02",
+    "title": "F2-2: recogida de SIM-TRAJ (432 partidas; 31000–31431; modo SIMTRAJ24/12; almacenamiento por fragmentos)",
+    "depends_on": [
+      "T-F0-12",
+      "T-F0-13",
+      "T-F0-17"
+    ],
+    "dependency_text": "F0-12, F0-13, F0-17",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-12",
+      "T-F0-13",
+      "T-F0-17"
+    ],
+    "outputs": "`$DWM_DATA/simtraj/v1/`",
+    "required_gates": [],
+    "command": "`CAMP(SIMTRAJ, JOBS)`; `cd \"$DWM\" && $PY -m dwm.data.simlog verify --dir $DWM_DATA/simtraj/v1`",
+    "acceptance": "manifiesto con sha; `chosen13`, `sent_raw`, `applied_raw`, máscaras y metadatos presentes y comprimidos; presupuesto de disco **proyectado tras las primeras 24 partidas** (el esquema ocupa ≥ 6,14 GB sin comprimir antes de los campos crudos; se para si la proyección deja < 20 GB libres)",
+    "budget": "0,5 d + 5–9 h",
+    "requires_stop": [
+      "STOP-A"
+    ],
+    "stop_condition": "STOP-A",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-03a",
+    "title": "F2-3 (entrenamiento): **matriz F2-3** (`configs/matrix_F2-3.json`): `L2-Z`, `H`, `H-RND`, `H-SUP`, control directo no composicional (`DYN-DIR`) y controles marginal y condicional, con la misma GRU y la geometría principal; `L0` se integra **sin reentrenar**. Genera `models.json`",
+    "depends_on": [
+      "T-F2-01",
+      "T-F1-04"
+    ],
+    "dependency_text": "01, F1-04",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-01",
+      "T-F1-04"
+    ],
+    "outputs": "`configs/dyn_{L2Z,H,HRND,HSUP,DIR}.json`, `configs/matrix_F2-3.json`, `$DWM_EXP/F2/models.json`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.train.run_matrix --matrix configs/matrix_F2-3.json --include $DWM_EXP/F2/models_S.json --l0 $DWM_CKPT/l0/w1l_actions_s1.pt --out $DWM_CKPT/dyn --manifest $DWM_EXP/F2/models.json`",
+    "acceptance": "`models.json` con ruta, sha, config, semilla y presupuesto por módulo de **todos** los modelos (`S`, geometría principal, `L0`, `L2-Z`, `H`, `H-RND`, `H-SUP`, controles); `H`, `H-RND` y `H-SUP` comparten exactamente la geometría estructurada",
+    "budget": "1,5 d + GPU",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-03",
+    "title": "F2-3 (integración): `PresentModel`, brazos `S`, `S-geo`, `L0`, `L2-Z`, `H`, `H-RND`, `H-SUP` en la granja; evaluación offline solo en `D_TRAIN` y `V_a`",
+    "depends_on": [
+      "T-F2-03a",
+      "T-F0-10"
+    ],
+    "dependency_text": "03a, F0-10",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-03a",
+      "T-F0-10"
+    ],
+    "outputs": "`dwm/models/{present,l0}.py`, `M/train/farm/present.py`, `$DWM_EXP/F2/present.json`",
+    "required_gates": [
+      "G-DINAMICA-BASE"
+    ],
+    "command": "`G-DINAMICA-BASE` y `cd \"$DWM\" && $PY -m dwm.eval.offline_present --models $DWM_EXP/F2/models.json --split val_a --D 1,2,4,6,12 --opp persist,unk,oracle --out $DWM_EXP/F2/present.json`",
+    "acceptance": "T-MODEL-04/06/10, T-D0-01 y T-CAUS-01 por brazo en verde; `L2-Z` se inicia con `decode(z_F)` (T-MODEL-15); tabla por campo frente a persistencia; presupuesto por módulo registrado. La latencia se difiere a T-F2-08 y T-CQ-01 a T-F4-01",
+    "budget": "3 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-04",
+    "title": "F2-4: rival `q-lim`: entrenador, config y checkpoint; cadena de longitud `min(D, 12)` más persistencia",
+    "depends_on": [
+      "T-F2-03"
+    ],
+    "dependency_text": "03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-03"
+    ],
+    "outputs": "`dwm/models/rival.py`, `dwm/train/train_q.py`, `configs/q_lim.json`, `$DWM_CKPT/q/qlim_s0`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m pytest tests/test_models.py -q -k qlim && $PY -m dwm.train.train_q --config configs/q_lim.json --seed 0 --out $DWM_CKPT/q/qlim_s0 && $PY -m dwm.eval.offline_present --models $DWM_EXP/F2/models.json --q $DWM_CKPT/q/qlim_s0 --split val_a --D 1,2,4,6,12 --opp persist,unk,oracle,q --out $DWM_EXP/F2/present_q.json`",
+    "acceptance": "T-QLIM-01 en verde (D = 0 cadena vacía; D = 12 no supera el límite del muestreador; D = 18 persiste el último mando); NLL frente a marginal y persistencia, y efecto sobre animación del rival y contacto, registrados por separado. La promoción de q se decide en F3a-q (T-F3-01q), no aquí",
+    "budget": "1,5 d + GPU",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-05",
+    "title": "F2-5: concordancia con Faynt y **cruce 2×2 de cachés** sobre las 24 partidas val de SIM-TRAJ por demora (trazas de `A`); el cruce sobre trazas de `S`, `W-cand` y `CQ-full` se repite en T-F3-03",
+    "depends_on": [
+      "T-F2-02",
+      "T-F2-03"
+    ],
+    "dependency_text": "02, 03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-02",
+      "T-F2-03"
+    ],
+    "outputs": "`dwm/eval/{agree_faynt,cache_cross}.py`, `tests/test_cross.py`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.eval.agree_faynt --models $DWM_EXP/F2/models.json --D 6,12 --games 24 --split val_a --out $DWM_EXP/F2/agree.json && $PY -m dwm.eval.cache_cross --models $DWM_EXP/F2/models.json --traces $DWM_DATA/simtraj/v1 --split val --D 2,12 --games 24 --out $DWM_EXP/F2/cache_cross.json && $PY -m pytest tests/test_cross.py -q -k cross`",
+    "acceptance": "T-CROSS-01 en verde; cuatro celdas por modelo; divergencia de decisiones respecto a Faynt por modelo (insumo de la regla de `W-cand`)",
+    "budget": "1,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-06",
+    "title": "F2-6: SIM-BANK-v2 con el protocolo cerrado de [03](03_DATOS.md) §6: evaluador sintético → generación → verificación → puerta → evaluación; después, gimnasio con las tres distribuciones",
+    "depends_on": [
+      "T-F0-11",
+      "T-F2-02",
+      "T-F2-03"
+    ],
+    "dependency_text": "F0-11, 02, 03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-11",
+      "T-F2-02",
+      "T-F2-03"
+    ],
+    "outputs": "`dwm/data/bank.py`, `dwm/eval/bank_eval.py`, `tests/test_bank.py`",
+    "required_gates": [
+      "G-BANCO",
+      "G-ENCODER"
+    ],
+    "command": "`cd \"$DWM\" && $PY -m pytest tests/test_bank.py -q -k \"synthetic or shortcut or crossed\" && $PY -m dwm.data.bank build --sources $DWM_DATA/simtraj/v1 --split-by origin_game --max-roots 4096 --max-candidates 16384 --families 2048 --fit 512 --lengths 2,4,6,12 --primary first_contact --primary-lengths 6,12 --seed0 33000 --out $DWM_DATA/bank/v2 && $PY -m dwm.data.bank verify --dir $DWM_DATA/bank/v2`; `G-BANCO`; `cd \"$DWM\" && $PY -m dwm.eval.bank_eval --models $DWM_EXP/F2/models.json --bank $DWM_DATA/bank/v2 --fit-split fit --eval-split eval --out $DWM_EXP/F2/bank.json && $PY -m dwm.eval.gym --runs $DWM_EXP/F1/runs.json --dists replays,simtraj,bank --steps 0,500,1000,2000,4000,final --out $DWM_EXP/F1/gym.json`; `DWM_GYM_JSON=$DWM_EXP/F1/gym.json G-ENCODER`",
+    "acceptance": "T-DATA-06/07, T-BANK-01/02, T-MODEL-12 en verde; denominador completo (candidatas, familias, exclusiones por empate simultáneo) registrado; acierto individual balanceado, signo de la interacción y controles por modelo con IC agrupado por partida de origen; **ninguna rama de L = 18**; gimnasio con las tres distribuciones y G-ENCODER completa",
+    "budget": "3 d + ≤ 8–14 h",
+    "requires_stop": [
+      "STOP-0"
+    ],
+    "stop_condition": "STOP-0 si el barrido vive",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-07",
+    "title": "F2-7: etapa 2b: **matriz F2-7** (ajuste con colas reales de SIM-TRAJ train más replays, y control solo con replays de igual coste) para `S`, `H` y `L2-Z`; regenera el manifiesto y repite F2-5 y F2-6 para las dos variantes",
+    "depends_on": [
+      "T-F2-02",
+      "T-F2-03",
+      "T-F2-05",
+      "T-F2-06"
+    ],
+    "dependency_text": "02, 03, 05, 06",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-02",
+      "T-F2-03",
+      "T-F2-05",
+      "T-F2-06"
+    ],
+    "outputs": "`configs/dyn_*_2b.json`, `configs/matrix_F2-7.json`, `$DWM_EXP/F2/{models_2b.json,present_2b.json,bank_2b.json,cache_cross_2b.json}`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.train.run_matrix --matrix configs/matrix_F2-7.json --include $DWM_EXP/F2/models.json --out $DWM_CKPT/dyn --manifest $DWM_EXP/F2/models_2b.json && $PY -m dwm.eval.offline_present --models $DWM_EXP/F2/models_2b.json --split val_a --D 1,2,4,6,12 --opp persist,unk,oracle --out $DWM_EXP/F2/present_2b.json && $PY -m dwm.eval.bank_eval --models $DWM_EXP/F2/models_2b.json --bank $DWM_DATA/bank/v2 --fit-split fit --eval-split eval --out $DWM_EXP/F2/bank_2b.json && $PY -m dwm.eval.cache_cross --models $DWM_EXP/F2/models_2b.json --traces $DWM_DATA/simtraj/v1 --split val --D 2,12 --games 24 --out $DWM_EXP/F2/cache_cross_2b.json`",
+    "acceptance": "selección con **ambos** regímenes (humano y trayectorias del bot); la variante elegida por modelo queda escrita antes de T-F2-09a",
+    "budget": "1,5 d + GPU",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-08",
+    "title": "F2-8: latencia",
+    "depends_on": [
+      "T-F2-03"
+    ],
+    "dependency_text": "03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-03"
+    ],
+    "outputs": "`dwm/eval/latency.py`, `tests/test_latency.py`",
+    "required_gates": [
+      "G-TIEMPO-REAL"
+    ],
+    "command": "`G-TIEMPO-REAL` y `cd \"$DWM\" && $PY -m dwm.eval.latency --models $DWM_EXP/F2/models.json --D 6,12 --reps 10000 --threads 2,8 --devices cpu,cuda --out $DWM_EXP/F2/latency.json`",
+    "acceptance": "T-LAT-01/02; el umbral de 10 ms p99 corresponde a **predictor + adaptador**; la política se mide aparte; `NO_EVALUABLE` bloquea una **afirmación de tiempo real**, no las partidas de SIM (sin plazo por decisión)",
+    "budget": "0,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-09a",
+    "title": "Cierre de F1/F2 (1): elección **registrada** de candidatos y de `W-cand`, y congelación de candidatos, **antes de leer `V_b`**",
+    "depends_on": [
+      "T-F2-03",
+      "T-F2-04",
+      "T-F2-05",
+      "T-F2-06",
+      "T-F2-07",
+      "T-F2-08",
+      "T-F1-07",
+      "T-F0-15b"
+    ],
+    "dependency_text": "03–08, F1-07, F0-15b",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-03",
+      "T-F2-04",
+      "T-F2-05",
+      "T-F2-06",
+      "T-F2-07",
+      "T-F2-08",
+      "T-F1-07",
+      "T-F0-15b"
+    ],
+    "outputs": "`$DWM_EXP/F2/{WCAND.json,REPORT_VA.md}`, `$DWM_REG/frozen/candidates_stopB.sha256`",
+    "required_gates": [
+      "G-CONGELACION"
+    ],
+    "command": "`cd \"$DWM\" && $PY -m dwm.eval.select wcand --models $DWM_EXP/F2/models_2b.json --bank $DWM_EXP/F2/bank_2b.json --cross $DWM_EXP/F2/cache_cross_2b.json --present $DWM_EXP/F2/present_2b.json --out $DWM_EXP/F2/WCAND.json && $PY -m dwm.registry.frozen write --manifest candidates_stopB --from $DWM_EXP/F2/WCAND.json && $PY -m dwm.registry.frozen verify --manifest candidates_stopB`; `G-CONGELACION`; `$PY -m dwm.registry.access check --phase V_b --expect-denied STOP-B`",
+    "acceptance": "regla determinista de [00](00_INDICE.md) §6.1 aplicada (validez técnica → puerta del banco → acierto balanceado → divergencia; empates a `H`); si ambos candidatos incumplen causalidad o integridad, la tarea queda `BLOCKED` y STOP-B no se presenta; el manifiesto no se reescribe después",
+    "budget": "0,5 d",
+    "requires_stop": [
+      "STOP-B"
+    ],
+    "stop_condition": "**STOP-B**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F2-09b",
+    "title": "Cierre de F1/F2 (2): **pasada única conjunta de `V_b`** y réplicas históricas autorizadas",
+    "depends_on": [
+      "T-F2-09a"
+    ],
+    "dependency_text": "09a",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F2-09a"
+    ],
+    "outputs": "`$DWM_EXP/F2/{closure_vb.json,REPORT.md}`, `$DWM_REG/baselines/rpar_hist_by_sha.json`",
+    "required_gates": [
+      "G-HIST-REP"
+    ],
+    "command": "(tras la validación humana) `cd \"$DWM\" && $PY -m dwm.registry.access open --stop STOP-B --note \"candidatos registrados; pasada unica de V_b\" && $PY -m dwm.eval.closure vb --candidates $DWM_REG/frozen/candidates_stopB.sha256 --out $DWM_EXP/F2/closure_vb.json --hist-out $DWM_REG/baselines/rpar_hist_by_sha.json && $PY -m dwm.registry.report check --exp F2`; `G-HIST-REP`",
+    "acceptance": "una sola lectura de `V_b` en `access_log.jsonl`; tablas de cierre por candidato; agregados históricos de R-PAR por sha conservados (T-MODEL-08: 11,96 ± 1 pp y 96,78 ± 1 pp; T-MODEL-09 a D = 6 y 12); si una réplica no cuadra se documenta la diferencia sin declarar incorrecto el evaluador; **las tablas de `V_b` no cambian la elección registrada**",
+    "budget": "0,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F3-01",
+    "title": "**F3a** mecanismo: `A, A0, E-matched, Ea, Xp, Xz` a D ∈ {2, 12} contra `faynt:10M-Arena/FOX` (576; 30192–30287; `pair_group=F3a`). Ampliación condicional `Xp − A` (192; 30288–30383) según la regla del prerregistro",
+    "depends_on": [
+      "T-F0-17"
+    ],
+    "dependency_text": "F0-17",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F0-17"
+    ],
+    "outputs": "`$DWM_EXP/F3a/…`, `$DWM_EXP/F3a-amp/…`",
+    "required_gates": [
+      "G-ORACULOS",
+      "G-SOMBRA"
+    ],
+    "command": "`G-ORACULOS`, `G-SOMBRA`, `CAMP(F3a, JOBS)`; si la regla se cumple, `CAMP(F3a-amp, JOBS)`",
+    "acceptance": "hueco `A0 − A` remedido con `own=1` y agrupación homogénea; R(D) solo si su límite inferior es ≥ 10 pp (si no, mecanismo **inconcluso** en este formato); contrastes diagnósticos `E-matched − A`, `Ea − E-matched`, `Xp − A`, `Xz − A` con IC; lectura por desenlace de [05](05_EXPERIMENTOS.md) F3a",
+    "budget": "1 d + 7–13 h",
+    "requires_stop": [
+      "STOP-A",
+      "STOP-Ca"
+    ],
+    "stop_condition": "STOP-A; después **STOP-Ca**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F3-01q",
+    "title": "**F3a-q**: `Xp` y `Xq` emparejados a D ∈ {2, 12} contra Arena D0 (192; 30480–30575)",
+    "depends_on": [
+      "T-F3-01",
+      "T-F2-04",
+      "T-F0-11"
+    ],
+    "dependency_text": "F3-01, F2-04, F0-11",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F3-01",
+      "T-F2-04",
+      "T-F0-11"
+    ],
+    "outputs": "`$DWM_EXP/F3a-q/…`",
+    "required_gates": [],
+    "command": "`CAMP(F3a-q, JOBS)`",
+    "acceptance": "q se promociona si el límite inferior del IC95 agregado de `Xq − Xp` > 0; pierde prioridad si el superior < +5 pp; en otro caso, inconcluso",
+    "budget": "0,25 d + 3–5 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-01",
+    "title": "Entradas de Faynt desde los **NPZ originales** de train (traducción explícita de rutas `D:/melee-data\\…` respecto de `E0_DATA`; ficha de disponibilidad por campo; paridad con el parser real que distingue campos reproducibles, aproximados y ausentes; FoD e identidad de proyectiles aparte) y entrenador de alumnos (`C0`, `CD`, `CM` con D continua, `CQ-pad`, `CQ-full`, `P`)",
+    "depends_on": [
+      "T-F1-01"
+    ],
+    "dependency_text": "F1-01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F1-01"
+    ],
+    "outputs": "`dwm/data/faynt_inputs.py`, `dwm/models/students.py`, `dwm/train/train_student.py`, `configs/student_*.json`, `tests/{test_students,test_data}.py`",
+    "required_gates": [
+      "G-ALUMNOS"
+    ],
+    "command": "`G-ALUMNOS`",
+    "acceptance": "T-MODEL-11, T-CQ-01, T-D0-04 y T-DATA-10 en verde (identidad en inicialización y *bypass* del predictor por separado; `CQ-full` y los WM reciben la misma representación adicional; una aproximación no se certifica como identidad exacta)",
+    "budget": "3,5 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-02",
+    "title": "**F4a**: `A, C0, CD2` a **D = 2** en dos formatos (288; 32000–32047). `C0` se entrena con alineación D0 y se **evalúa a D = 2**",
+    "depends_on": [
+      "T-F4-01",
+      "T-F0-17"
+    ],
+    "dependency_text": "01, F0-17",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-01",
+      "T-F0-17"
+    ],
+    "outputs": "`$DWM_CKPT/students/{C0_s0,CD2_s0}`, `$DWM_EXP/F4a/…`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.train.train_student --config configs/student_C0.json --seed 0 --out $DWM_CKPT/students/C0_s0 && $PY -m dwm.train.train_student --config configs/student_CD2.json --seed 0 --out $DWM_CKPT/students/CD2_s0`; `CAMP(F4a, JOBS)`",
+    "acceptance": "`CD2 − A` y `CD2 − C0` con IC en ambos formatos",
+    "budget": "0,5 d + GPU + 3–6 h",
+    "requires_stop": [
+      "STOP-A"
+    ],
+    "stop_condition": "STOP-A",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-03",
+    "title": "**F4b-min**: entrenar `CD12` y `CQ-full` (sin partidas), comprobar guardado y recarga, y congelar los alumnos de F3b con su spec final",
+    "depends_on": [
+      "T-F4-02"
+    ],
+    "dependency_text": "02",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-02"
+    ],
+    "outputs": "`$DWM_CKPT/students/{CD12_s0,CQfull_s0}`, `$DWM_REG/frozen/f3b_students.sha256`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.train.train_student --config configs/student_CD12.json --seed 0 --out $DWM_CKPT/students/CD12_s0 && $PY -m dwm.train.train_student --config configs/student_CQfull.json --seed 0 --out $DWM_CKPT/students/CQfull_s0 && $PY -m dwm.registry.frozen write --manifest f3b_students --models $DWM_CKPT/students/CD2_s0,$DWM_CKPT/students/CD12_s0,$DWM_CKPT/students/CQfull_s0 && $PY -m dwm.registry.frozen verify --manifest f3b_students`",
+    "acceptance": "presupuesto de `CD12` y `CQ-full` congelado antes de entrenar; pesos recargados con sha idéntico; spec final de cada alumno en el manifiesto; evaluación periódica solo en `D_TRAIN`",
+    "budget": "0,5 d + GPU",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F3-02",
+    "title": "**F3b** comparación cerrada: `A, L0, S, W-cand, CQ-full, CD` a D ∈ {2, 12} × {estrés, duelo a igual demora} (1.152; 30096–30191), con telemetría y `simlog` reproducibles en `A`, `S`, `W-cand` y `CQ-full`. Segundo bloque condicional para `W-cand − CQ-full` (384; 30384–30479) según la regla del prerregistro",
+    "depends_on": [
+      "T-F3-01",
+      "T-F2-09b",
+      "T-F4-02",
+      "T-F4-03"
+    ],
+    "dependency_text": "F3-01 (STOP-Ca), F2-09b, F4-02, F4-03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F3-01",
+      "T-F2-09b",
+      "T-F4-02",
+      "T-F4-03"
+    ],
+    "outputs": "`$DWM_EXP/F3b/…`, `$DWM_EXP/F3b-amp/…`",
+    "required_gates": [
+      "G-ALUMNOS",
+      "G-CONGELACION",
+      "G-DINAMICA"
+    ],
+    "command": "`G-DINAMICA`, `G-ALUMNOS`, `G-CONGELACION`, `CAMP(F3b, JOBS)`; si la regla se cumple, `CAMP(F3b-amp, JOBS)`",
+    "acceptance": "checkpoints = `frozen/candidates_stopB.sha256` y `frozen/f3b_students.sha256`; contrastes de desarrollo `S − A`, `W-cand − S`, `W-cand − CQ-full`, `W-cand − L0` con IC; telemetría y tasa de *fallback*",
+    "budget": "1,5 d + 14–26 h",
+    "requires_stop": [
+      "STOP-B",
+      "STOP-Ca"
+    ],
+    "stop_condition": "STOP-B y STOP-Ca",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F3-03",
+    "title": "Informe de la **Campaña 1**: cruce de cachés sobre las trazas de `A`, `S`, `W-cand` y `CQ-full` de F3b; regla `W* = W-cand`; rama del árbol; brazos opcionales omitidos",
+    "depends_on": [
+      "T-F3-02",
+      "T-F0-15b"
+    ],
+    "dependency_text": "F3-02, F0-15b",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F3-02",
+      "T-F0-15b"
+    ],
+    "outputs": "`$DWM_EXP/CAMPAIGN1/{REPORT.md,cache_cross_f3b.json}`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.eval.cache_cross --models $DWM_EXP/F2/models_2b.json --traces $DWM_DATA/f3b_traces --generators A,S,Wcand,CQfull --D 2,12 --games 48 --out $DWM_EXP/CAMPAIGN1/cache_cross_f3b.json && $PY -m dwm.registry.report check --exp CAMPAIGN1 --require cross_f3b,wstar,branch,skipped,budget`",
+    "acceptance": "tabla «desenlace → qué se afirma de T1/T2/T3 → siguiente paso» de [09](09_RIESGOS_Y_CASUISTICAS.md) §3; `W* = W-cand` escrito; presupuesto restante; estado `COMPLETED`/`SKIPPED` de F3a-amp, F3a-q y F3b-amp",
+    "budget": "1 d",
+    "requires_stop": [
+      "STOP-C"
+    ],
+    "stop_condition": "**STOP-C**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F3-03w",
+    "title": "(condicional) **Cambio de `W*`**: las cuatro celdas de F3b del otro candidato (192; mismos bloques 30096–30191)",
+    "depends_on": [
+      "T-F3-03"
+    ],
+    "dependency_text": "F3-03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F3-03"
+    ],
+    "outputs": "`$DWM_EXP/F3b-alt/…`",
+    "required_gates": [],
+    "command": "`CAMP(F3b-alt, JOBS)`",
+    "acceptance": "solo si el humano lo autoriza en STOP-C y **antes** de STOP-5; sin esta campaña, `W*` no puede cambiar",
+    "budget": "0,25 d + 3–6 h",
+    "requires_stop": [
+      "STOP-C"
+    ],
+    "stop_condition": "STOP-C",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-04",
+    "title": "**F4b**: `CM`, `CD6`, `CQ-pad`, `CQ-full` en el panel fijo F4 (672; 32048+)",
+    "depends_on": [
+      "T-F4-03",
+      "T-F3-03"
+    ],
+    "dependency_text": "F4-03, F3-03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-03",
+      "T-F3-03"
+    ],
+    "outputs": "`$DWM_EXP/F4b/…`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && for c in CM CD6 CQpad; do $PY -m dwm.train.train_student --config configs/student_$c.json --seed 0 --out $DWM_CKPT/students/${c}_s0; done`; `CAMP(F4b, JOBS)`",
+    "acceptance": "panel común por D ∈ {2, 6, 12}; presupuesto por módulo",
+    "budget": "1 d + GPU + 8–15 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-05",
+    "title": "**F4c**: DAgger (`CDAG`, `CQ-full-DAG`; hasta 3 iteraciones decididas; 384 de evaluación). El contrato de recogida se genera y sella **antes** de que `dagger.py` lo consuma; recogida (semillas 31432–31999, nunca evaluación), entrenamiento y evaluación son pasos separados",
+    "depends_on": [
+      "T-F4-04",
+      "T-F2-02"
+    ],
+    "dependency_text": "04, F2-02",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-04",
+      "T-F2-02"
+    ],
+    "outputs": "`dwm/train/dagger.py`, `$DWM_EXP/{F4c-collect,F4c}/…`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && bash scripts/camp.sh --prepare F4c-collect && $PY -m dwm.train.dagger --student $DWM_CKPT/students/CQfull_s0 --config configs/student_CQfull.json --contract $DWM_EXP/F4c-collect/contract.json --iters 3 --out $DWM_CKPT/students/CQfullDAG_s0` (ídem `CD12_s0` → `CDAG_s0` y el control supervisado de igual coste con `--teacher-trajectories`); `CAMP(F4c, JOBS)`",
+    "acceptance": "control de igual coste entrenado; logits del maestro recomputados por bloques (sin 3 GB en disco); presupuesto de reetiquetado declarado",
+    "budget": "2 d + 5–9 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-06",
+    "title": "**F4d**: consumidor `P` sobre SIM real y **`W*` en el panel F4** (384 = 192 + 192, mismos bloques); la spec de `P` carga `dwm_extra.pt` y su adaptador de incertidumbre (compuerta FiLM inicializada a cero); control de coste equiparado; *fallback* registrado",
+    "depends_on": [
+      "T-F3-03",
+      "T-F4-05"
+    ],
+    "dependency_text": "F3-03, 05",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F3-03",
+      "T-F4-05"
+    ],
+    "outputs": "`configs/student_P.json`, `$DWM_EXP/{F4d-collect,F4d}/…`",
+    "required_gates": [
+      "G-CONSUMIDOR"
+    ],
+    "command": "`G-CONSUMIDOR`; `cd \"$DWM\" && bash scripts/camp.sh --prepare F4d-collect && $PY -m dwm.train.dagger --student $DWM_CKPT/students/CQfull_s0 --config configs/student_P.json --present-from $DWM_REG/frozen/candidates_stopB.sha256 --contract $DWM_EXP/F4d-collect/contract.json --iters 3 --out $DWM_CKPT/students/P_s0`; `CAMP(F4d, JOBS)`",
+    "acceptance": "`P − W*` y `P − CQ-full-DAG` con IC sobre los mismos bloques; se ejecuta solo si el árbol de T-F3-03 lo pide (si no, `SKIPPED` con las 384 partidas ahorradas, y G-CONSUMIDOR no se exige)",
+    "budget": "2 d + 6–10 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-06b",
+    "title": "Réplicas para M-EXP: entrenar y congelar `Wstar_s1`, `Wstar_s2`, `P_s1` y `P_s2` (misma receta, semillas 1 y 2) **antes** del intercambio",
+    "depends_on": [
+      "T-F4-06"
+    ],
+    "dependency_text": "06",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-06"
+    ],
+    "outputs": "`$DWM_CKPT/dyn/Wstar_s{1,2}`, `$DWM_CKPT/students/P_s{1,2}`, `$DWM_REG/frozen/replicas_F4e.sha256`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.train.run_matrix --replicate $DWM_EXP/F2/WCAND.json --seeds 1,2 --out $DWM_CKPT/dyn --alias Wstar && for s in 1 2; do $PY -m dwm.train.dagger --student $DWM_CKPT/students/CQfull_s0 --config configs/student_P.json --present-from $DWM_CKPT/dyn/Wstar_s$s --contract $DWM_EXP/F4d-collect/contract.json --iters 3 --seed $s --out $DWM_CKPT/students/P_s$s; done && $PY -m dwm.registry.frozen write --manifest replicas_F4e --models $DWM_CKPT/dyn/Wstar_s1,$DWM_CKPT/dyn/Wstar_s2,$DWM_CKPT/students/P_s1,$DWM_CKPT/students/P_s2 && $PY -m dwm.registry.frozen verify --manifest replicas_F4e`",
+    "acceptance": "las tres réplicas (`s0` es el `W*` y el `P` ya congelados) existen con sha antes de cualquier partida de F4e; el manifiesto del núcleo no se modifica",
+    "budget": "1 d + GPU",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-07",
+    "title": "**F4e**: M-EXP (tres réplicas del predictor, intercambio cruzado, trazas exógenas y rendimiento físico; 144)",
+    "depends_on": [
+      "T-F4-06b"
+    ],
+    "dependency_text": "06b",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-06b"
+    ],
+    "outputs": "`dwm/eval/exploit.py`, `$DWM_EXP/F4e/…`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.eval.exploit --predictors $DWM_CKPT/dyn/Wstar_s0,$DWM_CKPT/dyn/Wstar_s1,$DWM_CKPT/dyn/Wstar_s2 --consumers $DWM_CKPT/students/P_s0,$DWM_CKPT/students/P_s1,$DWM_CKPT/students/P_s2 --traces $DWM_DATA/simtraj/v1 --D 2,12 --out $DWM_EXP/F4e/exploit.json`; `CAMP(F4e, JOBS)`",
+    "acceptance": "T-EXP-01 en verde; exceso de optimismo propio frente a cruzado con IC, **leído junto al coste físico**; contraste con estados verdaderos y trazas exógenas",
+    "budget": "1,5 d + GPU + 2–4 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-08",
+    "title": "**F4f**: arreglo del crítico de PPO y RL a D = 2 (`R-fix` frente a `R-orig`; panel `F4f-eval`, 192). La semilla de entrenamiento se separa de la semilla inicial de entorno (`--env-seed0`)",
+    "depends_on": [
+      "T-F4-02",
+      "T-F3-03"
+    ],
+    "dependency_text": "F4-02, F3-03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-02",
+      "T-F3-03"
+    ],
+    "outputs": "`M/train/farm/{rl,learner}.py`, `M/train/tests/test_learner_critic.py`",
+    "required_gates": [
+      "G-RL"
+    ],
+    "command": "`G-RL`; `cd \"$G/melee-llm-dwm/train\" && $PY -m farm.rl dwm-fox-d2-fix --character FOX --init $DWM_CKPT/students/CD2_s0 --ref $DWM_CKPT/students/CD2_s0 --pool self:32,phillip:plat/FOX:32 --frames 2048 --steps 200 --lr 3e-5 --delay 2 --own --shift --critic-ctrl applied --publish 0 --seed 0 --env-seed0 1000000`; ídem `dwm-fox-d2-orig` con `--critic-ctrl chosen`; `CAMP(F4f-eval, JOBS)`",
+    "acceptance": "T-RL-01…05 en verde; las partidas de entrenamiento usan semillas ≥ 1.000.000 (no invaden 0–63 ni ningún bloque de evaluación); checkpoint elegido por **panel congelado y contra checkpoints anteriores**, no por un duelo",
+    "budget": "2,5 d + ≈ 18 h",
+    "requires_stop": [
+      "STOP-4"
+    ],
+    "stop_condition": "**STOP-4**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F4-09",
+    "title": "Elección de `C*` y de `C_info` por la regla de [00](00_INDICE.md) §6.1",
+    "depends_on": [
+      "T-F4-04",
+      "T-F4-05"
+    ],
+    "dependency_text": "04, 05 (06–08 si existen)",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-04",
+      "T-F4-05"
+    ],
+    "outputs": "`$DWM_EXP/F4/{CSTAR.json,CSTAR.md}`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.eval.select cstar --panels $DWM_EXP/F4b/analysis.json,$DWM_EXP/F4c/analysis.json --out $DWM_EXP/F4/CSTAR.json && $PY -m dwm.registry.report check --exp F4 --require cstar,cinfo,skipped --no-held`",
+    "acceptance": "regla aplicada solo con D ∈ {2, 6, 12}; `C_info` registrado; si `C_info ≠ C*`, F6-1 queda fijado en **seis brazos** (4.224 partidas)",
+    "budget": "0,25 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F5-01",
+    "title": "Congelación del núcleo y apertura de `D_HELD`, en el orden `write → verify → G-CONGELACION → STOP-5`",
+    "depends_on": [
+      "T-F3-03",
+      "T-F4-09",
+      "T-F0-15b"
+    ],
+    "dependency_text": "F3-03, F4-09, F0-15b",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F3-03",
+      "T-F4-09",
+      "T-F0-15b"
+    ],
+    "outputs": "`$DWM_REG/frozen/core_stop5.sha256`, `$DWM_EXP/F5-1/PREREG.md`",
+    "required_gates": [
+      "G-CONGELACION"
+    ],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.frozen write --manifest core_stop5 --from $DWM_EXP/F2/WCAND.json,$DWM_EXP/F4/CSTAR.json && $PY -m dwm.registry.frozen verify --manifest core_stop5`; `G-CONGELACION`; `$PY -m dwm.registry.access check --phase F5-1 --expect-denied STOP-5`; (tras la validación humana) `$PY -m dwm.registry.access open --stop STOP-5 --note \"frozen/core_stop5.sha256 verificado\"`",
+    "acceptance": "T-REG-03, T-HELD-01, T-RES-01/02 en verde; `A, S, H, L2-Z, C*` (y `C_info` si difiere) fijados por sha en un manifiesto **inmutable**; `W*` ya no puede cambiar",
+    "budget": "0,5 d",
+    "requires_stop": [
+      "STOP-5"
+    ],
+    "stop_condition": "**STOP-5**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F5-02",
+    "title": "**F5-1**: `A, S, H, L2-Z, C*` a D ∈ {3, 8, 18} con rivales de desarrollo (1.440; 35000–35143)",
+    "depends_on": [
+      "T-F5-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F5-01"
+    ],
+    "outputs": "`$DWM_EXP/F5-1/…`",
+    "required_gates": [],
+    "command": "`CAMP(F5-1, JOBS)`",
+    "acceptance": "interpolación y extrapolación con IC; etiqueta `desarrollo`",
+    "budget": "1 d + 17–33 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F5-03",
+    "title": "**F5-2**: estabilidad con 3 semillas de `W*`, `S`, `C*` (1.728; 35144–35335). Las réplicas se congelan en su propio manifiesto antes de su primera partida",
+    "depends_on": [
+      "T-F5-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F5-01"
+    ],
+    "outputs": "`$DWM_CKPT/*_s{1,2}`, `$DWM_REG/frozen/replicas_F5-2.sha256`, `$DWM_EXP/F5-2/…`",
+    "required_gates": [],
+    "command": "reentrenar con semillas 1 y 2 (`run_matrix --replicate`, `train_student --seed`), `cd \"$DWM\" && $PY -m dwm.registry.frozen write --manifest replicas_F5-2 --models-dir $DWM_CKPT --pattern \"*_s[12]\" && $PY -m dwm.registry.frozen verify --manifest replicas_F5-2`; `CAMP(F5-2, JOBS)`",
+    "acceptance": "σ entre semillas estimada; **no** se afirma reproducibilidad de D18; insumo de STOP-11; `core_stop5` intacto",
+    "budget": "1 d + GPU + 20–40 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F5-04",
+    "title": "**F5-3**: curva D = 0…18 contra `phillip:gm/FOX` con `A, C*, W*` (2.736; 36000–36911; la demora D usa el bloque `36000+48·D`); `S` opcional (+912)",
+    "depends_on": [
+      "T-F5-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F5-01"
+    ],
+    "outputs": "`$DWM_EXP/F5-3/…`",
+    "required_gates": [],
+    "command": "`CAMP(F5-3, JOBS)`",
+    "acceptance": "`AUC_1_18` y tramos, `S(1) − S(0)`, D50 y D50 sostenida con IC; R(D) donde el denominador `A0 − A` lo permite; se publica aunque sea negativa",
+    "budget": "0,5 d + 33–62 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F5-05",
+    "title": "**F5-4**: bot de Dolphin sin doble demora y campaña escalonada (validación técnica → `N2` vs Faynt D0 → `W*` a D2/D12; D = 18 contra ditto solo tras STOP-6 y el cierre de F6-1)",
+    "depends_on": [
+      "T-F5-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F5-01"
+    ],
+    "outputs": "`M/melee_llm/bots/bot_present.py`, `M/tests/test_present_bot.py`",
+    "required_gates": [
+      "G-DOLPHIN"
+    ],
+    "command": "`G-DOLPHIN`",
+    "acceptance": "T-PAR-04, T-DOL-01, T-STAT-06 en verde; estimador **primario por partida**, trayectorias únicas como sensibilidad; timeout local 40–45 min distinto del oficial; concordancia por diferencia de efectos (±10 pp) o declarada exploratoria",
+    "budget": "3 d + Dolphin",
+    "requires_stop": [
+      "STOP-6",
+      "STOP-1"
+    ],
+    "stop_condition": "**STOP-6** (STOP-1 si hace falta Xvfb)",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F5-06",
+    "title": "**F5-N2**: pista oficial D0 (neutral2 Fox) + comprobación SIM de 96 partidas a D = 2 (`W*` y `W* + N2`; 35336–35383)",
+    "depends_on": [
+      "T-F5-01",
+      "T-F5-05"
+    ],
+    "dependency_text": "01, 05",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F5-01",
+      "T-F5-05"
+    ],
+    "outputs": "`$DWM_EXP/F5-N2/…`, `W/deliverables/neutral2_upstream/`",
+    "required_gates": [],
+    "command": "`CAMP(F5-N2, JOBS)`",
+    "acceptance": "≥ 100 partidas directas válidas contra Faynt para una afirmación fuerte; overlay BT con y sin agrupar trayectorias repetidas; no selecciona checkpoints; PR solo tras validación",
+    "budget": "1,5 d",
+    "requires_stop": [
+      "STOP-7"
+    ],
+    "stop_condition": "STOP-7 para el PR",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F5-07",
+    "title": "**F5-Y**: pista Yoshi, en tres partes separadas: (a) réplica histórica E41 (`--games 64 --lanes 32`, semilla 0); (b) evaluación nueva B96p (34000+) de `S`-Yoshi y `CD`/`CQ-full`-Yoshi entrenados a D = 2 y 12, con D = 0 y 1 jugadas por `faynt:10M-Arena/YOSHI` (procedencia declarada, sin ajuste); (c) transferencia declarada a D = 4 y 10",
+    "depends_on": [
+      "T-F4-01",
+      "T-F2-01"
+    ],
+    "dependency_text": "F4-01, F2-01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F4-01",
+      "T-F2-01"
+    ],
+    "outputs": "`$DWM_EXP/F5-Y/…`",
+    "required_gates": [],
+    "command": "`CAMP(F5-Y, JOBS)`",
+    "acceptance": "tabla frente al panel de [01](01_BENCHMARKS_Y_SOTA.md) B3 con los tres niveles (réplica competitiva / superación de la referencia publicada / victoria directa: no disponible sin pesos); demora efectiva de cada rival registrada; neutral2 **no** se usa en Yoshi",
+    "budget": "4 d + GPU + 25–45 h",
+    "requires_stop": [
+      "STOP-A",
+      "STOP-4"
+    ],
+    "stop_condition": "STOP-A; STOP-4 para PPO",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F6-01",
+    "title": "Prerregistro de F6-1 (cinco o seis brazos según `CSTAR.json`; pertenencia de H2b firmada o descartada) y potencia simulada del diseño definitivo",
+    "depends_on": [
+      "T-F5-02",
+      "T-F5-03",
+      "T-F0-15b"
+    ],
+    "dependency_text": "F5-02, F5-03, F0-15b",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F5-02",
+      "T-F5-03",
+      "T-F0-15b"
+    ],
+    "outputs": "`$DWM_EXP/F6-1/{PREREG.md,prereg.json,PREREG.sha256,contract.json,power.json}`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && bash scripts/camp.sh --prepare F6-1 && $PY -m dwm.eval.power_sim --design $DWM_EXP/F6-1/prereg.json --sims 2000 --seed 1 --out $DWM_EXP/F6-1/power.json && DWM_PREREG=$DWM_EXP/F6-1/prereg.json $PY -m pytest tests/test_analysis.py -q -k \"joint_power or h_sequence\" && $PY -m dwm.registry.access check --phase F6-1 --expect-denied STOP-10`",
+    "acceptance": "hipótesis, α familiar 0,05 (0,025 + 0,025) y veredictos de [00](00_INDICE.md) §6.4; T-STAT-04 y T-STAT-09 remedidos con el diseño definitivo; tamaño fijado antes de jugar; firmado por el investigador principal",
+    "budget": "1 d",
+    "requires_stop": [
+      "STOP-10"
+    ],
+    "stop_condition": "**STOP-10**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F6-02",
+    "title": "**F6-1**: `A, S, H, L2-Z, C*` (+ `C_info` si difiere) × D ∈ {6, 12, 18} × 2 rivales reservados × B96p + bloques extra a D18 de `W*` y `C*` (**3.648**, o **4.224** con seis brazos; 40000+)",
+    "depends_on": [
+      "T-F6-01"
+    ],
+    "dependency_text": "01",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F6-01"
+    ],
+    "outputs": "`$DWM_EXP/F6-1/…`",
+    "required_gates": [
+      "G-CONGELACION"
+    ],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.frozen verify --manifest core_stop5`; `G-CONGELACION`; (tras la firma) `$PY -m dwm.registry.access open --stop STOP-10 --note \"PREREG firmado\"`; `CAMP(F6-1, JOBS)`",
+    "acceptance": "celdas íntegras; ninguna mirada parcial; ninguna exclusión por score; fallos del predictor conservados; sin R(D) (no hay `A0`)",
+    "budget": "0,5 d + 34–61 h (39–71 h con seis brazos)",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F6-03",
+    "title": "Informe confirmatorio y **cierre registrado** del análisis de F6-1",
+    "depends_on": [
+      "T-F6-02"
+    ],
+    "dependency_text": "02",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F6-02"
+    ],
+    "outputs": "`$DWM_EXP/F6-1/{REPORT.md,CLOSED.json}`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.report check --exp F6-1 --require verdicts,theses,deviations,not_shown && $PY -m dwm.registry.report close --exp F6-1`",
+    "acceptance": "veredicto por hipótesis y por tesis T1–T3 (incluida la refutación si procede; T2 se evalúa aunque falle H1); desviaciones; `CLOSED.json` con sha de `analysis.json`",
+    "budget": "1 d",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F6-04",
+    "title": "**F6-2**: `H − H-RND` (384), **solo** si H2b se firmó en el prerregistro antes de F6-1; en otro caso `SKIPPED` y H2b se informa «no evaluado»",
+    "depends_on": [
+      "T-F6-02"
+    ],
+    "dependency_text": "02",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F6-02"
+    ],
+    "outputs": "`$DWM_EXP/F6-2/…`",
+    "required_gates": [],
+    "command": "`CAMP(F6-2, JOBS)`",
+    "acceptance": "H2b dentro de la familia Holm firmada",
+    "budget": "0,25 d + 4–7 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F6-05",
+    "title": "**F6-C**: curva D = 0…18 contra `fox_d18_ditto_v4` (2.736; 37000–37911; la demora D usa `37000+48·D`). **Obligatoria**; empieza tras `CLOSED.json`, con idénticos checkpoints y sin selección adicional",
+    "depends_on": [
+      "T-F6-03"
+    ],
+    "dependency_text": "03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F6-03"
+    ],
+    "outputs": "`$DWM_EXP/F6-C/…`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && test -s $DWM_EXP/F6-1/CLOSED.json`; `CAMP(F6-C, JOBS)`",
+    "acceptance": "mismas métricas que F5-3; descriptiva; se publica sea cual sea",
+    "budget": "0,5 d + 33–62 h",
+    "requires_stop": [],
+    "stop_condition": "—",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F6-06",
+    "title": "**F6-R** (condicional): receta `W*` frente a `C*` con 5–7 semillas a D ∈ {12, 18} (42000+). Las réplicas se congelan en `frozen/replicas_F6-R.sha256` antes de su primera partida",
+    "depends_on": [
+      "T-F6-03",
+      "T-F5-03"
+    ],
+    "dependency_text": "03, F5-03",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F6-03",
+      "T-F5-03"
+    ],
+    "outputs": "`$DWM_EXP/F6-R/…`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.frozen write --manifest replicas_F6-R --models-dir $DWM_CKPT --pattern \"*_s[3-6]\" && $PY -m dwm.registry.frozen verify --manifest replicas_F6-R`; (tras la validación) `$PY -m dwm.registry.access open --stop STOP-11 --note \"sigma y coste aprobados\"`; `CAMP(F6-R, JOBS)`",
+    "acceptance": "afirmación de **estabilidad de la ventaja `W* − C*`** a D12 y D18 sobre los dos reservados y las semillas estudiadas; no replica H1, H2 ni S1–S4",
+    "budget": "1 d + GPU + 32–62 h",
+    "requires_stop": [
+      "STOP-11"
+    ],
+    "stop_condition": "**STOP-11**",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  },
+  {
+    "id": "T-F6-07",
+    "title": "Informe final del ciclo; demostraciones opcionales",
+    "depends_on": [
+      "T-F6-03",
+      "T-F6-05",
+      "T-F5-04"
+    ],
+    "dependency_text": "03, 05, F5-04",
+    "cwd": "$DWM",
+    "inputs": [
+      "T-F6-03",
+      "T-F6-05",
+      "T-F5-04"
+    ],
+    "outputs": "`$DWM_EXP/FINAL/REPORT.md`",
+    "required_gates": [],
+    "command": "`cd \"$DWM\" && $PY -m dwm.registry.report check --exp FINAL --require claims,theses,curves,extensions_state,not_verified`",
+    "acceptance": "estado de S1–S7 de [01](01_BENCHMARKS_Y_SOTA.md) §0 y de T1–T3; las dos curvas (F5-3 y F6-C); estado `COMPLETED`/`SKIPPED` de **todas** las extensiones; lista de lo no verificado",
+    "budget": "1 d",
+    "requires_stop": [
+      "STOP-7",
+      "STOP-8",
+      "STOP-9"
+    ],
+    "stop_condition": "STOP-7 / STOP-8 / STOP-9 según proceda",
+    "on_failure": "BLOCKED · conservar evidencia, corregir y verificar de nuevo"
+  }
+]

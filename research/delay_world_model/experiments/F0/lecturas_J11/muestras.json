@@ -1,0 +1,150 @@
+{
+  "continuacion_12dic/AGENTE.md": {
+    "sha256": "59198c06b7a3c8b04174f3017170322db78a4d354ae0862323a6ecdefbe43cc4",
+    "verdicts": []
+  },
+  "continuacion_12dic/BITACORA.md": {
+    "sha256": "63c421aab1c6265de655048a0b004cb7f17e59620b127ebc5182044ca92ef5dc",
+    "verdicts": []
+  },
+  "continuacion_12dic/COMPUTO.md": {
+    "sha256": "3c7ed8b36826bbd7ca468560bd29d1816229f78f07c5553dcab49eb81c33ab0f",
+    "verdicts": [
+      {
+        "research": "Recursos de desarrollo compartidos",
+        "verdict": "Push-T informa de 15 solicitudes con 15,718576 USD atribuidos por recurso, sin altas pendientes. No se traslada saldo a Melee. La suma provisional por tiempo de pared de cada equipo incluía horas sin GPU y actividad ajena.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F4f"
+        ],
+        "action": "enmienda F2/AMENDMENTS.md",
+        "stop": "STOP-B"
+      }
+    ]
+  },
+  "continuacion_12dic/README.md": {
+    "sha256": "f6ed2b4274acc619b249a5207afa3faae397a10f484808fab9b0e22ddfc5f726",
+    "verdicts": []
+  },
+  "continuacion_12dic/ajuste_mac/CONTINUIDAD.md": {
+    "sha256": "9e141eb7c275f1c1f33d6b71d32218aa13518ddc7889f82533b8b88f20934851",
+    "verdicts": []
+  },
+  "continuacion_12dic/muestra_185/EJECUCION.md": {
+    "sha256": "10be6f5e7259c3c5c2290b9384216e9f8091cead8d3fcc1c52c106a5103da6f3",
+    "verdicts": []
+  },
+  "continuacion_12dic/muestra_185/RESULTADOS.md": {
+    "sha256": "276871d3b3c12c3ad2a0c7a42c83fe789b7d3eb20a8a62a80f873b7f7a7e748e",
+    "verdicts": [
+      {
+        "research": "Control con 185 demostraciones",
+        "verdict": "Con máscara en A los tres límites de lectura ya cumplen a 4.000 pasos. Al pasar a 15.000 sube de 71 a 102 aciertos de 120 en desarrollo. El panel no permite escoger un paso de Melee.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/muestra_185/desarrollo/decision.json": {
+    "sha256": "04e4f8bf3ebeea292380ef6b375128f38dc5bb9683a55f8c29251995d2e7d7d7",
+    "verdicts": []
+  },
+  "continuacion_12dic/muestra_185/lecturas/decision.json": {
+    "sha256": "54dfd733826c12a9777643f3954035083c0a1b8eca10d3058cf48da1b1df9f4f",
+    "verdicts": [
+      {
+        "research": "Sensibilidad a la muestra de entrenamiento",
+        "verdict": "En el primer banco la referencia a 4.000 pasos cumple las tres estimaciones puntuales en B y falla en A. El límite inferior del empujador en B tampoco alcanza 0,99. Una pasada de 251 lotes no cumple.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/replica_185/EJECUCION.md": {
+    "sha256": "70c8c16d78ab49da7758416f7ec115fe3dd60a8c93d474cbc16c137d81171a90",
+    "verdicts": [
+      {
+        "research": "Réplica de las máscaras en B, C y D",
+        "verdict": "Interrupción de la descarga tras 37 de 78 capturas. No hay decisión de la réplica. Se ha definido una repetición íntegra en un único dispositivo.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/replica_185/PREPARACION.md": {
+    "sha256": "d242de5c05f05469ae6a039be10ac1fea750224d31eb021fa583cb8520c9936f",
+    "verdicts": []
+  },
+  "continuacion_12dic/replica_185/PRERREGISTRO.md": {
+    "sha256": "5930b9d4cad86d1ef57b5ac9e9f99dc28649b4bd828f4879b5e6c04e123b8cfd",
+    "verdicts": []
+  },
+  "continuacion_12dic/segunda_lectura/PRERREGISTRO.md": {
+    "sha256": "be1fa094f82fd7052f470240d827bcb96371fc8460cf76c9c90b24c0b967ff4f",
+    "verdicts": [
+      {
+        "research": "Compatibilidad de las dos lecturas del plan",
+        "verdict": "Se fijaron los doce cruces de primera y segunda decisión por episodio y red manteniendo el prefijo físico. Aún no se conoce su efecto sobre la segunda decisión.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/sonda_185/PRERREGISTRO.md": {
+    "sha256": "25ccb7c7ffe0c702a3f8817d126345cb05ae26ed244e72eb98ceeaf028270c6c",
+    "verdicts": []
+  },
+  "continuacion_12dic/sonda_185/RESULTADOS.md": {
+    "sha256": "cb48e6cc8f35568fe6d8419d2ffaf80025dcf94e7c71587e17d5a803e075edac",
+    "verdicts": [
+      {
+        "research": "Lectura geométrica y errores extremos",
+        "verdict": "En A la sonda rígida baja la mediana de 1,68 a 1,07, pero el R² del empujador cae en ambos bancos. El peor 1 % explica el 85,75 % y el 88,27 % del error cuadrático de la MLP. Se mantienen los diagnósticos por distribución.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_compresion/PRERREGISTRO.md": {
+    "sha256": "8907ce24b7b8b171c9433209b9b906f6b46d2ff901b9c53bfdd850d5ebf2c13b",
+    "verdicts": [
+      {
+        "research": "Compresión tras el aprendizaje",
+        "verdict": "Se prerregistró una transición de anchura 84 y 9.162 parámetros frente a dos referencias para 1.536 inicios. Una eventual compresión de Melee sigue condicionada a convergencia, utilidad en juego y coste de latencia medido.",
+        "status": "pendiente",
+        "melee_affected": [
+          "DYN-G1-c",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}

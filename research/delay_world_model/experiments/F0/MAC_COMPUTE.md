@@ -1,0 +1,9 @@
+# Cómputo técnico en el Mac mini
+
+## 14 de diciembre de 2026 · 11:10 UTC · Alcance de STOP-6 para el Mac
+
+El usuario autorizó el Mac mini como recurso de cómputo a las 11:03:11 UTC. El consejo de custodia y perfil acuerda una primera sesión de hasta una hora de CPU de baja prioridad. Cada invocación se limita a diez minutos, un trabajo simultáneo y un hilo de CPU con `nice -n 19`. Se evitarán colisiones con Push-T y se aplazará el trabajo si no hay recursos. El tiempo de espera del cliente y el del proceso remoto se limitan por separado. Sin procesos residentes ni cambios de instalación, configuración, alimentación o credenciales.
+
+La sesión admite sondeos de capacidad, cálculo sobre entradas sintéticas y comprobación independiente de resultados ya cerrados que no contengan filas de simulación, identificadores de partidas ni datos bajo reserva. Los cálculos conservan las semillas originales. Se utiliza un espacio temporal privado y la autoridad de registro permanece en W. Los comandos, las entradas mínimas con sus huellas, la salida de los cálculos y el veredicto se conservan en W. No se envían credenciales, datos personales, rutas del equipo Windows, archivos de entorno, repositorios completos, pesos, replays ni registros completos. Se usará la conexión previamente configurada sin leer archivos de claves. No se toca el árbol de Push-T ni se interviene en la cohorte.
+
+La granja de juego queda fuera de esta habilitación. La aplicación de 08 §9 a ese backend necesita concordancia de T-REG-01 y de las tres pruebas de la cinta. La ejecución histórica de WSL ya se consumió y no sustituye la acreditación del Mac. El cálculo auxiliar no produce resultados confirmatorios, no acredita ninguna puerta de WSL y no altera el perfil ni el orden de intentos de Es. Se mantiene la exclusión de Dolphin y de sus semillas. Se consigna una decisión acotada en el registro, sin abrir la bandera global de STOP-6 que habilitaría también ese intervalo.

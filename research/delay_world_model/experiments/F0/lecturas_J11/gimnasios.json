@@ -1,0 +1,252 @@
+{
+  "continuacion_12dic/agente_filtro/LEEME.md": {
+    "sha256": "857716c5472882bd92bcdedd64b492d0074e8f72246a525332c0fdb61aca668c",
+    "verdicts": []
+  },
+  "continuacion_12dic/agente_filtro/RESULTADOS.md": {
+    "sha256": "3f609da0425a77c0d0b74c1fa3096ccfe7f1147b6cc79ea866a6bac8a6491ab4",
+    "verdicts": [
+      {
+        "research": "Portabilidad del filtro visual",
+        "verdict": "La versión 2 reproduce las 900 salidas en Mac y Windows. Las diferencias enteras se limitan a fronteras numéricas verificadas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_filtro/USO.md": {
+    "sha256": "97ff58ab615cae15795e0cf1a2c8cf5a8ca85f0fd26551f17263b7f95bed9b50",
+    "verdicts": []
+  },
+  "continuacion_12dic/agente_luz/RESULTADOS.md": {
+    "sha256": "653ec706492a173e7ea42a8709430c3d3959805f3d2dd109fab0892c8d3aa340",
+    "verdicts": [
+      {
+        "research": "Portabilidad del filtro Amplia",
+        "verdict": "Las 900 transformaciones pasan en Mac y Windows. Tres de 2.073.600 píxeles difieren un nivel. El desempate de CEM puede cambiar.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_luz/USO.md": {
+    "sha256": "6e6c7e311b7cae36589346dcf601c27b1dbf624f3c871635eb6dbf93a52dd468",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_185/RESULTADOS.md": {
+    "sha256": "c3b19e040c38688d504f294cd7fa307a53eced6d606c10d5d1509d78793c6217",
+    "verdicts": [
+      {
+        "research": "Reducción a 185 demostraciones",
+        "verdict": "La muestra A falla la lectura conjunta y A y B no acreditan conservar el control a 25 y 50 frente a 4.121 demostraciones.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_bordes/MUESTRA.md": {
+    "sha256": "4dd181af81c2ee08ce6ca18e2c66f6749d9a489c1998a587e1f2bbf23be851f7",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_bordes/PRERREGISTRO.md": {
+    "sha256": "e720e798b5a9001d44c8cf0a716f4ab65ef98bd7a83ebfd2f53b718757d7a5ed",
+    "verdicts": [
+      {
+        "research": "Bordes de iluminación",
+        "verdict": "Tras la caída a 501/1.536 con la banda se fijó un contraste de Recorte en 512 inicios nuevos ante sombras con bordes. El protocolo por sí solo no acredita robustez.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_fase/MUESTRA.md": {
+    "sha256": "08c3c780f4c4c3cdcdf1fa46541419cca801df2d8c41bbced210c89d094a5825",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_fase/PRERREGISTRO.md": {
+    "sha256": "ce28a2c3f257965aa78f5c32a0dc3b1c66e09aca5a18a2777c804d623701b14f",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_fase/RESULTADOS.md": {
+    "sha256": "20eadc4337bf434c9c1207673a219cbfb48c8d851b31bd328232b10edb7d5616",
+    "verdicts": [
+      {
+        "research": "Segunda etapa de la dinámica",
+        "verdict": "Continuar mejora 9,11 pp frente al paso 4.000, pero conservar o reiniciar el predictor queda inconcluso y falla la afirmación conjunta.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Compresión fuerte de la dinámica",
+        "verdict": "La red 78,86 veces menor pierde 6,05 pp y falla los márgenes. La red de 9.946 parámetros conserva los márgenes, pero la reducción es de 9,85 veces y se exigía un factor diez.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_luz/MUESTRA.md": {
+    "sha256": "7e2917a8aa8253c1d16227586c635c6763a6b91b93ea662190f27c22b6c859b4",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_luz/RESULTADOS.md": {
+    "sha256": "f30736d5458144b38cd6797a18382b0caadd82a71e4a9b089c12554772c2f343",
+    "verdicts": [
+      {
+        "research": "Recuperación ante sombra suave",
+        "verdict": "Amplia cumple la recuperación, conservación y mejora sobre Borde en 512 inicios nuevos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Generalización a bandas de luz",
+        "verdict": "Amplia cae a 501 de 1.536 y pierde 54,56 pp frente a la luz original. La mejora con sombra suave no se conserva ante el borde marcado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_umbral/LECTURA.md": {
+    "sha256": "42f4c6e92e3713d5fc5840ec2b51373b9f9a6d902846c935bb22a261433b0a3b",
+    "verdicts": [
+      {
+        "research": "Lectura con umbral de contraste",
+        "verdict": "La corrección supera conjuntamente los mínimos de lectura en una muestra nueva y elimina los errores directos mayores de 60.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_umbral/MUESTRA.md": {
+    "sha256": "016fd2e65d1f1d7cc95c95c7825100adc0118a3e12e353cac3e6ec77dd6f3e80",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_umbral/RESULTADOS.md": {
+    "sha256": "66dd6b09c77251a4a835c16804bcee17aad5931eca1465f88b3bee6b461d57fb",
+    "verdicts": [
+      {
+        "research": "Control con umbral de contraste",
+        "verdict": "La corrección gana 4,04 pp a 25 acciones, pero sólo 0,78 pp [−0,46, 2,08] a 50 y falla el criterio principal.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/umbral_185/PROTOCOLO.md": {
+    "sha256": "e69591dfd48f109e61a4f3aa212338fdde00bff43ea6669c767d8824d91fbaf4",
+    "verdicts": []
+  },
+  "continuacion_12dic/umbral_185/RESULTADOS.md": {
+    "sha256": "6cd26afd639f10301664259aa8c14630f287e6ef22d5581e1bf33803ed695fd7",
+    "verdicts": [
+      {
+        "research": "Umbral en el gimnasio conocido",
+        "verdict": "En A se cumplen los cinco requisitos y T50 mejora 2,47 pp [0,98, 3,97]. El efecto es pequeño o nulo con B y 4.121 vídeos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/umbral_roles/PRERREGISTRO.md": {
+    "sha256": "432da51ed3a68ab460d8bb59acb37a94eef2f408dbb1d4064112c9fe1d7d506c",
+    "verdicts": []
+  },
+  "continuacion_12dic/umbral_roles/RESULTADOS.md": {
+    "sha256": "001563ce4965fec32576c07311b019c93567ca6c67691b554e1c2d3725605d5d",
+    "verdicts": [
+      {
+        "research": "Dirección de la corrección visual",
+        "verdict": "La corrección conjunta supera los controles inverso y lateral. Falla la comparación con el original al exigir límite inferior positivo en el banco principal.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Papel de la meta y el estado actual",
+        "verdict": "Corregir solo la meta ayuda a 25 acciones y perjudica a 50. Falla la ventaja terminal y aparece una interacción positiva con corregir el estado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/umbral_roles/VISIBILIDAD.md": {
+    "sha256": "0994a8ff969df935e9f93f0f0c166d8928a011b842aeb3937e88d813673c18ce",
+    "verdicts": [
+      {
+        "research": "Visibilidad y utilidad física",
+        "verdict": "La corrección elimina 42 errores extremos con señal débil sin recuperar aciertos a 50. Las ganancias netas proceden de escenas visibles.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}

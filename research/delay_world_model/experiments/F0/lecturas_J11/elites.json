@@ -1,0 +1,63 @@
+{
+  "continuacion_12dic/elites/BITACORA.md": {
+    "sha256": "0ef5dd8956894143793a3ca5bb39e16d5afdd6ae51f667a8f2907d18382d08e2",
+    "verdicts": [
+      {
+        "research": "Reproducción de los ajustes de élites",
+        "verdict": "Se reprodujeron 264.000 actualizaciones. Se verificaron los 72 ajustes a 2.000 pasos y los 15 previstos a 10.000. El control técnico reutiliza la muestra de desarrollo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/DOBLE_RESULTADOS.md": {
+    "sha256": "3b744ec441b9dce495fd24e0d353dfc2a1082aeb90c0a58767fb530f7273205d",
+    "verdicts": [
+      {
+        "research": "Preferencia del juez con encoder común",
+        "verdict": "En 137 de 240 decisiones iniciales los jueces discrepan y ambos eligen su propio plan. El éxito cambia en 22, con 16 a favor del reajustado y seis del original. Desglose posterior. Mantener el cruce y la evaluación física.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/HISTORIA_RESULTADOS.md": {
+    "sha256": "1e3312ffb60ebe61d42e9dd117aea9293f3c8ae8a544655a47f232c0ae2a6059",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/README.md": {
+    "sha256": "1b927ceadd7f4df97073d198bc212f88d5bcf5fb85f0a40fc25ab3320198033c",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/REOBSERVACION_RESULTADOS.md": {
+    "sha256": "ee6be4adc8ad199d69eed5103d783686a859dd5e7aec74ff542bce71a3b1c676",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/REPRODUCCION.md": {
+    "sha256": "f1078c9fd1cf6fe91dfea0a76af8d27858ef45d3046c0288dfedbcacde261651",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/doble/decision.json": {
+    "sha256": "3590031acc0733d1b9ddda5bf624eae1a5e20f0804b9bb9be72295e2aa66e51a",
+    "verdicts": [
+      {
+        "research": "Doble búsqueda a igual coste",
+        "verdict": "En 11.520 búsquedas, AB frente a BB gana 13 casos y pierde siete. El saldo de seis queda por debajo de los doce exigidos. T50 +2,50 pp [−2,19, +8,33] por origen. Sin selección ni pérdidas nuevas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+"""Preregistered estimators and diagnostics."""

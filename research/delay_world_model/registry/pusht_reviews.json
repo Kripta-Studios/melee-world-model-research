@@ -1,0 +1,4335 @@
+{
+  "continuacion_12dic/AGENTE.md": {
+    "sha256": "fe963cb7f10668fc009c614287a5619e776a85948e3be4897eaa48ab9f3cf8ab",
+    "verdicts": []
+  },
+  "continuacion_12dic/ARMONICOS.md": {
+    "sha256": "8a5e5aeae3d4b0d8f888635ef643673d40da888c1faa7235ca9bb4cd404a63ad",
+    "verdicts": []
+  },
+  "continuacion_12dic/BITACORA.md": {
+    "sha256": "6278e5d3225b5fd13b3a52c2530f7a94c014ff70d1e0b07ab8589109466c9169",
+    "verdicts": [
+      {
+        "research": "Compatibilidad de las dos lecturas del plan",
+        "verdict": "Tras corregir solo la meta al principio, corregir estado y meta en la segunda decisión recupera 64 casos y pierde 9 frente a mantener la primera regla. Esta predicción se cumple en el quinto banco. Se rechaza la afirmación temporal conjunta y falta comprobar el signo en el segundo banco.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/GEOMETRIA_CONTACTO.md": {
+    "sha256": "c2cf514039aa9886eaa987a42f258295c7d547686c4ead014946ddc529c451ca",
+    "verdicts": []
+  },
+  "continuacion_12dic/GIMNASIO.md": {
+    "sha256": "d0e04438832a3f2a3366b3551d6bccf63917a53967b2f9c07eb395b4d2d471ad",
+    "verdicts": [
+      {
+        "research": "Gimnasio público",
+        "verdict": "SV1 reduce el error de persistencia en 56,52 % pero la sonda de giro se desvía 80,46 grados. Conservar los ejes sin agregarlos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-4"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/MARC.md": {
+    "sha256": "ec6a7dbd9d3edc579bc1c820bb3d94b1be3bae09155e9056e021797812281455",
+    "verdicts": []
+  },
+  "continuacion_12dic/OBJETOS.md": {
+    "sha256": "115be85c89bd5e9cf2e7814a50e2fdbff4cd91b47f6594c1e14766f27c1dfd73",
+    "verdicts": []
+  },
+  "continuacion_12dic/PARTICION.md": {
+    "sha256": "79c5c300440668932bf11313064a0f423bb0c746bbdbe95af1e48b4d6770a7f2",
+    "verdicts": []
+  },
+  "continuacion_12dic/README.md": {
+    "sha256": "e24adef4bcbf1473652d0d81b8805359d346a32b1d01d091fbdc756e942b704d",
+    "verdicts": []
+  },
+  "continuacion_12dic/TONOS.md": {
+    "sha256": "f0fa8660beb6f7462e6a3d1dea7a54ce3027a13406d6f9becf31637b0362e1e9",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/BITACORA.md": {
+    "sha256": "1c8b464a1e1d6c7bbd57e62146c3908e7b564891a23b8aa30a5730a56b6449b9",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/README.md": {
+    "sha256": "9ebdfcfc92a1424ff6a59f4c262db1d7ffaef6ed039712694176b3ac0e10a099",
+    "verdicts": [
+      {
+        "research": "Portabilidad del actor",
+        "verdict": "Control técnico previo de 300 órdenes. El error máximo fue cero en Mac y 1,073 × 10⁻⁶ en Windows, inferior a 0,0002.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F0",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Efecto por componente",
+        "verdict": "En el panel de 400, a T50 la práctica protegida gana 153 éxitos conjuntos frente a imitación y pierde 17 de pieza aislada. Ambos contrastes reutilizan las mismas tareas.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/VISOR.md": {
+    "sha256": "c3117012eff02bf6c6f891fee140bfaf2b2cf63419b015da3828b69627cf887a",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/latencia/RESULTADOS.md": {
+    "sha256": "c3784f4504feba9473452f457f4a5c845c8c3af82bac894fe78255ce68dd97d3",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/latencia/programa/decision.json": {
+    "sha256": "32507e7dea142162c4ab358c06975954b21b395155026b4e57d0521463ee3904",
+    "verdicts": [
+      {
+        "research": "Latencia del actor",
+        "verdict": "5760 acciones idénticas. Mediana 0,678 ms en Mac. No se extrapola al p99 del predictor más adaptador de Melee.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-8"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_ajuste/USO.md": {
+    "sha256": "4f989dcc530098ca1595ff8e26196435ec3b19b682f20753b68789ee392da0ad",
+    "verdicts": []
+  },
+  "continuacion_12dic/ajuste_terminal/RESULTADOS.md": {
+    "sha256": "9417ea22cc156a167de9051d1dad0833eee18e3d93a4a9fbc0918b9dd62b8169",
+    "verdicts": []
+  },
+  "continuacion_12dic/ajuste_terminal/decision.json": {
+    "sha256": "7d0525f306b0f34b5957ab41c7c51e45806ca1f013706e96f6514d0c3265dddd",
+    "verdicts": [
+      {
+        "research": "Ajuste terminal",
+        "verdict": "tarde8 alcanza 118/120 y 143/150 en muestras reutilizadas. Señal en el consumidor.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/busqueda_fase/decision.json": {
+    "sha256": "4ffe1d7b8572f4318bec68a473836628ca3c04dd68fd66a4d4071c946ac1dd4a",
+    "verdicts": [
+      {
+        "research": "Búsqueda de fase",
+        "verdict": "34 a 297/384 con esa representación. No autoriza MPC en Melee.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/busqueda_natural/DISENO.md": {
+    "sha256": "1cc73c10cb0c0d90e359873860509a3a5c9150107d24e5c69c01164fcb8e3345",
+    "verdicts": []
+  },
+  "continuacion_12dic/calibrar_actor/RESULTADOS.md": {
+    "sha256": "bf4cee631edb02144fe0f4a3a062fd6dd0425f5426e1dab5a70a90ad8b8e41ad",
+    "verdicts": []
+  },
+  "continuacion_12dic/calibrar_actor/desarrollo/decision.json": {
+    "sha256": "e6bdbd9e8a6be9f05eaf7df45f3e9cdf37515cd80e52f2c9ec5c9679aca65e87",
+    "verdicts": [
+      {
+        "research": "Intercambio y calibración del actor",
+        "verdict": "104/120 reentrenado, 103 al intercambiar y 109 original. Fallan recuperación y conservación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/camaras/PRERREGISTRO.md": {
+    "sha256": "ad65c93b80ac04ca306300c9a16e8d6f7e5c6adddfd2cd3a92e97f8be9ddc029",
+    "verdicts": [
+      {
+        "research": "Cámara binaria y tamaño inicial del predictor",
+        "verdict": "Prerregistro sin resultado. Sin cambios de compresión.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/cambio_local/BITACORA.md": {
+    "sha256": "21ebb4c8ce230edd6a4de322ede6eaa9e6ea2cda21371e0c4ad0d93a859b0a69",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/GIRO.md": {
+    "sha256": "bd42411d080af6628db01ef0ee7ee2ddffe71fe651e09db0be6cb4d5dc4c4a8d",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/LECTOR.md": {
+    "sha256": "16635691a72fe5280875b385a5c639c4508bb320a0ab3c7dfd6c5d3ef8c97996",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/PRERREGISTRO.md": {
+    "sha256": "c623b948464db34821f517ef74d86ae49eece923935750a278f0c10d9fcc7696",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/README.md": {
+    "sha256": "0e30e0cf706e3611c328901545cfd0d1f9963ea66b4f72c2ad139920cc4fd334",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/REPRODUCCION.md": {
+    "sha256": "2213ae3940252b23c6bdc0d06f75fa8b44df357c5114b6745f1f69fa314110de",
+    "verdicts": []
+  },
+  "continuacion_12dic/confirmar_ajuste/PROTOCOLO.md": {
+    "sha256": "090fe0804053e969af90f0801871c0b963ca903a5fd4fcb93d62ae68f2c6748a",
+    "verdicts": []
+  },
+  "continuacion_12dic/confirmar_ajuste/RESULTADOS.md": {
+    "sha256": "9347b60a190cbd57b8cbea515848c709ed52f5f37ad5544bc12a94da414d2040",
+    "verdicts": []
+  },
+  "continuacion_12dic/confirmar_ajuste/decision.json": {
+    "sha256": "c157d1d7a12ff4e3b5db7dfd182c8977977c711eb95fb727232e73af3a9bc4a3",
+    "verdicts": [
+      {
+        "research": "Ajuste terminal en el panel",
+        "verdict": "1087 a 1149/1200, +5,17 pp en las mismas 400 tareas. Al ajustar controles, protección +1,25 pp con IC99 de −0,25 a +2,82. Sin apertura de imaginación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_cruzado/analisis_C/decision.json": {
+    "sha256": "7dad2d8df51782d6ac7442ab93c598c7cc89054d1e0214cc8aa6d6cb62ce09a2",
+    "verdicts": [
+      {
+        "research": "Contacto cruzado",
+        "verdict": "Tres variantes sin evidencia funcional, 49,51, 50,26 y 49,27 %. Mantener la referencia estructurada y el banco de evaluación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/BARRIDO_RESULTADOS.md": {
+    "sha256": "d433fcdbde475813c2d3f2bc18cd16816839d4894ccc3bd6b03909e3734ec5c9",
+    "verdicts": [
+      {
+        "research": "Soluciones ya visitadas",
+        "verdict": "33 de 74 fallos con solución visitada y 29 inversiones estrictas. Muestra restringida a fallos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/BITACORA.md": {
+    "sha256": "0ef5dd8956894143793a3ca5bb39e16d5afdd6ae51f667a8f2907d18382d08e2",
+    "verdicts": [
+      {
+        "research": "Reproducción de los ajustes de élites",
+        "verdict": "Se reprodujeron 264.000 actualizaciones. Se verificaron los 72 ajustes a 2.000 pasos y los 15 previstos a 10.000. El control técnico reutiliza la muestra de desarrollo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/COINCIDENCIAS.md": {
+    "sha256": "165263591da14982428ddc7ab2a93716cd9e3a38f6047848da6b5b8b9604f2fd",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/CRUCE_RESULTADOS.md": {
+    "sha256": "9ba2ec155bc2fc3a21fb9154b0e5f149852bb3f22eeefcc997f9b564ebf00549",
+    "verdicts": [
+      {
+        "research": "Cruce de élites",
+        "verdict": "Saldo neto +0,00758 al replanificar, intervalo incluye cero. Mantener la evaluación cruzada sin añadir pérdidas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/DOBLE.md": {
+    "sha256": "fc59589a03ba070c2768edb5f02eab52cad182b89186f5e4bace45df6468a289",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/LECTURA_RECOGIDA.md": {
+    "sha256": "d31f7ec6e3d7c2c5d1012ce0390696cf7681d4367602ec9f41520cf34d538d31",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/POBLACIONES.md": {
+    "sha256": "638b7eaefb1661a28747aa3b381ff1fd40daf9b720af89e5f4c0165d56409fc1",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/RANGOS.md": {
+    "sha256": "e1a7e7164515b580aa6ec2fc2210ab6e873ed9e9d9e987e2cec3654515a7043d",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/README.md": {
+    "sha256": "1b927ceadd7f4df97073d198bc212f88d5bcf5fb85f0a40fc25ab3320198033c",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/REPRODUCCION.md": {
+    "sha256": "f1078c9fd1cf6fe91dfea0a76af8d27858ef45d3046c0288dfedbcacde261651",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_actor/PRERREGISTRO.md": {
+    "sha256": "eafa6cf5c93f58b9ae694f636536643fa3fab15c4b77882cc5042b648c312c98",
+    "verdicts": [
+      {
+        "research": "Transferencia del actor",
+        "verdict": "Prerregistrada en 512 tareas externas. Sin resultado.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/objetos/camara/decision.json": {
+    "sha256": "4205ab7dd37940db1c54a54972e7ab8b54dbf4bd742bf13da39d0de58d49200b",
+    "verdicts": [
+      {
+        "research": "Objetos y cámara",
+        "verdict": "La calibración lleva la lectura de 40,33 a 85,13 % bajo sus condiciones. Sin simetrías rígidas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/orientacion_libre/desarrollo/decision.json": {
+    "sha256": "ce094b0b19e9642149db34fb4880ffd1f4ccd0f6e15c26b630fed97cd81f4e43",
+    "verdicts": [
+      {
+        "research": "Orientación libre",
+        "verdict": "91/120 conserva frente a 89 y mejora frente a 59 de dirección fija. Mantener S-geo y H y las ablaciones geométricas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_actor/README.md": {
+    "sha256": "34c21da7850d8099a6fc45495fb4fd4958138ec5426d584a3904cf220e3b4662",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_actor/decision.json": {
+    "sha256": "ab88f522c8bbdfa4d5516d6210a65b4380472d70db6a546791570e7af377b35d",
+    "verdicts": [
+      {
+        "research": "Actor de fase protegido",
+        "verdict": "1087, 1051 y 934 de 1200. Protegido gana 12,75 pp a imitación y 3,00 pp al libre, por debajo de los 5 pp exigidos. Mantener P en SIM real.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "cierra familia de imaginación libre de esta ronda",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/publico_50/RESULTADOS.md": {
+    "sha256": "f0d953a1fe77768af685687054cd83665ab0f40b6aff93919b5e6e8f97158e97",
+    "verdicts": [
+      {
+        "research": "Parejas públicas",
+        "verdict": "Comparación descriptiva 129 y 132 de 150. Sin traslado de umbrales.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-4"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/reajuste_fase/desarrollo/decision.json": {
+    "sha256": "9fc3f46ead8e946b078f595255befd6d4846d092d0dce80495a6fc285df67b37",
+    "verdicts": [
+      {
+        "research": "Reajuste de fase",
+        "verdict": "116 frente a 113/120, +2,5 pp, IC de 0 a 6,67 pp. Incumple el criterio.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/regiones/PRERREGISTRO.md": {
+    "sha256": "a0db88926838536844dffcdb59ae3cb817539319bae9183d3eb0102cfa54c1a9",
+    "verdicts": []
+  },
+  "continuacion_12dic/silueta/desarrollo/decision.json": {
+    "sha256": "270c7c3b6de3790bba5dc70374ca576a92b9eef0f776cc7fe82b949467fd641b",
+    "verdicts": [
+      {
+        "research": "Silueta",
+        "verdict": "Resultado desfavorable, T50 8/120. Mantener pruebas de estabilidad frente a puertos y codificación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/COMPRESION.md": {
+    "sha256": "8d51d3d45eff5ed4529c904e764c27e165763cc3769a3dfb9cfab406da576855",
+    "verdicts": []
+  },
+  "jepa_pura/ronda4/PUBLICAS.md": {
+    "sha256": "dd36296418465c61414320960112ed928f21f2ff40f038250f0277f2bc920751",
+    "verdicts": []
+  },
+  "jepa_pura/ronda4/RAMAS.md": {
+    "sha256": "dd53e0bfe3e4ec68b761109d4ba8b6554bb954b7b7e3230035de4eda2989f589",
+    "verdicts": []
+  },
+  "jepa_pura/ronda4/efecto_ramas/decision.json": {
+    "sha256": "13c7c846cd44e4170adf29a756aaa35201ed8fd303936c842ff5b9a78ae0c4fe",
+    "verdicts": [
+      {
+        "research": "Ramas 4C",
+        "verdict": "58, 69 y 65 frente a 82/120. Todas pierden en todas las semillas y no hay selección. El banco se mantiene como evaluación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "cierra familia de entrenamiento con ramas 4C",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/publicas/decision.json": {
+    "sha256": "934fd43e9e120f5892f8b945a7094688eaf69d64151ca0b7b78cfe3a9031e21c",
+    "verdicts": [
+      {
+        "research": "PÚBLICAS",
+        "verdict": "SG 0/80, EMA 0/80, SVReg 2/80 y Slow 1/80. Ninguna alcanza ocho aciertos. Conservar INV, noINV y SIG.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3"
+        ],
+        "action": "cierra familia de regularizadores alternativos de esta ronda",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/rango/decision.json": {
+    "sha256": "74d2e53793b45b7d424426a9af27c12506fe1c1977c7db355200744b13951077",
+    "verdicts": [
+      {
+        "research": "Rango de salida",
+        "verdict": "36 frente a 30. Ganancia neta 6 de las 9 exigidas, IC95 por origen de −1,67 a +12,20 pp. Conservar la dinámica de referencia.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/freno/RESULTADOS.md": {
+    "sha256": "a95b43d5aab2bfb2a9d56774cf081200beece47b051079ce76a7b5c36858fef0",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_sistemas/PROTOCOLO.md": {
+    "sha256": "599649c51f3ad93f63f4b774be7a43f042243df6868f21d1aa9521bf87373cd7",
+    "verdicts": [
+      {
+        "research": "Comparación de sistemas",
+        "verdict": "Protocolo con 800 tareas y cinco condiciones. Sin tasas.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/camaras/EJECUCION.md": {
+    "sha256": "a5ce64df5acfa7c440565b55faebf571f5c9326a75c83ae24767b1cb0cbcd2f6",
+    "verdicts": []
+  },
+  "continuacion_12dic/regiones/ENMIENDA_NO_FINITO.md": {
+    "sha256": "04da6d735b17700bd12ab45fddfecb1ea14c31b3d342b97e97f5c076c391e0b7",
+    "verdicts": [
+      {
+        "research": "Regiones",
+        "verdict": "Desbordamiento de la norma en 1646 y gradientes no finitos en 1696 de una réplica. Diagnóstico separado. Conservar el protocolo de fallos.",
+        "status": "parcial",
+        "melee_affected": [
+          "F1-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/LARGO.md": {
+    "sha256": "113f5c5f6a096a3e0e0abc4fbe9e322522e512dbcaf727daddee442b60af7ee7",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/REPRODUCCION.md": {
+    "sha256": "7cb21343968e62e47cfb23dc4e57e60c34cc08a70fa8123800b79335c4a89679",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/arranque/PRERREGISTRO.md": {
+    "sha256": "b2b487f62222a847d6885c4b2b023b0a8d66f31ac61e1fcc9330301b1ecc2ffb",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/freno/resultados/gimnasio/decision.json": {
+    "sha256": "b27cf5349131afec64f678a677a1933a70001341f88ac9259d330cc550d8530c",
+    "verdicts": [
+      {
+        "research": "Freno del actor",
+        "verdict": "La intervención no alcanza su señal en 6.144 ensayos. Conservar P en SIM real.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/RESULTADOS.md": {
+    "sha256": "51ca17b3407f196f0b8d35b259459c1a25f6e2a2da88b5dd80712c5b430d73f3",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/riesgo/DISENO.md": {
+    "sha256": "7ebfa14d35a685db5e96832ef9b104a0dacc1b3027c69145d30974fceea888d3",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/TABLAS.md": {
+    "sha256": "7b220ac0adedb1bffa11f8ac93e7188957173aa9bd26f0537b73fe60efe4e855",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/TABLAS_GIRO.md": {
+    "sha256": "72717df8d9e5b337a8b74ad06f44c29c7c8f4fc9430ad9b3b12f30fe693f6e67",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/TABLAS_LECTOR.md": {
+    "sha256": "39acd5c1dbc5664a44e5876f0691eceab5f56fac5b1c7085057c803e1dc10c4b",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/TABLAS_TERCERO.md": {
+    "sha256": "0ec695d1b0f2af27d96ed20f42eaa49e3437e1df42e3c1152290a53cf26ada0e",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/TERCER_ARMONICO.md": {
+    "sha256": "66e6714ac39ed6eaa791be2ae9c3ccac64bbb094388ab74c50f5427d88beefc0",
+    "verdicts": []
+  },
+  "continuacion_12dic/cambio_local/resultados/decision.json": {
+    "sha256": "434e852026cb912b5407be6de431fae801bfc9c8ec0ea838c813ecab8a81ea6f",
+    "verdicts": [
+      {
+        "research": "Cambio local",
+        "verdict": "Mejora la legibilidad, pero pierde 3, 2 y 3 aciertos a T50 en las tres semillas, total 5/120 frente a 13/120. Criterio conjunto fallido. Mantener INV y REC.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/catalogo/decision.json": {
+    "sha256": "034e4b65ac86d67d68599c9e172069197e037dad635413bae1d0b562884e1ed6",
+    "verdicts": [
+      {
+        "research": "Catálogo de formas",
+        "verdict": "En formas nuevas la fase gana 33,875 pp, pero el 58,75 % de éxito incumple el nivel absoluto exigido. Conservar controles estructurados.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_cruzado/analisis_G/decision.json": {
+    "sha256": "98912e8bb471f59aea46ed51ef005c6044eb88448126b399a971cf6194d1a3bb",
+    "verdicts": [
+      {
+        "research": "Contacto cruzado",
+        "verdict": "Solo B12 supera conjuntamente movimiento y criterio funcional. Mantener el contraste estructurado en el banco.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contraccion/PRERREGISTRO.md": {
+    "sha256": "72f862b3c8c5ff2f79978b68483868c833f7488e7b1f91650a0b25a6a39d4e54",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/PREFERENCIAS.md": {
+    "sha256": "4b24477a20178c786f30a1add2a1f08bb147ec58177e4c8037c3cc5c1a80873e",
+    "verdicts": [
+      {
+        "research": "Preferencia del predictor",
+        "verdict": "En sus propuestas, el reajuste baja el error de 0,11080 a 0,08410 y sube el optimismo de 0,04277 a 0,05735. Mantener evaluación cruzada y medir coste físico.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_actor/decision.json": {
+    "sha256": "f0e2f40da46416987497754428d1084a9af83a1b99f1f2027ac91a38709cf6df",
+    "verdicts": [
+      {
+        "research": "Comparación de actores",
+        "verdict": "Tres pruebas favorables en el gimnasio de desarrollo con 4.608 casos nuevos y 1.536 reutilizados. El contraste del panel de 400 sigue siendo el aplicable.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_150/decision.json": {
+    "sha256": "d032f374b2b3e7a3fad76dfcb2d13516218190aadca7aceba64c381b2b3b8837",
+    "verdicts": [
+      {
+        "research": "Submetas largas",
+        "verdict": "En 300 tareas de 42 orígenes, 481/600 frente a 83/600 a +150, diferencia de 66,33 pp [61,43,71,14]. No se traslada la planificación con metas de demostración.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/regiones/desarrollo/decision.json": {
+    "sha256": "53a3964a3a2a464d32d763b003995f84af677f9a6f855f7cab7e27d5750e9539",
+    "verdicts": [
+      {
+        "research": "Regiones",
+        "verdict": "Ocho regiones con coste recuperan dos activas en 99,4–99,5 % de imágenes. En control dan 43/120 frente a 81/120 con dos. Una réplica no finita permanece separada.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/regiones_coste/PROTOCOLO.md": {
+    "sha256": "8bce851df783394e87fd2848392087c4bbfac28758a3c035020ba60e47dbd18b",
+    "verdicts": []
+  },
+  "continuacion_12dic/regiones_coste/decision.json": {
+    "sha256": "42c34fd7dade91453d414742c10acf573cf296f19f6fa5e4d80e5a0c2275e430",
+    "verdicts": [
+      {
+        "research": "Recorte de coste",
+        "verdict": "El recorte gana 6/120, cinco puntos, pero el límite por origen es cero. No cumple la regla conjunta.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/reproduccion/HILOS.md": {
+    "sha256": "314fe7188a2d629ac9075e209f43070bdb19ab27e56dc62504aa012628bfb684",
+    "verdicts": [
+      {
+        "research": "Reproducción entre hilos",
+        "verdict": "En 6.000 trayectorias y 660.000 acciones, máxima discrepancia cero. Conservar las comprobaciones locales de determinismo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F0"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotaciones/INTERVENCIONES.md": {
+    "sha256": "54817318281710a14cff52e369652146072c7e74b2f157993a8affaa649c4394",
+    "verdicts": []
+  },
+  "continuacion_12dic/rotaciones/PRERREGISTRO.md": {
+    "sha256": "b8b65b12ee0da70f18277c39914ce66cfb37a50e44525e514d4a4d985ca77be7",
+    "verdicts": []
+  },
+  "continuacion_12dic/vueltas/PROTOCOLO.md": {
+    "sha256": "89ee201c222b52817df4984e30eefce8e1f7f8f80ea1f3042b2abe282fc2903c",
+    "verdicts": []
+  },
+  "continuacion_12dic/vueltas/RESULTADOS.md": {
+    "sha256": "67800c67219c0ac41d9ea07e0c62671b197578969f0e02f9c0def820bc1e12d1",
+    "verdicts": [
+      {
+        "research": "Consistencia angular",
+        "verdict": "En 72 escenas de 11 orígenes, orden angular 2,93→97,03 %. El 100 % sin inversa convive con control pobre. Separar capacidad de lectura y control.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-4",
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/riesgo/resultados/decision.json": {
+    "sha256": "84207ca92001ff1e09c922154b77f09ae4928adbc8cacad2f03314911e1982e1",
+    "verdicts": [
+      {
+        "research": "Riesgo del actor",
+        "verdict": "3.960 filas y 10.000 remuestreos. No consta una regla de éxito físico conjunta en el acta.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_actor/RESULTADOS.md": {
+    "sha256": "0ae3d656d6e08ae53ed2c0c0526f42483784077f48cf1a8c88cde8cdccbd8ce1",
+    "verdicts": [
+      {
+        "research": "Transferencia del actor",
+        "verdict": "Sobre 512 tareas, el actor protegido gana 10,48 pp a la imitación y 6,32 pp al libre. La ventana y el panel difieren de los 400 establecidos para autorizar el cambio de P. Mantener P en SIM.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/campo/decision.json": {
+    "sha256": "fb2adc9f9fa52dbd067758e6c73ed3d4683d085c80e3152219f82c5751f29adc",
+    "verdicts": [
+      {
+        "research": "Campo y dirección",
+        "verdict": "81 y 84 aciertos frente a 82. Ningún brazo elegible.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/riesgo/RESULTADOS.md": {
+    "sha256": "e6e779fd23397729a6ccc1dcd6097dd55a3ba2d7cd0c9466f57f555f3ca548a0",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor_150/PROTOCOLO.md": {
+    "sha256": "3b61436cb1341b8e38aeb500e8c61ea9fa7a1f620f73c9b802e6fcd61cb5dc15",
+    "verdicts": [
+      {
+        "research": "Actor a largo plazo",
+        "verdict": "Nueva transferencia sobre tareas conocidas. Faltan resultados.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/COMPUTO.md": {
+    "sha256": "3c7ed8b36826bbd7ca468560bd29d1816229f78f07c5553dcab49eb81c33ab0f",
+    "verdicts": [
+      {
+        "research": "Recursos de desarrollo compartidos",
+        "verdict": "Push-T informa de 15 solicitudes con 15,718576 USD atribuidos por recurso, sin altas pendientes. No se traslada saldo a Melee. La suma provisional por tiempo de pared de cada equipo incluía horas sin GPU y actividad ajena.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F4f"
+        ],
+        "action": "enmienda F2/AMENDMENTS.md",
+        "stop": "STOP-B"
+      }
+    ]
+  },
+  "continuacion_12dic/INFERENCIA.md": {
+    "sha256": "46bc8ee9a80d635575ad647e778a33d8a3c96781a29159e4bbaf48ebc1494bf7",
+    "verdicts": [
+      {
+        "research": "Inferencia económica",
+        "verdict": "En 1.500 tareas conserva T50, −0,53 pp [−2,84, 1,80], pero pierde 3,40 pp T25 con margen de tres. Mantener salvaguarda de corto horizonte.",
+        "status": "cerrado",
+        "melee_affected": [
+          "inferencia adaptativa tras F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/REPRODUCCION.md": {
+    "sha256": "d652f2a7cd05ed9d7f3435e8a544519239de995a0c5fe8e6874af0ceb02c0f21",
+    "verdicts": []
+  },
+  "continuacion_12dic/ROBUSTEZ.md": {
+    "sha256": "52a98221bdcb5d1b629261583e0ed052c22d7fe388f5b5ae8a528c3d18b86bcd",
+    "verdicts": [
+      {
+        "research": "Corrección de meta con radio conocido",
+        "verdict": "En 300 tareas de radio de ruido conocido, 224→414 de 600, +31,67 pp [25,73, 37,86]. Empeora el p95 de error. Conservar mediciones por distribución y sin nueva corrección.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/ORIGENES.md": {
+    "sha256": "bd496efb1b6cf1fad2b1903fea2cf21d01ceb471dd9c68cddb52ef1de00b70a2",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/GIMNASIO.md": {
+    "sha256": "eb6bb687a3f1e4f187eef2c818dcf158e47a098a99b1f97d0da4bf900ec61759",
+    "verdicts": [
+      {
+        "research": "Gimnasio de eventos",
+        "verdict": "Pendiente el descriptivo en 512 tareas.",
+        "status": "pendiente",
+        "melee_affected": [
+          "inferencia adaptativa tras F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/RESULTADOS.md": {
+    "sha256": "4076a770cf1d3a7d8f7375f648788fd4f51b34cf5545cc96c1178132512203cc",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/prediccion/densa/decision.json": {
+    "sha256": "a8ca0901054c52c15a3cb5b8187dea98d9e7ff54e0683ac07d9df0b6173d5953",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/prediccion/fase/decision.json": {
+    "sha256": "82a5b704d3dcfe9dba894e4b924bf3a3d8aeb1dfcfda40681dce6c5c1677ae1d",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/reactivo/densa/decision.json": {
+    "sha256": "707e62ca69e1c80868a09d1e97c472d97166c675172cf749f0a6dc569151cdbe",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/reactivo/fase/decision.json": {
+    "sha256": "4437bc60cb1d937ba2b4db24d1b301b4cf770035d0101ddcfac2a05a370d519d",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/desarrollo/densa/decision.json": {
+    "sha256": "fe0d2f27d520dc0a79ee97a0906bfdb72027ae381ec76cb3d3705f8a02f5a9fe",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/desarrollo/fase/decision.json": {
+    "sha256": "1243fcf7d857e94f0d751b31bb058ae23f1ec30206a4f1f3c274ccfc126a7243",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/olvido/MARGEN.md": {
+    "sha256": "100ef194b360908ec6781a5067d55d4eba953e4587955ebb9ef7176b57b6b91f",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/olvido/RESULTADOS.md": {
+    "sha256": "95c257364e8abd61bfa7322b82482eb2015ca309c98f2af4e85f174ccbb08686",
+    "verdicts": [
+      {
+        "research": "Olvido del actor",
+        "verdict": "Incumple los criterios de intercambio tardío, estabilización y promedio. Solo 1 de 138 intercambios al final, efecto del promedio de −2 a +2/120.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/olvido/margenes/decision.json": {
+    "sha256": "3c52621412955d44e46a03df24f63c02a3d770192ebd0bbe61d38955a155935c",
+    "verdicts": [
+      {
+        "research": "Márgenes de olvido",
+        "verdict": "21 de 37 cruces tardíos cerca del margen y 47 de 66 pérdidas finales lejos del mejor punto previo retrospectivo. Descriptivo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/olvido/resultados/densa/decision.json": {
+    "sha256": "3ab0129117adcf0acefbdbb1cb432ec073b061f5d9bd5ffad6d2e61fb93f7883",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/olvido/resultados/fase/decision.json": {
+    "sha256": "1511c7cfdfbf8e86bb574a9112a86a1868613775ea7a17c57e443523c1a4cdac",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/riesgo/GIMNASIO.md": {
+    "sha256": "a67f7203e8c3880d44d55b8e51d614f6a75ea5ea15eaf46f65751b193cbd02a1",
+    "verdicts": [
+      {
+        "research": "Gimnasio de riesgo",
+        "verdict": "Protocolo descriptivo de 512 tareas. Mantener L8 exploratoria.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/transferencia/RESULTADOS.md": {
+    "sha256": "07b7726a5123a2615b3ce464f106539f4c88f5ccce6bea929e8bcfecfb62117e",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/transferencia/resultados/densa/decision.json": {
+    "sha256": "497808243355b4a8897e572ef4dd64b0b6389f46e7e486466509334b70d1d19c",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/transferencia/resultados/fase/decision.json": {
+    "sha256": "4065baba6f13a5b645ef770ed78a1cb56b9fcae81f9f00ada35eaf52a12e93e4",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor_150/RESULTADOS.md": {
+    "sha256": "651d3ce0d7d0a3fc49dc609bf8f8d5bfebbc31e2b2f4de7cb3af86a062a28efb",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor_150/decision.json": {
+    "sha256": "b63385670743c2a5d25e6c929913a1dc1e6183fe2b2645ba73a20848eb055a91",
+    "verdicts": [
+      {
+        "research": "Actor a 150",
+        "verdict": "Con 300 tareas, 697 frente a 247/900. Los 13 aciertos permutados exceden 9 y el IC frente a B12 admite pérdida mayor que cinco puntos. Conservar el fallo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor_bordes/PROTOCOLO.md": {
+    "sha256": "9d0808a1b37a51f34c864618c1483534f5904a6c4a368986528eeac8aa697295",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor_bordes/decision.json": {
+    "sha256": "6ad48daf58c065cd8234ed817af4c4d1a3866e232e128443b33a1dcb1e69d329",
+    "verdicts": [
+      {
+        "research": "Actor y borde",
+        "verdict": "Con margen de diez píxeles solo pasa terminal. Fallan ganancia, límite, salidas y mejora por semilla. Sin nueva intervención.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_doble/USO.md": {
+    "sha256": "3f21a3047fd163405dd0531d67e0fb8d436b1d5404ab9c87d8b7d3f74c53ce39",
+    "verdicts": []
+  },
+  "continuacion_12dic/ajuste_por_tramo/PROTOCOLO.md": {
+    "sha256": "0a79786bed71657d0881d60c31f5d1af2c50043f57866fc9f09dce449167b01d",
+    "verdicts": []
+  },
+  "continuacion_12dic/ajuste_por_tramo/RESULTADOS.md": {
+    "sha256": "5ef11628a483489cf22986ba23b3676e3cc9f59290d567dbfaf389b60ac4fb03",
+    "verdicts": []
+  },
+  "continuacion_12dic/ajuste_por_tramo/decision.json": {
+    "sha256": "ff91e7941ee2461d5bd62a3618849565a8c274fa7e458112fd2c91768805a659",
+    "verdicts": [
+      {
+        "research": "Actor con dos ventanas en desarrollo",
+        "verdict": "Panel reutilizado. T25 +7,25 pp, IC99 [5,21, 9,54], T50 −0,17 pp. Mantener P en SIM real.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/aporte/RESULTADOS.md": {
+    "sha256": "0ba73e8e4ef42a5d0a3e9dd5bdd8fae10dfcce205b9e71ff10a088295728bdd8",
+    "verdicts": [
+      {
+        "research": "Aporte de consenso y búsqueda",
+        "verdict": "Consenso +15,46 pp a igual número de predicciones. La búsqueda adicional aporta +1,38 pp [−2,24, 5,04]. Sin MPC.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/arranque_binario/EJECUCION.md": {
+    "sha256": "6226ee8ce7bfe78ab33a07b8bb8de522e2004984cbbb8ebf36be05afa2b68094",
+    "verdicts": [
+      {
+        "research": "Arranque binario",
+        "verdict": "108 ajustes y 432 puntos de control. Faltan asignación y T50.",
+        "status": "parcial",
+        "melee_affected": [
+          "F1-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/arranque_binario/PRERREGISTRO.md": {
+    "sha256": "15476de7b0820422b0b7c5889f72bc7d31801bfc6e65406a9544ef040a32a88f",
+    "verdicts": []
+  },
+  "continuacion_12dic/bandas/FILTRO.md": {
+    "sha256": "3bbf97d5e34f8fc60fab8a50866b0ccd6a3bf7f15df7f65a8703409c06ed510b",
+    "verdicts": [
+      {
+        "research": "Filtro fotométrico",
+        "verdict": "Conserva el 0,009 % de señal angular en gris crudo frente al 97,105 % con contraste. Mantener controles de estabilidad.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/bandas/PRERREGISTRO.md": {
+    "sha256": "6603c8eeb207c6e71d3f87513d118d20279979f3d78daa5d2c613aba3a979424",
+    "verdicts": [
+      {
+        "research": "Bandas y supervisión",
+        "verdict": "Ocho condiciones y 24 ajustes previstos. Sin decisión.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/bordes/PROTOCOLO.md": {
+    "sha256": "e47fa94640ff83ecdcebc5e686146834ced781abdb7aa195ee24e93d32f35e1a",
+    "verdicts": []
+  },
+  "continuacion_12dic/bordes/decision.json": {
+    "sha256": "26212db31366759bb261b6b0b3dd8c5a3159de2b9a5ece7c4b7b54582a056c76",
+    "verdicts": [
+      {
+        "research": "Penalización del borde",
+        "verdict": "Confinamiento 334→469/600, +22,50 pp. Éxito terminal ordinario −1,17 pp. No transferir la penalización.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/busqueda_flexible/PROTOCOLO.md": {
+    "sha256": "9440d049fa83b29d9a33d5d1ec8075fb259a60b74f234687452937049c79f675",
+    "verdicts": []
+  },
+  "continuacion_12dic/busqueda_flexible/RESULTADOS.md": {
+    "sha256": "f556d44282b046a4aa95fd84fa4bce7329fff28f28eff82ee67fd797ac25d1b1",
+    "verdicts": []
+  },
+  "continuacion_12dic/busqueda_flexible/decision.json": {
+    "sha256": "c4940f4d77783c3915a1167c211f1b84efb1b1d41cf1b9926f9f6120e8aba250",
+    "verdicts": [
+      {
+        "research": "Búsqueda flexible",
+        "verdict": "T50 +2,96 pp [0,23, 5,76], por debajo de los diez exigidos. Sin cambios.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/busqueda_natural/RESULTADOS.md": {
+    "sha256": "81724cd9cee095ad6a65299ce9b7d61b77420bfcc8afff81ef9665ea12bd03f4",
+    "verdicts": []
+  },
+  "continuacion_12dic/busqueda_natural/resultados/decision.json": {
+    "sha256": "34ad35fc4fe194b4c987efc9ab906f77d5a8707b5da3ea3fe8f3105cd317258b",
+    "verdicts": [
+      {
+        "research": "Búsqueda natural",
+        "verdict": "Fase pierde 17/420 en contacto y 1/120 en desarrollo. Mantener el cruce predictor-consumidor.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-6",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/camaras/RESULTADOS.md": {
+    "sha256": "1883299fade95fc86006349c39f239e87c491b7b5737347649dc9f912ff0a5d2",
+    "verdicts": []
+  },
+  "continuacion_12dic/camaras/desarrollo/decision.json": {
+    "sha256": "09b7a22934cd5a7bbc0eb628a06afd1eccd35df2599ef9a530bcf41fa94d84ac",
+    "verdicts": [
+      {
+        "research": "Cámara binaria",
+        "verdict": "62 frente a 89/120 en gris. Incumple el criterio. Conservar controles INV.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Reducir la dinámica",
+        "verdict": "La reducción obtiene 62 frente a 61/120, +0,83 pp. Sin superioridad. Conservar la capacidad de referencia.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/catalogo_contacto/PROTOCOLO.md": {
+    "sha256": "9249a1b8120ddd3828da4b249d23080c38d9f3a02791d9fd6a8162b4f7c2332b",
+    "verdicts": []
+  },
+  "continuacion_12dic/catalogo_contacto/RESULTADOS.md": {
+    "sha256": "83ccbdcecaa77768c273cf55dde12ce4ba3b0918a70f42b8c75b6e21265e8508",
+    "verdicts": []
+  },
+  "continuacion_12dic/catalogo_contacto/decision.json": {
+    "sha256": "57583a4035be0ed213cb0e445d50eac93bb8f9449ee5048a276a6aa1abb1f638",
+    "verdicts": [
+      {
+        "research": "Localización y contacto",
+        "verdict": "Herradura 65→109/200, otras figuras 405→457/600. Conservar controles estructurados y de estabilidad.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_giro/PROTOCOLO.md": {
+    "sha256": "b559ea64c034a722f4d18d8f8c1bbd092a9417e9d6be0408b329966089f507c9",
+    "verdicts": [
+      {
+        "research": "Transferencia al contacto con giro",
+        "verdict": "Nueve condiciones con 3.780 búsquedas previstas. Mantener el banco como evaluación.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-6"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contraccion/CONTROL.md": {
+    "sha256": "1e9ba741a9d2169a0410bad230103e4dfe19fdbb15dc18bd3da04b7c38db8df6",
+    "verdicts": []
+  },
+  "continuacion_12dic/contraccion/EJECUCION.md": {
+    "sha256": "d28c5e9c09174653f9eb2ec276bdd3f8978da8fba0f15e76341f72b7fdced4f0",
+    "verdicts": []
+  },
+  "continuacion_12dic/contraccion/desarrollo/decision.json": {
+    "sha256": "c31796e35814e6abb092e44df22c63d3f947624a313698352770f9cda8d87e9d",
+    "verdicts": [
+      {
+        "research": "Compensación y predicción de incrementos",
+        "verdict": "Sin inversa, incrementos da 0 frente a 0. Con inversa, compensar por dimensión da 41 frente a 79/120. Ambos criterios negativos. Mantener INV, noINV, REC y SIG.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/correccion_selectiva/LECTURA.md": {
+    "sha256": "463c3cf3eb7683349a024c615088f37356bdf5689397c0c34cba42f7eeb1b8e3",
+    "verdicts": []
+  },
+  "continuacion_12dic/correccion_selectiva/MANIFIESTO.md": {
+    "sha256": "71eefa53071991e54aa60313d9cd629e08be01813ffbf462027b9938dac31c60",
+    "verdicts": []
+  },
+  "continuacion_12dic/correccion_selectiva/PROTOCOLO.md": {
+    "sha256": "d5c8a0f1b6ae258e3f5d388485a08b569b1dcb82b115e8b46495218ef3ecdece",
+    "verdicts": []
+  },
+  "continuacion_12dic/correccion_selectiva/RESULTADOS.md": {
+    "sha256": "52d067726a37ce35916d5820854cca5d98e4408ac5cfbca62c874aea8d0ab7c7",
+    "verdicts": [
+      {
+        "research": "Corrección selectiva de meta",
+        "verdict": "Con umbral 0,25 gana 8,67 pp pero pierde 10 pp en limpio. Ninguno de cuatro cortes cumple protecciones. Mantener L8 exploratoria.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/coste_flexible/PROTOCOLO.md": {
+    "sha256": "bdcd3d739a5697f9b40f4fc16c38d4ccd1695e5f5f2c719da516e09ad1a07da2",
+    "verdicts": []
+  },
+  "continuacion_12dic/coste_flexible/RESULTADOS.md": {
+    "sha256": "b5a9e9b2c3962c72fa8f5f81a125992f29d2662b5ed7e9d7cdbb986f5ee6f939",
+    "verdicts": []
+  },
+  "continuacion_12dic/coste_flexible/decision.json": {
+    "sha256": "3391f026e55bb6d2c6f1ee174b452af6ec9c2e39cf3be785538e6d8fd06146ef",
+    "verdicts": [
+      {
+        "research": "Coste blanqueado en búsqueda flexible",
+        "verdict": "1.469 frente a 1.497/2.400, −1,17 pp [−2,86, 0,60]. No se cambia la métrica de selección.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/dinamica_libre/LECTURA.md": {
+    "sha256": "20119dfcc4c36bcb341b4d8fbc28788454056b1c41df0a0f9fa4128b0f8d389e",
+    "verdicts": []
+  },
+  "continuacion_12dic/dinamica_libre/PRERREGISTRO.md": {
+    "sha256": "6941e9f358eff92a1c1baefbd43fe2b71c06a9efa2cd7088465a9a7cc8d00ac3",
+    "verdicts": [
+      {
+        "research": "Dinámica libre",
+        "verdict": "Ocho tratamientos sin decisión. Mantener la referencia establecida.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/ADAPTATIVA_RESULTADOS.md": {
+    "sha256": "26c38b31a901984871c8992b9e34be97597ebfde1308c700eca67bf6066c8dc2",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/ITERACIONES.md": {
+    "sha256": "5c82c83b7fd40a2aa05e32e6fe028b57f6e21edf3a1a425dd3efac684d85682c",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/PARES_RESULTADOS.md": {
+    "sha256": "a471e1de5a12ad18443c686ff382839822e899f264b603bf278bc96138eb8455",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/REORDENAR_RESULTADOS.md": {
+    "sha256": "e221be606b5d3c4b23899967a64c7f96bd4e9141c53f125e53730eabb67edff4",
+    "verdicts": [
+      {
+        "research": "Jueces externos",
+        "verdict": "175 frente a 164/240, +4,58 pp [1,75, 7,50]. Once ganancias netas cuando se exigen doce. En diagnóstico la mejora es +1,85 pp [−0,46, 4,63]. Conservar evaluación cruzada.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/SOBREVALORACION.md": {
+    "sha256": "c4afd343a57e633ceb1a48deaa68ff6338ee82869f198bfd42f6c3448e9383f6",
+    "verdicts": [
+      {
+        "research": "Preferencia del generador",
+        "verdict": "Los 42 signos de exceso específico son positivos y 13 de 14 intervalos individuales excluyen cero. Mantener el cruce y el coste físico.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/adaptativa/decision.json": {
+    "sha256": "0f754276fa0f8058ddbb5894f5eec2aba1917a600091eadd25f435cb521a974a",
+    "verdicts": [
+      {
+        "research": "Generador de élites reajustado",
+        "verdict": "166 frente a 173/240, −2,92 pp [−7,41, 1,35]. Pierde en los tres modelos. Sin recogida adaptativa.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/pares/decision.json": {
+    "sha256": "8a02d7cc5500246f3a2979dbe35e7717e541bee6c1dc45ab9e04b8d90085512d",
+    "verdicts": [
+      {
+        "research": "Pérdida de orden por parejas",
+        "verdict": "86 frente a 85/120, +0,83 pp [−4,07, 5,83]. No cumple. Sin nueva pérdida.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/giros_50/DISENO.md": {
+    "sha256": "c0176fd600ff37e8eda9bb3f0afc8c1db6313016078b1f1226a2f07e003b58ca",
+    "verdicts": [
+      {
+        "research": "Giros a 50",
+        "verdict": "2.550 trayectorias previstas. Sin contraste nuevo.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F1-4"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/muestra_185/PRERREGISTRO.md": {
+    "sha256": "bcb2c29de15ad23505305932bda1ec87dc5554c80881d5b04d29849d52b9dc61",
+    "verdicts": [
+      {
+        "research": "Sensibilidad al tamaño de la muestra",
+        "verdict": "Dos muestras previstas de 185 y una de 32, sin resultados.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F1-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/objetos/escala/decision.json": {
+    "sha256": "aa287303b8882bcf59d76bbfecf02ab3870ccd9f7df8b502b164929c6ce9a62c",
+    "verdicts": [
+      {
+        "research": "Escala de los objetos",
+        "verdict": "1.126→1.507 sobre 1.600, +23,81 pp [21,81, 25,81]. Mantener ablación del marco de coordenadas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_doble/PROTOCOLO.md": {
+    "sha256": "2435e0bbc06d21bc50bac59991c89d9808b0cd6dec562cabcafc8fbaf7c3fb5c",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_doble/RESERVA.md": {
+    "sha256": "0bc816030701e7adeb1f4c727a65e4963fda8d23ece2b6849be83e6392900963",
+    "verdicts": [
+      {
+        "research": "Prueba del actor de dos ventanas",
+        "verdict": "500 tareas reservadas. No sustituye a la prueba de protección del actor.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_fase/RESULTADOS.md": {
+    "sha256": "f5f06199bff75c8f80a1ffecd62f822ed6e9554f55d45db414470b1c065c6aae",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_fase/decision.json": {
+    "sha256": "911ace715e7caae19db1973bca35442c37c04ea0da10bef61ddf4977cc3728a2",
+    "verdicts": [
+      {
+        "research": "Panel de fase de 400 episodios",
+        "verdict": "Confirmación de la receta conjunta frente a la densa sobre 156 orígenes, 2.179 frente a 1.426 de 2.400, +31,375 pp [26,73, 36,10]. Mantener prioridad de S-geo y H y medir transferencia entre rivales. Sin equivalencia con B12.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-3",
+          "F3b",
+          "F6-1"
+        ],
+        "action": "enmienda F2/AMENDMENTS.md",
+        "stop": "STOP-B"
+      }
+    ]
+  },
+  "continuacion_12dic/panel_sistemas/RESULTADOS.md": {
+    "sha256": "7a54003e472032dd1f35e3711d9b19c9620e8ac2527f731d2e655b5a3c99eef2",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_sistemas/decision.json": {
+    "sha256": "828505e2da2a3c0853fb9463c8431b5da3c08936474383b29c3a1e423ebce0f6",
+    "verdicts": [
+      {
+        "research": "Panel de sistemas de 800 episodios",
+        "verdict": "El sistema ajustado conserva T50 frente a B12 con −0,15 pp [−1,78, 1,51]. El ajuste aporta 7,04 pp, con distinta frecuencia de observación y T25 inferior. Permutado 4/2.400. Mantener P sobre SIM real.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/particion_larga/panel/decision.json": {
+    "sha256": "eca21565946f5641870456cff78002d088bc6fb6cd09b0a8e4465e02a8267428",
+    "verdicts": [
+      {
+        "research": "Partición aprendida en el panel de fase",
+        "verdict": "La agrupación obtiene 2.088/2.400, +27,58 pp sobre la densa, IC99 [21,58, 33,68]. Reutiliza el mismo panel. Refuerza el control estructurado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/permutar_150/PROTOCOLO.md": {
+    "sha256": "7675acae88023be805d4793e711fb3abbde875210bd2561cfd8f86151031e8d5",
+    "verdicts": [
+      {
+        "research": "Metas disjuntas a 150",
+        "verdict": "Segundo control pendiente tras el fallo del primero. Conservar el contraste original.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/recorridos_cortos/RESULTADOS.md": {
+    "sha256": "10565571cc79173aa18f39e6d0c8f1cb48144f93b752417fee772c867cc28248",
+    "verdicts": [
+      {
+        "research": "Primera llegada y retención",
+        "verdict": "El actor llega 8,70 órdenes antes que B12 pero pierde 7 pp T25. La llegada por sí sola no acredita retención.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/retencion/PRERREGISTRO.md": {
+    "sha256": "f998af7458a363d80070691139561efeb3b96a63d335b57785c939746f75654f",
+    "verdicts": [
+      {
+        "research": "Retirada de la compensación",
+        "verdict": "Quince intervenciones temporales. Mediciones pendientes.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F1-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotacion_densa/PRERREGISTRO.md": {
+    "sha256": "698ec13759398f4990b11bd3e864f0eb899ed0ec12d70718459113ee82257d2a",
+    "verdicts": [
+      {
+        "research": "Consistencia geométrica densa",
+        "verdict": "Doce tratamientos aún sin contraste funcional.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotaciones/CONTROL.md": {
+    "sha256": "95c4d81170974dc5e63fd007c2a2e046e51214130117f5d9b0e29df4834a4c37",
+    "verdicts": []
+  },
+  "continuacion_12dic/rotaciones/EJECUCION.md": {
+    "sha256": "89c077aa54a20fbbab9edb1ac783e8f1c06179b5fc330ca1f8d8c788c15b2a9f",
+    "verdicts": []
+  },
+  "continuacion_12dic/rotaciones/desarrollo/decision.json": {
+    "sha256": "3360f6249545e0b4c35aedfcb09b079bb539c88043d48799779ff576f6d7f46c",
+    "verdicts": [
+      {
+        "research": "Dirección libre y giros",
+        "verdict": "La dirección aprendida da 84 frente a 57/120, +22,50 pp. El gris crudo cae de 99 a 31. Conservar ablaciones geométricas sin simetrías duras.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/ruido_variable/RESULTADOS.md": {
+    "sha256": "1afc6df3fea8e2f79beae135166ffa83e56599207c6cb62ecf5b334ac6e39ceb",
+    "verdicts": [
+      {
+        "research": "Correcciones con ruido variable",
+        "verdict": "B12 gana 11,67 pp en media, pierde 11,67 pp en limpio y 40/300 a 10 px. Mantener análisis por distribución.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/seleccion/RESULTADOS.md": {
+    "sha256": "47415677179e6188a73d64b35cb167ab333533503e11ec65c8c2a48afb3fe069",
+    "verdicts": []
+  },
+  "continuacion_12dic/seleccion/decision.json": {
+    "sha256": "e5b3246a8888d616a3614cc0bbcf51b62a45d542a782662f247902ecc89e504a",
+    "verdicts": [
+      {
+        "research": "Selector de cuándo buscar",
+        "verdict": "Omite 139 de 400 búsquedas y ahorra un 34,74 %. Gana +3,625 pp T50 [1,33, 6,16] y +0,125 pp T25. En 154 tareas de origen ausente la diferencia es cero. Habilita evaluar ahorro con salvaguarda tras F5.",
+        "status": "cerrado",
+        "melee_affected": [
+          "inferencia adaptativa tras F5"
+        ],
+        "action": "enmienda F5/AMENDMENTS.md",
+        "stop": "STOP-5"
+      }
+    ]
+  },
+  "jepa_pura/ronda4/CAMPO.md": {
+    "sha256": "fd97b1fd7cf8e0b13354f58cda0b037b2fc489ac31e0a890185efb5903ae27ba",
+    "verdicts": [
+      {
+        "research": "Comparación espacial 4G",
+        "verdict": "Campo contra giro lineal da +3,33 pp [−3,60, 11,40]. Ningún punto de las seis redes pasa la regla de asignación a la pieza.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/congelado/decision.json": {
+    "sha256": "a7f7b71b02f60e3d6e55ff87d9f9c6d631db4f9d20aa248245fdb8defdf82d4a",
+    "verdicts": [
+      {
+        "research": "Inversa tardía y nueva dinámica",
+        "verdict": "Reajustar la dinámica eleva T50 de 2 a 5/120. No alcanza los doce aciertos adicionales requeridos. Conservar controles INV y sin inversa.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor_bordes/RESULTADOS.md": {
+    "sha256": "d9dde7f87c815048ead3ed9b86b77d0f721c3a6b5d33719e36ecac83c9486e12",
+    "verdicts": [
+      {
+        "research": "Margen secundario de borde",
+        "verdict": "El margen primario de 10 píxeles gana un caso de 900. A 20 píxeles da 735 frente a 658/900 sin salida. Contraste secundario elegido para réplica, mantiene el fallo original.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/bordes/RESULTADOS.md": {
+    "sha256": "2dbb7dc2ca8c9000c7c826ab2d0709deeeb4c2bc3e0a7356344850d5ef9279be",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/reordenacion/decision.json": {
+    "sha256": "6c1a1557f71aa3004b8be87ccf9ee784ff734638e85ab58be984e767e0e4ff6c",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_bordes/PROTOCOLO.md": {
+    "sha256": "18e8d013655a9ccf0aefb5e4ecc3bbc038844a608cf2c17c6d8b4119a03f8e58",
+    "verdicts": [
+      {
+        "research": "Panel prospectivo de bordes",
+        "verdict": "Cien identificadores previstos, control de meta incompatible y dos hipótesis. Sin resultado.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/cem/densa/decision.json": {
+    "sha256": "361c395eff0132d64434d7cc327205a7c4d1b12ff10325a257c2290d6d240ea5",
+    "verdicts": [
+      {
+        "research": "CEM por eventos, densa",
+        "verdict": "En 720 recorridos acredita ahorro de tiempo y conservación, sin mejora. No trasladar el detector reactivo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "inferencia adaptativa tras F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/cem/fase/decision.json": {
+    "sha256": "a4faacda0a3422a20246c3cb34334a5fc6ffc99c5e7eaf9e2afd5563fb8892a4",
+    "verdicts": [
+      {
+        "research": "CEM por eventos, fase",
+        "verdict": "En 720 recorridos acredita ahorro de tiempo sin conservación ni mejora. No trasladar el detector reactivo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "inferencia adaptativa tras F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/CRUCE.md": {
+    "sha256": "319053865bdf42b1b6bc980754a672c44e945e0f8648e573a6a4b5c8975c0dc5",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/arranque/BREVE.md": {
+    "sha256": "a35a693e05b68017fddf51db844d8344260044478287d6f8922dbb3d7337e9f7",
+    "verdicts": [
+      {
+        "research": "Dosis de imitación previa",
+        "verdict": "Se fijan prefijos de 200 y 2.000 pasos frente a 0 y 16.000. Se prevén 21 políticas y 3.360 recorridos.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/arranque/RESULTADOS.md": {
+    "sha256": "24a3afac909588025210ea5e48929d8f8e79cc8faa31297794cf5a7149764cc1",
+    "verdicts": [
+      {
+        "research": "Imaginación sin imitación inicial",
+        "verdict": "Ambas políticas desde cero pierden 62 aciertos T50. Dan 42 y 45 frente a 104 y 107 de 120 tras imitar. La duración total difiere.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4f"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/arranque/resultados/decision.json": {
+    "sha256": "30a06e7af4808b8fefd8649c900bdf048d2366ffa1eb2e2f51cb7393e1a5b275",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/CAMBIO.md": {
+    "sha256": "424c82fb20c82472733842a48ee64fe1125daf646195773075c6cbf8af7088c0",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/DIRECCION.md": {
+    "sha256": "2ca24cbb612089af97d889fb7ac0fce1e0e21251735fba3587041fe452132f86",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/EXTERNO.md": {
+    "sha256": "580901c3fc42aedafb752d1dd4a7e277d80c65d83af1929e2e9c692c825178cd",
+    "verdicts": [
+      {
+        "research": "Gimnasio de eventos",
+        "verdict": "En 512 episodios los saltos de dos elevan R² en fase de 0,956 a 0,962. La densa cae de 0,692 a 0,637. Sin ventaja sobre saltos regulares.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/PERMUTACION.md": {
+    "sha256": "49cce79683090cf14ff557bc9c48d67d9eff60ce243601bb99fa4a5efc62177e",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/PLANIFICAR.md": {
+    "sha256": "3ecef46a5f57734732e3a69f102302582e7961a7019d46ff0b78e21f4f7036cb",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/cambio/decision.json": {
+    "sha256": "2110c8cf494eeb307ddf5931db0f83fe9a04ad33e261b78af3654746de833707",
+    "verdicts": [
+      {
+        "research": "Cambio de predictor del actor",
+        "verdict": "En 960 recorridos, con dos fotos fase pasa de 93 a 96 de 120 y la densa de 65 a 64, sin cambio concluyente. Conservar cruce de módulos y medición física.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/direccion/decision.json": {
+    "sha256": "3a34d0def4ff799db8f52b8d1048522ad17ff9e1656f78e88c73cd01ba8ed7bc",
+    "verdicts": [
+      {
+        "research": "Respuesta a la meta",
+        "verdict": "En CEM de fase, la respuesta direccional a 50 es 1,007 para el empujador, 0,343 para el bloque y 0,325 para el giro. Reutiliza la permutación.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/fotos/densa/decision.json": {
+    "sha256": "da411e8517a5797749b37810c14d960454c529b8e7849d6b696282d638c6aa6b",
+    "verdicts": [
+      {
+        "research": "Frecuencia de observación en densa",
+        "verdict": "Con dos fotos T50 da 65 frente a 82/120 de CEM. Diez fotos dan 91 frente a 96 mirando siempre. Falla la conservación con dos fotos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/fotos/fase/decision.json": {
+    "sha256": "aff7f5a35c33c6df0a4a39090466082ab8942623da1255c98f457a9dc5d04e7f",
+    "verdicts": [
+      {
+        "research": "Frecuencia de observación en fase",
+        "verdict": "Con dos fotos T50 da 93 frente a 102/120 de CEM. Diez fotos dan 108 frente a 109 mirando siempre. Dos no conservan el rendimiento de CEM.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/eventos/gimnasio/decision.json": {
+    "sha256": "2b5e8252af4958ac2fc64a1eeeb84b8ceaddcc18b2e9d250c4106fa3d0a2b7e0",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/eventos/permutacion/decision.json": {
+    "sha256": "bed336950f9e2302c5d6b7a6865689b16ee022b7d59faef7e0805e0c0d332fd7",
+    "verdicts": [
+      {
+        "research": "Meta permutada de CEM",
+        "verdict": "Doce métodos suman 0/1.440 en T50 genuino y 3/1.440 en T25. En la meta prestada logran de 4 a 23/120.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/CAMINOS.md": {
+    "sha256": "6bb4188433925d5a7b32029bb9d7dce5f4052db8bbe372fc9a12b29467fc0fd3",
+    "verdicts": [
+      {
+        "research": "Caminos del gradiente",
+        "verdict": "En una réplica y 16 grafos la orden previa domina 21 de 22 mediciones extremas. Omitir la muestra cambia el paso de AdamW en un 44,4 %.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/ENLACE.md": {
+    "sha256": "1b347fb48ce952a62613dc4404003eb3fe861c3522fadb6b88e8ccf7ebbe12fe",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/IMPULSO.md": {
+    "sha256": "9d204e2d9ecc5827fefeff86953259225d392d5ddd82155a4c49b5099a605987",
+    "verdicts": [
+      {
+        "research": "Perturbación de la orden inicial",
+        "verdict": "Se separan recuerdo, motor y ambos con dos amplitudes. Se prevén 18.000 trayectorias imaginadas y 36.000 físicas.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/RESULTADOS_ENLACE.md": {
+    "sha256": "796f9147ccdefcda2a8fe078f66b0f1ed48765de23db8d80a14836f20ffdaa0e",
+    "verdicts": [
+      {
+        "research": "Corte de la derivada de la última orden",
+        "verdict": "Al reconectar, el descenso de sensibilidad no se mantiene. T50 pasa de 104 a 105 y de 109 a 113 sobre 120, sin llegar a las seis ganancias necesarias.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/enlace/resultados/decision.json": {
+    "sha256": "072314ebc89e926a481cfd4ed3e47ed1c29420eed3af230d63ed97aebdf295b7",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/rutas/decision.json": {
+    "sha256": "ff597dc246b17e559d9d2f5a35997f437268f5a2a7a61c308a5a072fcb7076e9",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/riesgo/EXTERNO.md": {
+    "sha256": "b6179211adb4b230e65ac751684eb57543467677c7ccb0b2917ad1bb7e1409eb",
+    "verdicts": [
+      {
+        "research": "Gimnasio de riesgo",
+        "verdict": "En 512 tareas el corte 75 da 1.178/1.536 a T24 con nueve fotos frente a 1.199 mirando siempre. AUC de fallo 0,894 y de rescate entre fallos 0,348. L8 permanece exploratoria.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/riesgo/gimnasio/decision.json": {
+    "sha256": "383c1ecbcb1876ebe035566d605e30035489476e7228b362a7af1e55e29d9687",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/soporte/DISENO.md": {
+    "sha256": "5667b341899678d18f8d558e8ec12db0eb86acf2cfbc76b74fb00a32f62cdee2",
+    "verdicts": [
+      {
+        "research": "Proximidad de estados y transiciones",
+        "verdict": "Diseño para 40 tareas y tres semillas con 32.768 vecinos y 8.192 consultas de calibración del p95. Sin resultados todavía.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F1-4",
+          "F2-6",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/ventanas/DISENO.md": {
+    "sha256": "573856a83cbf29799cd77c2bb5546820ac65067bc12f11bab586db2679394fd0",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/ventanas/RESULTADOS.md": {
+    "sha256": "b2dde80009e88ee4b0a804c20189eac53031831acb214c7b3a1713e13fd5798a",
+    "verdicts": [
+      {
+        "research": "Permanencia del actor",
+        "verdict": "En las mismas 3.600 trayectorias ambas formas de práctica superan imitación en 250/250 mediciones. Protegida frente a libre da 0/250 tras la banda común. Sigue P en SIM real.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/ventanas/resultados/decision.json": {
+    "sha256": "db8d4ed994ba53ff9bda729fae68710875e9017ca9ca1b896005aaae93f1296a",
+    "verdicts": []
+  },
+  "continuacion_12dic/agente_diez/USO.md": {
+    "sha256": "0921ff065cf8160d889986747071e85fc5d320d235ec738b55b42a473edf851a",
+    "verdicts": []
+  },
+  "continuacion_12dic/aislar_fase/PREPARACION.md": {
+    "sha256": "bbfdf498a0ccd6b22f6f5c1b36b7a3c47678a1447a5b686021a5fba22bac74c3",
+    "verdicts": []
+  },
+  "continuacion_12dic/aislar_fase/PRERREGISTRO.md": {
+    "sha256": "0465c65e07b1be27d1f3bfd61cd1d6b9075b140a1a1e6bb7604e3713fe52c2cc",
+    "verdicts": [
+      {
+        "research": "Congelar o reiniciar",
+        "verdict": "Doce tratamientos y 36 ajustes. Se exigirán seis aciertos adicionales en 120, mejora en las tres redes e intervalo al 97,5 % positivo.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/arranque_binario/RESULTADOS.md": {
+    "sha256": "610200b154385cba95c3769bfdc9bc69b14920fac689ae9203e56a2ee16fc570",
+    "verdicts": [
+      {
+        "research": "Asignación neutra",
+        "verdict": "Secundario favorable. 17/18 asignaciones útiles frente a 12/18 y 461 frente a 313 de 720. Falta réplica independiente.",
+        "status": "parcial",
+        "melee_affected": [
+          "F1",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/arranque_binario/desarrollo/decision.json": {
+    "sha256": "bf5e7f9595720d14936a20d4f1226ab1b4eb5dbb1717e68a8d9a0cb60227f300",
+    "verdicts": [
+      {
+        "research": "Gris inicial",
+        "verdict": "Falla el contraste con 275 frente a 313 sobre 720. Son 40 tareas únicas y 18 entrenamientos por condición.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/bandas/EJECUCION.md": {
+    "sha256": "6681c85d93ae0a2940ed429bfc438644cad1e11df62788efe72a4cf424db14a0",
+    "verdicts": []
+  },
+  "continuacion_12dic/bandas/RESULTADOS.md": {
+    "sha256": "8292db7a8bf0c50489aa48b780189e7ce596ca727ee0acf134359c4e61f4b9c1",
+    "verdicts": [
+      {
+        "research": "Predicción fácil por omisión",
+        "verdict": "Gris filtrado evita 99,80 % del error frente a copiar a 32 pasos y logra 31/120. Contraste evita 93,92 % y logra 100/120. Mantener la validación física.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/bandas/desarrollo/decision.json": {
+    "sha256": "29e742b8903898c545a0d26345ce7acef7dcf942c57b04f65be11f7135ef6055",
+    "verdicts": [
+      {
+        "research": "Filtro y ponderación temporal",
+        "verdict": "Fallan ambos criterios. Quitar el filtro da 29 frente a 31 de 120. Ponderar por cambio contiguo da 64, por debajo de 80.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-1",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_componentes/PROTOCOLO.md": {
+    "sha256": "c8a91fadd1de5fcda9b7af035c5a388062130ecbf7fa23a997e9b731e3942748",
+    "verdicts": []
+  },
+  "continuacion_12dic/contacto_componentes/RESULTADOS.md": {
+    "sha256": "778e016ae8b411f1142e3119f9b531a5f57462d292693123ee6ad4019b2afc06",
+    "verdicts": []
+  },
+  "continuacion_12dic/contacto_componentes/decision.json": {
+    "sha256": "699a4dde1deaf1b605f341753dd75f0e2238cf0e2620073b11f3f86dc10dc767",
+    "verdicts": [
+      {
+        "research": "Contacto con retorno controlado",
+        "verdict": "Las dos proyecciones cumplen en 512 familias. La aprendida gana 9,13 pp, de 5.467 a 6.028 de 6.144. Una red aporta 500 de 561 aciertos netos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "SIM-BANK-v2",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_cruzado/analisis_D/decision.json": {
+    "sha256": "2ae7be314d9312db3dbc209f2709a0749887117ec3cf14015faa685365a6ed83",
+    "verdicts": [
+      {
+        "research": "Contacto cruzado 4D",
+        "verdict": "Ninguno de los siete supera el recorrido largo ni la interacción.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "SIM-BANK-v2"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_cruzado/analisis_E/decision.json": {
+    "sha256": "0518109a65a43e5db6a296d69fa72df6ad874fd1e9c3155bbe8197a9c0bbe8a8",
+    "verdicts": [
+      {
+        "research": "Contacto cruzado 4E",
+        "verdict": "Solo siempre y coordenadas superan el recorrido corto. Ninguno supera recorrido largo e interacción.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "SIM-BANK-v2"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_cruzado/analisis_F/decision.json": {
+    "sha256": "f6380be21027938aa5e707d962b26633130ac7b7118c352da2d6ad0378318a93",
+    "verdicts": [
+      {
+        "research": "Contacto cruzado 4F",
+        "verdict": "B12 y Marco6 son los únicos dos de siete que superan los cinco indicadores. Guía solo supera el movimiento corto.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "SIM-BANK-v2",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_cruzado/todo_G/decision.json": {
+    "sha256": "a2c73927f8ff8b500c934be99bf818448be6fd8e736f268a73a9c925505d8520",
+    "verdicts": [
+      {
+        "research": "Contacto cruzado hasta 4G",
+        "verdict": "Dos de 39 cumplen. Son los mismos B12 y Marco6 de F. Dirección y campo fallan los cinco indicadores.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "SIM-BANK-v2"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_giro/RESULTADOS.md": {
+    "sha256": "6cf221d114ca580f4ac25042ac40c66dfac0b41e5c408ebf17430238d8655763",
+    "verdicts": []
+  },
+  "continuacion_12dic/contacto_giro/decision.json": {
+    "sha256": "8dee79c472719956bf4234d4333a45b5a0dd86e5ce308ba983110d0c4947010e",
+    "verdicts": [
+      {
+        "research": "Consistencia angular",
+        "verdict": "Falla el criterio conjunto. Cruce −2,16 pp y CEM +17,38 con intervalo que cruza cero. Binario a 15.000 llega al 81,98 % sin meta, con varios cambios simultáneos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1 geo-R",
+          "SIM-BANK-v2",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contacto_natural/PROTOCOLO.md": {
+    "sha256": "e3bc670a02d31b4a6289805730926c219924c764f680aaafbcf20a12a85fd1b7",
+    "verdicts": []
+  },
+  "continuacion_12dic/contacto_natural/RESULTADOS.md": {
+    "sha256": "2833cb0800e90dc1618c03d7ccac8778c055a2b33c238e35c016ad6cc0389fd3",
+    "verdicts": []
+  },
+  "continuacion_12dic/contacto_natural/decision.json": {
+    "sha256": "f3004eb5ba659d2687e4629ff5d0ab376a54443aa22228adaaf4450db8bc13a1",
+    "verdicts": [
+      {
+        "research": "Transferencia del plano de acción",
+        "verdict": "Falla la regla conjunta. Movimiento +0,70 pp [−2,03, 3,48] sobre 334 tareas y destino +0,14 [−0,10, 0,41] sobre 364.",
+        "status": "cerrado",
+        "melee_affected": [
+          "SIM-BANK-v2",
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/coste_plano/PROTOCOLO.md": {
+    "sha256": "82db24e09c4ac9da16ff014dc091035e4a317c08c1e03c6f450a3ce055204576",
+    "verdicts": [
+      {
+        "research": "Plano de acción en búsqueda libre",
+        "verdict": "Ensayo sobre 384 tareas principales y 128 aparte. Exige +3 pp en T24 y reducción de fallos optimistas, entre otros controles.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4e",
+          "tras F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/dinamica_libre/EJECUCION.md": {
+    "sha256": "0f1abfba768ee9819cfffa08a3db79ae9dd39eb8b3113b31479f7d2e67f097b9",
+    "verdicts": [
+      {
+        "research": "Dinámica libre",
+        "verdict": "Se conservaron 96 cortes de 24 entrenamientos y 228.000 actualizaciones. Falta veredicto físico.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/POBLACIONES_RESULTADOS.md": {
+    "sha256": "f3ccf1abea5f1a6a773e2eb3f4410dc78d88da502ddb2fba31aa317ed0297091",
+    "verdicts": [
+      {
+        "research": "Cobertura de élites",
+        "verdict": "En 2.160.000 propuestas, el mínimo predicho consigue 79 y 83 de 120 frente a medias de 84 y 82. Con desenlace observado llegan a 105 y 92. Los jueces externos dan 88 y 84 sin ventaja demostrada.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Optimismo en la población",
+        "verdict": "Sobre 7.200 poblaciones, el exceso relativo tiene bandas simultáneas positivas en 21 y 30 de 30 iteraciones. El absoluto solo en 3 y 0. Mantener la lectura física.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/REOBSERVACION_RESULTADOS.md": {
+    "sha256": "ee6be4adc8ad199d69eed5103d783686a859dd5e7aec74ff542bce71a3b1c676",
+    "verdicts": []
+  },
+  "continuacion_12dic/elites/reobservacion/decision.json": {
+    "sha256": "5be5fe420299ccd9a0889fff4cf83a91cc1c9733c022a03728a20d286df7377e",
+    "verdicts": [
+      {
+        "research": "Pausa con inercia",
+        "verdict": "Baja 0,02465 [0,01689, 0,03349] por origen el error de pausa. El contraste físico de 89 frente a 88 de 120 deja el intervalo de T50 cruzando cero. Sin candidato. L8 permanece exploratoria.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/frecuencia_actor/PROTOCOLO.md": {
+    "sha256": "30cb3d93a733a1f8cc9d2074fecdc784b6cd1c257b4493dac680e089679bba5f",
+    "verdicts": []
+  },
+  "continuacion_12dic/frecuencia_actor/RESULTADOS.md": {
+    "sha256": "025c863e12a7b9d215bb5c8c73a6a4f23f02f8300379c618bcbc51ea48aca6f7",
+    "verdicts": [
+      {
+        "research": "Eventos y coste amortizado",
+        "verdict": "El detector pierde 0,73 pp [−1,60, 0,07] frente al calendario periódico. Mirar cada cinco baja la mediana de CPU de 35,58 a 17,45 ms por 50 órdenes. Seguir por frame y evaluar ahorro tras F5.",
+        "status": "cerrado",
+        "melee_affected": [
+          "tras F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/frecuencia_actor/decision.json": {
+    "sha256": "9f3cdc1803501bfd944895d48ac919354b6924e616e2dd5924c4ecf0935ad9f3",
+    "verdicts": [
+      {
+        "research": "Diez observaciones en 50 decisiones",
+        "verdict": "Cumple el margen de tres puntos en el panel reutilizado de 500 tareas. T25 de 1.367/1.500, −0,87 pp. T50 de 1.395/1.500, −1,40 pp [−2,43, −0,46].",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "tras F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/giros_50/RESULTADOS.md": {
+    "sha256": "c346cddf32f4fc95c22e448c3611d533e158acacfa62107eaef1e60d57ef997a",
+    "verdicts": [
+      {
+        "research": "Giro en 50 parejas públicas",
+        "verdict": "Actor doble 141/150 a T25 y 143/150 a T50. Solo una réplica hace 50/50 en ambos. Binario a 15.000 da 141/150 en ambos. Tareas reutilizadas sin selección.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F3b",
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/muestra_185/PREPARACION.md": {
+    "sha256": "cf4dadfa92507d84f199c4740bf1aad5aae8204f889eda0a754852a8aff85a21",
+    "verdicts": [
+      {
+        "research": "Escala de muestra",
+        "verdict": "Dos cohortes de 185 episodios con 89 y 97 orígenes. Paridad de cargas, horizontes y cuatro pasos por programa. Pendiente el resultado científico.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F1",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_bordes/RESULTADOS.md": {
+    "sha256": "30b512e85bc9d3c40adcc1cf117f801f11c529344d39ad392fb5ab1454adea5b",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_bordes/decision.json": {
+    "sha256": "a9ea9ea3987eb155ecd6ab03de3393e61ef296d1f57cd34b540090c8d0cf7317",
+    "verdicts": [
+      {
+        "research": "Bordes B12",
+        "verdict": "100 tareas nuevas, 38 orígenes. Acierto sin salida de 101 a 152 de 200, +25,50 pp IC97,5 [15,66, 35,00]. Éxito ordinario incierto.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Bordes del actor",
+        "verdict": "Mismas 100 tareas. Acierto sin salida de 189 a 228 de 300, +13,00 pp IC97,5 [4,39, 22,01]. Ambos sistemas alcanzan 76 %, sin equivalencia demostrada.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_doble/RESULTADOS.md": {
+    "sha256": "518dec853c5611a8c2a5a8cc80fc0f3b0faf52fc558e903df9695f42dadbb586",
+    "verdicts": [
+      {
+        "research": "Frecuencia de reobservación",
+        "verdict": "Mirar en cada paso aporta +7,27 pp T25 y +9,00 T50 respecto a dos fotos. Con dos fotos queda 6,40 pp por debajo de B12 a T50. L8 permanece exploratoria.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_doble/decision.json": {
+    "sha256": "a30dd37668d865228988096989eefc884ed4972f5b29a4aa327e723983556cc4",
+    "verdicts": [
+      {
+        "research": "No inferioridad del actor doble",
+        "verdict": "500 tareas nuevas y 168 orígenes. T25 92,00 % frente a 89,27 % y T50 94,40 % frente a 91,80 %. Cumple el margen −3 con frecuencias de lectura distintas. Mantener P sobre SIM real.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Réplica de la segunda ventana",
+        "verdict": "Mismo panel. T25 +97/1.500, +6,47 pp IC99 [4,45, 8,66]. Pieza −0,33 y T50 −0,20 pp. Cumple las salvaguardas sin demostrar mejora final.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/panel_r4f/ENMIENDA.md": {
+    "sha256": "6a405e684ee8d1ced83d0a30503ce3f481c1032675e2e551b32d4d3efc2d3822",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_r4f/PROTOCOLO.md": {
+    "sha256": "7ca21ec0c22be2f33358cfa73c3b976bdde4f481925cbccfb60a5f44c72f3cae",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_r4f/RESULTADOS.md": {
+    "sha256": "4f5fec1e1c3b214749a1a532288c906fddb3f8a649ff2455d155c75870d3fe8e",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_r4f/decision.json": {
+    "sha256": "b447299c1b2a1382a98290aab3e35b605eba319952f668479744a2b776425fa2",
+    "verdicts": []
+  },
+  "continuacion_12dic/panel_r4f/decision_familiar.json": {
+    "sha256": "86fd20fe078ab3f943a029ca580af631a9bb8aaabcab7625b06610d1a600a36c",
+    "verdicts": [
+      {
+        "research": "Confirmación híbrida 4F Marco6",
+        "verdict": "400 tareas y 156 orígenes, cuotas 40/90/90/90/90 enmendadas antes de medir. T50 de 1.505 a 1.967 sobre 2.400, +19,25 pp IC99,1667 [13,60, 24,94]. T25 +13,79. Mantener H estructurada con controles.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2",
+          "F3b"
+        ],
+        "action": "enmienda F2/AMENDMENTS.md",
+        "stop": "STOP-B"
+      }
+    ]
+  },
+  "continuacion_12dic/permutar_150/RESULTADOS.md": {
+    "sha256": "d6d755062fcbd5b47e02e35f02efa0862c363f21d6ee2674b110373e13ca92dc",
+    "verdicts": []
+  },
+  "continuacion_12dic/permutar_150/decision.json": {
+    "sha256": "1911af3afff931ffa6c0707a89b6c903562f3fb3e102bce8881b5dec67580fbc",
+    "verdicts": [
+      {
+        "research": "Metas disjuntas a 150",
+        "verdict": "En las 300 tareas anteriores, 0/900 éxitos ocultos y 630/900 visibles con metas incompatibles. Los trece fallos del control inicial mantienen su veredicto.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/plano_accion/PROTOCOLO.md": {
+    "sha256": "3df13719d19c3db5253de70c8929cd418ed4142d553de2d2d2cdc9b0ab1448f4",
+    "verdicts": []
+  },
+  "continuacion_12dic/plano_accion/RESULTADOS.md": {
+    "sha256": "aa8204aa70504b93882339566ddc4b40de7700c58eb3472bfe06b7095fbeb02a",
+    "verdicts": []
+  },
+  "continuacion_12dic/plano_accion/decision.json": {
+    "sha256": "d36520f01a011fc7d1a8d139f8607244ac335ace640e3f00e6a84c0571196634",
+    "verdicts": [
+      {
+        "research": "Plano robusto de acción",
+        "verdict": "Seis criterios cumplidos. Entre 526 tareas informativas, sin meta 88,29 %, +3,46 pp frente al lineal [2,15, 4,87]. Con meta +0,10 pp incierto. Mantener SIM-BANK-v2 como evaluación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/recorridos_doble/RESULTADOS.md": {
+    "sha256": "fd5103eeca9f40c5a0c8ece8dd094552eccf2782265f5df2ff4d8fa02a1e29e7",
+    "verdicts": [
+      {
+        "research": "Llegada y retención",
+        "verdict": "En los 12.000 recorridos del panel doble las 97 ganancias tempranas se reparten entre 81 recuperaciones y 16 llegadas nuevas. Mirar en cada paso añade 55 visitas netas y 80 pérdidas menos.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/replica_neutra/PREPARACION.md": {
+    "sha256": "2bc8ed39f97952e7b027e5d1e6a74d9a24e2f34f949c937a926730b076401c40",
+    "verdicts": []
+  },
+  "continuacion_12dic/replica_neutra/PRERREGISTRO.md": {
+    "sha256": "74592ec51fc4364c56ffdcbe05a4e0d9fed3f9126743c4f9c00cdcd72b4eeeae",
+    "verdicts": [
+      {
+        "research": "Réplica de la inicialización neutra",
+        "verdict": "48 parejas nuevas, 96 redes y 7.680 recorridos previstos sobre las mismas 40 tareas. El cambio de 313 a 461 sobre 720 era secundario.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotaciones/PALETA.md": {
+    "sha256": "8aed4ea016d5baba79cf06df45234037c133ff20b498fb088fbc3d7c3d7e8bc1",
+    "verdicts": [
+      {
+        "research": "Estabilidad al intercambiar tonos",
+        "verdict": "Sensibilidad en 512 familias. Doble cae 0,21 pp y binaria 1,48 frente a 37,24 en la cámara de fase. Mantener los controles de L5.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/tramos_fase/PROTOCOLO.md": {
+    "sha256": "3248eac4aa1f100d636273e62a9efc3e9abdda6a4b3587fe7d8d15b13977aeea",
+    "verdicts": []
+  },
+  "continuacion_12dic/tramos_fase/RESULTADOS.md": {
+    "sha256": "eee9e7140d6187f79bd9b67bcb55a390ccd533456a7ef077b6414233398d561f",
+    "verdicts": []
+  },
+  "continuacion_12dic/tramos_fase/decision.json": {
+    "sha256": "3c34ca51298d319c136782b0dc8d3fa1a2a757a516964b9056fc2d16593910f7",
+    "verdicts": [
+      {
+        "research": "Segunda dinámica con encoder congelado",
+        "verdict": "Extensión del mismo panel doble. La mixta sube de 2.432 a 2.695 de 3.000, +8,77 pp [6,62, 11,00] a T50. Cambian arquitectura, exposición y objetivo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Compresión temporal fija",
+        "verdict": "Pasar de 25 a 13 consultas con los mismos pesos cumple el margen de −3 pp. Pierde 1,13 en T25 y 0,73 en T50. Evaluar ahorro tras F5 con utilidad y latencia medidas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/tramos_giro/PREPARACION.md": {
+    "sha256": "98ba6ee463721ad3896f5a188abdfad53aeadc811a48b5c96804fb54ff5e8116",
+    "verdicts": []
+  },
+  "continuacion_12dic/tramos_giro/PRERREGISTRO.md": {
+    "sha256": "9cac5be03b0739445277ff1471e44563972738c507128b5f223953b28e7be931",
+    "verdicts": [
+      {
+        "research": "Transferencia de tramos a dirección aprendida",
+        "verdict": "30 ajustes previstos, diez condiciones y tres semillas. Pendiente el umbral +12/120 T50 y sus controles.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/ESPACIO.md": {
+    "sha256": "4cbc342f5a476c41e9188bdb7f5e940fc793fc94b155c84e5cfe3bc54fe74d7d",
+    "verdicts": []
+  },
+  "jepa_pura/ronda4/HIBRIDA.md": {
+    "sha256": "f56ca5ab34ee071ead9bd8bd574e09b490f758ec5527562ca60b56e6de64e5f8",
+    "verdicts": [
+      {
+        "research": "Intercambio de módulos 4F",
+        "verdict": "En desarrollo, con Marco6 el predictor v12 lleva 101 a 117 de 120 y cambiar el lector da 103. Se conservan las pruebas de intercambio y el control supervisado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-3",
+          "F3b",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/LECTURA.md": {
+    "sha256": "3c4022a2aa94314685a0330ab98b67152a500d9b67262572c6f8f83bdaa23b2b",
+    "verdicts": []
+  },
+  "jepa_pura/ronda4/README.md": {
+    "sha256": "dee382103b3f7a3876436cf976c3801a2031e9bbbf7208e9b1ccdca281d53d43",
+    "verdicts": [
+      {
+        "research": "Cierre de la ronda 4",
+        "verdict": "Solo 4F calibrada pasa entre las seis series con opción de confirmación. La prueba no acredita un mecanismo latente sin estructura dada.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-3",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/espacio/decision.json": {
+    "sha256": "22715bee8a1450f696cce9007c3acf7ea3c551ea47febcbd835fb2b07d470b00",
+    "verdicts": [
+      {
+        "research": "Estructura espacial 4E",
+        "verdict": "Ninguno de los seis diseños es elegible. El mejor control consigue 80 de 120 frente a 82.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "jepa_pura/ronda4/hibrida/decision.json": {
+    "sha256": "4574758cb1157723dc90655a754650e3e7892083aaf255f75e8b27e9de3a3461",
+    "verdicts": [
+      {
+        "research": "Selección híbrida 4F",
+        "verdict": "Solo Marco6 cumple el desarrollo. T50 de 101 frente a 82, con ganancias de 5, 7 y 7. El profesor visual de pose y los ejes locales requieren controles.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-3"
+        ],
+        "action": "enmienda F2/AMENDMENTS.md",
+        "stop": "STOP-B"
+      }
+    ]
+  },
+  "jepa_pura/ronda4/lectura/decision.json": {
+    "sha256": "8615d221452d9fb46b8e91d3f47557ab04534519ad77219d30895fd90f91b6df",
+    "verdicts": [
+      {
+        "research": "Lectura inversa 4D",
+        "verdict": "Lineal y parcial logran 89 de 120 frente a 82. Sin los doce aciertos adicionales exigidos. Ninguna selección.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-3"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/contraccion/INFORMACION.md": {
+    "sha256": "6d665b6e9c89c51e71d0e0a411fa635298ea34eb69f1bca1c1dc1a6a9ddce59c",
+    "verdicts": [
+      {
+        "research": "Sensibilidad temprana",
+        "verdict": "La dominancia se invierte entre 100 y 500 actualizaciones. Con rangos efectivos de 35,71 y 36,04, los errores de posición difieren en 89 px. Conservar sondas separadas y utilidad física.",
+        "status": "parcial",
+        "melee_affected": [
+          "F1",
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/arranque/RESULTADOS_BREVE.md": {
+    "sha256": "e3941d8d8b2d36ad5f22f70e9771d7ab8dc28f28d3c48ebe207da581b9083548",
+    "verdicts": [
+      {
+        "research": "Duración de la imitación",
+        "verdict": "Los prefijos breves incumplen conservación. Con 16.000 pasos se logran 104 frente a 92 de 120 al seguir imitando. Frente al inicio, 104 frente a 96, el límite inferior exacto vale cero. Prevalece el recuento entero corregido sobre la etiqueta histórica.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/arranque/breve/resultados/decision.json": {
+    "sha256": "27358ab090a1a79329992714cde6ae44ed45c0053cf00ccc6a7e319a8154f314",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/CANALES.md": {
+    "sha256": "f91bfee450fc76f460d7d0216c500fbcefd27dd2458b7619014f21ff60c3c5c8",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/COMPOSICION.md": {
+    "sha256": "8a8d8992c71bc1e7798d193e82d367517e937042e2c9914a451cebc2d6a8e3fd",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/FOTOGRAMAS.md": {
+    "sha256": "57dd24abcedc877eb676089c1fed3e7ec8ce54c91be838449c37f2ba9216fa58",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/RESPUESTA.md": {
+    "sha256": "193fc771952500c62ac51ed4c33509ab4d21d70783116dc58cbf8f00f730f57c",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/VISIBILIDAD.md": {
+    "sha256": "669a7af2193e9df8f5518d3378df3b999df2d7a3fd0a4ab10b1f97e08f333424",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/composicion/decision.json": {
+    "sha256": "6f1de77a9d0bdcb27350fe8322e89ab1a2eea6b6dcfcfd34f5491590546dc98b",
+    "verdicts": [
+      {
+        "research": "Composición del gradiente",
+        "verdict": "La componente reactiva en la segunda orden da −0,034 [−0,093, 0,028]. El reparto entre canales es inconcluso.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/impulso/resultados/decision.json": {
+    "sha256": "cad52ba2abb27e6260d29de4423c646cde0d176ecb68399ff7de31b7edd932d8",
+    "verdicts": [
+      {
+        "research": "Respuesta del actor",
+        "verdict": "Cuatro intervenciones aumentan la reacción, ninguna demuestra mejor recuperación. El contraste principal con corte da 399 frente a 404 de 480, saldo de −1,88 pp [−4,27, 0,44].",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4d",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/visibilidad/decision.json": {
+    "sha256": "e65833bc3eecd6bc684eee34a07cbb9bea61b64ebc3082be667b44b48197202b",
+    "verdicts": [
+      {
+        "research": "Visibilidad del impulso",
+        "verdict": "Con medio píxel, 297 de 317 códigos iguales ya coinciden al dibujar, 93,69 % [89,17, 97,28]. Es un diagnóstico de la cámara.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/latencia/repeticion/decision.json": {
+    "sha256": "d26aa221fda1d128d76bb5d5336110c0db45fbb486b0ce95422382137cfa6096",
+    "verdicts": [
+      {
+        "research": "Latencia del actor",
+        "verdict": "Se repiten exactamente 5.760 órdenes. En fase gris con meta preparada, 1.424 de 1.440 tardan hasta 1 ms. El p90 sube de 0,595 a 1,063 ms al incluir la meta.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/soporte/RESULTADOS.md": {
+    "sha256": "9fe878984bf384fee7909a7239dcef50c2ff969b3f9c65a69495afc29ac758a1",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/soporte/resultados/decision.json": {
+    "sha256": "1f708f4abd1382830e06245df596b58af51d04569ee33a536d70fa648d1d0364",
+    "verdicts": [
+      {
+        "research": "Estados y transiciones del actor",
+        "verdict": "En el paso 24, la densa libre excede el corte en 15 frente a 7 de 120 estados. La fase da 6 frente a 5 y en transiciones 12 frente a 1. Mantener el contraste físico.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agentes_largos/RESULTADOS.md": {
+    "sha256": "ae5dc7ff3545c523952c12056ec8404b0b5a5f2884c6a19a7635b423311150db",
+    "verdicts": [
+      {
+        "research": "Reproducción a 150 pasos",
+        "verdict": "El paquete reproduce 150.000 órdenes y estados de 500 recorridos. Actor y B12 aciertan el 76 % con sus respectivos presupuestos. La repetición técnica no amplía el panel ni demuestra equivalencia.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F0",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agentes_largos/USO.md": {
+    "sha256": "ceef24039fd27bd71af59cf91b092d2669566e9f8e58d42741a7000a4ae09ab4",
+    "verdicts": []
+  },
+  "continuacion_12dic/base_aprendida/CALIBRACION.md": {
+    "sha256": "b7515ed6d0a1b641b4d759ed042351954eda7e4125b59eae8c370a6aa8f6838b",
+    "verdicts": []
+  },
+  "continuacion_12dic/base_aprendida/PERTURBACIONES.md": {
+    "sha256": "ae4ba64509cfafd4da0329ae4164c6068ce326003a065850bff8a6df1694539c",
+    "verdicts": []
+  },
+  "continuacion_12dic/base_aprendida/PRERREGISTRO.md": {
+    "sha256": "2bdbce9be0772484c67536fd8274e0d2c437d6fa91f40644bab0c52231af0b09",
+    "verdicts": []
+  },
+  "continuacion_12dic/base_aprendida/RESULTADOS.md": {
+    "sha256": "ec394536babbab079efa18b4159d974d2390e7cc12c61717a47cfcec96e5c6ac",
+    "verdicts": []
+  },
+  "continuacion_12dic/base_aprendida/SENSIBILIDAD.md": {
+    "sha256": "2e582aeea23dcaa044a76b74e641fcedf59dd0cfb89bf646b3678af3895f70ef",
+    "verdicts": [
+      {
+        "research": "Estabilidad de la calibración",
+        "verdict": "En nueve redes se recupera el plano angular. En libre, perturbaciones radiales del 0,1 % superan 5° en 29 de 36 réplicas frente a ninguna con reparto o marco.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/base_aprendida/desarrollo/decision.json": {
+    "sha256": "fa8163b9a86330a847573063bb74c78080dd34c231912253d2c9402937278dc9",
+    "verdicts": [
+      {
+        "research": "Calibración inicial",
+        "verdict": "Reparto recuperada da 36 frente a 75 y 102 de 120. Cumple uno de siete criterios. Mantener cruce de predictor y representación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/base_contraste/PRERREGISTRO.md": {
+    "sha256": "f2a5148a7afecb12efd234d1e3e670a456a1f45987e39a271c77ba6d866b55eb",
+    "verdicts": []
+  },
+  "continuacion_12dic/base_contraste/RESULTADOS.md": {
+    "sha256": "84242ee0b3422e315487b4bfe92293828b303e640b1a0162e447d71a5c67c421",
+    "verdicts": []
+  },
+  "continuacion_12dic/base_contraste/desarrollo/decision.json": {
+    "sha256": "d46d7729233cb6cce46378eb2886a4d9a9a6cfd591772165cbe19dce624566fe",
+    "verdicts": [
+      {
+        "research": "Calibración con contraste",
+        "verdict": "Se cumplen cinco criterios, con 106 frente a 36 de 120. Frente al original, 106 frente a 102, el intervalo incluye cero.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/coste_plano/CRUCE.md": {
+    "sha256": "bf234b1301b88b447adca580fb5d6b5eeaccf11543b985f4112ae7cafe241aa9",
+    "verdicts": [
+      {
+        "research": "Jueces y evaluación física",
+        "verdict": "En 229 desenlaces discordantes, el juez original elige 214 aciertos, el robusto 15 y la foto 226. El oráculo físico recuperaría solo 15 de 116 fallos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/coste_plano/RESULTADOS.md": {
+    "sha256": "699f5f7e2611742125827462ec24e2070a7411ead09e7f975a9480038bd9da15",
+    "verdicts": []
+  },
+  "continuacion_12dic/coste_plano/SEGUNDA_LECTURA.md": {
+    "sha256": "dade19f8a22872ac2c77b0f777eb3ee7c20fb2d866113ba383a17e5820be19de",
+    "verdicts": []
+  },
+  "continuacion_12dic/coste_plano/decision.json": {
+    "sha256": "2f939800d9c56c4a20069ee172155423c078d93793533eb17824b1c228574a4e",
+    "verdicts": [
+      {
+        "research": "Sustitución del plano de acción",
+        "verdict": "La variante robusta falla los cuatro criterios. Obtiene 837 frente a 1.036 de 1.152, −17,27 pp [−20,49, −14,06]. Se mantiene la validación por distribución.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/dinamica_libre/RESULTADOS.md": {
+    "sha256": "74699bb3309c59aeab09197978994cbec91f6ccb2316f1bfa87760358b8629da",
+    "verdicts": []
+  },
+  "continuacion_12dic/dinamica_libre/desarrollo/decision.json": {
+    "sha256": "b98ec469c34f99db3a2d041022cfee31a65897184c25d5e4aa10a03b45f74eb8",
+    "verdicts": [
+      {
+        "research": "Reparto frente a libre",
+        "verdict": "Mejora de 33 a 66 de 120, +27,50 pp [11,59, 43,33] al 97,5 %. Libre explica el 97,28 % del error frente a copia y conserva poco control.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Conservación frente a marco",
+        "verdict": "Reparto consigue 66 frente a 110 de 120, −36,67 pp [−47,75, −26,02]. Incumple conservación. Sigue pendiente aislar el centrado con cámaras idénticas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/COINCIDENCIAS_RESULTADOS.md": {
+    "sha256": "345d2d49013870f36b70a5906b5d2629be45fa30de14ade5f4806465ef053b9b",
+    "verdicts": [
+      {
+        "research": "Coincidencias y origen",
+        "verdict": "Frente a 4.121 episodios se repiten orígenes en 27 de 40 y 21 de 36 tareas. Se encuentran coincidencias de cámara en 2 y 4 tareas. Conservar separación por origen.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/NORMALIZACION_RESULTADOS.md": {
+    "sha256": "2de2b446dfb0117ebc01d1617a9a776ffe645302782c5a904dca07677a7d82e6",
+    "verdicts": [
+      {
+        "research": "Normalización de élites",
+        "verdict": "En desarrollo, error frente a azar obtiene 173 frente a 169 de 240. En diagnóstico, 167 frente a 169 de 216. Los intervalos incluyen cero.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_visual/PROTOCOLO.md": {
+    "sha256": "678b295ba96c6dc9982600b05683db9d7098eb35472cddd5e6dfd9804b106312",
+    "verdicts": [
+      {
+        "research": "Cambio de fondo",
+        "verdict": "Se fijan 15.552 recorridos para fragilidad ante gris y recuperación por mediana externa. Mantener controles de distribución.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fusion_densa/PREPARACION.md": {
+    "sha256": "da7c2bb0dfd0623fd4d0883435ca4572403602114b9cbbee4eef3af77550b852",
+    "verdicts": []
+  },
+  "continuacion_12dic/fusion_densa/PRERREGISTRO.md": {
+    "sha256": "855f031722e7c731a80818c7ae92ba33846692e48137817ee4deffd99d273a1d",
+    "verdicts": [
+      {
+        "research": "Fusión de objetivos",
+        "verdict": "Superada la preparación de 30 ajustes. Pendientes CF frente a CC y FF y el control adicional frente a CC2 y FF2. Mantener INV, noINV y SIG.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_185/MUESTRA.md": {
+    "sha256": "b657b408fe280764047bd6eaccc3759e64c8570b266a989d6c9999395a1ac4ec",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_185/PROTOCOLO.md": {
+    "sha256": "32574890bb366cb030e9b4b21defdd7285aff1c5aa0f991b85526963ab11e131",
+    "verdicts": [
+      {
+        "research": "Reducción a 185 demostraciones",
+        "verdict": "Muestra fijada en 512 episodios. Pendientes seis límites de lectura y cuatro de conservación física frente a 4.121 demostraciones.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_base/PROTOCOLO.md": {
+    "sha256": "79ae64990cdcc0ed8989d34c2e4980a49802ea2d001fa1ed1f27f125be9e4192",
+    "verdicts": []
+  },
+  "continuacion_12dic/rango_efectivo/NUCLEO.md": {
+    "sha256": "433262c97e2982a441e9d32f3f866e105f07ff2017c1c5f45bafa327060ad0ad",
+    "verdicts": [
+      {
+        "research": "Control del rango efectivo",
+        "verdict": "La expansión gaussiana eleva el rango de 3,45 a 26 y conserva el orden de 540.000 candidatas. La monotonía se aplica a un coste basado exclusivamente en orden.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rango_efectivo/PRERREGISTRO.md": {
+    "sha256": "3b1f54eb70f62b594c29c71a93f46ea9b834f73f932934c286a8d56b828c60cf",
+    "verdicts": []
+  },
+  "continuacion_12dic/rango_efectivo/RESULTADOS.md": {
+    "sha256": "2955d52b96af802ec1e2c06762d1c1c2c3886b06fa2a1750ba498b3f1c892582",
+    "verdicts": []
+  },
+  "continuacion_12dic/rango_efectivo/desarrollo/decision.json": {
+    "sha256": "78f6b20b7db7af41c73dee0738c88d804ea5ab911b15893b043a745e969ce5cf",
+    "verdicts": [
+      {
+        "research": "Aumento de rango",
+        "verdict": "Subir de 26 a 48 da 78 frente a 71 de 120, +5,83 pp [−2,90, 15,00]. No demuestra la mejora mínima.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Orientación de la métrica",
+        "verdict": "A rango 26, medio da 71 frente a 41 de 120 en inverso, +25 pp [13,01, 37,61]. Se acredita sensibilidad a qué errores se ponderan. El rango permanece descriptivo.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/retencion/EJECUCION.md": {
+    "sha256": "7022a43cbd03e508869efd77592fb67622b865a89822672f39a6a1daae52f6c0",
+    "verdicts": []
+  },
+  "continuacion_12dic/retencion/RESULTADOS.md": {
+    "sha256": "76301cd5a5d5538b548015e350cc2142dfe465dff30901b6fe4e0827ab27ea80",
+    "verdicts": []
+  },
+  "continuacion_12dic/retencion/desarrollo/decision.json": {
+    "sha256": "e98d0d165e097257f5dad07ef17ebfdb91457cf8d19aac2491612bf922f63d48",
+    "verdicts": [
+      {
+        "research": "Compensación temprana",
+        "verdict": "Las primeras mil actualizaciones aportan 44 éxitos frente a cero al final, con 22, 0 y 22 por red. Falla el mínimo de 60 y la mejora en tres semillas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Retirada gradual",
+        "verdict": "El coseno obtiene 37 frente a 41 de 120, −3,33 pp [−13,95, 6,84]. Se mantienen las pérdidas previstas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotaciones/ESTADOS.md": {
+    "sha256": "89d76bd912aa6af70fa4250e9ee8c7bc1b0b576300186eccb0f1264c099302e2",
+    "verdicts": [
+      {
+        "research": "Lectura de dirección",
+        "verdict": "Cuatro de diez configuraciones a 4.000 pasos cumplen los tres límites de lectura en 512 trayectorias. La cámara gris consigue R² latente de 0,996 y localiza mal la pieza.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotaciones/GIRO.md": {
+    "sha256": "51a5a3125496292700f024f3fb1cff611d574c2e6733cd24285d4fa06ad02751",
+    "verdicts": [
+      {
+        "research": "Ambigüedad de giro",
+        "verdict": "Con cuartos de vuelta sin aumento, 20° producen aproximadamente −60°. El aumento recupera el sentido. Sin inversa se supera el giro y solo se resuelven dos de 120 problemas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/actor/gradientes/FONDO.md": {
+    "sha256": "ff8fa8e325f58566bf2f4cf1afecabac9ac13735e9ef3e8578b20a0bb185cd81",
+    "verdicts": []
+  },
+  "continuacion_12dic/actor/gradientes/fondo/decision.json": {
+    "sha256": "cf5aefda8fa4fd8eb81feea144fc5a9d050edc4369134d7112b14cc8dc02f552",
+    "verdicts": [
+      {
+        "research": "Control de la silueta",
+        "verdict": "En 1.600 cruces y su repetición cambiar la meta evaluada altera cero píxeles. En el control positivo cambian 1.558 de 1.560 puntuaciones con metas ajenas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/historia/decision.json": {
+    "sha256": "bf774cfae08c8ab834d2803cca880a71754620db09f14b094d603623bb5ec83b",
+    "verdicts": [
+      {
+        "research": "Historia de élites",
+        "verdict": "En 2.880 decisiones sobre 480 casos, la regla externa con historia pierde ocho aciertos netos de 240 frente a la final, −3,33 pp [−6,95, 0,44]. Sin selección.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_unico/PRERREGISTRO.md": {
+    "sha256": "2417d2d721526dc485b7294fbeb74a99ce4505bae65eff7aaa83dcb6e3a25842",
+    "verdicts": [
+      {
+        "research": "Sensibilidad al gris",
+        "verdict": "El seguimiento informa de 1.307 a 43 de 1.536 a gris 223 y recuperación a 1.340 cambiando la mediana. Se espera el dictamen con intervalos.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Estimación con una foto",
+        "verdict": "Se fijan 15.552 planes nuevos sobre escenarios conocidos. Pendiente el resultado conjunto de Mapa en gris 223 y franjas.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotacion_densa/EJECUCION.md": {
+    "sha256": "551e1aacf247d7c463fc2781241bd0945dc8fa49573695ae51c5efc51ff97324",
+    "verdicts": [
+      {
+        "research": "Rotación densa",
+        "verdict": "Completado el ajuste de 36 modelos con 216 cortes. Falta la medida de control.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/HISTORIA_RESULTADOS.md": {
+    "sha256": "1e3312ffb60ebe61d42e9dd117aea9293f3c8ae8a544655a47f232c0ae2a6059",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_senal/PROTOCOLO.md": {
+    "sha256": "66b8ff336420b6c0452d232d430425d6620143f503d479886abf55db60fe676f",
+    "verdicts": [
+      {
+        "research": "Señal visual con fondo 159",
+        "verdict": "Se propone separar supresión al dibujar, cambio de luminancia y reducción en cinco instantes de 512 tareas. No mide control.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_base/RESULTADOS.md": {
+    "sha256": "46e1198e98c2add6297119f479eaebecd0b7d041c6aca08703c4f912e7e2e601",
+    "verdicts": [
+      {
+        "research": "Lectura en banco externo",
+        "verdict": "En 512 tareas el contraste con fondo fijo recupera 566 aciertos, de 741 a 1.307 de 1.536, +36,85 pp [33,53, 40,10]. Conserva frente a la base original. Se cumplen cinco criterios.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/DOBLE_RESULTADOS.md": {
+    "sha256": "3b744ec441b9dce495fd24e0d353dfc2a1082aeb90c0a58767fb530f7273205d",
+    "verdicts": [
+      {
+        "research": "Preferencia del juez con encoder común",
+        "verdict": "En 137 de 240 decisiones iniciales los jueces discrepan y ambos eligen su propio plan. El éxito cambia en 22, con 16 a favor del reajustado y seis del original. Desglose posterior. Mantener el cruce y la evaluación física.",
+        "status": "parcial",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/elites/doble/decision.json": {
+    "sha256": "3590031acc0733d1b9ddda5bf624eae1a5e20f0804b9bb9be72295e2aa66e51a",
+    "verdicts": [
+      {
+        "research": "Doble búsqueda a igual coste",
+        "verdict": "En 11.520 búsquedas, AB frente a BB gana 13 casos y pierde siete. El saldo de seis queda por debajo de los doce exigidos. T50 +2,50 pp [−2,19, +8,33] por origen. Sin selección ni pérdidas nuevas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_contorno/RESULTADOS.md": {
+    "sha256": "946bb4891b1b1903fd52d70f420e344d8c2c84ceedd9f8057a01ae82ea06a193",
+    "verdicts": [
+      {
+        "research": "Señal visual con fondo 159",
+        "verdict": "Al omitir solo el dibujo de la pieza queda el contorno y un 10,66 % de contraste a 48 × 48, IC95 [10,27, 11,07]. Sustituye al 11,02 % del diagnóstico inicial.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_movil/PRERREGISTRO.md": {
+    "sha256": "e398f82e6a9ce6a5dc09ed6413055a6e4ba470852c9140dac7a3e4440052aef8",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_movil/RESULTADOS.md": {
+    "sha256": "778b91029def1b65702d6d4dd6565c0222f307a7f763a0ee73dfdd5ff66baa9e",
+    "verdicts": [
+      {
+        "research": "Filtro bajo sombra móvil",
+        "verdict": "En 512 tareas nuevas, T50 pasa de 4 a 1.307 de 1.536. Frente a blanco en empuje, −3,65 pp [−5,86, −1,43]. Falla la conservación conjunta. Mantener los controles de L5.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_pares/PRERREGISTRO.md": {
+    "sha256": "5fba83e59efeadef4c370c13e4eb55344724649132352ad6a31e1d0ae54de607",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_pares/RESULTADOS.md": {
+    "sha256": "9b8426ce5525e404a5e7d8bc11e6e7442fc3e788717d46a19354b6c8600c9292",
+    "verdicts": [
+      {
+        "research": "Filtro con pares en fondo fijo",
+        "verdict": "Con 384 pares de calibración y las mismas 512 tareas, en gris 159 pasa de 611 con mediana a 1.298 de 1.536. Cumple el margen frente a blanco con supervisión visual adicional.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_sin_pares/PRERREGISTRO.md": {
+    "sha256": "e00bfbdb57dd39678eb2098fd4af22d72e0bc2320590e5e517a077f13cc3eb2f",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_sin_pares/RESULTADOS.md": {
+    "sha256": "8f73ef4b15449a461624cb935326cf9c54feed9ad4d503913a75afe14a5f45ab",
+    "verdicts": [
+      {
+        "research": "Filtro sin pares",
+        "verdict": "Borde cumple los 15 requisitos en dos bancos reutilizados. Conserva frente al filtro con pares con 1.293 de 1.536 en gris 159 y 1.292 en sombra.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Borde frente a blanco",
+        "verdict": "Falla uno de los seis contrastes adicionales. En empuje bajo sombra, −5,08 pp [−7,68, −2,60] frente al blanco del mismo banco. Mantener la lectura por distribución.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_sistemas/PRERREGISTRO.md": {
+    "sha256": "1b3d151e7b102e8f70f58f2647c330cab1ed50764e40b730e1432b18a38709c3",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_sistemas/RESULTADOS.md": {
+    "sha256": "7c6e1ce0d41f961874cbd6d30435d89f801f5d378e782beaaaf57731cbec72d0",
+    "verdicts": [
+      {
+        "research": "Fragilidad del actor doble",
+        "verdict": "En gris 159 el actor cae de 1.285 a 651 de 1.536, −41,28 pp a T50. La pérdida se observa en las tres inicializaciones.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Recuperación del actor doble",
+        "verdict": "El filtro eleva T50 a 1.234 de 1.536. Cumple rescate y conservación frente a blanco por margen estrecho, −3,32 pp con límite inferior de −4,948.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Fragilidad de B12",
+        "verdict": "En gris 159 B12 cae de 411 a 4 de 512, −79,49 pp a T50. El contraste se limita a la semilla distribuida.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Recuperación de B12",
+        "verdict": "El filtro recupera 336 aciertos en gris 159. Fallan los cuatro contrastes de conservación, con −13,87 pp a T50 frente a blanco. Mantener la evaluación por consumidor.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_senal/RESULTADOS.md": {
+    "sha256": "0fcd37f3b38b1c006c2ab4daa658844385ea2ba12f6897d4e6c73ec00c67a613",
+    "verdicts": []
+  },
+  "continuacion_12dic/fondo_unico/RESULTADOS.md": {
+    "sha256": "e2489e2f63db2038d7f9afd29c04ffd144795374f6fc92eaaae68e2ec7ee1935",
+    "verdicts": [
+      {
+        "research": "Estimación con una foto",
+        "verdict": "Mapa conserva en gris 223 con 1.336 de 1.536. En franjas da 1.207, −6,51 pp [−9,05, −4,04] frente a blanco. Incumple el criterio conjunto en el banco reutilizado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/fondo_visual/RESULTADOS.md": {
+    "sha256": "d0be1fd93a014ae377aa185ba6a4232e4fe25c8180eb14e357776b67dedb751b",
+    "verdicts": [
+      {
+        "research": "Cambio de fondo",
+        "verdict": "Cumple los cinco criterios. En gris 223, de 1.307 a 43 de 1.536 con referencia fija y a 1.340 al actualizar la mediana, +84,44 pp con IC97,5 [81,18, 87,57] frente a la lectura directa.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/oclusion_185/PRERREGISTRO.md": {
+    "sha256": "a3dfb9a3fea28e9ee1dcab0cf0f212d9bb806c95e9f431c4bec495c086a105ef",
+    "verdicts": []
+  },
+  "continuacion_12dic/oclusion_185/RESULTADOS.md": {
+    "sha256": "98e5c4fd97a2a660d9bff4500d766fb9ea10ce7df9560f78f7e4bb6f5cbbc407",
+    "verdicts": [
+      {
+        "research": "Oclusión y error de lectura",
+        "verdict": "En A, 74 de 101 y 72 de 96 errores grandes coinciden con menos de un cuarto de señal. Ambos límites inferiores superan el 50 %. El segundo banco reproduce la asociación.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Desplazamiento de la pieza",
+        "verdict": "Al apartar la pieza en la imagen, el error medio de las lecturas directas malas de A baja 149,29 y 158,35 unidades. Cumple en ambos bancos. El contraste está condicionado al error inicial.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Umbral de contraste en la lectura",
+        "verdict": "Al retirar votos de contraste débil, los errores directos graves de A pasan de 102 y 96 a uno por banco. Es un diagnóstico exploratorio sin medida de control.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/luz_amplia/PRERREGISTRO.md": {
+    "sha256": "77684c5c4db7dcc608695725e670d8eb33ef303f6a5234a166f50535d7ec7698",
+    "verdicts": []
+  },
+  "continuacion_12dic/luz_amplia/RESULTADOS.md": {
+    "sha256": "5a7c29dd35d11c042a7eba446ef60c5af7d0351e7cae88657dd90350a4656b83",
+    "verdicts": [
+      {
+        "research": "Variedad de iluminación y muestra",
+        "verdict": "En el banco reutilizado de sombra, la luz regional aporta +3,125 pp a T50 y ampliar las fotos +0,716 pp. El intervalo de la interacción incluye cero. Factorial descriptivo.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_filtro/LEEME.md": {
+    "sha256": "857716c5472882bd92bcdedd64b492d0074e8f72246a525332c0fdb61aca668c",
+    "verdicts": []
+  },
+  "continuacion_12dic/agente_filtro/RESULTADOS.md": {
+    "sha256": "3f609da0425a77c0d0b74c1fa3096ccfe7f1147b6cc79ea866a6bac8a6491ab4",
+    "verdicts": [
+      {
+        "research": "Portabilidad del filtro visual",
+        "verdict": "La versión 2 reproduce las 900 salidas en Mac y Windows. Las diferencias enteras se limitan a fronteras numéricas verificadas.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_filtro/USO.md": {
+    "sha256": "97ff58ab615cae15795e0cf1a2c8cf5a8ca85f0fd26551f17263b7f95bed9b50",
+    "verdicts": []
+  },
+  "continuacion_12dic/agente_luz/RESULTADOS.md": {
+    "sha256": "653ec706492a173e7ea42a8709430c3d3959805f3d2dd109fab0892c8d3aa340",
+    "verdicts": [
+      {
+        "research": "Portabilidad del filtro Amplia",
+        "verdict": "Las 900 transformaciones pasan en Mac y Windows. Tres de 2.073.600 píxeles difieren un nivel. El desempate de CEM puede cambiar.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_luz/USO.md": {
+    "sha256": "6e6c7e311b7cae36589346dcf601c27b1dbf624f3c871635eb6dbf93a52dd468",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_185/RESULTADOS.md": {
+    "sha256": "c3b19e040c38688d504f294cd7fa307a53eced6d606c10d5d1509d78793c6217",
+    "verdicts": [
+      {
+        "research": "Reducción a 185 demostraciones",
+        "verdict": "La muestra A falla la lectura conjunta y A y B no acreditan conservar el control a 25 y 50 frente a 4.121 demostraciones.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_bordes/MUESTRA.md": {
+    "sha256": "4dd181af81c2ee08ce6ca18e2c66f6749d9a489c1998a587e1f2bbf23be851f7",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_bordes/PRERREGISTRO.md": {
+    "sha256": "e720e798b5a9001d44c8cf0a716f4ab65ef98bd7a83ebfd2f53b718757d7a5ed",
+    "verdicts": [
+      {
+        "research": "Bordes de iluminación",
+        "verdict": "Tras la caída a 501/1.536 con la banda se fijó un contraste de Recorte en 512 inicios nuevos ante sombras con bordes. El protocolo por sí solo no acredita robustez.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_fase/MUESTRA.md": {
+    "sha256": "08c3c780f4c4c3cdcdf1fa46541419cca801df2d8c41bbced210c89d094a5825",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_fase/PRERREGISTRO.md": {
+    "sha256": "ce28a2c3f257965aa78f5c32a0dc3b1c66e09aca5a18a2777c804d623701b14f",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_fase/RESULTADOS.md": {
+    "sha256": "20eadc4337bf434c9c1207673a219cbfb48c8d851b31bd328232b10edb7d5616",
+    "verdicts": [
+      {
+        "research": "Segunda etapa de la dinámica",
+        "verdict": "Continuar mejora 9,11 pp frente al paso 4.000, pero conservar o reiniciar el predictor queda inconcluso y falla la afirmación conjunta.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Compresión fuerte de la dinámica",
+        "verdict": "La red 78,86 veces menor pierde 6,05 pp y falla los márgenes. La red de 9.946 parámetros conserva los márgenes, pero la reducción es de 9,85 veces y se exigía un factor diez.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_luz/MUESTRA.md": {
+    "sha256": "7e2917a8aa8253c1d16227586c635c6763a6b91b93ea662190f27c22b6c859b4",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_luz/RESULTADOS.md": {
+    "sha256": "f30736d5458144b38cd6797a18382b0caadd82a71e4a9b089c12554772c2f343",
+    "verdicts": [
+      {
+        "research": "Recuperación ante sombra suave",
+        "verdict": "Amplia cumple la recuperación, conservación y mejora sobre Borde en 512 inicios nuevos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Generalización a bandas de luz",
+        "verdict": "Amplia cae a 501 de 1.536 y pierde 54,56 pp frente a la luz original. La mejora con sombra suave no se conserva ante el borde marcado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_umbral/LECTURA.md": {
+    "sha256": "42f4c6e92e3713d5fc5840ec2b51373b9f9a6d902846c935bb22a261433b0a3b",
+    "verdicts": [
+      {
+        "research": "Lectura con umbral de contraste",
+        "verdict": "La corrección supera conjuntamente los mínimos de lectura en una muestra nueva y elimina los errores directos mayores de 60.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_umbral/MUESTRA.md": {
+    "sha256": "016fd2e65d1f1d7cc95c95c7825100adc0118a3e12e353cac3e6ec77dd6f3e80",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_umbral/RESULTADOS.md": {
+    "sha256": "66dd6b09c77251a4a835c16804bcee17aad5931eca1465f88b3bee6b461d57fb",
+    "verdicts": [
+      {
+        "research": "Control con umbral de contraste",
+        "verdict": "La corrección gana 4,04 pp a 25 acciones, pero sólo 0,78 pp [−0,46, 2,08] a 50 y falla el criterio principal.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/umbral_185/PROTOCOLO.md": {
+    "sha256": "e69591dfd48f109e61a4f3aa212338fdde00bff43ea6669c767d8824d91fbaf4",
+    "verdicts": []
+  },
+  "continuacion_12dic/umbral_185/RESULTADOS.md": {
+    "sha256": "6cd26afd639f10301664259aa8c14630f287e6ef22d5581e1bf33803ed695fd7",
+    "verdicts": [
+      {
+        "research": "Umbral en el gimnasio conocido",
+        "verdict": "En A se cumplen los cinco requisitos y T50 mejora 2,47 pp [0,98, 3,97]. El efecto es pequeño o nulo con B y 4.121 vídeos.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/umbral_roles/PRERREGISTRO.md": {
+    "sha256": "432da51ed3a68ab460d8bb59acb37a94eef2f408dbb1d4064112c9fe1d7d506c",
+    "verdicts": []
+  },
+  "continuacion_12dic/umbral_roles/RESULTADOS.md": {
+    "sha256": "001563ce4965fec32576c07311b019c93567ca6c67691b554e1c2d3725605d5d",
+    "verdicts": [
+      {
+        "research": "Dirección de la corrección visual",
+        "verdict": "La corrección conjunta supera los controles inverso y lateral. Falla la comparación con el original al exigir límite inferior positivo en el banco principal.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Papel de la meta y el estado actual",
+        "verdict": "Corregir solo la meta ayuda a 25 acciones y perjudica a 50. Falla la ventaja terminal y aparece una interacción positiva con corregir el estado.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/umbral_roles/VISIBILIDAD.md": {
+    "sha256": "0994a8ff969df935e9f93f0f0c166d8928a011b842aeb3937e88d813673c18ce",
+    "verdicts": [
+      {
+        "research": "Visibilidad y utilidad física",
+        "verdict": "La corrección elimina 42 errores extremos con señal débil sin recuperar aciertos a 50. Las ganancias netas proceden de escenas visibles.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/ajuste_mac/CONTINUIDAD.md": {
+    "sha256": "9e141eb7c275f1c1f33d6b71d32218aa13518ddc7889f82533b8b88f20934851",
+    "verdicts": []
+  },
+  "continuacion_12dic/muestra_185/EJECUCION.md": {
+    "sha256": "10be6f5e7259c3c5c2290b9384216e9f8091cead8d3fcc1c52c106a5103da6f3",
+    "verdicts": []
+  },
+  "continuacion_12dic/muestra_185/RESULTADOS.md": {
+    "sha256": "276871d3b3c12c3ad2a0c7a42c83fe789b7d3eb20a8a62a80f873b7f7a7e748e",
+    "verdicts": [
+      {
+        "research": "Control con 185 demostraciones",
+        "verdict": "Con máscara en A los tres límites de lectura ya cumplen a 4.000 pasos. Al pasar a 15.000 sube de 71 a 102 aciertos de 120 en desarrollo. El panel no permite escoger un paso de Melee.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/muestra_185/desarrollo/decision.json": {
+    "sha256": "04e4f8bf3ebeea292380ef6b375128f38dc5bb9683a55f8c29251995d2e7d7d7",
+    "verdicts": []
+  },
+  "continuacion_12dic/muestra_185/lecturas/decision.json": {
+    "sha256": "54dfd733826c12a9777643f3954035083c0a1b8eca10d3058cf48da1b1df9f4f",
+    "verdicts": [
+      {
+        "research": "Sensibilidad a la muestra de entrenamiento",
+        "verdict": "En el primer banco la referencia a 4.000 pasos cumple las tres estimaciones puntuales en B y falla en A. El límite inferior del empujador en B tampoco alcanza 0,99. Una pasada de 251 lotes no cumple.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/replica_185/EJECUCION.md": {
+    "sha256": "70c8c16d78ab49da7758416f7ec115fe3dd60a8c93d474cbc16c137d81171a90",
+    "verdicts": [
+      {
+        "research": "Réplica de las máscaras en B, C y D",
+        "verdict": "Interrupción de la descarga tras 37 de 78 capturas. No hay decisión de la réplica. Se ha definido una repetición íntegra en un único dispositivo.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/replica_185/PREPARACION.md": {
+    "sha256": "d242de5c05f05469ae6a039be10ac1fea750224d31eb021fa583cb8520c9936f",
+    "verdicts": []
+  },
+  "continuacion_12dic/replica_185/PRERREGISTRO.md": {
+    "sha256": "5930b9d4cad86d1ef57b5ac9e9f99dc28649b4bd828f4879b5e6c04e123b8cfd",
+    "verdicts": []
+  },
+  "continuacion_12dic/segunda_lectura/PRERREGISTRO.md": {
+    "sha256": "be1fa094f82fd7052f470240d827bcb96371fc8460cf76c9c90b24c0b967ff4f",
+    "verdicts": [
+      {
+        "research": "Compatibilidad de las dos lecturas del plan",
+        "verdict": "Se fijaron los doce cruces de primera y segunda decisión por episodio y red manteniendo el prefijo físico. Aún no se conoce su efecto sobre la segunda decisión.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/sonda_185/PRERREGISTRO.md": {
+    "sha256": "25ccb7c7ffe0c702a3f8817d126345cb05ae26ed244e72eb98ceeaf028270c6c",
+    "verdicts": []
+  },
+  "continuacion_12dic/sonda_185/RESULTADOS.md": {
+    "sha256": "cb48e6cc8f35568fe6d8419d2ffaf80025dcf94e7c71587e17d5a803e075edac",
+    "verdicts": [
+      {
+        "research": "Lectura geométrica y errores extremos",
+        "verdict": "En A la sonda rígida baja la mediana de 1,68 a 1,07, pero el R² del empujador cae en ambos bancos. El peor 1 % explica el 85,75 % y el 88,27 % del error cuadrático de la MLP. Se mantienen los diagnósticos por distribución.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1",
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_compresion/PRERREGISTRO.md": {
+    "sha256": "8907ce24b7b8b171c9433209b9b906f6b46d2ff901b9c53bfdd850d5ebf2c13b",
+    "verdicts": [
+      {
+        "research": "Compresión tras el aprendizaje",
+        "verdict": "Se prerregistró una transición de anchura 84 y 9.162 parámetros frente a dos referencias para 1.536 inicios. Una eventual compresión de Melee sigue condicionada a convergencia, utilidad en juego y coste de latencia medido.",
+        "status": "pendiente",
+        "melee_affected": [
+          "DYN-G1-c",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/aislar_fase/EJECUCION.md": {
+    "sha256": "c33357bdab369960590979f0d4a1121c171e61a73d4a715350a1c67c90f68f1c",
+    "verdicts": []
+  },
+  "continuacion_12dic/aislar_fase/RESULTADOS.md": {
+    "sha256": "59faea41307541c388f78f00675a42e6d06b833d510283881a52db7c17e830b7",
+    "verdicts": [
+      {
+        "research": "Aislamiento de la segunda fase",
+        "verdict": "En desarrollo, continuar la dinámica llega a 119/120 y reiniciarla a 114/120. Congelar el encoder de tramos frente a ajustarlo da +0,83 pp. Ninguno de los dos contrastes principales cumple.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/aislar_fase/desarrollo/decision.json": {
+    "sha256": "d4a106268a9c4fef00ed19d1473c6165afbb0cb031ad8b90441e506d268c173e",
+    "verdicts": []
+  },
+  "continuacion_12dic/direccion_densa/PRERREGISTRO.md": {
+    "sha256": "f8eab84aebb51e26053639abab7d0be9990b749aebe81d1d42a662097bdfc5aa",
+    "verdicts": []
+  },
+  "continuacion_12dic/direccion_densa/RESULTADOS.md": {
+    "sha256": "c6ca46e38ec4016462f38ff7060814fc5adf72d9c801dc4f10c44038ad0c0716",
+    "verdicts": [
+      {
+        "research": "Dirección del código denso",
+        "verdict": "El par Móvil sigue el giro global en el 94,40 % y el giro aislado de la pieza en el 2,02 %. Falla el criterio de dirección relativa. La asociación más alta corresponde al radio hacia el pivote (0,911).",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/direccion_traslacion/PRERREGISTRO.md": {
+    "sha256": "96cdcfa0d6adab37907c7d49a41fabd13e945fcfac4849d75c54899deded133c",
+    "verdicts": []
+  },
+  "continuacion_12dic/direccion_traslacion/RESULTADOS.md": {
+    "sha256": "d8ba593cfe0c834802b8484a694a70ab38ea96d35ca1a3166a085a999fab17f6",
+    "verdicts": [
+      {
+        "research": "Dirección bajo traslación",
+        "verdict": "Se cumplen las cinco condiciones sobre posición absoluta. El par Móvil cambia 21,38° al trasladar ambos cuerpos, 21,24° al mover solo la pieza, 1,50° al mover el empujador y 4,12° al girar la pieza.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gradiente_neutro/PRERREGISTRO.md": {
+    "sha256": "8fe94f1de2f9b37ea8a2a352b144ef124111bb8cd9b4db4f98eb00ca4d97083c",
+    "verdicts": []
+  },
+  "continuacion_12dic/gradiente_neutro/RESULTADOS.md": {
+    "sha256": "8ddde4b9b034eca184c72114e4438f2caa8250144f020d1b96b8286cdf196baa",
+    "verdicts": [
+      {
+        "research": "Gradiente del arranque neutro",
+        "verdict": "En 48/48 inicios neutros solo la inversa dirigida rompe la simetría en primer orden. Frente a la permutación, la primera actualización mejora en 3,393×10⁻⁶ [2,594, 4,211]×10⁻⁶. Queda por medir el control atribuible a ese primer paso.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gradiente_neutro/decision.json": {
+    "sha256": "47a264096a96e8b3e8b4595119cdac22c0cafba134e7740319359cfd629b59b1",
+    "verdicts": []
+  },
+  "continuacion_12dic/replica_neutra/EJECUCION.md": {
+    "sha256": "9069cae3264d5e25f694be882a87e5fb0466b0a29e231808c1bba7f3d1cd8833",
+    "verdicts": []
+  },
+  "continuacion_12dic/replica_neutra/RESULTADOS.md": {
+    "sha256": "dc2ceccc4a074308f802f2008ee10f5ddefee33edc5fb386efa18a7dcf442c0e",
+    "verdicts": [
+      {
+        "research": "Réplica de la inicialización neutra",
+        "verdict": "Se cumplen los cuatro requisitos en 48 parejas, con +25,94 pp a T50 [17,03, 35,16], 46/48 asignaciones útiles frente a 29/48 y cero aciertos con meta oculta.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/replica_neutra/desarrollo/decision.json": {
+    "sha256": "1624acb0e3ab63d68e5f4a4f1332d14f4fac7241a55cf82a5e6e51d9787ca4ec",
+    "verdicts": []
+  },
+  "continuacion_12dic/rotacion_densa/CONTROL.md": {
+    "sha256": "50b083e81c32fa25136e6a606ff84edb1b0d9165d0f81917bbcffeb91c4e1c8e",
+    "verdicts": [
+      {
+        "research": "Rotación densa",
+        "verdict": "Las dos variantes principales obtienen 70/120 frente a 79/120 y no cumplen. Imponer leyes de giro a pares del código denso no mejora las decisiones.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-1"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotacion_densa/ESTADOS.md": {
+    "sha256": "99269b2fdebc82780ad0f65d7559f04b4a3930308eab9967e6b40c6786bd5fe2",
+    "verdicts": [
+      {
+        "research": "Lectura física de la rotación densa",
+        "verdict": "Las 36 redes tienen R² de orientación negativo. Combinada logra el mejor R² futuro (0,8902) y el peor control (27/120), separando predictibilidad interna y utilidad.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F1-3",
+          "F2-5",
+          "F3b"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/rotacion_densa/desarrollo/decision.json": {
+    "sha256": "0e51c6b7b36ce241ae00134dfcc840377bc3c7d7ddec847ab44152006e8e0a54",
+    "verdicts": []
+  },
+  "continuacion_12dic/tramos_giro/EJECUCION.md": {
+    "sha256": "e782ab2d171751a7947efbc898c0d711aa3a34d43a6a01940f3a2673a874b3cb",
+    "verdicts": []
+  },
+  "continuacion_12dic/tramos_giro/RESULTADOS.md": {
+    "sha256": "88ca280708617a8f3264c3ae6b7c6b24de02b86826d9edc56c02d5f62d04f38a",
+    "verdicts": [
+      {
+        "research": "Tramos con dirección aprendida",
+        "verdict": "La condición principal sube de 99 a 110/120, +9,17 pp [1,59, 17,09], pero gana once casos y exigía doce. El predictor por tramos no supera su regla de transferencia.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-5",
+          "F5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/tramos_giro/desarrollo/decision.json": {
+    "sha256": "4254f32189d927378485c5ee04f71249e46b6d850dad38883022e4174a4fa2e1",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_bordes/RESULTADOS.md": {
+    "sha256": "a6999ecd79d8f73d717db5c6efcb1ba619150f8e3beb90f992cfca7edf4b3e8e",
+    "verdicts": [
+      {
+        "research": "Recuperación ante bandas de luz",
+        "verdict": "Recorte gana 51,37 pp frente a Amplia con banda, pero el límite en empuje es −6,51 pp frente a blanco y falla la regla conjunta.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Transferencia a un borde curvo",
+        "verdict": "Recorte gana 69,92 pp frente a Amplia con curva. Frente a blanco fallan los límites inferiores de conservación del total (−5,86 pp) y en empuje (−10,68 pp).",
+        "status": "cerrado",
+        "melee_affected": [
+          "F2-1",
+          "F2-5"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/gimnasio_compresion/MUESTRA.md": {
+    "sha256": "7fdf7804b0b6bd66f66ba41ff00ccfaa4673b0abf51c3199a60ae2dc8f940cae",
+    "verdicts": []
+  },
+  "continuacion_12dic/gimnasio_dos_fases/MUESTRA.md": {
+    "sha256": "9f3cbf51d67742744ca0402b60b01cc917ba6ec5b15f2c8355fd35beb70c7c14",
+    "verdicts": []
+  },
+  "continuacion_12dic/luz_bordes/RESULTADOS.md": {
+    "sha256": "ba2a3de9c02e2ae4dabea3a3f62ed23f953a3f31e4ff400532e8298211dd0b9e",
+    "verdicts": []
+  },
+  "continuacion_12dic/agente_recorte/RESULTADOS.md": {
+    "sha256": "9cf2834af5e1f20c8260e7a97c2afb063192a63801298375581e36a46fb3e241",
+    "verdicts": [
+      {
+        "research": "Portabilidad del filtro Recorte",
+        "verdict": "Las 1.200 salidas exportadas coinciden en la máquina de origen. En Windows hay cuatro redondeos distintos de 2.764.800 y ningún cambio de lado respecto al umbral. Esta comprobación técnica no mide control.",
+        "status": "cerrado",
+        "melee_affected": [
+          "F0 paridad",
+          "F1 lectura"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/agente_recorte/USO.md": {
+    "sha256": "5516fb00eb959235a810be009e32e6f6e38511f19781eafbfde18b1c72ccee37",
+    "verdicts": []
+  },
+  "continuacion_12dic/compresion_fase/COSTE_PROTOCOLO.md": {
+    "sha256": "6cb7a36473c007b2219110fef9bb7f2b8b59215be28cc511a4856b8b7598400f",
+    "verdicts": [
+      {
+        "research": "Coste de comprimir la segunda fase",
+        "verdict": "Se fija la comparación de latencias para siete condiciones, tres semillas y doce pilotos con un hilo y orden intercalado. Los tiempos se separan de la selección de anchura y del consumo energético.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1 capacidad",
+          "F3 latencia"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/cruce_luz/PRERREGISTRO.md": {
+    "sha256": "86c5dc3764c8d2ce74483a46c4834166367f76a64f7644f6eb579d0753ee4eed",
+    "verdicts": [
+      {
+        "research": "Efecto de la luz en la segunda decisión",
+        "verdict": "Se han registrado dieciséis cruces de observación y meta sobre episodios ya conocidos. Está pendiente atribuir la pérdida de 58 aciertos al primer o al segundo tramo y separar el efecto de la meta.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2 alineación",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/dos_fases_185/PRERREGISTRO.md": {
+    "sha256": "3f119f4c80b8e30140ced875a0bc04f9bd7c2317cfe3414782d19fc6beda3df8",
+    "verdicts": [
+      {
+        "research": "Dos fases con 185 demostraciones",
+        "verdict": "La prueba de la cámara corregida y la dinámica de 9.162 parámetros exigirá superar los criterios de lectura, recuperación, tamaño y control en 1.024 tareas. Aún no hay veredicto.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-1 capacidad",
+          "F2 inversión",
+          "F3 control"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/oclusion_185/VISOR.md": {
+    "sha256": "69ae8c8cddb3c6e3cdd91273a0b376b3b6eea4f9235721d21971ef67486b667c",
+    "verdicts": []
+  },
+  "continuacion_12dic/recorte_sistemas/PRERREGISTRO.md": {
+    "sha256": "6a8bd0abed1c06fb29b86bc481bc2fa1234d6c2f88d33714fe2aa6cb6962d680",
+    "verdicts": [
+      {
+        "research": "Transferencia de Recorte a otros controladores",
+        "verdict": "Se ha fijado una evaluación separada del actor y de B12 con 512 inicios conocidos, tres iluminaciones alteradas y controles de meta permutada. No se conoce todavía la respuesta de esos dos consumidores.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F3 control",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/luz_selectiva/PRERREGISTRO.md": {
+    "sha256": "a7ac98965995b670cf6e05eead2960f8ccce4244e5b9a367fd02e4fb9f43fadc",
+    "verdicts": [
+      {
+        "research": "Coste de corregir una imagen limpia",
+        "verdict": "En un resultado preliminar de B12, con fondo blanco la corrección fija da 400 aciertos de 512 frente a 421 sin filtro. Es un resultado parcial en una muestra conocida.",
+        "status": "parcial",
+        "melee_affected": [
+          "F3 control",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      },
+      {
+        "research": "Corrección selectiva de la observación",
+        "verdict": "Se fija una prueba con 512 inicios nuevos y 1.024 fotos comunes. El control principal se realizará con v12 y el contraste del actor será secundario. Pendientes los efectos de la selección.",
+        "status": "pendiente",
+        "melee_affected": [
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/luz_selectiva/SENSIBILIDAD.md": {
+    "sha256": "bfc85ffc47edfe94e9c439b6ab8817130892a552b0c011acd00e5c6dc5c8a95f",
+    "verdicts": [
+      {
+        "research": "Sensibilidad a la referencia de entrenamiento",
+        "verdict": "En desarrollo, el selector exacto activa el filtro en el 100 % de las fotos blancas del octavo banco. Se conserva la prueba principal. El margen tolerante añadido después del diagnóstico solo podrá contrastarse como secundario en el nuevo banco.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}

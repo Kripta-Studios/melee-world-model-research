@@ -1,0 +1,23 @@
+{
+  "continuacion_12dic/AGENTE.md": {
+    "sha256": "fe963cb7f10668fc009c614287a5619e776a85948e3be4897eaa48ab9f3cf8ab",
+    "verdicts": []
+  },
+  "continuacion_12dic/BITACORA.md": {
+    "sha256": "6278e5d3225b5fd13b3a52c2530f7a94c014ff70d1e0b07ab8589109466c9169",
+    "verdicts": [
+      {
+        "research": "Compatibilidad de las dos lecturas del plan",
+        "verdict": "Tras corregir solo la meta al principio, corregir estado y meta en la segunda decisión recupera 64 casos y pierde 9 frente a mantener la primera regla. Esta predicción se cumple en el quinto banco. Se rechaza la afirmación temporal conjunta y falta comprobar el signo en el segundo banco.",
+        "status": "parcial",
+        "melee_affected": ["F4e"],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  },
+  "continuacion_12dic/README.md": {
+    "sha256": "e24adef4bcbf1473652d0d81b8805359d346a32b1d01d091fbdc756e942b704d",
+    "verdicts": []
+  }
+}

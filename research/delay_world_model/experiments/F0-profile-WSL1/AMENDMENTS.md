@@ -1,0 +1,13 @@
+# Perfil local WSL1
+
+Se aplica la [enmienda de cambio de plataforma del 14 de diciembre de 2026 a las 08:32 UTC](../F0-profile/AMENDMENTS.md). Esta campaña tiene identidad propia. Las mediciones representan una sola RTX 5070 Ti Laptop GPU. Se conserva la comprobación completa de Es y su límite de dos oportunidades entre ambas sedes.
+
+## Memoria de la GPU por trabajador · 14 de diciembre de 2026 a las 10:03 UTC
+
+El consejo de perfil y custodia confirma antes de las partidas en WSL1 el alcance de la enmienda inicial del día 13 a las 11:28 UTC. En 05 F0-D y 10 T-F0-12 se medirá la memoria de GPU por proceso y por brazo desde el propio trabajador. La unidad de identificación es campaña, celda, intento y PID. Cada una de las ocho celdas técnicas conserva su registro, incluidas las tres variantes de A del perfil y la de humo.
+
+- Se publicarán los dos picos de PyTorch en bytes por proceso, el asignado a tensores y el reservado por su [gestor de memoria CUDA](https://docs.pytorch.org/docs/main/generated/torch.cuda.memory.max_memory_reserved.html). Se verifican el dispositivo, el PID y las huellas junto con la condición `0 < asignado ≤ reservado ≤ capacidad`. Los picos se solapan y se registran por separado. El proceso de Phillip usa el proveedor CPU y su RSS va en el presupuesto de RAM.
+- El total que el controlador atribuye al PID incluye conceptos ajenos al gestor de PyTorch. Si el controlador no ofrece una cifra unívoca, el campo queda en `null` con su causa. Se verifican al menos dos consultas por celda y se mantiene `pid_vram_complete=false` si falta cualquier dato en el perfil. Una consulta sin cifra se cuenta como intento de observación.
+- El mínimo libre y el máximo ocupado del dispositivo se miden por muestreo. Se guardarán la cadencia y el mayor intervalo observado. Estos valores incluyen otros clientes de Windows y WSL. No se asignará su diferencia al proceso. El límite de un trabajador sigue vigente.
+
+La [guía de CUDA en WSL](https://docs.nvidia.com/cuda/wsl-user-guide/index.html) describe restricciones al consultar procesos activos. [NVML](https://docs.nvidia.com/deploy/nvml-api/latest/api/structnvmlProcessInfo__t.html) documenta la ausencia de esa lectura bajo WDDM. En el [diagnóstico de Windows](../F0/GPU_WDDM_b8e9fb6b320e0027.json) las 43 entradas de cómputo carecían de valor numérico y no se identificó un contador del anfitrión WSL entre los 74 disponibles. En el [diagnóstico de WSL](../F0/perfil_vram_wsl1_4cd2ddc381b0fe0d.json) tampoco se obtuvo una lectura inequívoca para el proceso CUDA propio. Son diagnósticos previos a la campaña. Cada partida seguirá el protocolo de medición ya implementado.

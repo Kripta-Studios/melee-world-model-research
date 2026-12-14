@@ -40,3 +40,8 @@ research/fox_exchanges/** -text -eol
 research/fox_bench/** -text -eol
 ops/mac/** -text -eol
 deliverables/neutral2_upstream/*.patch -text -eol
+
+# R3 contiene registros y revisiones cuyo SHA se calcula sobre los bytes originales.
+research/delay_world_model/** -text -eol
+research/plan_sota_melee/** -text -eol
+deliverables/dwm_r3/** -text -eol

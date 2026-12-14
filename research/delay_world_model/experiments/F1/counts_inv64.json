@@ -1,0 +1,1 @@
+{"latent_dim":64,"modules":{"animation_embedding":{"frozen":0,"trainable":5728},"encoder":{"frozen":0,"trainable":604032},"first_contact":{"frozen":0,"trainable":130},"inverse":{"frozen":0,"trainable":400532},"predictor":{"frozen":0,"trainable":74944},"state_heads":{"frozen":0,"trainable":90480}},"rep_dim":64,"total":{"frozen":0,"trainable":1175846}}

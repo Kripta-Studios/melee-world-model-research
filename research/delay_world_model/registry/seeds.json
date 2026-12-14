@@ -1,0 +1,254 @@
+{
+  "hist_e41": {
+    "range": [
+      0,
+      63
+    ],
+    "use": "réplica histórica E41 (`--games 64 --lanes 32`, semilla 0)",
+    "opens": "F5-Y",
+    "historical": true
+  },
+  "historical": {
+    "range": [
+      10000,
+      10199
+    ],
+    "use": "**históricas**: barrido en curso, evaluación periódica de Mateo (10000–10047) y `yoshi_present` (10100–10147); no sirven para confirmación nueva. T-REG-01 vuelve a jugar 10000–10047 **solo** como réplica histórica (G-HIST-FARM)",
+    "opens": "— (réplica: T-F0-14)",
+    "historical": true
+  },
+  "historical_smoke": {
+    "range": [
+      20000,
+      20003
+    ],
+    "use": "**histórica**: humo del barrido (`S18/farm_scripts/07_smoke.sh:7-9`)",
+    "opens": "—",
+    "historical": true
+  },
+  "F0-smoke": {
+    "range": [
+      20008,
+      20015
+    ],
+    "use": "humo nuevo (`F0-smoke`)",
+    "opens": "tras T-F0-07",
+    "historical": false
+  },
+  "F0ab": {
+    "range": [
+      20048,
+      20095
+    ],
+    "use": "F0a y F0b (mismo bloque; `pair_group` y `campaign_seed` comunes)",
+    "opens": "tras T-F0-07",
+    "historical": false
+  },
+  "F0c": {
+    "range": [
+      20096,
+      20143
+    ],
+    "use": "F0c",
+    "opens": "tras T-F0-07",
+    "historical": false
+  },
+  "F0-profile": {
+    "range": [
+      20144,
+      20191
+    ],
+    "use": "perfilado común (`F0-profile`)",
+    "opens": "tras T-F0-07",
+    "historical": false
+  },
+  "historical_scale": {
+    "range": [
+      30000,
+      30031
+    ],
+    "use": "**histórica**: prueba de escala del barrido (`S18/farm_scripts/08_scale.sh:6-8`)",
+    "opens": "—",
+    "historical": true
+  },
+  "F3b": {
+    "range": [
+      30096,
+      30191
+    ],
+    "use": "F3b (D = 2: 30096–30143; D = 12: 30144–30191)",
+    "opens": "STOP-A, STOP-B y STOP-Ca",
+    "historical": false
+  },
+  "F3a": {
+    "range": [
+      30192,
+      30287
+    ],
+    "use": "F3a (D = 2: 30192–30239; D = 12: 30240–30287)",
+    "opens": "STOP-A",
+    "historical": false
+  },
+  "F3a-amp": {
+    "range": [
+      30288,
+      30383
+    ],
+    "use": "ampliación de F3a (`Xp − A`, dos bloques a D = 12)",
+    "opens": "regla escrita en el prerregistro de F3a",
+    "historical": false
+  },
+  "F3b-amp": {
+    "range": [
+      30384,
+      30479
+    ],
+    "use": "ampliación de F3b (`W-cand − CQ-full`; D = 2: 30384–30431; D = 12: 30432–30479)",
+    "opens": "regla escrita en el prerregistro de F3b",
+    "historical": false
+  },
+  "F3a-q": {
+    "range": [
+      30480,
+      30575
+    ],
+    "use": "F3a-q, `Xq` frente a `Xp` (D = 2: 30480–30527; D = 12: 30528–30575)",
+    "opens": "STOP-A y T-F2-04",
+    "historical": false
+  },
+  "SIMTRAJ": {
+    "range": [
+      31000,
+      31431
+    ],
+    "use": "SIM-TRAJ: `train_i = [31000+48i, 31047+48i]`, `val_i = [31288+24i, 31311+24i]`, i = 0…5 en el orden D = (0, 1, 2, 4, 6, 12); dentro de cada tramo, la primera mitad contra `faynt:10M-Base` y la segunda contra `phillip:plat`",
+    "opens": "STOP-A y T-F0-13",
+    "historical": false
+  },
+  "dagger": {
+    "range": [
+      31432,
+      31999
+    ],
+    "use": "recogida de DAgger (F4c-collect, F4d-collect): datos de **entrenamiento**, nunca evaluación",
+    "opens": "STOP-C",
+    "historical": false
+  },
+  "F4a": {
+    "range": [
+      32000,
+      32047
+    ],
+    "use": "F4a",
+    "opens": "STOP-A",
+    "historical": false
+  },
+  "F4panel": {
+    "range": [
+      32048,
+      32999
+    ],
+    "use": "panel F4 (alumnos, `P`, `W*` en el panel, M-EXP, evaluación de RL)",
+    "opens": "STOP-C (RL: además STOP-4)",
+    "historical": false
+  },
+  "bank": {
+    "range": [
+      33000,
+      33999
+    ],
+    "use": "raíces de SIM-BANK-v2 (partición por partida de origen)",
+    "opens": "tras T-F0-11 y T-F2-02",
+    "historical": false
+  },
+  "F5-Y": {
+    "range": [
+      34000,
+      34999
+    ],
+    "use": "pista Yoshi (desarrollo)",
+    "opens": "STOP-A",
+    "historical": false
+  },
+  "F5-1": {
+    "range": [
+      35000,
+      35143
+    ],
+    "use": "F5-1",
+    "opens": "**STOP-5**",
+    "historical": false
+  },
+  "F5-2": {
+    "range": [
+      35144,
+      35335
+    ],
+    "use": "F5-2",
+    "opens": "**STOP-5**",
+    "historical": false
+  },
+  "F5-N2": {
+    "range": [
+      35336,
+      35383
+    ],
+    "use": "comprobación SIM de F5-N2",
+    "opens": "**STOP-5**",
+    "historical": false
+  },
+  "F5-3": {
+    "range": [
+      36000,
+      36911
+    ],
+    "use": "F5-3, curva contra `gm`: la demora D usa el bloque `[36000+48·D, 36047+48·D]`, común a todos los brazos",
+    "opens": "**STOP-5**",
+    "historical": false
+  },
+  "F6-C": {
+    "range": [
+      37000,
+      37911
+    ],
+    "use": "F6-C, curva contra `fox_d18_ditto_v4`: la demora D usa `[37000+48·D, 37047+48·D]`",
+    "opens": "**STOP-10** y cierre registrado del análisis de F6-1",
+    "historical": false
+  },
+  "Dolphin": {
+    "range": [
+      38000,
+      38999
+    ],
+    "use": "Dolphin",
+    "opens": "STOP-6",
+    "historical": false
+  },
+  "F6": {
+    "range": [
+      40000,
+      41999
+    ],
+    "use": "F6-1 y F6-2",
+    "opens": "**STOP-10**",
+    "historical": false
+  },
+  "F6-R": {
+    "range": [
+      42000,
+      42999
+    ],
+    "use": "F6-R (confirmación de receta)",
+    "opens": "**STOP-11**",
+    "historical": false
+  },
+  "rl_train": {
+    "range": [
+      1000000,
+      1999999
+    ],
+    "use": "entornos de **entrenamiento** de RL (`--env-seed0 1000000`); nunca evaluación",
+    "opens": "STOP-4",
+    "historical": false
+  }
+}

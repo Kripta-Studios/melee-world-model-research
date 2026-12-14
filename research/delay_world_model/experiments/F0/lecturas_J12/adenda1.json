@@ -1,0 +1,18 @@
+{
+  "continuacion_12dic/luz_selectiva/SENSIBILIDAD.md": {
+    "sha256": "bfc85ffc47edfe94e9c439b6ab8817130892a552b0c011acd00e5c6dc5c8a95f",
+    "verdicts": [
+      {
+        "research": "Sensibilidad a la referencia de entrenamiento",
+        "verdict": "En desarrollo, el selector exacto activa el filtro en el 100 % de las fotos blancas del octavo banco. Se conserva la prueba principal. El margen tolerante añadido después del diagnóstico solo podrá contrastarse como secundario en el nuevo banco.",
+        "status": "parcial",
+        "melee_affected": [
+          "F2-5",
+          "F4e"
+        ],
+        "action": "ninguna",
+        "stop": null
+      }
+    ]
+  }
+}
